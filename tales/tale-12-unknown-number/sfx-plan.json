@@ -155,6 +155,18 @@
    "cue": "not outside anymore"
   },
   {
+   "at_s": 43.6,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -13,
+   "cue": "heartbeat"
+  },
+  {
+   "at_s": 44.3,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -13,
+   "cue": "heartbeat"
+  },
+  {
    "at_s": 45.1,
    "sfx_id": "wind-soft",
    "gain_db": -13,
@@ -165,6 +177,18 @@
    "sfx_id": "ui-toggle-on",
    "gain_db": -4,
    "cue": "the phone behind you lights up"
+  },
+  {
+   "at_s": 48.2,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -13,
+   "cue": "heartbeat"
+  },
+  {
+   "at_s": 48.9,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -13,
+   "cue": "heartbeat"
   },
   {
    "at_s": 49.7,
