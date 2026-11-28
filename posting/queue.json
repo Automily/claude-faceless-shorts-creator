@@ -504,10 +504,11 @@
    "channel": "Candlelit Tales",
    "short": "tales/tale-10-signal-man",
    "video": "posting/ready/tale-010.mp4",
-   "status": "ready",
+   "status": "sent",
    "title": "The ghost always shouts the same thing. And every time, someone dies.",
    "caption": "The Signal-Man (Charles Dickens, 1866). A lonely signal-man at a tunnel mouth keeps seeing a figure under the red light: one arm over its face, the other waving. 'Halloa! Below there!' 🕯️ A ghost is warning you. Of what?",
-   "hashtags": "#charlesdickens #ghoststory #scarystories #storytime #animation"
+   "hashtags": "#charlesdickens #ghoststory #scarystories #storytime #animation",
+   "sent_at": "2026-11-28T22:46:30+00:00"
   },
   {
    "id": "fp-025",
@@ -535,10 +536,11 @@
    "channel": "The Fine Print",
    "short": "shorts/short-45-raise",
    "video": "posting/ready/fp-026.mp4",
-   "status": "ready",
+   "status": "sent",
    "title": "Your 3% raise is actually a pay cut",
    "caption": "$60,000 + a 3% raise = $61,800. But if prices rose 3.5%, you needed $62,100 just to keep up: you're $300 behind. The number on your paycheck went up; what it buys went down. Three years with no raise at 3.5% inflation and your $60K buys what ~$54K used to. Next time your boss says 'great news,' ask: compared to what? (Illustrative inflation rate; not advice.)",
-   "hashtags": "#inflation #salary #raise #personalfinance #moneytips"
+   "hashtags": "#inflation #salary #raise #personalfinance #moneytips",
+   "sent_at": "2026-11-28T22:46:30+00:00"
   }
  ]
 }
