@@ -526,10 +526,11 @@
    "channel": "Candlelit Tales",
    "short": "tales/tale-11-oval-portrait",
    "video": "posting/ready/tale-011.mp4",
-   "status": "ready",
+   "status": "sent",
    "title": "Every brushstroke he paints of me takes something from me.",
    "caption": "The Oval Portrait (Edgar Allan Poe, 1842), told by the painter's wife. He loved his art more than me. Seven weeks in a dark tower, holding still, while the painting grew warmer and I grew colder. 🕯️ Would you have kept sitting for him?",
-   "hashtags": "#edgarallanpoe #ovalportrait #scarystories #darkfairytales #animation"
+   "hashtags": "#edgarallanpoe #ovalportrait #scarystories #darkfairytales #animation",
+   "sent_at": "2026-11-29T01:46:08+00:00"
   },
   {
    "id": "fp-026",
