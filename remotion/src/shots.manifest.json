@@ -440,6 +440,14 @@
   "transparent": false
  },
  {
+  "id": "Tale13Usher",
+  "durationInSeconds": 67.1,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale2MonkeysPaw",
   "durationInSeconds": 68.1,
   "fps": 30,
