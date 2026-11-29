@@ -558,10 +558,11 @@
    "channel": "The Fine Print",
    "short": "shorts/short-46-score",
    "video": "posting/ready/fp-027.mp4",
-   "status": "ready",
+   "status": "sent",
    "title": "Same house. Same loan. You pay $72,500 more.",
    "caption": "Two people buy the same $300K house on a 30-year loan. Score 760 gets 6.5% ($1,896/mo). Score 640 gets 7.5% ($2,098/mo). That's $201 more every month for 30 years: $72,518. The biggest pieces of a FICO score are paying on time (~35%) and how much of your credit you use (~30%). (Rate gaps vary by lender; illustrative, not advice.)",
-   "hashtags": "#creditscore #mortgage #homebuying #personalfinance #moneytips"
+   "hashtags": "#creditscore #mortgage #homebuying #personalfinance #moneytips",
+   "sent_at": "2026-11-29T13:46:05+00:00"
   }
  ]
 }
