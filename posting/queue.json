@@ -569,10 +569,11 @@
    "channel": "The Fine Print",
    "short": "shorts/short-47-threshold",
    "video": "posting/ready/fp-028.mp4",
-   "status": "ready",
+   "status": "sent",
    "title": "Cyber Monday: 'free shipping' just cost you $10",
    "caption": "Cart: $29. Banner: free shipping over $35. Shipping was $6, so you add a $12 phone case. Then 'spend $50, get $10 off,' so you add $14 more. You pay $45. Without the banners: $29 + $6 = $35. The deals cost you $10, plus stuff you didn't need. Before you add one more thing, ask: would I buy this without the banner? (Illustrative.)",
-   "hashtags": "#cybermonday #shopping #personalfinance #moneytips #budgeting"
+   "hashtags": "#cybermonday #shopping #personalfinance #moneytips #budgeting",
+   "sent_at": "2026-11-29T17:46:24+00:00"
   }
  ]
 }
