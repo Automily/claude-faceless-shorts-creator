@@ -480,6 +480,14 @@
   "transparent": false
  },
  {
+  "id": "Tale15SleepyHollow",
+  "durationInSeconds": 66.7,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale2MonkeysPaw",
   "durationInSeconds": 68.1,
   "fps": 30,
