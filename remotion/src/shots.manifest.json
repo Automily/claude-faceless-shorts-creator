@@ -352,6 +352,14 @@
   "transparent": false
  },
  {
+  "id": "Short48Gas",
+  "durationInSeconds": 67,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short5Monty",
   "durationInSeconds": 43,
   "fps": 30,
