@@ -336,6 +336,14 @@
   "transparent": false
  },
  {
+  "id": "Short46Score",
+  "durationInSeconds": 61.8,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short5Monty",
   "durationInSeconds": 43,
   "fps": 30,

@@ -1,0 +1,795 @@
+{
+  "id": "short-46-score",
+  "title": "Your credit score costs $72,500 on the same house",
+  "composition": "Short46Score",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 61.8
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You and your friend buy the exact same three hundred thousand dollar house. You'll pay seventy-two thousand dollars more. The difference is three digits.",
+      "start": 0.4,
+      "end": 8.2,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.574
+        },
+        {
+          "w": "and",
+          "start": 0.632,
+          "end": 0.702
+        },
+        {
+          "w": "your",
+          "start": 0.737,
+          "end": 0.853
+        },
+        {
+          "w": "friend",
+          "start": 0.888,
+          "end": 1.097
+        },
+        {
+          "w": "buy",
+          "start": 1.143,
+          "end": 1.259
+        },
+        {
+          "w": "the",
+          "start": 1.317,
+          "end": 1.398
+        },
+        {
+          "w": "exact",
+          "start": 1.457,
+          "end": 1.851
+        },
+        {
+          "w": "same",
+          "start": 1.909,
+          "end": 2.153
+        },
+        {
+          "w": "three",
+          "start": 2.2,
+          "end": 2.42
+        },
+        {
+          "w": "hundred",
+          "start": 2.455,
+          "end": 2.676
+        },
+        {
+          "w": "thousand",
+          "start": 2.71,
+          "end": 3.012
+        },
+        {
+          "w": "dollar",
+          "start": 3.059,
+          "end": 3.291
+        },
+        {
+          "w": "house.",
+          "start": 3.349,
+          "end": 3.813
+        },
+        {
+          "w": "You'll",
+          "start": 4.138,
+          "end": 4.324
+        },
+        {
+          "w": "pay",
+          "start": 4.359,
+          "end": 4.463
+        },
+        {
+          "w": "seventy-two",
+          "start": 4.533,
+          "end": 4.998
+        },
+        {
+          "w": "thousand",
+          "start": 5.067,
+          "end": 5.369
+        },
+        {
+          "w": "dollars",
+          "start": 5.404,
+          "end": 5.671
+        },
+        {
+          "w": "more.",
+          "start": 5.717,
+          "end": 6.066
+        },
+        {
+          "w": "The",
+          "start": 6.391,
+          "end": 6.495
+        },
+        {
+          "w": "difference",
+          "start": 6.542,
+          "end": 6.844
+        },
+        {
+          "w": "is",
+          "start": 6.867,
+          "end": 6.948
+        },
+        {
+          "w": "three",
+          "start": 7.006,
+          "end": 7.203
+        },
+        {
+          "w": "digits.",
+          "start": 7.261,
+          "end": 8.202
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "You're both at the mortgage desk. Same price. Same thirty-year loan.",
+      "start": 8.74,
+      "end": 12.96,
+      "words": [
+        {
+          "w": "You're",
+          "start": 8.74,
+          "end": 8.984
+        },
+        {
+          "w": "both",
+          "start": 9.007,
+          "end": 9.17
+        },
+        {
+          "w": "at",
+          "start": 9.204,
+          "end": 9.262
+        },
+        {
+          "w": "the",
+          "start": 9.286,
+          "end": 9.355
+        },
+        {
+          "w": "mortgage",
+          "start": 9.413,
+          "end": 9.82
+        },
+        {
+          "w": "desk.",
+          "start": 9.866,
+          "end": 10.296
+        },
+        {
+          "w": "Same",
+          "start": 10.505,
+          "end": 10.737
+        },
+        {
+          "w": "price.",
+          "start": 10.76,
+          "end": 11.201
+        },
+        {
+          "w": "Same",
+          "start": 11.375,
+          "end": 11.701
+        },
+        {
+          "w": "thirty-year",
+          "start": 11.759,
+          "end": 12.246
+        },
+        {
+          "w": "loan.",
+          "start": 12.316,
+          "end": 12.966
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Your friend's credit score: seven sixty. Yours: six forty.",
+      "start": 13.34,
+      "end": 18.53,
+      "words": [
+        {
+          "w": "Your",
+          "start": 13.34,
+          "end": 13.549
+        },
+        {
+          "w": "friend's",
+          "start": 13.584,
+          "end": 13.839
+        },
+        {
+          "w": "credit",
+          "start": 13.886,
+          "end": 14.141
+        },
+        {
+          "w": "score:",
+          "start": 14.176,
+          "end": 14.605
+        },
+        {
+          "w": "seven",
+          "start": 14.733,
+          "end": 15.035
+        },
+        {
+          "w": "sixty.",
+          "start": 15.105,
+          "end": 15.674
+        },
+        {
+          "w": "Yours:",
+          "start": 16.37,
+          "end": 16.811
+        },
+        {
+          "w": "six",
+          "start": 16.927,
+          "end": 17.16
+        },
+        {
+          "w": "forty.",
+          "start": 17.229,
+          "end": 18.541
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Lower scores often get a rate about a full point higher. Your friend gets six and a half percent. You get seven and a half.",
+      "start": 18.95,
+      "end": 26.56,
+      "words": [
+        {
+          "w": "Lower",
+          "start": 18.95,
+          "end": 19.287
+        },
+        {
+          "w": "scores",
+          "start": 19.345,
+          "end": 19.693
+        },
+        {
+          "w": "often",
+          "start": 19.774,
+          "end": 20.065
+        },
+        {
+          "w": "get",
+          "start": 20.111,
+          "end": 20.227
+        },
+        {
+          "w": "a",
+          "start": 20.262,
+          "end": 20.297
+        },
+        {
+          "w": "rate",
+          "start": 20.355,
+          "end": 20.517
+        },
+        {
+          "w": "about",
+          "start": 20.541,
+          "end": 20.715
+        },
+        {
+          "w": "a",
+          "start": 20.75,
+          "end": 20.773
+        },
+        {
+          "w": "full",
+          "start": 20.831,
+          "end": 21.028
+        },
+        {
+          "w": "point",
+          "start": 21.098,
+          "end": 21.307
+        },
+        {
+          "w": "higher.",
+          "start": 21.376,
+          "end": 21.841
+        },
+        {
+          "w": "Your",
+          "start": 22.166,
+          "end": 22.317
+        },
+        {
+          "w": "friend",
+          "start": 22.352,
+          "end": 22.537
+        },
+        {
+          "w": "gets",
+          "start": 22.584,
+          "end": 22.746
+        },
+        {
+          "w": "six",
+          "start": 22.77,
+          "end": 22.944
+        },
+        {
+          "w": "and",
+          "start": 22.99,
+          "end": 23.06
+        },
+        {
+          "w": "a",
+          "start": 23.095,
+          "end": 23.118
+        },
+        {
+          "w": "half",
+          "start": 23.164,
+          "end": 23.292
+        },
+        {
+          "w": "percent.",
+          "start": 23.35,
+          "end": 23.873
+        },
+        {
+          "w": "You",
+          "start": 24.256,
+          "end": 24.36
+        },
+        {
+          "w": "get",
+          "start": 24.418,
+          "end": 24.534
+        },
+        {
+          "w": "seven",
+          "start": 24.592,
+          "end": 24.836
+        },
+        {
+          "w": "and",
+          "start": 24.859,
+          "end": 24.929
+        },
+        {
+          "w": "a",
+          "start": 24.964,
+          "end": 24.999
+        },
+        {
+          "w": "half.",
+          "start": 25.057,
+          "end": 26.566
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. How much does one point cost you?",
+      "start": 27.1,
+      "end": 30.67,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 27.1,
+          "end": 27.715
+        },
+        {
+          "w": "How",
+          "start": 28.667,
+          "end": 28.818
+        },
+        {
+          "w": "much",
+          "start": 28.853,
+          "end": 29.016
+        },
+        {
+          "w": "does",
+          "start": 29.062,
+          "end": 29.201
+        },
+        {
+          "w": "one",
+          "start": 29.248,
+          "end": 29.376
+        },
+        {
+          "w": "point",
+          "start": 29.41,
+          "end": 29.596
+        },
+        {
+          "w": "cost",
+          "start": 29.654,
+          "end": 29.944
+        },
+        {
+          "w": "you?",
+          "start": 30.002,
+          "end": 30.676
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Your friend pays eighteen ninety-six a month. You pay twenty ninety-eight.",
+      "start": 32.2,
+      "end": 36.98,
+      "words": [
+        {
+          "w": "Your",
+          "start": 32.2,
+          "end": 32.421
+        },
+        {
+          "w": "friend",
+          "start": 32.467,
+          "end": 32.676
+        },
+        {
+          "w": "pays",
+          "start": 32.734,
+          "end": 32.955
+        },
+        {
+          "w": "eighteen",
+          "start": 33.024,
+          "end": 33.361
+        },
+        {
+          "w": "ninety-six",
+          "start": 33.407,
+          "end": 33.837
+        },
+        {
+          "w": "a",
+          "start": 33.895,
+          "end": 33.918
+        },
+        {
+          "w": "month.",
+          "start": 33.953,
+          "end": 34.301
+        },
+        {
+          "w": "You",
+          "start": 34.998,
+          "end": 35.126
+        },
+        {
+          "w": "pay",
+          "start": 35.184,
+          "end": 35.311
+        },
+        {
+          "w": "twenty",
+          "start": 35.37,
+          "end": 35.625
+        },
+        {
+          "w": "ninety-eight.",
+          "start": 35.671,
+          "end": 36.983
+        }
+      ],
+      "pad_before": 1.0
+    },
+    {
+      "beat": "reveal",
+      "text": "That's two hundred and one dollars more, every month, for thirty years.",
+      "start": 37.79,
+      "end": 42.01,
+      "words": [
+        {
+          "w": "That's",
+          "start": 37.79,
+          "end": 38.057
+        },
+        {
+          "w": "two",
+          "start": 38.115,
+          "end": 38.312
+        },
+        {
+          "w": "hundred",
+          "start": 38.394,
+          "end": 38.626
+        },
+        {
+          "w": "and",
+          "start": 38.649,
+          "end": 38.719
+        },
+        {
+          "w": "one",
+          "start": 38.8,
+          "end": 38.963
+        },
+        {
+          "w": "dollars",
+          "start": 38.997,
+          "end": 39.311
+        },
+        {
+          "w": "more,",
+          "start": 39.381,
+          "end": 39.717
+        },
+        {
+          "w": "every",
+          "start": 39.891,
+          "end": 40.112
+        },
+        {
+          "w": "month,",
+          "start": 40.158,
+          "end": 40.449
+        },
+        {
+          "w": "for",
+          "start": 40.518,
+          "end": 40.658
+        },
+        {
+          "w": "thirty",
+          "start": 40.704,
+          "end": 40.948
+        },
+        {
+          "w": "years.",
+          "start": 40.994,
+          "end": 42.016
+        }
+      ],
+      "pad_before": 0.4
+    },
+    {
+      "beat": "reveal",
+      "text": "Seventy-two thousand, five hundred dollars. For the same house.",
+      "start": 43.19,
+      "end": 47.78,
+      "words": [
+        {
+          "w": "Seventy-two",
+          "start": 43.19,
+          "end": 43.759
+        },
+        {
+          "w": "thousand,",
+          "start": 43.829,
+          "end": 44.409
+        },
+        {
+          "w": "five",
+          "start": 44.618,
+          "end": 44.862
+        },
+        {
+          "w": "hundred",
+          "start": 44.897,
+          "end": 45.106
+        },
+        {
+          "w": "dollars.",
+          "start": 45.129,
+          "end": 45.64
+        },
+        {
+          "w": "For",
+          "start": 46.452,
+          "end": 46.592
+        },
+        {
+          "w": "the",
+          "start": 46.627,
+          "end": 46.696
+        },
+        {
+          "w": "same",
+          "start": 46.754,
+          "end": 46.975
+        },
+        {
+          "w": "house.",
+          "start": 47.021,
+          "end": 47.788
+        }
+      ],
+      "pad_before": 0.8
+    },
+    {
+      "beat": "twist",
+      "text": "And the biggest pieces of that score are things you control: paying on time, and how much of your credit you use.",
+      "start": 48.92,
+      "end": 55.59,
+      "words": [
+        {
+          "w": "And",
+          "start": 48.92,
+          "end": 49.083
+        },
+        {
+          "w": "the",
+          "start": 49.129,
+          "end": 49.199
+        },
+        {
+          "w": "biggest",
+          "start": 49.245,
+          "end": 49.512
+        },
+        {
+          "w": "pieces",
+          "start": 49.559,
+          "end": 49.86
+        },
+        {
+          "w": "of",
+          "start": 49.907,
+          "end": 49.953
+        },
+        {
+          "w": "that",
+          "start": 49.988,
+          "end": 50.104
+        },
+        {
+          "w": "score",
+          "start": 50.162,
+          "end": 50.429
+        },
+        {
+          "w": "are",
+          "start": 50.464,
+          "end": 50.592
+        },
+        {
+          "w": "things",
+          "start": 50.627,
+          "end": 50.87
+        },
+        {
+          "w": "you",
+          "start": 50.94,
+          "end": 51.045
+        },
+        {
+          "w": "control:",
+          "start": 51.126,
+          "end": 51.834
+        },
+        {
+          "w": "paying",
+          "start": 52.275,
+          "end": 52.566
+        },
+        {
+          "w": "on",
+          "start": 52.624,
+          "end": 52.705
+        },
+        {
+          "w": "time,",
+          "start": 52.763,
+          "end": 53.262
+        },
+        {
+          "w": "and",
+          "start": 53.506,
+          "end": 53.634
+        },
+        {
+          "w": "how",
+          "start": 53.692,
+          "end": 53.808
+        },
+        {
+          "w": "much",
+          "start": 53.854,
+          "end": 53.994
+        },
+        {
+          "w": "of",
+          "start": 54.028,
+          "end": 54.075
+        },
+        {
+          "w": "your",
+          "start": 54.11,
+          "end": 54.214
+        },
+        {
+          "w": "credit",
+          "start": 54.261,
+          "end": 54.516
+        },
+        {
+          "w": "you",
+          "start": 54.574,
+          "end": 54.655
+        },
+        {
+          "w": "use.",
+          "start": 54.748,
+          "end": 55.607
+        }
+      ],
+      "pad_before": 0.6
+    },
+    {
+      "beat": "loop",
+      "text": "Same house. Same loan. Three digits.",
+      "start": 56.93,
+      "end": 60.13,
+      "words": [
+        {
+          "w": "Same",
+          "start": 56.93,
+          "end": 57.232
+        },
+        {
+          "w": "house.",
+          "start": 57.267,
+          "end": 57.673
+        },
+        {
+          "w": "Same",
+          "start": 57.952,
+          "end": 58.207
+        },
+        {
+          "w": "loan.",
+          "start": 58.254,
+          "end": 58.625
+        },
+        {
+          "w": "Three",
+          "start": 59.136,
+          "end": 59.38
+        },
+        {
+          "w": "digits.",
+          "start": 59.426,
+          "end": 60.134
+        }
+      ],
+      "pad_before": 0.8
+    }
+  ],
+  "style": "immersive second person; ~61s",
+  "money": {
+    "loan": 300000,
+    "term": "30y",
+    "rates": "760 -> 6.5% ($1,896/mo); 640 -> 7.5% ($2,098/mo) — illustrative 1-point spread",
+    "diff": "$201/mo x 360 = $72,518",
+    "fico": "payment history ~35%, amounts owed ~30% (myFICO)",
+    "caveat": "rate spread by score varies by lender/market; illustrative, not advice"
+  },
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
