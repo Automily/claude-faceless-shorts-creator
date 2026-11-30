@@ -62,15 +62,16 @@ import Shot58, { compositionConfig as cfg58 } from './shots/tale-12/Tale12Unknow
 import Shot59, { compositionConfig as cfg59 } from './shots/tale-13/Tale13Usher';
 import Shot60, { compositionConfig as cfg60 } from './shots/tale-14/Tale14SharedLocation';
 import Shot61, { compositionConfig as cfg61 } from './shots/tale-15/Tale15SleepyHollow';
-import Shot62, { compositionConfig as cfg62 } from './shots/tale-2/Tale2MonkeysPaw';
-import Shot63, { compositionConfig as cfg63 } from './shots/tale-3/Tale3Bluebeard';
-import Shot64, { compositionConfig as cfg64 } from './shots/tale-4/Tale4PiedPiper';
-import Shot65, { compositionConfig as cfg65 } from './shots/tale-5/Tale5RobberBridegroom';
-import Shot66, { compositionConfig as cfg66 } from './shots/tale-6/Tale6BabaYaga';
-import Shot67, { compositionConfig as cfg67 } from './shots/tale-7/Tale7TellTaleHeart';
-import Shot68, { compositionConfig as cfg68 } from './shots/tale-8/Tale8Amontillado';
-import Shot69, { compositionConfig as cfg69 } from './shots/tale-9/Tale9RedDeath';
-import Shot70, { compositionConfig as cfg70 } from './shots/vox-1/Vox1Coffee';
+import Shot62, { compositionConfig as cfg62 } from './shots/tale-16/Tale16BodySnatcher';
+import Shot63, { compositionConfig as cfg63 } from './shots/tale-2/Tale2MonkeysPaw';
+import Shot64, { compositionConfig as cfg64 } from './shots/tale-3/Tale3Bluebeard';
+import Shot65, { compositionConfig as cfg65 } from './shots/tale-4/Tale4PiedPiper';
+import Shot66, { compositionConfig as cfg66 } from './shots/tale-5/Tale5RobberBridegroom';
+import Shot67, { compositionConfig as cfg67 } from './shots/tale-6/Tale6BabaYaga';
+import Shot68, { compositionConfig as cfg68 } from './shots/tale-7/Tale7TellTaleHeart';
+import Shot69, { compositionConfig as cfg69 } from './shots/tale-8/Tale8Amontillado';
+import Shot70, { compositionConfig as cfg70 } from './shots/tale-9/Tale9RedDeath';
+import Shot71, { compositionConfig as cfg71 } from './shots/vox-1/Vox1Coffee';
 
 export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot0 as React.FC, config: cfg0 },
@@ -144,4 +145,5 @@ export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot68 as React.FC, config: cfg68 },
   { Comp: Shot69 as React.FC, config: cfg69 },
   { Comp: Shot70 as React.FC, config: cfg70 },
+  { Comp: Shot71 as React.FC, config: cfg71 },
 ];
