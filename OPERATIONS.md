@@ -34,6 +34,12 @@ credit-card float, Roth vs traditional break-even, extended car warranty math, m
 Built tales: 1 Godfather Death, 2 Monkey's Paw, 3 Bluebeard, 4 Pied Piper (Piper POV), 5 Robber Bridegroom (bride POV), 6 Baba Yaga (Vasilisa POV), 7 Tell-Tale Heart (Poe), 8 Cask of Amontillado (Poe), 9 Masque of the Red Death (Poe), 10 The Signal-Man (Dickens), 11 The Oval Portrait (Poe; first build under retention rules v2, 64s), 12 Unknown Number (ORIGINAL chat-horror, 61.5s), 13 Fall of the House of Usher (Roderick POV, 67.1s), 14 Shared Location (ORIGINAL chat+map horror, 64.6s), 15 Sleepy Hollow (Ichabod POV, 66.7s), 16 The Body Snatcher (Fettes POV, 67.1s). Next tales: an ORIGINAL chat-horror (due, 1 in 3), Anansi & the sky god's stories, The Juniper Tree,
 The Three Army Surgeons, Baba Yaga.
 
+## TikTok Studio scheduling (2026-11-30)
+- Owner has Claude in Chrome. Remote Control can't attach to THIS session (the posting trigger pins it), so scheduling runs in a
+  separate desktop session on the owner's computer using `posting/tiktok-batch-1.md` (fp-032, tale-014, tale-015, fp-033, tale-016).
+- Until the owner pastes back the desktop session's summary, keep sending those items at their slots as usual, with
+  "(skip if already scheduled in TikTok Studio)" in the caption. Once confirmed, set their status to "scheduled" (not "ready").
+
 ## Format decisions (owner, 2026-11-28)
 - Candlelit Tales now also runs **text-message horror** (chat-thread stories, e.g. "Unknown Number, 3:07 AM") alongside
   the shadow-puppet classics. Mix ~1 chat-horror per 2 classic tales; chat-horror stories must be ORIGINAL (no copied creepypasta).

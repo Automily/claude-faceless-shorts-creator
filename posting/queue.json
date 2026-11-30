@@ -614,11 +614,11 @@
    "channel": "The Fine Print",
    "short": "shorts/short-50-studentloan",
    "video": "posting/ready/fp-031.mp4",
-   "status": "ready",
+   "status": "sent",
    "title": "You borrowed $20,000. You paid back $35,223.",
    "caption": "$20,000 unsubsidized student loan at 6.5%: interest starts the day you sign. 4 years of school + 6 months grace = $5,850 unpaid interest, which capitalizes into a $25,850 balance. 10-year plan: $294/mo, $35,223 total. Paying ~$108/mo interest while in school keeps it from capitalizing: about $2,100 saved. (Illustrative, simplified to one disbursement. Not advice.)",
    "hashtags": "#studentloans #personalfinance #college #moneytips #debt",
-   "sent_at": null
+   "sent_at": "2026-11-30T17:46:25Z"
   },
   {
    "id": "tale-014",
