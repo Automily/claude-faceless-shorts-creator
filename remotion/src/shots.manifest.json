@@ -512,6 +512,14 @@
   "transparent": false
  },
  {
+  "id": "Tale17BedroomCam",
+  "durationInSeconds": 65.6,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale2MonkeysPaw",
   "durationInSeconds": 68.1,
   "fps": 30,
