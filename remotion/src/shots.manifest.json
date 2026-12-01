@@ -424,6 +424,14 @@
   "transparent": false
  },
  {
+  "id": "Short56Deductible",
+  "durationInSeconds": 67.9,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short6Sheet",
   "durationInSeconds": 38,
   "fps": 30,
