@@ -680,11 +680,12 @@
    "channel": "The Fine Print",
    "short": "shorts/short-53-minimum",
    "video": "posting/ready/fp-034.mp4",
-   "status": "ready",
+   "status": "held",
    "title": "Pay the minimum on $5,000 and you'll be paying for 19.5 years.",
    "caption": "$5,000 at 24% APR. Minimum = 1% of balance + interest = $150. Pay only the minimum and it shrinks as the balance does: 234 payments, 19.5 years, $13,887 total ($8,887 interest). Keep paying that first $150 every month instead: done in ~4.7 years, ~$3,322 interest. You keep ~$5,565. (Illustrative; minimum formulas vary by issuer; assumes no new charges. Not advice.)",
    "hashtags": "#creditcard #debt #personalfinance #moneytips #budgeting",
-   "sent_at": null
+   "sent_at": null,
+   "note": "repeat of fp-003 topic (minimum payment); owner to decide"
   },
   {
    "id": "tale-017",
