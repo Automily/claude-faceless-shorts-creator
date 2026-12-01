@@ -416,6 +416,14 @@
   "transparent": false
  },
  {
+  "id": "Short55RTO",
+  "durationInSeconds": 66.2,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short6Sheet",
   "durationInSeconds": 38,
   "fps": 30,
