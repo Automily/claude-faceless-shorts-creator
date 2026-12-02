@@ -448,6 +448,14 @@
   "transparent": false
  },
  {
+  "id": "Short59PMI",
+  "durationInSeconds": 65.7,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short6Sheet",
   "durationInSeconds": 38,
   "fps": 30,
