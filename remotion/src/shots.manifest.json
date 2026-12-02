@@ -560,6 +560,14 @@
   "transparent": false
  },
  {
+  "id": "Tale19DamnedThing",
+  "durationInSeconds": 65.4,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale2MonkeysPaw",
   "durationInSeconds": 68.1,
   "fps": 30,
