@@ -584,6 +584,14 @@
   "transparent": false
  },
  {
+  "id": "Tale20Voicemail",
+  "durationInSeconds": 63.7,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale3Bluebeard",
   "durationInSeconds": 69.3,
   "fps": 30,
