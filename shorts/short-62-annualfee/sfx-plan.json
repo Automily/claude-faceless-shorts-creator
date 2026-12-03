@@ -161,6 +161,18 @@
    "cue": "check yearly"
   },
   {
+   "at_s": 59.6,
+   "sfx_id": "wind-soft",
+   "gain_db": -18,
+   "cue": "gap fill"
+  },
+  {
+   "at_s": 60.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -12,
+   "cue": "gap fill"
+  },
+  {
    "at_s": 61.2,
    "sfx_id": "whoosh-reverse",
    "gain_db": -10,
