@@ -1,0 +1,770 @@
+{
+  "id": "short-61-savings",
+  "title": "Big-bank savings at 0.01%",
+  "composition": "Short61Savings",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.0
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You have ten thousand dollars sitting in your big bank's savings account. This year, it earned you one dollar.",
+      "start": 0.4,
+      "end": 7.31,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.574
+        },
+        {
+          "w": "have",
+          "start": 0.655,
+          "end": 0.818
+        },
+        {
+          "w": "ten",
+          "start": 0.864,
+          "end": 1.085
+        },
+        {
+          "w": "thousand",
+          "start": 1.155,
+          "end": 1.515
+        },
+        {
+          "w": "dollars",
+          "start": 1.561,
+          "end": 1.851
+        },
+        {
+          "w": "sitting",
+          "start": 1.874,
+          "end": 2.107
+        },
+        {
+          "w": "in",
+          "start": 2.141,
+          "end": 2.188
+        },
+        {
+          "w": "your",
+          "start": 2.234,
+          "end": 2.339
+        },
+        {
+          "w": "big",
+          "start": 2.397,
+          "end": 2.548
+        },
+        {
+          "w": "bank's",
+          "start": 2.618,
+          "end": 2.861
+        },
+        {
+          "w": "savings",
+          "start": 2.885,
+          "end": 3.244
+        },
+        {
+          "w": "account.",
+          "start": 3.279,
+          "end": 3.732
+        },
+        {
+          "w": "This",
+          "start": 4.429,
+          "end": 4.638
+        },
+        {
+          "w": "year,",
+          "start": 4.707,
+          "end": 5.009
+        },
+        {
+          "w": "it",
+          "start": 5.218,
+          "end": 5.357
+        },
+        {
+          "w": "earned",
+          "start": 5.427,
+          "end": 5.648
+        },
+        {
+          "w": "you",
+          "start": 5.694,
+          "end": 5.787
+        },
+        {
+          "w": "one",
+          "start": 5.903,
+          "end": 6.112
+        },
+        {
+          "w": "dollar.",
+          "start": 6.147,
+          "end": 7.32
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Many big banks pay just point zero one percent on savings. One dollar for every ten thousand.",
+      "start": 7.9,
+      "end": 14.39,
+      "words": [
+        {
+          "w": "Many",
+          "start": 7.9,
+          "end": 8.179
+        },
+        {
+          "w": "big",
+          "start": 8.237,
+          "end": 8.399
+        },
+        {
+          "w": "banks",
+          "start": 8.457,
+          "end": 8.736
+        },
+        {
+          "w": "pay",
+          "start": 8.794,
+          "end": 8.933
+        },
+        {
+          "w": "just",
+          "start": 8.991,
+          "end": 9.154
+        },
+        {
+          "w": "point",
+          "start": 9.2,
+          "end": 9.421
+        },
+        {
+          "w": "zero",
+          "start": 9.491,
+          "end": 9.723
+        },
+        {
+          "w": "one",
+          "start": 9.804,
+          "end": 9.932
+        },
+        {
+          "w": "percent",
+          "start": 9.967,
+          "end": 10.257
+        },
+        {
+          "w": "on",
+          "start": 10.303,
+          "end": 10.373
+        },
+        {
+          "w": "savings.",
+          "start": 10.431,
+          "end": 11.023
+        },
+        {
+          "w": "One",
+          "start": 11.72,
+          "end": 11.94
+        },
+        {
+          "w": "dollar",
+          "start": 11.975,
+          "end": 12.231
+        },
+        {
+          "w": "for",
+          "start": 12.289,
+          "end": 12.381
+        },
+        {
+          "w": "every",
+          "start": 12.451,
+          "end": 12.683
+        },
+        {
+          "w": "ten",
+          "start": 12.73,
+          "end": 12.927
+        },
+        {
+          "w": "thousand.",
+          "start": 12.985,
+          "end": 14.402
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Meanwhile, online high-yield savings accounts have been paying around four percent. Same FDIC insurance, if the bank is FDIC-insured.",
+      "start": 14.7,
+      "end": 24.68,
+      "words": [
+        {
+          "w": "Meanwhile,",
+          "start": 14.7,
+          "end": 15.385
+        },
+        {
+          "w": "online",
+          "start": 15.629,
+          "end": 16.082
+        },
+        {
+          "w": "high-yield",
+          "start": 16.14,
+          "end": 16.639
+        },
+        {
+          "w": "savings",
+          "start": 16.697,
+          "end": 17.034
+        },
+        {
+          "w": "accounts",
+          "start": 17.057,
+          "end": 17.359
+        },
+        {
+          "w": "have",
+          "start": 17.394,
+          "end": 17.486
+        },
+        {
+          "w": "been",
+          "start": 17.51,
+          "end": 17.626
+        },
+        {
+          "w": "paying",
+          "start": 17.661,
+          "end": 17.87
+        },
+        {
+          "w": "around",
+          "start": 17.893,
+          "end": 18.113
+        },
+        {
+          "w": "four",
+          "start": 18.195,
+          "end": 18.415
+        },
+        {
+          "w": "percent.",
+          "start": 18.462,
+          "end": 19.031
+        },
+        {
+          "w": "Same",
+          "start": 19.727,
+          "end": 20.075
+        },
+        {
+          "w": "FDIC",
+          "start": 20.11,
+          "end": 20.668
+        },
+        {
+          "w": "insurance,",
+          "start": 20.818,
+          "end": 21.434
+        },
+        {
+          "w": "if",
+          "start": 21.643,
+          "end": 21.759
+        },
+        {
+          "w": "the",
+          "start": 21.805,
+          "end": 21.875
+        },
+        {
+          "w": "bank",
+          "start": 21.91,
+          "end": 22.084
+        },
+        {
+          "w": "is",
+          "start": 22.13,
+          "end": 22.223
+        },
+        {
+          "w": "FDIC-insured.",
+          "start": 22.305,
+          "end": 24.685
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. Over five years, what does staying put cost you?",
+      "start": 25.28,
+      "end": 29.91,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 25.28,
+          "end": 25.849
+        },
+        {
+          "w": "Over",
+          "start": 26.453,
+          "end": 26.685
+        },
+        {
+          "w": "five",
+          "start": 26.754,
+          "end": 27.021
+        },
+        {
+          "w": "years,",
+          "start": 27.068,
+          "end": 27.463
+        },
+        {
+          "w": "what",
+          "start": 27.614,
+          "end": 27.788
+        },
+        {
+          "w": "does",
+          "start": 27.834,
+          "end": 27.962
+        },
+        {
+          "w": "staying",
+          "start": 27.997,
+          "end": 28.275
+        },
+        {
+          "w": "put",
+          "start": 28.345,
+          "end": 28.519
+        },
+        {
+          "w": "cost",
+          "start": 28.566,
+          "end": 28.856
+        },
+        {
+          "w": "you?",
+          "start": 28.902,
+          "end": 29.924
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "At four percent, compounding, ten thousand earns about twenty-one hundred sixty-seven dollars in five years.",
+      "start": 31.51,
+      "end": 38.51,
+      "pad_before": 1.0,
+      "words": [
+        {
+          "w": "At",
+          "start": 31.51,
+          "end": 31.696
+        },
+        {
+          "w": "four",
+          "start": 31.789,
+          "end": 31.986
+        },
+        {
+          "w": "percent,",
+          "start": 32.044,
+          "end": 32.636
+        },
+        {
+          "w": "compounding,",
+          "start": 32.845,
+          "end": 33.635
+        },
+        {
+          "w": "ten",
+          "start": 33.809,
+          "end": 34.053
+        },
+        {
+          "w": "thousand",
+          "start": 34.122,
+          "end": 34.494
+        },
+        {
+          "w": "earns",
+          "start": 34.575,
+          "end": 34.842
+        },
+        {
+          "w": "about",
+          "start": 34.877,
+          "end": 35.086
+        },
+        {
+          "w": "twenty-one",
+          "start": 35.121,
+          "end": 35.562
+        },
+        {
+          "w": "hundred",
+          "start": 35.597,
+          "end": 35.841
+        },
+        {
+          "w": "sixty-seven",
+          "start": 35.899,
+          "end": 36.502
+        },
+        {
+          "w": "dollars",
+          "start": 36.549,
+          "end": 36.862
+        },
+        {
+          "w": "in",
+          "start": 36.897,
+          "end": 36.967
+        },
+        {
+          "w": "five",
+          "start": 37.048,
+          "end": 37.361
+        },
+        {
+          "w": "years.",
+          "start": 37.396,
+          "end": 38.522
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Your big bank pays you five.",
+      "start": 39.33,
+      "end": 41.04,
+      "pad_before": 0.5,
+      "words": [
+        {
+          "w": "Your",
+          "start": 39.33,
+          "end": 39.516
+        },
+        {
+          "w": "big",
+          "start": 39.574,
+          "end": 39.713
+        },
+        {
+          "w": "bank",
+          "start": 39.76,
+          "end": 39.945
+        },
+        {
+          "w": "pays",
+          "start": 39.992,
+          "end": 40.189
+        },
+        {
+          "w": "you",
+          "start": 40.236,
+          "end": 40.317
+        },
+        {
+          "w": "five.",
+          "start": 40.387,
+          "end": 41.048
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "So your loyalty cost you about twenty-one hundred sixty dollars. For doing absolutely nothing.",
+      "start": 41.75,
+      "end": 46.53,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "So",
+          "start": 41.75,
+          "end": 41.924
+        },
+        {
+          "w": "your",
+          "start": 41.982,
+          "end": 42.075
+        },
+        {
+          "w": "loyalty",
+          "start": 42.122,
+          "end": 42.458
+        },
+        {
+          "w": "cost",
+          "start": 42.516,
+          "end": 42.748
+        },
+        {
+          "w": "you",
+          "start": 42.772,
+          "end": 42.841
+        },
+        {
+          "w": "about",
+          "start": 42.876,
+          "end": 43.062
+        },
+        {
+          "w": "twenty-one",
+          "start": 43.097,
+          "end": 43.445
+        },
+        {
+          "w": "hundred",
+          "start": 43.468,
+          "end": 43.677
+        },
+        {
+          "w": "sixty",
+          "start": 43.735,
+          "end": 44.026
+        },
+        {
+          "w": "dollars.",
+          "start": 44.072,
+          "end": 44.56
+        },
+        {
+          "w": "For",
+          "start": 44.769,
+          "end": 44.908
+        },
+        {
+          "w": "doing",
+          "start": 44.943,
+          "end": 45.14
+        },
+        {
+          "w": "absolutely",
+          "start": 45.187,
+          "end": 45.663
+        },
+        {
+          "w": "nothing.",
+          "start": 45.709,
+          "end": 46.533
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Moving it takes about ten minutes. Keep a cushion in checking for bills, and move the rest where it actually earns something. Rates change, so compare yours.",
+      "start": 47.83,
+      "end": 58.04,
+      "pad_before": 0.7,
+      "words": [
+        {
+          "w": "Moving",
+          "start": 47.83,
+          "end": 48.155
+        },
+        {
+          "w": "it",
+          "start": 48.19,
+          "end": 48.271
+        },
+        {
+          "w": "takes",
+          "start": 48.306,
+          "end": 48.527
+        },
+        {
+          "w": "about",
+          "start": 48.561,
+          "end": 48.747
+        },
+        {
+          "w": "ten",
+          "start": 48.782,
+          "end": 48.956
+        },
+        {
+          "w": "minutes.",
+          "start": 49.003,
+          "end": 49.525
+        },
+        {
+          "w": "Keep",
+          "start": 49.908,
+          "end": 50.117
+        },
+        {
+          "w": "a",
+          "start": 50.164,
+          "end": 50.187
+        },
+        {
+          "w": "cushion",
+          "start": 50.245,
+          "end": 50.57
+        },
+        {
+          "w": "in",
+          "start": 50.628,
+          "end": 50.698
+        },
+        {
+          "w": "checking",
+          "start": 50.756,
+          "end": 51.046
+        },
+        {
+          "w": "for",
+          "start": 51.104,
+          "end": 51.197
+        },
+        {
+          "w": "bills,",
+          "start": 51.243,
+          "end": 51.696
+        },
+        {
+          "w": "and",
+          "start": 51.812,
+          "end": 51.952
+        },
+        {
+          "w": "move",
+          "start": 52.01,
+          "end": 52.184
+        },
+        {
+          "w": "the",
+          "start": 52.219,
+          "end": 52.288
+        },
+        {
+          "w": "rest",
+          "start": 52.335,
+          "end": 52.544
+        },
+        {
+          "w": "where",
+          "start": 52.578,
+          "end": 52.718
+        },
+        {
+          "w": "it",
+          "start": 52.753,
+          "end": 52.811
+        },
+        {
+          "w": "actually",
+          "start": 52.857,
+          "end": 53.24
+        },
+        {
+          "w": "earns",
+          "start": 53.298,
+          "end": 53.507
+        },
+        {
+          "w": "something.",
+          "start": 53.53,
+          "end": 54.053
+        },
+        {
+          "w": "Rates",
+          "start": 54.75,
+          "end": 54.982
+        },
+        {
+          "w": "change,",
+          "start": 55.051,
+          "end": 55.609
+        },
+        {
+          "w": "so",
+          "start": 55.702,
+          "end": 55.829
+        },
+        {
+          "w": "compare",
+          "start": 55.899,
+          "end": 56.189
+        },
+        {
+          "w": "yours.",
+          "start": 56.236,
+          "end": 58.047
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Ten thousand dollars. One dollar a year.",
+      "start": 59.45,
+      "end": 62.56,
+      "pad_before": 0.8,
+      "words": [
+        {
+          "w": "Ten",
+          "start": 59.45,
+          "end": 59.717
+        },
+        {
+          "w": "thousand",
+          "start": 59.775,
+          "end": 60.112
+        },
+        {
+          "w": "dollars.",
+          "start": 60.158,
+          "end": 60.692
+        },
+        {
+          "w": "One",
+          "start": 61.389,
+          "end": 61.586
+        },
+        {
+          "w": "dollar",
+          "start": 61.621,
+          "end": 61.888
+        },
+        {
+          "w": "a",
+          "start": 61.935,
+          "end": 61.958
+        },
+        {
+          "w": "year.",
+          "start": 62.016,
+          "end": 62.561
+        }
+      ]
+    }
+  ],
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "big_bank": "0.01% APY (common at the largest banks) -> $1/yr on $10k; 5 yrs = $5.00",
+    "hysa": "~4% APY (online HYSAs, illustrative; rates change) -> 5 yrs = 10000*(1.04^5-1) = $2,166.53",
+    "diff": "$2,161.53",
+    "caveat": "rates vary and change; FDIC insurance applies only at FDIC-insured banks up to limits"
+  },
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
