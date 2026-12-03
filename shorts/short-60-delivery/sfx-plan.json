@@ -143,6 +143,18 @@
    "cue": "drive"
   },
   {
+   "at_s": 51.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -12,
+   "cue": "gap fill"
+  },
+  {
+   "at_s": 51.8,
+   "sfx_id": "wind-soft",
+   "gain_db": -18,
+   "cue": "gap fill"
+  },
+  {
    "at_s": 52.6,
    "sfx_id": "whoosh-soft",
    "gain_db": -10,
