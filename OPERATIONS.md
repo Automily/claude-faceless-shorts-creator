@@ -51,6 +51,8 @@ The Three Army Surgeons, Baba Yaga.
   (batch-2 = fp-035, fp-036, tale-016, tale-017 for Dec 1); local session may push `posting/analytics.md`, which this
   session should read (git pull) and log under Analytics.
 
+- DISK (2026-12-03): Remotion leaves a ~117MB /tmp/remotion-webpack-bundle-* per render; ~200 of them filled the disk (ENOSPC, render failed silently). Before building, run `rm -rf /tmp/remotion-webpack-bundle-* remotion/out/qa/*`. finish_short.sh hides render errors: if no `<id> ... lufs=` line prints, check `df -h /`.
+
 ## Format decisions (owner, 2026-11-28)
 - Candlelit Tales now also runs **text-message horror** (chat-thread stories, e.g. "Unknown Number, 3:07 AM") alongside
   the shadow-puppet classics. Mix ~1 chat-horror per 2 classic tales; chat-horror stories must be ORIGINAL (no copied creepypasta).
