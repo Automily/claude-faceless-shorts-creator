@@ -802,11 +802,11 @@
    "channel": "The Fine Print",
    "short": "shorts/short-60-delivery",
    "video": "posting/ready/fp-041.mp4",
-   "status": "ready",
+   "status": "sent",
    "title": "A $15 burrito. Delivered: $29.51.",
    "caption": "In the store: $15 + tax = $16.20. In the app: menu price $17.50 + service fee $2.62 + delivery $3.99 + tax $1.40 + $4 tip = $29.51. That's $13.31 more per order; twice a week, ~$1,384 a year. You don't have to quit: pick up once a week and get ~$692 back. (Fees & markups illustrative, vary by app. Tip your driver. Not advice.)",
    "hashtags": "#fooddelivery #personalfinance #moneytips #budgeting #savemoney",
-   "sent_at": null
+   "sent_at": "2026-12-03T17:46:07Z"
   },
   {
    "id": "tale-021",
