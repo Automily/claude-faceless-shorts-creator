@@ -61,34 +61,35 @@ import Shot57, { compositionConfig as cfg57 } from './shots/short-6/Short6Sheet'
 import Shot58, { compositionConfig as cfg58 } from './shots/short-60/Short60Delivery';
 import Shot59, { compositionConfig as cfg59 } from './shots/short-61/Short61Savings';
 import Shot60, { compositionConfig as cfg60 } from './shots/short-62/Short62AnnualFee';
-import Shot61, { compositionConfig as cfg61 } from './shots/short-7/Short7Kids';
-import Shot62, { compositionConfig as cfg62 } from './shots/short-8/Short8Phish';
-import Shot63, { compositionConfig as cfg63 } from './shots/short-9/Short9Chords';
-import Shot64, { compositionConfig as cfg64 } from './shots/styles/StyleSamples';
-import Shot65, { compositionConfig as cfg65 } from './shots/tale-1/Tale1GodfatherDeath';
-import Shot66, { compositionConfig as cfg66 } from './shots/tale-10/Tale10SignalMan';
-import Shot67, { compositionConfig as cfg67 } from './shots/tale-11/Tale11OvalPortrait';
-import Shot68, { compositionConfig as cfg68 } from './shots/tale-12/Tale12UnknownNumber';
-import Shot69, { compositionConfig as cfg69 } from './shots/tale-13/Tale13Usher';
-import Shot70, { compositionConfig as cfg70 } from './shots/tale-14/Tale14SharedLocation';
-import Shot71, { compositionConfig as cfg71 } from './shots/tale-15/Tale15SleepyHollow';
-import Shot72, { compositionConfig as cfg72 } from './shots/tale-16/Tale16BodySnatcher';
-import Shot73, { compositionConfig as cfg73 } from './shots/tale-17/Tale17BedroomCam';
-import Shot74, { compositionConfig as cfg74 } from './shots/tale-18/Tale18UpperBerth';
-import Shot75, { compositionConfig as cfg75 } from './shots/tale-19/Tale19DamnedThing';
-import Shot76, { compositionConfig as cfg76 } from './shots/tale-2/Tale2MonkeysPaw';
-import Shot77, { compositionConfig as cfg77 } from './shots/tale-20/Tale20Voicemail';
-import Shot78, { compositionConfig as cfg78 } from './shots/tale-21/Tale21Whistle';
-import Shot79, { compositionConfig as cfg79 } from './shots/tale-22/Tale22RedRoom';
-import Shot80, { compositionConfig as cfg80 } from './shots/tale-23/Tale23Delivered';
-import Shot81, { compositionConfig as cfg81 } from './shots/tale-3/Tale3Bluebeard';
-import Shot82, { compositionConfig as cfg82 } from './shots/tale-4/Tale4PiedPiper';
-import Shot83, { compositionConfig as cfg83 } from './shots/tale-5/Tale5RobberBridegroom';
-import Shot84, { compositionConfig as cfg84 } from './shots/tale-6/Tale6BabaYaga';
-import Shot85, { compositionConfig as cfg85 } from './shots/tale-7/Tale7TellTaleHeart';
-import Shot86, { compositionConfig as cfg86 } from './shots/tale-8/Tale8Amontillado';
-import Shot87, { compositionConfig as cfg87 } from './shots/tale-9/Tale9RedDeath';
-import Shot88, { compositionConfig as cfg88 } from './shots/vox-1/Vox1Coffee';
+import Shot61, { compositionConfig as cfg61 } from './shots/short-63/Short63ATM';
+import Shot62, { compositionConfig as cfg62 } from './shots/short-7/Short7Kids';
+import Shot63, { compositionConfig as cfg63 } from './shots/short-8/Short8Phish';
+import Shot64, { compositionConfig as cfg64 } from './shots/short-9/Short9Chords';
+import Shot65, { compositionConfig as cfg65 } from './shots/styles/StyleSamples';
+import Shot66, { compositionConfig as cfg66 } from './shots/tale-1/Tale1GodfatherDeath';
+import Shot67, { compositionConfig as cfg67 } from './shots/tale-10/Tale10SignalMan';
+import Shot68, { compositionConfig as cfg68 } from './shots/tale-11/Tale11OvalPortrait';
+import Shot69, { compositionConfig as cfg69 } from './shots/tale-12/Tale12UnknownNumber';
+import Shot70, { compositionConfig as cfg70 } from './shots/tale-13/Tale13Usher';
+import Shot71, { compositionConfig as cfg71 } from './shots/tale-14/Tale14SharedLocation';
+import Shot72, { compositionConfig as cfg72 } from './shots/tale-15/Tale15SleepyHollow';
+import Shot73, { compositionConfig as cfg73 } from './shots/tale-16/Tale16BodySnatcher';
+import Shot74, { compositionConfig as cfg74 } from './shots/tale-17/Tale17BedroomCam';
+import Shot75, { compositionConfig as cfg75 } from './shots/tale-18/Tale18UpperBerth';
+import Shot76, { compositionConfig as cfg76 } from './shots/tale-19/Tale19DamnedThing';
+import Shot77, { compositionConfig as cfg77 } from './shots/tale-2/Tale2MonkeysPaw';
+import Shot78, { compositionConfig as cfg78 } from './shots/tale-20/Tale20Voicemail';
+import Shot79, { compositionConfig as cfg79 } from './shots/tale-21/Tale21Whistle';
+import Shot80, { compositionConfig as cfg80 } from './shots/tale-22/Tale22RedRoom';
+import Shot81, { compositionConfig as cfg81 } from './shots/tale-23/Tale23Delivered';
+import Shot82, { compositionConfig as cfg82 } from './shots/tale-3/Tale3Bluebeard';
+import Shot83, { compositionConfig as cfg83 } from './shots/tale-4/Tale4PiedPiper';
+import Shot84, { compositionConfig as cfg84 } from './shots/tale-5/Tale5RobberBridegroom';
+import Shot85, { compositionConfig as cfg85 } from './shots/tale-6/Tale6BabaYaga';
+import Shot86, { compositionConfig as cfg86 } from './shots/tale-7/Tale7TellTaleHeart';
+import Shot87, { compositionConfig as cfg87 } from './shots/tale-8/Tale8Amontillado';
+import Shot88, { compositionConfig as cfg88 } from './shots/tale-9/Tale9RedDeath';
+import Shot89, { compositionConfig as cfg89 } from './shots/vox-1/Vox1Coffee';
 
 export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot0 as React.FC, config: cfg0 },
@@ -180,4 +181,5 @@ export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot86 as React.FC, config: cfg86 },
   { Comp: Shot87 as React.FC, config: cfg87 },
   { Comp: Shot88 as React.FC, config: cfg88 },
+  { Comp: Shot89 as React.FC, config: cfg89 },
 ];
