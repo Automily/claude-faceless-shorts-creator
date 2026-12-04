@@ -496,6 +496,14 @@
   "transparent": false
  },
  {
+  "id": "Short64Timeshare",
+  "durationInSeconds": 65.3,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short7Kids",
   "durationInSeconds": 55,
   "fps": 30,
