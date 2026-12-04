@@ -672,6 +672,14 @@
   "transparent": false
  },
  {
+  "id": "Tale24Tower",
+  "durationInSeconds": 64.2,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale3Bluebeard",
   "durationInSeconds": 69.3,
   "fps": 30,
