@@ -1,0 +1,218 @@
+{
+ "master": "remotion/out/Tale23Delivered-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Tale23Delivered-voiced.mp4",
+  "out": "tales/tale-23-delivered/output/tale-23-sfx.mp4",
+  "end_s": 64.9,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.3,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -6,
+   "cue": "delivery alert"
+  },
+  {
+   "at_s": 0.6,
+   "sfx_id": "wind-soft",
+   "gain_db": -22,
+   "cue": "night"
+  },
+  {
+   "at_s": 3.6,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "inside my house"
+  },
+  {
+   "at_s": 6.9,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -10,
+   "cue": "open app"
+  },
+  {
+   "at_s": 7.7,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "11:40"
+  },
+  {
+   "at_s": 9.6,
+   "sfx_id": "impact-soft",
+   "gain_db": -12,
+   "cue": "didn't order"
+  },
+  {
+   "at_s": 12.2,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -10,
+   "cue": "delivered"
+  },
+  {
+   "at_s": 15.7,
+   "sfx_id": "page-flip",
+   "gain_db": -12,
+   "cue": "photo"
+  },
+  {
+   "at_s": 16.4,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "hallway"
+  },
+  {
+   "at_s": 18.5,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "looking out"
+  },
+  {
+   "at_s": 19.94,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 21.9,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 23.8,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 26.8,
+   "sfx_id": "knock-solid",
+   "gain_db": -10,
+   "cue": "door"
+  },
+  {
+   "at_s": 27.3,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "open"
+  },
+  {
+   "at_s": 28.4,
+   "sfx_id": "impact-soft",
+   "gain_db": -12,
+   "cue": "box"
+  },
+  {
+   "at_s": 30.1,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "no label"
+  },
+  {
+   "at_s": 33.2,
+   "sfx_id": "page-flip",
+   "gain_db": -8,
+   "cue": "open box"
+  },
+  {
+   "at_s": 33.8,
+   "sfx_id": "trap-snap",
+   "gain_db": -10,
+   "cue": "key"
+  },
+  {
+   "at_s": 36.5,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -8,
+   "cue": "two years ago"
+  },
+  {
+   "at_s": 38.4,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -6,
+   "cue": "buzz"
+  },
+  {
+   "at_s": 40.9,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -10,
+   "cue": "delivered"
+  },
+  {
+   "at_s": 42.4,
+   "sfx_id": "impact-soft",
+   "gain_db": -10,
+   "cue": "bedroom"
+  },
+  {
+   "at_s": 45.8,
+   "sfx_id": "wind-soft",
+   "gain_db": -16,
+   "cue": "doorway"
+  },
+  {
+   "at_s": 48.15,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -4,
+   "cue": "now"
+  },
+  {
+   "at_s": 49.6,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -12,
+   "cue": "hallway"
+  },
+  {
+   "at_s": 51.6,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -14,
+   "cue": "door creak"
+  },
+  {
+   "at_s": 53.5,
+   "sfx_id": "glitch-zap",
+   "gain_db": -8,
+   "cue": "open"
+  },
+  {
+   "at_s": 55.6,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -6,
+   "cue": "last notification"
+  },
+  {
+   "at_s": 56.5,
+   "sfx_id": "scan-hum",
+   "gain_db": -12,
+   "cue": "map"
+  },
+  {
+   "at_s": 58.85,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -4,
+   "cue": "still on site"
+  },
+  {
+   "at_s": 60.4,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -12,
+   "cue": "lock"
+  },
+  {
+   "at_s": 60.9,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -8,
+   "cue": "loop alert"
+  },
+  {
+   "at_s": 62.9,
+   "sfx_id": "wind-soft",
+   "gain_db": -20,
+   "cue": "loop tone"
+  }
+ ]
+}
