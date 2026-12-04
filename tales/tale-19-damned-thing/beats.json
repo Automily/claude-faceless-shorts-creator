@@ -1,0 +1,953 @@
+{
+  "id": "tale-19-damned-thing",
+  "title": "The Damned Thing (Harker POV)",
+  "composition": "Tale19DamnedThing",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.4
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "Ambrose Bierce, The Damned Thing (1893), public domain; retold first-person.",
+  "style": "golden field silhouettes; invisible creature shown only by parting grass; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Something I can't see is walking toward us through the wild oats. And my friend has just raised his gun.",
+      "start": 0.4,
+      "end": 6.39,
+      "words": [
+        {
+          "w": "Something",
+          "start": 0.4,
+          "end": 0.748
+        },
+        {
+          "w": "I",
+          "start": 0.818,
+          "end": 0.841
+        },
+        {
+          "w": "can't",
+          "start": 0.957,
+          "end": 1.213
+        },
+        {
+          "w": "see",
+          "start": 1.271,
+          "end": 1.48
+        },
+        {
+          "w": "is",
+          "start": 1.526,
+          "end": 1.607
+        },
+        {
+          "w": "walking",
+          "start": 1.665,
+          "end": 1.979
+        },
+        {
+          "w": "toward",
+          "start": 2.025,
+          "end": 2.327
+        },
+        {
+          "w": "us",
+          "start": 2.374,
+          "end": 2.455
+        },
+        {
+          "w": "through",
+          "start": 2.501,
+          "end": 2.722
+        },
+        {
+          "w": "the",
+          "start": 2.745,
+          "end": 2.815
+        },
+        {
+          "w": "wild",
+          "start": 2.861,
+          "end": 3.152
+        },
+        {
+          "w": "oats.",
+          "start": 3.221,
+          "end": 3.709
+        },
+        {
+          "w": "And",
+          "start": 4.15,
+          "end": 4.278
+        },
+        {
+          "w": "my",
+          "start": 4.336,
+          "end": 4.417
+        },
+        {
+          "w": "friend",
+          "start": 4.475,
+          "end": 4.696
+        },
+        {
+          "w": "has",
+          "start": 4.742,
+          "end": 4.835
+        },
+        {
+          "w": "just",
+          "start": 4.881,
+          "end": 5.044
+        },
+        {
+          "w": "raised",
+          "start": 5.102,
+          "end": 5.346
+        },
+        {
+          "w": "his",
+          "start": 5.381,
+          "end": 5.474
+        },
+        {
+          "w": "gun.",
+          "start": 5.532,
+          "end": 6.391
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "I'm Harker. Morgan invited me hunting. He's been nervous for weeks. He says something has been following him.",
+      "start": 6.7,
+      "end": 13.79,
+      "words": [
+        {
+          "w": "I'm",
+          "start": 6.7,
+          "end": 6.907
+        },
+        {
+          "w": "Harker.",
+          "start": 6.988,
+          "end": 7.61
+        },
+        {
+          "w": "Morgan",
+          "start": 8.117,
+          "end": 8.475
+        },
+        {
+          "w": "invited",
+          "start": 8.52,
+          "end": 8.912
+        },
+        {
+          "w": "me",
+          "start": 8.959,
+          "end": 9.05
+        },
+        {
+          "w": "hunting.",
+          "start": 9.108,
+          "end": 9.604
+        },
+        {
+          "w": "He's",
+          "start": 9.812,
+          "end": 9.984
+        },
+        {
+          "w": "been",
+          "start": 10.019,
+          "end": 10.157
+        },
+        {
+          "w": "nervous",
+          "start": 10.215,
+          "end": 10.526
+        },
+        {
+          "w": "for",
+          "start": 10.56,
+          "end": 10.664
+        },
+        {
+          "w": "weeks.",
+          "start": 10.722,
+          "end": 11.264
+        },
+        {
+          "w": "He",
+          "start": 11.701,
+          "end": 11.805
+        },
+        {
+          "w": "says",
+          "start": 11.862,
+          "end": 12.035
+        },
+        {
+          "w": "something",
+          "start": 12.081,
+          "end": 12.381
+        },
+        {
+          "w": "has",
+          "start": 12.416,
+          "end": 12.496
+        },
+        {
+          "w": "been",
+          "start": 12.531,
+          "end": 12.657
+        },
+        {
+          "w": "following",
+          "start": 12.715,
+          "end": 13.084
+        },
+        {
+          "w": "him.",
+          "start": 13.142,
+          "end": 13.799
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Then the oats begin to part. A path opens through the field, coming straight at us. But there's nothing there.",
+      "start": 13.88,
+      "end": 21.45,
+      "words": [
+        {
+          "w": "Then",
+          "start": 13.88,
+          "end": 14.101
+        },
+        {
+          "w": "the",
+          "start": 14.159,
+          "end": 14.24
+        },
+        {
+          "w": "oats",
+          "start": 14.298,
+          "end": 14.53
+        },
+        {
+          "w": "begin",
+          "start": 14.588,
+          "end": 14.82
+        },
+        {
+          "w": "to",
+          "start": 14.878,
+          "end": 14.937
+        },
+        {
+          "w": "part.",
+          "start": 14.995,
+          "end": 15.482
+        },
+        {
+          "w": "A",
+          "start": 15.923,
+          "end": 16.005
+        },
+        {
+          "w": "path",
+          "start": 16.086,
+          "end": 16.388
+        },
+        {
+          "w": "opens",
+          "start": 16.457,
+          "end": 16.806
+        },
+        {
+          "w": "through",
+          "start": 16.852,
+          "end": 17.073
+        },
+        {
+          "w": "the",
+          "start": 17.108,
+          "end": 17.177
+        },
+        {
+          "w": "field,",
+          "start": 17.224,
+          "end": 17.688
+        },
+        {
+          "w": "coming",
+          "start": 17.839,
+          "end": 18.118
+        },
+        {
+          "w": "straight",
+          "start": 18.199,
+          "end": 18.501
+        },
+        {
+          "w": "at",
+          "start": 18.547,
+          "end": 18.675
+        },
+        {
+          "w": "us.",
+          "start": 18.768,
+          "end": 19.163
+        },
+        {
+          "w": "But",
+          "start": 19.604,
+          "end": 19.743
+        },
+        {
+          "w": "there's",
+          "start": 19.778,
+          "end": 19.975
+        },
+        {
+          "w": "nothing",
+          "start": 20.01,
+          "end": 20.254
+        },
+        {
+          "w": "there.",
+          "start": 20.312,
+          "end": 21.45
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. The grass is moving toward you, and you can't see what's moving it. Do you run?",
+      "start": 21.69,
+      "end": 27.34,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.69,
+          "end": 22.305
+        },
+        {
+          "w": "The",
+          "start": 22.398,
+          "end": 22.526
+        },
+        {
+          "w": "grass",
+          "start": 22.584,
+          "end": 22.921
+        },
+        {
+          "w": "is",
+          "start": 22.967,
+          "end": 23.048
+        },
+        {
+          "w": "moving",
+          "start": 23.118,
+          "end": 23.373
+        },
+        {
+          "w": "toward",
+          "start": 23.431,
+          "end": 23.768
+        },
+        {
+          "w": "you,",
+          "start": 23.826,
+          "end": 23.977
+        },
+        {
+          "w": "and",
+          "start": 24.0,
+          "end": 24.105
+        },
+        {
+          "w": "you",
+          "start": 24.151,
+          "end": 24.221
+        },
+        {
+          "w": "can't",
+          "start": 24.267,
+          "end": 24.476
+        },
+        {
+          "w": "see",
+          "start": 24.523,
+          "end": 24.697
+        },
+        {
+          "w": "what's",
+          "start": 24.732,
+          "end": 24.929
+        },
+        {
+          "w": "moving",
+          "start": 24.976,
+          "end": 25.243
+        },
+        {
+          "w": "it.",
+          "start": 25.301,
+          "end": 25.579
+        },
+        {
+          "w": "Do",
+          "start": 26.021,
+          "end": 26.137
+        },
+        {
+          "w": "you",
+          "start": 26.206,
+          "end": 26.299
+        },
+        {
+          "w": "run?",
+          "start": 26.369,
+          "end": 27.356
+        }
+      ]
+    },
+    {
+      "beat": "turn",
+      "text": "Morgan fires both barrels into empty air. Then he screams, and falls, fighting something on top of him.",
+      "start": 28.46,
+      "end": 35.28,
+      "pad_before": 0.8,
+      "words": [
+        {
+          "w": "Morgan",
+          "start": 28.46,
+          "end": 28.808
+        },
+        {
+          "w": "fires",
+          "start": 28.878,
+          "end": 29.203
+        },
+        {
+          "w": "both",
+          "start": 29.261,
+          "end": 29.482
+        },
+        {
+          "w": "barrels",
+          "start": 29.54,
+          "end": 29.9
+        },
+        {
+          "w": "into",
+          "start": 29.958,
+          "end": 30.109
+        },
+        {
+          "w": "empty",
+          "start": 30.178,
+          "end": 30.457
+        },
+        {
+          "w": "air.",
+          "start": 30.538,
+          "end": 31.061
+        },
+        {
+          "w": "Then",
+          "start": 31.386,
+          "end": 31.571
+        },
+        {
+          "w": "he",
+          "start": 31.63,
+          "end": 31.688
+        },
+        {
+          "w": "screams,",
+          "start": 31.757,
+          "end": 32.28
+        },
+        {
+          "w": "and",
+          "start": 32.315,
+          "end": 32.454
+        },
+        {
+          "w": "falls,",
+          "start": 32.535,
+          "end": 33.046
+        },
+        {
+          "w": "fighting",
+          "start": 33.162,
+          "end": 33.534
+        },
+        {
+          "w": "something",
+          "start": 33.592,
+          "end": 33.905
+        },
+        {
+          "w": "on",
+          "start": 33.963,
+          "end": 34.044
+        },
+        {
+          "w": "top",
+          "start": 34.102,
+          "end": 34.277
+        },
+        {
+          "w": "of",
+          "start": 34.323,
+          "end": 34.369
+        },
+        {
+          "w": "him.",
+          "start": 34.428,
+          "end": 35.287
+        }
+      ]
+    },
+    {
+      "beat": "turn",
+      "text": "He's thrown around like a rag doll. But I can't see what's holding him.",
+      "start": 35.64,
+      "end": 39.91,
+      "pad_before": 0.3,
+      "words": [
+        {
+          "w": "He's",
+          "start": 35.64,
+          "end": 35.849
+        },
+        {
+          "w": "thrown",
+          "start": 35.884,
+          "end": 36.151
+        },
+        {
+          "w": "around",
+          "start": 36.174,
+          "end": 36.441
+        },
+        {
+          "w": "like",
+          "start": 36.488,
+          "end": 36.638
+        },
+        {
+          "w": "a",
+          "start": 36.662,
+          "end": 36.685
+        },
+        {
+          "w": "rag",
+          "start": 36.755,
+          "end": 36.964
+        },
+        {
+          "w": "doll.",
+          "start": 37.01,
+          "end": 37.405
+        },
+        {
+          "w": "But",
+          "start": 37.614,
+          "end": 37.753
+        },
+        {
+          "w": "I",
+          "start": 37.788,
+          "end": 37.811
+        },
+        {
+          "w": "can't",
+          "start": 37.881,
+          "end": 38.113
+        },
+        {
+          "w": "see",
+          "start": 38.171,
+          "end": 38.345
+        },
+        {
+          "w": "what's",
+          "start": 38.38,
+          "end": 38.566
+        },
+        {
+          "w": "holding",
+          "start": 38.601,
+          "end": 38.879
+        },
+        {
+          "w": "him.",
+          "start": 38.926,
+          "end": 39.912
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Then the oats close again. It's gone. And Morgan doesn't get up.",
+      "start": 40.68,
+      "end": 45.35,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "Then",
+          "start": 40.68,
+          "end": 40.901
+        },
+        {
+          "w": "the",
+          "start": 40.947,
+          "end": 41.028
+        },
+        {
+          "w": "oats",
+          "start": 41.098,
+          "end": 41.307
+        },
+        {
+          "w": "close",
+          "start": 41.353,
+          "end": 41.609
+        },
+        {
+          "w": "again.",
+          "start": 41.644,
+          "end": 42.131
+        },
+        {
+          "w": "It's",
+          "start": 42.456,
+          "end": 42.665
+        },
+        {
+          "w": "gone.",
+          "start": 42.712,
+          "end": 43.199
+        },
+        {
+          "w": "And",
+          "start": 43.641,
+          "end": 43.803
+        },
+        {
+          "w": "Morgan",
+          "start": 43.873,
+          "end": 44.175
+        },
+        {
+          "w": "doesn't",
+          "start": 44.221,
+          "end": 44.476
+        },
+        {
+          "w": "get",
+          "start": 44.523,
+          "end": 44.697
+        },
+        {
+          "w": "up.",
+          "start": 44.79,
+          "end": 45.37
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Nobody believes me. So I read his diary.",
+      "start": 45.9,
+      "end": 48.73,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "Nobody",
+          "start": 45.9,
+          "end": 46.237
+        },
+        {
+          "w": "believes",
+          "start": 46.295,
+          "end": 46.643
+        },
+        {
+          "w": "me.",
+          "start": 46.701,
+          "end": 46.991
+        },
+        {
+          "w": "So",
+          "start": 47.374,
+          "end": 47.502
+        },
+        {
+          "w": "I",
+          "start": 47.572,
+          "end": 47.595
+        },
+        {
+          "w": "read",
+          "start": 47.676,
+          "end": 47.839
+        },
+        {
+          "w": "his",
+          "start": 47.885,
+          "end": 47.99
+        },
+        {
+          "w": "diary.",
+          "start": 48.036,
+          "end": 48.733
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "He wrote that some colors are invisible to us. Colors only animals can see.",
+      "start": 49.23,
+      "end": 54.24,
+      "pad_before": 0.3,
+      "words": [
+        {
+          "w": "He",
+          "start": 49.23,
+          "end": 49.358
+        },
+        {
+          "w": "wrote",
+          "start": 49.404,
+          "end": 49.602
+        },
+        {
+          "w": "that",
+          "start": 49.636,
+          "end": 49.752
+        },
+        {
+          "w": "some",
+          "start": 49.787,
+          "end": 49.985
+        },
+        {
+          "w": "colors",
+          "start": 50.043,
+          "end": 50.379
+        },
+        {
+          "w": "are",
+          "start": 50.414,
+          "end": 50.507
+        },
+        {
+          "w": "invisible",
+          "start": 50.542,
+          "end": 51.053
+        },
+        {
+          "w": "to",
+          "start": 51.088,
+          "end": 51.146
+        },
+        {
+          "w": "us.",
+          "start": 51.262,
+          "end": 51.645
+        },
+        {
+          "w": "Colors",
+          "start": 51.97,
+          "end": 52.353
+        },
+        {
+          "w": "only",
+          "start": 52.434,
+          "end": 52.713
+        },
+        {
+          "w": "animals",
+          "start": 52.783,
+          "end": 53.166
+        },
+        {
+          "w": "can",
+          "start": 53.224,
+          "end": 53.352
+        },
+        {
+          "w": "see.",
+          "start": 53.433,
+          "end": 54.246
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "His last entry: It's a color I can't see. And it's been in the room with me all week.",
+      "start": 55.18,
+      "end": 60.5,
+      "pad_before": 0.6,
+      "words": [
+        {
+          "w": "His",
+          "start": 55.18,
+          "end": 55.401
+        },
+        {
+          "w": "last",
+          "start": 55.459,
+          "end": 55.702
+        },
+        {
+          "w": "entry:",
+          "start": 55.772,
+          "end": 56.237
+        },
+        {
+          "w": "It's",
+          "start": 56.26,
+          "end": 56.445
+        },
+        {
+          "w": "a",
+          "start": 56.469,
+          "end": 56.492
+        },
+        {
+          "w": "color",
+          "start": 56.55,
+          "end": 56.817
+        },
+        {
+          "w": "I",
+          "start": 56.887,
+          "end": 56.933
+        },
+        {
+          "w": "can't",
+          "start": 57.026,
+          "end": 57.247
+        },
+        {
+          "w": "see.",
+          "start": 57.305,
+          "end": 57.746
+        },
+        {
+          "w": "And",
+          "start": 58.071,
+          "end": 58.21
+        },
+        {
+          "w": "it's",
+          "start": 58.268,
+          "end": 58.384
+        },
+        {
+          "w": "been",
+          "start": 58.419,
+          "end": 58.582
+        },
+        {
+          "w": "in",
+          "start": 58.628,
+          "end": 58.686
+        },
+        {
+          "w": "the",
+          "start": 58.733,
+          "end": 58.802
+        },
+        {
+          "w": "room",
+          "start": 58.849,
+          "end": 59.035
+        },
+        {
+          "w": "with",
+          "start": 59.069,
+          "end": 59.197
+        },
+        {
+          "w": "me",
+          "start": 59.232,
+          "end": 59.348
+        },
+        {
+          "w": "all",
+          "start": 59.394,
+          "end": 59.58
+        },
+        {
+          "w": "week.",
+          "start": 59.65,
+          "end": 60.521
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Something I can't see is walking toward us.",
+      "start": 61.66,
+      "end": 64.12,
+      "pad_before": 0.8,
+      "words": [
+        {
+          "w": "Something",
+          "start": 61.66,
+          "end": 62.02
+        },
+        {
+          "w": "I",
+          "start": 62.078,
+          "end": 62.101
+        },
+        {
+          "w": "can't",
+          "start": 62.194,
+          "end": 62.438
+        },
+        {
+          "w": "see",
+          "start": 62.508,
+          "end": 62.74
+        },
+        {
+          "w": "is",
+          "start": 62.786,
+          "end": 62.879
+        },
+        {
+          "w": "walking",
+          "start": 62.937,
+          "end": 63.251
+        },
+        {
+          "w": "toward",
+          "start": 63.297,
+          "end": 63.599
+        },
+        {
+          "w": "us.",
+          "start": 63.657,
+          "end": 64.121
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

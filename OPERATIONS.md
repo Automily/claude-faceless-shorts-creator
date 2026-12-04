@@ -1,0 +1,134 @@
+# OPERATIONS.md — the content-farm state (read this first in any new session)
+
+Last updated: 2026-11-24 (aggressive schedule live). The user (owner) runs this as a faceless-shorts business; Claude acts as CEO:
+picks topics, builds, QA's, and pings the owner with finished videos to post manually.
+
+## Channels
+
+| Channel | Status | Look | Notes |
+|---|---|---|---|
+| **The Fine Print** | LIVE (YouTube + TikTok + IG) | dark UI + charts, teal/red | money math. 11 posted. Topic list in CHANNELS.md |
+| **Feels Wrong** | BEING REPLACED | indigo/violet | paradox/math. 11 posted. Owner chose to replace it with a story channel |
+| **Candlelit Tales** (backup name *Tales After Dark*) | PILOT, awaiting owner | shadow-puppet silhouettes, candlelight | dark folklore / Grimm / myths, public domain. 100% code-drawn, $0. Narrator: ElevenLabs "George" `JBFqnCBsd6RMkjVDRZzb` |
+| GTA | parked | — | see CHANNELS.md "Channel D" |
+
+Branding (names, handles, bios, logos): `BRANDING.md`, `branding/logos/`.
+
+## Open decisions (waiting on the owner)
+1. Candlelit Tales vs Tales After Dark — and rename the Feels Wrong account or open a new one.
+2. ✅ Tales pilot approved and posted 2026-11-24 (owner: "Perfect. Posted").
+3. Whether to post the last Feels Wrong video (`fw-012`, Benford's law) or drop it.
+4. Plugins suggested for install (animation-studio, Remotion, watch-video) — check with ListPlugins.
+
+## Aggressive schedule (owner asked 2026-11-24) — America/New_York
+| Slot | The Fine Print | Candlelit Tales |
+|---|---|---|
+| 08:45 | ✅ | |
+| 12:45 | ✅ | |
+| 17:45 | ✅ | ✅ |
+| 20:45 | | ✅ |
+= 3/day Fine Print (21/wk), 2/day Tales (14/wk). Feels Wrong is retired (fw-012 held). Buffer targets: FP ≥ 6 ready, Tales ≥ 4.
+Tales run 61–70s so TikTok cuts qualify for Creator Rewards (> 60s). Empty buffer → skip the slot, never filler.
+Built FP: 13 BNPL late-fee APR, 14 credit utilization, 15 mortgage points, 16 lease money factor, 17 payday loan (first immersive one), 18 start early vs late, 19 Black Friday store card, 20 tax refund = 0% loan, 21 latte vs rent, 22 cash back vs APR, 23 0% vs rebate, 24 car repair on minimums, 25 balance transfer (61s, first TikTok-rewards-length FP), 26 raise vs inflation (62s), 27 credit score = $72.5K (62s), 28 Cyber Monday thresholds (62s), 29 gas detour math (67s), 30 breaking a CD early (66s), 31 student-loan capitalized interest (66s), 32 skipping the 401k match (65s), 33 72-month car loan (66s), 34 minimum-payment trap (65.5s), 35 subscription creep (65.5s), 36 rent-to-own TV (66s), 37 insurance deductible (67.9s), 38 yearly phone upgrade (67.2s), 39 weekly lottery habit (61.6s), 40 PMI (65.7s), 41 delivery app markup (64.7s), 42 big-bank savings 0.01% (64s), 43 annual-fee card break-even (66.4s), 44 ATM fees (63s). Next FP topics: latte-factor honest math,
+credit-card float, Roth vs traditional break-even, extended car warranty math, 0% promo deferred interest, credit-card float.
+Built tales: 1 Godfather Death, 2 Monkey's Paw, 3 Bluebeard, 4 Pied Piper (Piper POV), 5 Robber Bridegroom (bride POV), 6 Baba Yaga (Vasilisa POV), 7 Tell-Tale Heart (Poe), 8 Cask of Amontillado (Poe), 9 Masque of the Red Death (Poe), 10 The Signal-Man (Dickens), 11 The Oval Portrait (Poe; first build under retention rules v2, 64s), 12 Unknown Number (ORIGINAL chat-horror, 61.5s), 13 Fall of the House of Usher (Roderick POV, 67.1s), 14 Shared Location (ORIGINAL chat+map horror, 64.6s), 15 Sleepy Hollow (Ichabod POV, 66.7s), 16 The Body Snatcher (Fettes POV, 67.1s), 17 Bedroom Cam (ORIGINAL camera-app horror, 65.6s), 18 The Upper Berth (Brisbane POV, 68.5s), 19 The Damned Thing (Harker POV, 65.4s), 20 Voicemail (ORIGINAL phone horror, 63.7s), 21 Oh Whistle (Parkins POV, 65.9s), 22 The Red Room (Wells, 66.2s), 23 Delivered (ORIGINAL phone horror, 64.9s). Next tales: Anansi & the sky god's stories, The Juniper Tree,
+The Three Army Surgeons, Baba Yaga.
+
+## TikTok Studio scheduling (2026-11-30)
+- Owner has Claude in Chrome. Remote Control can't attach to THIS session (the posting trigger pins it), so scheduling runs in a
+  separate desktop session on the owner's computer using `posting/tiktok-batch-1.md` (fp-032, tale-014, tale-015, fp-033, tale-016).
+- Until the owner pastes back the desktop session's summary, keep sending those items at their slots as usual, with
+  "(skip if already scheduled in TikTok Studio)" in the caption. Once confirmed, set their status to "scheduled" (not "ready").
+
+- TOPIC DEDUP (2026-12-01): before picking ANY Fine Print/Tales topic, grep `posting/queue.json` titles AND `ls shorts/`
+  for the same idea. fp-032 (401k match), fp-033 (car loan), fp-034 (min payment) accidentally repeated fp-005/008/003;
+  fp-034 is HELD pending owner decision. Used FP topics: fees, minimum payment, 401k match, rule of 72, inflation,
+  car loan term, deferred interest, BNPL, utilization, points, lease, payday, start early, store card, refund, latte,
+  cashback, rebate, repair-on-minimums, balance transfer, raise vs inflation, credit score, thresholds, gas, CD, student loans, subscriptions.
+
+- Owner is setting up a LOCAL desktop session (their computer, Claude in Chrome) in a clone of this repo on this branch.
+  Workflow: cloud session builds + pushes; local session `git pull`s and follows the latest `posting/tiktok-batch-N.md`
+  (batch-2 = fp-035, fp-036, tale-016, tale-017 for Dec 1); local session may push `posting/analytics.md`, which this
+  session should read (git pull) and log under Analytics.
+
+- DISK (2026-12-03): Remotion leaves a ~117MB /tmp/remotion-webpack-bundle-* per render; ~200 of them filled the disk (ENOSPC, render failed silently). Before building, run `rm -rf /tmp/remotion-webpack-bundle-* remotion/out/qa/*`. finish_short.sh hides render errors: if no `<id> ... lufs=` line prints, check `df -h /`.
+
+## Format decisions (owner, 2026-11-28)
+- Candlelit Tales now also runs **text-message horror** (chat-thread stories, e.g. "Unknown Number, 3:07 AM") alongside
+  the shadow-puppet classics. Mix ~1 chat-horror per 2 classic tales; chat-horror stories must be ORIGINAL (no copied creepypasta).
+- Owner interested in the viral "silly Roblox-style" story format → pitch an ORIGINAL blocky-character channel (own world/name,
+  no Roblox assets/branding). Not started.
+- Blocky Town pilot built: posting/pilots/blox-1-pilot.mp4 (28s). Owner noted 'made for kids' — advised: label honestly; make humor genuinely teen/adult (rent, gym, taxes) so 'not made for kids' is true.
+- Owner looking into the Higgsfield affiliate program (up to 25% recurring per their 2026 terms). Best fit: a creator/AI-tools
+  audience, not kids; always disclose affiliate links.
+
+## Story style (owner direction 2026-11-25) — applies to EVERY new video
+Make it immersive: put the viewer INSIDE the scenario. More exciting, more creative.
+- **Candlelit Tales:** tell it from the main character's point of view, FIRST PERSON, PRESENT TENSE
+  ("I lift the pipe. Every rat in Hamelin follows me."). Sensory detail (sounds, smells, cold), short punchy
+  sentences, the narrator's motive and feeling. Villain or victim POV both fine — pick whoever makes the
+  twist hit hardest. Visuals: add POV shots (the narrator's hands, what they see over a table/through a door),
+  closer framings, camera push-ins on the moment of dread. Still public-domain plots, still the real ending.
+- **The Fine Print:** open IN a scene, second person ("You're at the dealership. The finance guy slides a
+  paper over...", "You tap 'Pay in 4' at checkout..."). The viewer makes the choice, THEN the math reveals
+  what it cost them. Visuals: the thing they'd see (the contract, the checkout screen, the statement) first,
+  then the charts. Still: show the math, never advise.
+- Pause-card question becomes the viewer's decision ("What do you sign?", "What would you play?").
+
+## Analytics log
+- 2026-11-28 · TikTok · tale-005 Robber Bridegroom (80.5s, posted Nov 26 ~12:15): 783 views, 52 likes (6.6%),
+  4 saves, 0 comments/shares, avg watch 14.8s (18%), full watch 9.6%, 0 new followers. Two waves: small at launch,
+  big second push ~26h later (~200 views/hr peak).
+  Read: like rate is strong (topic works); retention is the problem: most leave in the first ~15s (exposition).
+  Rules adopted for Tales from tale-011 on:
+  1. Length 61–66s (just over TikTok's 60s line), not 75–85s.
+  2. First frame = brightest, most striking image, with motion in the first second; first spoken line is the payoff.
+  3. Reach the danger by ~8–10s; cut backstory to 1 line.
+  4. Pause/decision question by ~20–25s, not ~40s; a visual "pattern interrupt" every ~6–8s.
+  5. Avoid near-black opening scenes (they read as nothing in the feed).
+
+## Context hygiene
+- Owner wants the conversation compacted every other day or so. Only the owner can type `/compact`
+  (it also auto-compacts when long). The 20:45 slot reminds them every 2 days.
+- Last compact reminder: 2026-12-02 (sent with the 20:45 tale)
+- Keep THIS file current before ending any turn — it is what survives compaction.
+
+- From fp-025 on, Fine Print scripts run ~61–63s so TikTok cuts qualify for Creator Rewards (>60s).
+
+## Owner rules (hard)
+- **No cost.** No paid image/video generation (no fal, no OpenArt credits). ElevenLabs Creator plan is the only spend.
+- Quality over volume: never send anything that hasn't passed QA. Never post filler.
+- Work autonomously; only ping for posting slots or real decisions.
+
+## Posting pipeline
+- Queue: `posting/queue.json` (status: building → needs-voice → ready → sent; `review` = owner must approve first).
+- Finished videos are committed in `posting/ready/<id>.mp4` (they carry paid voice — don't regenerate).
+- Scheduled task "Shorts posting slot" (see Aggressive schedule above, trigger `trig_01FUkDcxeK3kPQMFu2QZaDQ5`)
+  fires into the ORIGINAL session (`session_01RsWdropN7WuCajWdfSQNfT`). Each slot: send the oldest `ready` item per
+  channel with SendUserFile + caption, mark `sent`, commit, push; if a channel has < 6 ready, build more.
+  A new session must re-point or recreate this task (update_trigger can't change the session; create a new one
+  bound to the new session and delete the old) and add Candlelit Tales to it once approved.
+- Branch: `claude/wizardly-dirac-6z4kx5` (draft PR #1). Commit + push every finished video.
+
+Render helpers (committed): `tools/finish_short.sh <suffix> <Comp> <dur> <queue-id>`, `tools/finish_tale.sh` (same, tales/), `tools/retime_vo.py`.
+
+## Build pipeline (per short) — see .claude/skills/make-short
+1. Verify facts (web search); write `beats.json` (vo lines with start times).
+2. `python tools/gen_voice.py --beats <beats> --voice <id> --emit-ts remotion/src/shots/<dir>/vo.gen.ts`
+   — every line tempo ≤ 1.2; if squeezed, re-time `start`s (cached, no re-bill) or trim words.
+3. Write the TSX with cues from the REAL word times; `cd remotion && npm run gen`.
+4. QA: `node scripts/frames.mjs <Comp> <frames> --scale=0.5`, contact sheet, READ it. Typical bugs caught:
+   overlaps, clipped text, things in the right 160px UI column, blank gaps, loop ≠ frame 0.
+5. Render + voice mux + SFX mix (`tools/mix_sfx.py`), loudness ≈ −16 LUFS, `silencedetect` → no gap > 2s.
+6. Copy to `posting/ready/<id>.mp4`, add to queue, commit, push.
+
+## Container setup gotchas (cloud sessions)
+- `.env` holds `ELEVENLABS_API_KEY=proxy-injected` (the real key is injected by the network proxy; don't change).
+- Remotion renders need `REMOTION_BROWSER_EXECUTABLE=$(ls -d /opt/pw-browsers/chromium_headless_shell-*/*/)chrome-headless-shell`.
+- Chromium must trust the sandbox egress CAs: they're in `/root/.ccr/ca-bundle.crt`; if fonts fail with
+  ERR_CERT_AUTHORITY_INVALID, add the "Egress Gateway CA" + "TLS Inspection CA" certs to `~/.pki/nssdb` with certutil.
+- `cd remotion && npm ci` if node_modules is missing.
+
+## History worth knowing
+- Nov 14–19: posted 22 videos (11 per channel). Nov 19–24: queue ran dry — ElevenLabs invoice failed; owner fixed it Nov 24.
+- No analytics received yet — ask the owner for YouTube Studio / TikTok screenshots (views, avg watch time).

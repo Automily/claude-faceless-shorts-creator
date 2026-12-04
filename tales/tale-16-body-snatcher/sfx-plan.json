@@ -1,0 +1,248 @@
+{
+ "master": "remotion/out/Tale16BodySnatcher-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Tale16BodySnatcher-voiced.mp4",
+  "out": "tales/tale-16-body-snatcher/output/tale-16-sfx.mp4",
+  "end_s": 67.1,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.2,
+   "sfx_id": "wind-soft",
+   "gain_db": -16,
+   "cue": "rain night"
+  },
+  {
+   "at_s": 0.4,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -8,
+   "cue": "hook"
+  },
+  {
+   "at_s": 1.0,
+   "sfx_id": "knock-solid",
+   "gain_db": -18,
+   "cue": "wheels"
+  },
+  {
+   "at_s": 3.2,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -10,
+   "cue": "body leans"
+  },
+  {
+   "at_s": 4.1,
+   "sfx_id": "impact-soft",
+   "gain_db": -8,
+   "cue": "shoulder"
+  },
+  {
+   "at_s": 5.5,
+   "sfx_id": "page-flip",
+   "gain_db": -12,
+   "cue": "anatomy room"
+  },
+  {
+   "at_s": 9.1,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -16,
+   "cue": "corpses"
+  },
+  {
+   "at_s": 12.9,
+   "sfx_id": "chime-magic",
+   "gain_db": -18,
+   "cue": "tavern"
+  },
+  {
+   "at_s": 15.2,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "next morning"
+  },
+  {
+   "at_s": 16.4,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "gray on table"
+  },
+  {
+   "at_s": 18.2,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "said nothing"
+  },
+  {
+   "at_s": 19.72,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 21.6,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 23.4,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 25.2,
+   "sfx_id": "wind-soft",
+   "gain_db": -12,
+   "cue": "churchyard"
+  },
+  {
+   "at_s": 25.9,
+   "sfx_id": "owl-hoot",
+   "gain_db": -14,
+   "cue": "midnight"
+  },
+  {
+   "at_s": 28.4,
+   "sfx_id": "knock-solid",
+   "gain_db": -12,
+   "cue": "dig"
+  },
+  {
+   "at_s": 28.9,
+   "sfx_id": "knock-solid",
+   "gain_db": -12,
+   "cue": "dig"
+  },
+  {
+   "at_s": 30.4,
+   "sfx_id": "impact-soft",
+   "gain_db": -10,
+   "cue": "sack"
+  },
+  {
+   "at_s": 32.0,
+   "sfx_id": "stream-soft",
+   "gain_db": -16,
+   "cue": "rain road"
+  },
+  {
+   "at_s": 33.6,
+   "sfx_id": "knock-solid",
+   "gain_db": -14,
+   "cue": "bump"
+  },
+  {
+   "at_s": 36.0,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -8,
+   "cue": "heavier"
+  },
+  {
+   "at_s": 37.5,
+   "sfx_id": "wind-soft",
+   "gain_db": -16,
+   "cue": "whisper"
+  },
+  {
+   "at_s": 39.3,
+   "sfx_id": "glitch-zap",
+   "gain_db": -14,
+   "cue": "not a woman"
+  },
+  {
+   "at_s": 41.8,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -10,
+   "cue": "light the lamp"
+  },
+  {
+   "at_s": 43.4,
+   "sfx_id": "warm-shimmer",
+   "gain_db": -12,
+   "cue": "lamp"
+  },
+  {
+   "at_s": 44.7,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -12,
+   "cue": "lift lantern"
+  },
+  {
+   "at_s": 46.0,
+   "sfx_id": "page-flip",
+   "gain_db": -6,
+   "cue": "tear sack"
+  },
+  {
+   "at_s": 47.7,
+   "sfx_id": "riser-soft",
+   "gain_db": -10,
+   "cue": "not wife"
+  },
+  {
+   "at_s": 49.9,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -4,
+   "cue": "gray"
+  },
+  {
+   "at_s": 53.9,
+   "sfx_id": "glitch-zap",
+   "gain_db": -10,
+   "cue": "eyes open"
+  },
+  {
+   "at_s": 56.1,
+   "sfx_id": "whoosh-wind",
+   "gain_db": -8,
+   "cue": "horse bolts"
+  },
+  {
+   "at_s": 57.1,
+   "sfx_id": "trap-snap",
+   "gain_db": -8,
+   "cue": "lantern smash"
+  },
+  {
+   "at_s": 58.4,
+   "sfx_id": "knock-solid",
+   "gain_db": -14,
+   "cue": "run"
+  },
+  {
+   "at_s": 58.8,
+   "sfx_id": "knock-solid",
+   "gain_db": -14,
+   "cue": "run"
+  },
+  {
+   "at_s": 59.2,
+   "sfx_id": "knock-solid",
+   "gain_db": -14,
+   "cue": "run"
+  },
+  {
+   "at_s": 60.5,
+   "sfx_id": "wind-soft",
+   "gain_db": -14,
+   "cue": "dark"
+  },
+  {
+   "at_s": 63.4,
+   "sfx_id": "wind-soft",
+   "gain_db": -18,
+   "cue": "loop rain"
+  },
+  {
+   "at_s": 64.2,
+   "sfx_id": "knock-solid",
+   "gain_db": -18,
+   "cue": "wheels"
+  }
+ ]
+}
