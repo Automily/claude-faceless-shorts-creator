@@ -857,11 +857,11 @@
    "channel": "Candlelit Tales",
    "short": "tales/tale-23-delivered",
    "video": "posting/ready/tale-023.mp4",
-   "status": "ready",
+   "status": "sent",
    "title": "My delivery app says my package was dropped off. The photo was taken from inside my house.",
    "caption": "11:40 PM. I didn't order anything. 'Delivered · Left at front door.' The proof photo shows my door... from my own hallway, looking out. 🕯️ Would you open the door? (An original Candlelit Tale.)",
    "hashtags": "#scarystories #horrortok #creepy #storytime #candlelittales #deliveryhorror",
-   "sent_at": null
+   "sent_at": "2026-12-05T01:45:52Z"
   },
   {
    "id": "fp-044",
