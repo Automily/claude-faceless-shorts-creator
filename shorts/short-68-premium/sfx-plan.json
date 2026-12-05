@@ -113,6 +113,12 @@
    "cue": "no mileage"
   },
   {
+   "at_s": 35.6,
+   "sfx_id": "wind-soft",
+   "gain_db": -16,
+   "cue": "gap fill"
+  },
+  {
    "at_s": 37.0,
    "sfx_id": "whoosh-reverse",
    "gain_db": -10,
