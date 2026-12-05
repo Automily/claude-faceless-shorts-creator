@@ -512,6 +512,14 @@
   "transparent": false
  },
  {
+  "id": "Short66LifeIns",
+  "durationInSeconds": 65.1,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short7Kids",
   "durationInSeconds": 55,
   "fps": 30,
