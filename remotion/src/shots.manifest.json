@@ -704,6 +704,14 @@
   "transparent": false
  },
  {
+  "id": "Tale26Monitor",
+  "durationInSeconds": 65.9,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale3Bluebeard",
   "durationInSeconds": 69.3,
   "fps": 30,

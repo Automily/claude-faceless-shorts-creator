@@ -88,14 +88,15 @@ import Shot84, { compositionConfig as cfg84 } from './shots/tale-22/Tale22RedRoo
 import Shot85, { compositionConfig as cfg85 } from './shots/tale-23/Tale23Delivered';
 import Shot86, { compositionConfig as cfg86 } from './shots/tale-24/Tale24Tower';
 import Shot87, { compositionConfig as cfg87 } from './shots/tale-25/Tale25Boarded';
-import Shot88, { compositionConfig as cfg88 } from './shots/tale-3/Tale3Bluebeard';
-import Shot89, { compositionConfig as cfg89 } from './shots/tale-4/Tale4PiedPiper';
-import Shot90, { compositionConfig as cfg90 } from './shots/tale-5/Tale5RobberBridegroom';
-import Shot91, { compositionConfig as cfg91 } from './shots/tale-6/Tale6BabaYaga';
-import Shot92, { compositionConfig as cfg92 } from './shots/tale-7/Tale7TellTaleHeart';
-import Shot93, { compositionConfig as cfg93 } from './shots/tale-8/Tale8Amontillado';
-import Shot94, { compositionConfig as cfg94 } from './shots/tale-9/Tale9RedDeath';
-import Shot95, { compositionConfig as cfg95 } from './shots/vox-1/Vox1Coffee';
+import Shot88, { compositionConfig as cfg88 } from './shots/tale-26/Tale26Monitor';
+import Shot89, { compositionConfig as cfg89 } from './shots/tale-3/Tale3Bluebeard';
+import Shot90, { compositionConfig as cfg90 } from './shots/tale-4/Tale4PiedPiper';
+import Shot91, { compositionConfig as cfg91 } from './shots/tale-5/Tale5RobberBridegroom';
+import Shot92, { compositionConfig as cfg92 } from './shots/tale-6/Tale6BabaYaga';
+import Shot93, { compositionConfig as cfg93 } from './shots/tale-7/Tale7TellTaleHeart';
+import Shot94, { compositionConfig as cfg94 } from './shots/tale-8/Tale8Amontillado';
+import Shot95, { compositionConfig as cfg95 } from './shots/tale-9/Tale9RedDeath';
+import Shot96, { compositionConfig as cfg96 } from './shots/vox-1/Vox1Coffee';
 
 export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot0 as React.FC, config: cfg0 },
@@ -194,4 +195,5 @@ export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot93 as React.FC, config: cfg93 },
   { Comp: Shot94 as React.FC, config: cfg94 },
   { Comp: Shot95 as React.FC, config: cfg95 },
+  { Comp: Shot96 as React.FC, config: cfg96 },
 ];
