@@ -720,6 +720,14 @@
   "transparent": false
  },
  {
+  "id": "Tale27Mezzotint",
+  "durationInSeconds": 62.4,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale3Bluebeard",
   "durationInSeconds": 69.3,
   "fps": 30,
