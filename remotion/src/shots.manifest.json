@@ -528,6 +528,14 @@
   "transparent": false
  },
  {
+  "id": "Short68Premium",
+  "durationInSeconds": 61.2,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short7Kids",
   "durationInSeconds": 55,
   "fps": 30,
