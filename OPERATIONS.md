@@ -44,7 +44,7 @@ The Three Army Surgeons, Baba Yaga.
   for the same idea. fp-032 (401k match), fp-033 (car loan), fp-034 (min payment) accidentally repeated fp-005/008/003;
   fp-034 is HELD pending owner decision. Used FP topics: fees, minimum payment, 401k match, rule of 72, inflation,
   car loan term, deferred interest, BNPL, utilization, points, lease, payday, start early, store card, refund, latte,
-  cashback, rebate, repair-on-minimums, balance transfer, raise vs inflation, credit score, thresholds, gas, CD, student loans, subscriptions.
+  cashback, rebate, repair-on-minimums, balance transfer, raise vs inflation, credit score, thresholds, gas, CD, student loans, subscriptions, (plus every topic in the Built FP list), premium gas, extended warranty.
 
 - Owner is setting up a LOCAL desktop session (their computer, Claude in Chrome) in a clone of this repo on this branch.
   Workflow: cloud session builds + pushes; local session `git pull`s and follows the latest `posting/tiktok-batch-N.md`
