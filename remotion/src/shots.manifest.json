@@ -584,6 +584,14 @@
   "transparent": false
  },
  {
+  "id": "Short74TitleLoan",
+  "durationInSeconds": 63.8,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short8Phish",
   "durationInSeconds": 43,
   "fps": 30,
