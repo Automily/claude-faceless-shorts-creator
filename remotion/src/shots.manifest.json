@@ -576,6 +576,14 @@
   "transparent": false
  },
  {
+  "id": "Short73Depreciation",
+  "durationInSeconds": 61.6,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short8Phish",
   "durationInSeconds": 43,
   "fps": 30,
