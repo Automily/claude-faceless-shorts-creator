@@ -1,0 +1,218 @@
+{
+ "master": "remotion/out/Short71Renters-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Short71Renters-voiced.mp4",
+  "out": "shorts/short-71-renters/output/short-71-sfx.mp4",
+  "end_s": 62.8,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.3,
+   "sfx_id": "stream-soft",
+   "gain_db": -14,
+   "cue": "pipe"
+  },
+  {
+   "at_s": 1.0,
+   "sfx_id": "impact-soft",
+   "gain_db": -8,
+   "cue": "bursts"
+  },
+  {
+   "at_s": 2.75,
+   "sfx_id": "pop-reveal",
+   "gain_db": -12,
+   "cue": "laptop"
+  },
+  {
+   "at_s": 3.85,
+   "sfx_id": "pop-reveal",
+   "gain_db": -12,
+   "cue": "couch"
+  },
+  {
+   "at_s": 4.6,
+   "sfx_id": "pop-reveal",
+   "gain_db": -12,
+   "cue": "clothes"
+  },
+  {
+   "at_s": 6.0,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "12000"
+  },
+  {
+   "at_s": 8.0,
+   "sfx_id": "stream-soft",
+   "gain_db": -18,
+   "cue": "water"
+  },
+  {
+   "at_s": 9.66,
+   "sfx_id": "stamp-hit",
+   "gain_db": -4,
+   "cue": "$0"
+  },
+  {
+   "at_s": 11.5,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "building"
+  },
+  {
+   "at_s": 12.7,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -8,
+   "cue": "building ok"
+  },
+  {
+   "at_s": 13.4,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "not yours"
+  },
+  {
+   "at_s": 15.5,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -16,
+   "cue": "tick"
+  },
+  {
+   "at_s": 17.65,
+   "sfx_id": "stamp-hit",
+   "gain_db": -8,
+   "cue": "skipped"
+  },
+  {
+   "at_s": 19.7,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -16,
+   "cue": "tick"
+  },
+  {
+   "at_s": 21.3,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 23.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 24.8,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 26.66,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -10,
+   "cue": "reveal"
+  },
+  {
+   "at_s": 27.5,
+   "sfx_id": "chime-reward",
+   "gain_db": -10,
+   "cue": "$15"
+  },
+  {
+   "at_s": 29.95,
+   "sfx_id": "pop-reveal",
+   "gain_db": -10,
+   "cue": "180"
+  },
+  {
+   "at_s": 32.6,
+   "sfx_id": "keys-typing-soft",
+   "gain_db": -16,
+   "cue": "counting"
+  },
+  {
+   "at_s": 34.9,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "66 years"
+  },
+  {
+   "at_s": 36.5,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -12,
+   "cue": "extras"
+  },
+  {
+   "at_s": 37.57,
+   "sfx_id": "pop-reveal",
+   "gain_db": -10,
+   "cue": "hotel"
+  },
+  {
+   "at_s": 40.1,
+   "sfx_id": "pop-reveal",
+   "gain_db": -10,
+   "cue": "hurt"
+  },
+  {
+   "at_s": 42.84,
+   "sfx_id": "page-flip",
+   "gain_db": -10,
+   "cue": "fine print"
+  },
+  {
+   "at_s": 44.6,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -8,
+   "cue": "replacement"
+  },
+  {
+   "at_s": 46.03,
+   "sfx_id": "pop-reveal",
+   "gain_db": -10,
+   "cue": "acv"
+  },
+  {
+   "at_s": 48.4,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -16,
+   "cue": "tick"
+  },
+  {
+   "at_s": 51.69,
+   "sfx_id": "glitch-zap",
+   "gain_db": -10,
+   "cue": "$200"
+  },
+  {
+   "at_s": 53.83,
+   "sfx_id": "stream-soft",
+   "gain_db": -14,
+   "cue": "flood"
+  },
+  {
+   "at_s": 55.5,
+   "sfx_id": "stamp-hit",
+   "gain_db": -10,
+   "cue": "separate"
+  },
+  {
+   "at_s": 57.52,
+   "sfx_id": "impact-soft",
+   "gain_db": -8,
+   "cue": "outro"
+  },
+  {
+   "at_s": 61.0,
+   "sfx_id": "riser-soft",
+   "gain_db": -16,
+   "cue": "loop"
+  }
+ ]
+}
