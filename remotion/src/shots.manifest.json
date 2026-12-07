@@ -832,6 +832,14 @@
   "transparent": false
  },
  {
+  "id": "Tale32Memories",
+  "durationInSeconds": 63.9,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale4PiedPiper",
   "durationInSeconds": 75.7,
   "fps": 30,
