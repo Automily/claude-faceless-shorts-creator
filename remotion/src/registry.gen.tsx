@@ -101,13 +101,14 @@ import Shot97, { compositionConfig as cfg97 } from './shots/tale-28/Tale28August
 import Shot98, { compositionConfig as cfg98 } from './shots/tale-29/Tale29VoiceHistory';
 import Shot99, { compositionConfig as cfg99 } from './shots/tale-3/Tale3Bluebeard';
 import Shot100, { compositionConfig as cfg100 } from './shots/tale-30/Tale30JudgesHouse';
-import Shot101, { compositionConfig as cfg101 } from './shots/tale-4/Tale4PiedPiper';
-import Shot102, { compositionConfig as cfg102 } from './shots/tale-5/Tale5RobberBridegroom';
-import Shot103, { compositionConfig as cfg103 } from './shots/tale-6/Tale6BabaYaga';
-import Shot104, { compositionConfig as cfg104 } from './shots/tale-7/Tale7TellTaleHeart';
-import Shot105, { compositionConfig as cfg105 } from './shots/tale-8/Tale8Amontillado';
-import Shot106, { compositionConfig as cfg106 } from './shots/tale-9/Tale9RedDeath';
-import Shot107, { compositionConfig as cfg107 } from './shots/vox-1/Vox1Coffee';
+import Shot101, { compositionConfig as cfg101 } from './shots/tale-31/Tale31BlackCat';
+import Shot102, { compositionConfig as cfg102 } from './shots/tale-4/Tale4PiedPiper';
+import Shot103, { compositionConfig as cfg103 } from './shots/tale-5/Tale5RobberBridegroom';
+import Shot104, { compositionConfig as cfg104 } from './shots/tale-6/Tale6BabaYaga';
+import Shot105, { compositionConfig as cfg105 } from './shots/tale-7/Tale7TellTaleHeart';
+import Shot106, { compositionConfig as cfg106 } from './shots/tale-8/Tale8Amontillado';
+import Shot107, { compositionConfig as cfg107 } from './shots/tale-9/Tale9RedDeath';
+import Shot108, { compositionConfig as cfg108 } from './shots/vox-1/Vox1Coffee';
 
 export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot0 as React.FC, config: cfg0 },
@@ -218,4 +219,5 @@ export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot105 as React.FC, config: cfg105 },
   { Comp: Shot106 as React.FC, config: cfg106 },
   { Comp: Shot107 as React.FC, config: cfg107 },
+  { Comp: Shot108 as React.FC, config: cfg108 },
 ];
