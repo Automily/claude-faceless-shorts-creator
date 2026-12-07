@@ -600,6 +600,14 @@
   "transparent": false
  },
  {
+  "id": "Short76TradeIn",
+  "durationInSeconds": 64.6,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short8Phish",
   "durationInSeconds": 43,
   "fps": 30,
