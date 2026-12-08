@@ -106,13 +106,14 @@ import Shot102, { compositionConfig as cfg102 } from './shots/tale-3/Tale3Bluebe
 import Shot103, { compositionConfig as cfg103 } from './shots/tale-30/Tale30JudgesHouse';
 import Shot104, { compositionConfig as cfg104 } from './shots/tale-31/Tale31BlackCat';
 import Shot105, { compositionConfig as cfg105 } from './shots/tale-32/Tale32Memories';
-import Shot106, { compositionConfig as cfg106 } from './shots/tale-4/Tale4PiedPiper';
-import Shot107, { compositionConfig as cfg107 } from './shots/tale-5/Tale5RobberBridegroom';
-import Shot108, { compositionConfig as cfg108 } from './shots/tale-6/Tale6BabaYaga';
-import Shot109, { compositionConfig as cfg109 } from './shots/tale-7/Tale7TellTaleHeart';
-import Shot110, { compositionConfig as cfg110 } from './shots/tale-8/Tale8Amontillado';
-import Shot111, { compositionConfig as cfg111 } from './shots/tale-9/Tale9RedDeath';
-import Shot112, { compositionConfig as cfg112 } from './shots/vox-1/Vox1Coffee';
+import Shot106, { compositionConfig as cfg106 } from './shots/tale-33/Tale33OwlCreek';
+import Shot107, { compositionConfig as cfg107 } from './shots/tale-4/Tale4PiedPiper';
+import Shot108, { compositionConfig as cfg108 } from './shots/tale-5/Tale5RobberBridegroom';
+import Shot109, { compositionConfig as cfg109 } from './shots/tale-6/Tale6BabaYaga';
+import Shot110, { compositionConfig as cfg110 } from './shots/tale-7/Tale7TellTaleHeart';
+import Shot111, { compositionConfig as cfg111 } from './shots/tale-8/Tale8Amontillado';
+import Shot112, { compositionConfig as cfg112 } from './shots/tale-9/Tale9RedDeath';
+import Shot113, { compositionConfig as cfg113 } from './shots/vox-1/Vox1Coffee';
 
 export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot0 as React.FC, config: cfg0 },
@@ -228,4 +229,5 @@ export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot110 as React.FC, config: cfg110 },
   { Comp: Shot111 as React.FC, config: cfg111 },
   { Comp: Shot112 as React.FC, config: cfg112 },
+  { Comp: Shot113 as React.FC, config: cfg113 },
 ];
