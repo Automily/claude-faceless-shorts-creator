@@ -1,0 +1,1017 @@
+{
+  "id": "short-77-hsa",
+  "title": "HSA as a debit card",
+  "composition": "Short77Hsa",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 66.3
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "fv": "300/mo at 7%/yr monthly for 30y = $365,991",
+    "tax": "HSA: pre-tax (or deductible) contributions, tax-free growth, tax-free qualified medical withdrawals (federal; CA/NJ tax HSAs)",
+    "reimburse": "IRS: no deadline to reimburse qualified expenses incurred after the HSA was established, keep records",
+    "eligibility": "must be covered by an HSA-eligible high-deductible health plan; annual limits apply (2026 self-only $4,400)",
+    "caveat": "returns not guaranteed; 300/mo = $3,600/yr, under the limit"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You have an HSA. You swipe it at the pharmacy every month. The balance never grows. You're using the best account in the tax code like a debit card.",
+      "start": 0.4,
+      "end": 9.23,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.545
+        },
+        {
+          "w": "have",
+          "start": 0.624,
+          "end": 0.747
+        },
+        {
+          "w": "an",
+          "start": 0.769,
+          "end": 0.825
+        },
+        {
+          "w": "HSA.",
+          "start": 0.892,
+          "end": 1.608
+        },
+        {
+          "w": "You",
+          "start": 1.921,
+          "end": 2.045
+        },
+        {
+          "w": "swipe",
+          "start": 2.123,
+          "end": 2.414
+        },
+        {
+          "w": "it",
+          "start": 2.436,
+          "end": 2.492
+        },
+        {
+          "w": "at",
+          "start": 2.514,
+          "end": 2.57
+        },
+        {
+          "w": "the",
+          "start": 2.604,
+          "end": 2.671
+        },
+        {
+          "w": "pharmacy",
+          "start": 2.705,
+          "end": 3.174
+        },
+        {
+          "w": "every",
+          "start": 3.23,
+          "end": 3.431
+        },
+        {
+          "w": "month.",
+          "start": 3.487,
+          "end": 3.824
+        },
+        {
+          "w": "The",
+          "start": 4.058,
+          "end": 4.181
+        },
+        {
+          "w": "balance",
+          "start": 4.237,
+          "end": 4.562
+        },
+        {
+          "w": "never",
+          "start": 4.606,
+          "end": 4.775
+        },
+        {
+          "w": "grows.",
+          "start": 4.83,
+          "end": 5.333
+        },
+        {
+          "w": "You're",
+          "start": 5.702,
+          "end": 5.915
+        },
+        {
+          "w": "using",
+          "start": 5.96,
+          "end": 6.183
+        },
+        {
+          "w": "the",
+          "start": 6.229,
+          "end": 6.295
+        },
+        {
+          "w": "best",
+          "start": 6.352,
+          "end": 6.552
+        },
+        {
+          "w": "account",
+          "start": 6.598,
+          "end": 6.866
+        },
+        {
+          "w": "in",
+          "start": 6.899,
+          "end": 6.955
+        },
+        {
+          "w": "the",
+          "start": 6.989,
+          "end": 7.056
+        },
+        {
+          "w": "tax",
+          "start": 7.09,
+          "end": 7.369
+        },
+        {
+          "w": "code",
+          "start": 7.425,
+          "end": 7.638
+        },
+        {
+          "w": "like",
+          "start": 7.872,
+          "end": 8.041
+        },
+        {
+          "w": "a",
+          "start": 8.074,
+          "end": 8.097
+        },
+        {
+          "w": "debit",
+          "start": 8.163,
+          "end": 8.421
+        },
+        {
+          "w": "card.",
+          "start": 8.454,
+          "end": 9.216
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Here's why it's the best. The money goes in before tax. It grows without tax. And it comes out tax-free for medical bills.",
+      "start": 9.31,
+      "end": 17.03,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 9.31,
+          "end": 9.568
+        },
+        {
+          "w": "why",
+          "start": 9.601,
+          "end": 9.713
+        },
+        {
+          "w": "it's",
+          "start": 9.747,
+          "end": 9.881
+        },
+        {
+          "w": "the",
+          "start": 9.915,
+          "end": 9.983
+        },
+        {
+          "w": "best.",
+          "start": 10.016,
+          "end": 10.475
+        },
+        {
+          "w": "The",
+          "start": 10.846,
+          "end": 10.957
+        },
+        {
+          "w": "money",
+          "start": 10.99,
+          "end": 11.148
+        },
+        {
+          "w": "goes",
+          "start": 11.192,
+          "end": 11.361
+        },
+        {
+          "w": "in",
+          "start": 11.405,
+          "end": 11.473
+        },
+        {
+          "w": "before",
+          "start": 11.529,
+          "end": 11.775
+        },
+        {
+          "w": "tax.",
+          "start": 11.82,
+          "end": 12.302
+        },
+        {
+          "w": "It",
+          "start": 12.795,
+          "end": 12.907
+        },
+        {
+          "w": "grows",
+          "start": 12.963,
+          "end": 13.231
+        },
+        {
+          "w": "without",
+          "start": 13.265,
+          "end": 13.523
+        },
+        {
+          "w": "tax.",
+          "start": 13.557,
+          "end": 14.072
+        },
+        {
+          "w": "And",
+          "start": 14.498,
+          "end": 14.633
+        },
+        {
+          "w": "it",
+          "start": 14.677,
+          "end": 14.722
+        },
+        {
+          "w": "comes",
+          "start": 14.755,
+          "end": 14.946
+        },
+        {
+          "w": "out",
+          "start": 14.991,
+          "end": 15.114
+        },
+        {
+          "w": "tax-free",
+          "start": 15.17,
+          "end": 15.764
+        },
+        {
+          "w": "for",
+          "start": 15.809,
+          "end": 15.932
+        },
+        {
+          "w": "medical",
+          "start": 15.977,
+          "end": 16.246
+        },
+        {
+          "w": "bills.",
+          "start": 16.291,
+          "end": 17.02
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Three tax breaks. A 401k gets two. A Roth gets two.",
+      "start": 17.1,
+      "end": 21.78,
+      "words": [
+        {
+          "w": "Three",
+          "start": 17.1,
+          "end": 17.402
+        },
+        {
+          "w": "tax",
+          "start": 17.437,
+          "end": 17.669
+        },
+        {
+          "w": "breaks.",
+          "start": 17.715,
+          "end": 18.238
+        },
+        {
+          "w": "A",
+          "start": 18.482,
+          "end": 18.563
+        },
+        {
+          "w": "401k",
+          "start": 18.679,
+          "end": 19.143
+        },
+        {
+          "w": "gets",
+          "start": 19.318,
+          "end": 19.503
+        },
+        {
+          "w": "two.",
+          "start": 19.55,
+          "end": 19.979
+        },
+        {
+          "w": "A",
+          "start": 20.153,
+          "end": 20.223
+        },
+        {
+          "w": "Roth",
+          "start": 20.339,
+          "end": 20.571
+        },
+        {
+          "w": "gets",
+          "start": 20.618,
+          "end": 20.792
+        },
+        {
+          "w": "two.",
+          "start": 20.838,
+          "end": 21.79
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "But it only works if you leave the money alone, and invest it, not just park it in cash.",
+      "start": 21.9,
+      "end": 27.89,
+      "words": [
+        {
+          "w": "But",
+          "start": 21.9,
+          "end": 22.095
+        },
+        {
+          "w": "it",
+          "start": 22.13,
+          "end": 22.199
+        },
+        {
+          "w": "only",
+          "start": 22.245,
+          "end": 22.441
+        },
+        {
+          "w": "works",
+          "start": 22.509,
+          "end": 22.808
+        },
+        {
+          "w": "if",
+          "start": 22.843,
+          "end": 22.913
+        },
+        {
+          "w": "you",
+          "start": 22.958,
+          "end": 23.05
+        },
+        {
+          "w": "leave",
+          "start": 23.2,
+          "end": 23.43
+        },
+        {
+          "w": "the",
+          "start": 23.464,
+          "end": 23.534
+        },
+        {
+          "w": "money",
+          "start": 23.579,
+          "end": 23.764
+        },
+        {
+          "w": "alone,",
+          "start": 23.821,
+          "end": 24.27
+        },
+        {
+          "w": "and",
+          "start": 24.35,
+          "end": 24.488
+        },
+        {
+          "w": "invest",
+          "start": 24.545,
+          "end": 24.959
+        },
+        {
+          "w": "it,",
+          "start": 25.017,
+          "end": 25.224
+        },
+        {
+          "w": "not",
+          "start": 25.431,
+          "end": 25.57
+        },
+        {
+          "w": "just",
+          "start": 25.615,
+          "end": 25.73
+        },
+        {
+          "w": "park",
+          "start": 25.777,
+          "end": 25.995
+        },
+        {
+          "w": "it",
+          "start": 26.029,
+          "end": 26.075
+        },
+        {
+          "w": "in",
+          "start": 26.11,
+          "end": 26.167
+        },
+        {
+          "w": "cash.",
+          "start": 26.224,
+          "end": 27.881
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. Put in three hundred a month, invest it at seven percent for thirty years. How much is waiting for you?",
+      "start": 27.98,
+      "end": 35.41,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 27.98,
+          "end": 28.569
+        },
+        {
+          "w": "Put",
+          "start": 28.999,
+          "end": 29.18
+        },
+        {
+          "w": "in",
+          "start": 29.225,
+          "end": 29.304
+        },
+        {
+          "w": "three",
+          "start": 29.372,
+          "end": 29.62
+        },
+        {
+          "w": "hundred",
+          "start": 29.677,
+          "end": 29.915
+        },
+        {
+          "w": "a",
+          "start": 29.938,
+          "end": 29.961
+        },
+        {
+          "w": "month,",
+          "start": 30.017,
+          "end": 30.379
+        },
+        {
+          "w": "invest",
+          "start": 30.616,
+          "end": 30.99
+        },
+        {
+          "w": "it",
+          "start": 31.036,
+          "end": 31.103
+        },
+        {
+          "w": "at",
+          "start": 31.149,
+          "end": 31.228
+        },
+        {
+          "w": "seven",
+          "start": 31.296,
+          "end": 31.544
+        },
+        {
+          "w": "percent",
+          "start": 31.59,
+          "end": 31.918
+        },
+        {
+          "w": "for",
+          "start": 31.963,
+          "end": 32.065
+        },
+        {
+          "w": "thirty",
+          "start": 32.133,
+          "end": 32.416
+        },
+        {
+          "w": "years.",
+          "start": 32.472,
+          "end": 33.004
+        },
+        {
+          "w": "How",
+          "start": 33.797,
+          "end": 33.932
+        },
+        {
+          "w": "much",
+          "start": 33.977,
+          "end": 34.124
+        },
+        {
+          "w": "is",
+          "start": 34.158,
+          "end": 34.227
+        },
+        {
+          "w": "waiting",
+          "start": 34.271,
+          "end": 34.509
+        },
+        {
+          "w": "for",
+          "start": 34.566,
+          "end": 34.656
+        },
+        {
+          "w": "you?",
+          "start": 34.701,
+          "end": 35.403
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "About three hundred sixty-six thousand dollars. Tax-free for medical costs.",
+      "start": 35.49,
+      "end": 40.58,
+      "words": [
+        {
+          "w": "About",
+          "start": 35.49,
+          "end": 35.826
+        },
+        {
+          "w": "three",
+          "start": 35.884,
+          "end": 36.103
+        },
+        {
+          "w": "hundred",
+          "start": 36.138,
+          "end": 36.393
+        },
+        {
+          "w": "sixty-six",
+          "start": 36.451,
+          "end": 36.983
+        },
+        {
+          "w": "thousand",
+          "start": 37.018,
+          "end": 37.342
+        },
+        {
+          "w": "dollars.",
+          "start": 37.388,
+          "end": 37.943
+        },
+        {
+          "w": "Tax-free",
+          "start": 38.325,
+          "end": 38.95
+        },
+        {
+          "w": "for",
+          "start": 38.997,
+          "end": 39.101
+        },
+        {
+          "w": "medical",
+          "start": 39.158,
+          "end": 39.46
+        },
+        {
+          "w": "costs.",
+          "start": 39.517,
+          "end": 40.582
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "And retirees spend a lot on healthcare. You will need it.",
+      "start": 40.67,
+      "end": 43.87,
+      "words": [
+        {
+          "w": "And",
+          "start": 40.67,
+          "end": 40.867
+        },
+        {
+          "w": "retirees",
+          "start": 40.914,
+          "end": 41.367
+        },
+        {
+          "w": "spend",
+          "start": 41.401,
+          "end": 41.622
+        },
+        {
+          "w": "a",
+          "start": 41.657,
+          "end": 41.68
+        },
+        {
+          "w": "lot",
+          "start": 41.738,
+          "end": 41.889
+        },
+        {
+          "w": "on",
+          "start": 41.924,
+          "end": 41.982
+        },
+        {
+          "w": "healthcare.",
+          "start": 42.028,
+          "end": 42.597
+        },
+        {
+          "w": "You",
+          "start": 42.806,
+          "end": 42.946
+        },
+        {
+          "w": "will",
+          "start": 42.98,
+          "end": 43.108
+        },
+        {
+          "w": "need",
+          "start": 43.155,
+          "end": 43.305
+        },
+        {
+          "w": "it.",
+          "start": 43.34,
+          "end": 43.874
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Here's the fine print. Pay today's medical bills out of pocket if you can. Save every receipt.",
+      "start": 44.16,
+      "end": 50.78,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 44.16,
+          "end": 44.455
+        },
+        {
+          "w": "the",
+          "start": 44.477,
+          "end": 44.545
+        },
+        {
+          "w": "fine",
+          "start": 44.59,
+          "end": 44.816
+        },
+        {
+          "w": "print.",
+          "start": 44.851,
+          "end": 45.213
+        },
+        {
+          "w": "Pay",
+          "start": 45.802,
+          "end": 45.983
+        },
+        {
+          "w": "today's",
+          "start": 46.029,
+          "end": 46.3
+        },
+        {
+          "w": "medical",
+          "start": 46.357,
+          "end": 46.64
+        },
+        {
+          "w": "bills",
+          "start": 46.685,
+          "end": 46.934
+        },
+        {
+          "w": "out",
+          "start": 47.014,
+          "end": 47.184
+        },
+        {
+          "w": "of",
+          "start": 47.218,
+          "end": 47.263
+        },
+        {
+          "w": "pocket",
+          "start": 47.331,
+          "end": 47.636
+        },
+        {
+          "w": "if",
+          "start": 47.67,
+          "end": 47.727
+        },
+        {
+          "w": "you",
+          "start": 47.773,
+          "end": 47.84
+        },
+        {
+          "w": "can.",
+          "start": 47.897,
+          "end": 48.294
+        },
+        {
+          "w": "Save",
+          "start": 48.972,
+          "end": 49.279
+        },
+        {
+          "w": "every",
+          "start": 49.324,
+          "end": 49.55
+        },
+        {
+          "w": "receipt.",
+          "start": 49.618,
+          "end": 50.773
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "There's no deadline to reimburse yourself. Ten years later, you can pay yourself back from the account, tax-free.",
+      "start": 50.86,
+      "end": 57.65,
+      "words": [
+        {
+          "w": "There's",
+          "start": 50.86,
+          "end": 51.142
+        },
+        {
+          "w": "no",
+          "start": 51.188,
+          "end": 51.267
+        },
+        {
+          "w": "deadline",
+          "start": 51.357,
+          "end": 51.741
+        },
+        {
+          "w": "to",
+          "start": 51.764,
+          "end": 51.808
+        },
+        {
+          "w": "reimburse",
+          "start": 51.877,
+          "end": 52.283
+        },
+        {
+          "w": "yourself.",
+          "start": 52.317,
+          "end": 52.825
+        },
+        {
+          "w": "Ten",
+          "start": 53.141,
+          "end": 53.356
+        },
+        {
+          "w": "years",
+          "start": 53.401,
+          "end": 53.57
+        },
+        {
+          "w": "later,",
+          "start": 53.616,
+          "end": 53.988
+        },
+        {
+          "w": "you",
+          "start": 54.226,
+          "end": 54.304
+        },
+        {
+          "w": "can",
+          "start": 54.361,
+          "end": 54.463
+        },
+        {
+          "w": "pay",
+          "start": 54.508,
+          "end": 54.643
+        },
+        {
+          "w": "yourself",
+          "start": 54.689,
+          "end": 55.016
+        },
+        {
+          "w": "back",
+          "start": 55.073,
+          "end": 55.253
+        },
+        {
+          "w": "from",
+          "start": 55.299,
+          "end": 55.4
+        },
+        {
+          "w": "the",
+          "start": 55.434,
+          "end": 55.502
+        },
+        {
+          "w": "account,",
+          "start": 55.547,
+          "end": 56.021
+        },
+        {
+          "w": "tax-free.",
+          "start": 56.45,
+          "end": 57.636
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "You need a high-deductible health plan to contribute. Check yours.",
+      "start": 57.72,
+      "end": 61.66,
+      "words": [
+        {
+          "w": "You",
+          "start": 57.72,
+          "end": 57.894
+        },
+        {
+          "w": "need",
+          "start": 57.952,
+          "end": 58.103
+        },
+        {
+          "w": "a",
+          "start": 58.138,
+          "end": 58.161
+        },
+        {
+          "w": "high-deductible",
+          "start": 58.219,
+          "end": 58.904
+        },
+        {
+          "w": "health",
+          "start": 58.951,
+          "end": 59.16
+        },
+        {
+          "w": "plan",
+          "start": 59.194,
+          "end": 59.403
+        },
+        {
+          "w": "to",
+          "start": 59.45,
+          "end": 59.496
+        },
+        {
+          "w": "contribute.",
+          "start": 59.554,
+          "end": 60.181
+        },
+        {
+          "w": "Check",
+          "start": 60.622,
+          "end": 60.866
+        },
+        {
+          "w": "yours.",
+          "start": 60.924,
+          "end": 61.667
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "You have an HSA. You swipe it at the pharmacy every month.",
+      "start": 61.91,
+      "end": 65.11,
+      "words": [
+        {
+          "w": "You",
+          "start": 61.91,
+          "end": 62.049
+        },
+        {
+          "w": "have",
+          "start": 62.107,
+          "end": 62.223
+        },
+        {
+          "w": "an",
+          "start": 62.247,
+          "end": 62.293
+        },
+        {
+          "w": "HSA.",
+          "start": 62.34,
+          "end": 63.001
+        },
+        {
+          "w": "You",
+          "start": 63.21,
+          "end": 63.338
+        },
+        {
+          "w": "swipe",
+          "start": 63.396,
+          "end": 63.698
+        },
+        {
+          "w": "it",
+          "start": 63.721,
+          "end": 63.768
+        },
+        {
+          "w": "at",
+          "start": 63.791,
+          "end": 63.849
+        },
+        {
+          "w": "the",
+          "start": 63.884,
+          "end": 63.953
+        },
+        {
+          "w": "pharmacy",
+          "start": 63.977,
+          "end": 64.418
+        },
+        {
+          "w": "every",
+          "start": 64.476,
+          "end": 64.65
+        },
+        {
+          "w": "month.",
+          "start": 64.696,
+          "end": 65.114
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
