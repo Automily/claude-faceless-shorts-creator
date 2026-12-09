@@ -888,6 +888,14 @@
   "transparent": false
  },
  {
+  "id": "Tale35DoorCode",
+  "durationInSeconds": 62.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale4PiedPiper",
   "durationInSeconds": 75.7,
   "fps": 30,
