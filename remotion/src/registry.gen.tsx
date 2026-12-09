@@ -109,13 +109,14 @@ import Shot105, { compositionConfig as cfg105 } from './shots/tale-30/Tale30Judg
 import Shot106, { compositionConfig as cfg106 } from './shots/tale-31/Tale31BlackCat';
 import Shot107, { compositionConfig as cfg107 } from './shots/tale-32/Tale32Memories';
 import Shot108, { compositionConfig as cfg108 } from './shots/tale-33/Tale33OwlCreek';
-import Shot109, { compositionConfig as cfg109 } from './shots/tale-4/Tale4PiedPiper';
-import Shot110, { compositionConfig as cfg110 } from './shots/tale-5/Tale5RobberBridegroom';
-import Shot111, { compositionConfig as cfg111 } from './shots/tale-6/Tale6BabaYaga';
-import Shot112, { compositionConfig as cfg112 } from './shots/tale-7/Tale7TellTaleHeart';
-import Shot113, { compositionConfig as cfg113 } from './shots/tale-8/Tale8Amontillado';
-import Shot114, { compositionConfig as cfg114 } from './shots/tale-9/Tale9RedDeath';
-import Shot115, { compositionConfig as cfg115 } from './shots/vox-1/Vox1Coffee';
+import Shot109, { compositionConfig as cfg109 } from './shots/tale-34/Tale34Runes';
+import Shot110, { compositionConfig as cfg110 } from './shots/tale-4/Tale4PiedPiper';
+import Shot111, { compositionConfig as cfg111 } from './shots/tale-5/Tale5RobberBridegroom';
+import Shot112, { compositionConfig as cfg112 } from './shots/tale-6/Tale6BabaYaga';
+import Shot113, { compositionConfig as cfg113 } from './shots/tale-7/Tale7TellTaleHeart';
+import Shot114, { compositionConfig as cfg114 } from './shots/tale-8/Tale8Amontillado';
+import Shot115, { compositionConfig as cfg115 } from './shots/tale-9/Tale9RedDeath';
+import Shot116, { compositionConfig as cfg116 } from './shots/vox-1/Vox1Coffee';
 
 export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot0 as React.FC, config: cfg0 },
@@ -234,4 +235,5 @@ export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot113 as React.FC, config: cfg113 },
   { Comp: Shot114 as React.FC, config: cfg114 },
   { Comp: Shot115 as React.FC, config: cfg115 },
+  { Comp: Shot116 as React.FC, config: cfg116 },
 ];

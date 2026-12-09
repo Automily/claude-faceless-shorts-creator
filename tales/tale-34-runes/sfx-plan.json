@@ -1,0 +1,194 @@
+{
+ "master": "remotion/out/Tale34Runes-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Tale34Runes-voiced.mp4",
+  "out": "tales/tale-34-runes/output/tale-34-sfx.mp4",
+  "end_s": 63.6,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.3,
+   "sfx_id": "page-flip",
+   "gain_db": -8,
+   "cue": "papers"
+  },
+  {
+   "at_s": 3.85,
+   "sfx_id": "pop-reveal",
+   "gain_db": -9,
+   "cue": "slip"
+  },
+  {
+   "at_s": 4.6,
+   "sfx_id": "chime-magic",
+   "gain_db": -8,
+   "cue": "runes glow"
+  },
+  {
+   "at_s": 6.3,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "3 months"
+  },
+  {
+   "at_s": 8.2,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -8,
+   "cue": "karswell"
+  },
+  {
+   "at_s": 10.6,
+   "sfx_id": "wind-soft",
+   "gain_db": -13,
+   "cue": "portrait"
+  },
+  {
+   "at_s": 13.5,
+   "sfx_id": "impact-soft",
+   "gain_db": -7,
+   "cue": "died"
+  },
+  {
+   "at_s": 15.4,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -8,
+   "cue": "tram"
+  },
+  {
+   "at_s": 18.4,
+   "sfx_id": "stamp-hit",
+   "gain_db": -7,
+   "cue": "three months were allowed"
+  },
+  {
+   "at_s": 19.7,
+   "sfx_id": "wind-soft",
+   "gain_db": -12,
+   "cue": "bedroom"
+  },
+  {
+   "at_s": 20.9,
+   "sfx_id": "glitch-zap",
+   "gain_db": -9,
+   "cue": "teeth"
+  },
+  {
+   "at_s": 22.4,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -10,
+   "cue": "pause"
+  },
+  {
+   "at_s": 25.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 28.1,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -8,
+   "cue": "rule"
+  },
+  {
+   "at_s": 30.0,
+   "sfx_id": "page-flip",
+   "gain_db": -9,
+   "cue": "back to caster"
+  },
+  {
+   "at_s": 33.1,
+   "sfx_id": "stamp-hit",
+   "gain_db": -6,
+   "cue": "accept"
+  },
+  {
+   "at_s": 34.9,
+   "sfx_id": "whoosh-wind",
+   "gain_db": -9,
+   "cue": "train"
+  },
+  {
+   "at_s": 36.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "rails"
+  },
+  {
+   "at_s": 38.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "rails"
+  },
+  {
+   "at_s": 40.4,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -8,
+   "cue": "ticket case"
+  },
+  {
+   "at_s": 42.8,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -9,
+   "cue": "hand back"
+  },
+  {
+   "at_s": 45.0,
+   "sfx_id": "impact-soft",
+   "gain_db": -8,
+   "cue": "thank you"
+  },
+  {
+   "at_s": 46.3,
+   "sfx_id": "wind-soft",
+   "gain_db": -10,
+   "cue": "france"
+  },
+  {
+   "at_s": 47.9,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -7,
+   "cue": "stone falls"
+  },
+  {
+   "at_s": 49.3,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -3,
+   "cue": "stone"
+  },
+  {
+   "at_s": 51.9,
+   "sfx_id": "wind-soft",
+   "gain_db": -11,
+   "cue": "street"
+  },
+  {
+   "at_s": 52.8,
+   "sfx_id": "riser-soft",
+   "gain_db": -9,
+   "cue": "follower"
+  },
+  {
+   "at_s": 55.8,
+   "sfx_id": "impact-soft",
+   "gain_db": -8,
+   "cue": "no face"
+  },
+  {
+   "at_s": 56.9,
+   "sfx_id": "page-flip",
+   "gain_db": -9,
+   "cue": "loop"
+  },
+  {
+   "at_s": 61.5,
+   "sfx_id": "wind-soft",
+   "gain_db": -12,
+   "cue": "tail fill"
+  }
+ ]
+}
