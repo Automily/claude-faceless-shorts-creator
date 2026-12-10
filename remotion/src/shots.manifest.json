@@ -672,6 +672,14 @@
   "transparent": false
  },
  {
+  "id": "Short84Biweekly",
+  "durationInSeconds": 64.9,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short9Chords",
   "durationInSeconds": 42,
   "fps": 30,
