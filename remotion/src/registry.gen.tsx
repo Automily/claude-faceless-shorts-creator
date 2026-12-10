@@ -114,13 +114,14 @@ import Shot110, { compositionConfig as cfg110 } from './shots/tale-32/Tale32Memo
 import Shot111, { compositionConfig as cfg111 } from './shots/tale-33/Tale33OwlCreek';
 import Shot112, { compositionConfig as cfg112 } from './shots/tale-34/Tale34Runes';
 import Shot113, { compositionConfig as cfg113 } from './shots/tale-35/Tale35DoorCode';
-import Shot114, { compositionConfig as cfg114 } from './shots/tale-4/Tale4PiedPiper';
-import Shot115, { compositionConfig as cfg115 } from './shots/tale-5/Tale5RobberBridegroom';
-import Shot116, { compositionConfig as cfg116 } from './shots/tale-6/Tale6BabaYaga';
-import Shot117, { compositionConfig as cfg117 } from './shots/tale-7/Tale7TellTaleHeart';
-import Shot118, { compositionConfig as cfg118 } from './shots/tale-8/Tale8Amontillado';
-import Shot119, { compositionConfig as cfg119 } from './shots/tale-9/Tale9RedDeath';
-import Shot120, { compositionConfig as cfg120 } from './shots/vox-1/Vox1Coffee';
+import Shot114, { compositionConfig as cfg114 } from './shots/tale-36/Tale36OpenWindow';
+import Shot115, { compositionConfig as cfg115 } from './shots/tale-4/Tale4PiedPiper';
+import Shot116, { compositionConfig as cfg116 } from './shots/tale-5/Tale5RobberBridegroom';
+import Shot117, { compositionConfig as cfg117 } from './shots/tale-6/Tale6BabaYaga';
+import Shot118, { compositionConfig as cfg118 } from './shots/tale-7/Tale7TellTaleHeart';
+import Shot119, { compositionConfig as cfg119 } from './shots/tale-8/Tale8Amontillado';
+import Shot120, { compositionConfig as cfg120 } from './shots/tale-9/Tale9RedDeath';
+import Shot121, { compositionConfig as cfg121 } from './shots/vox-1/Vox1Coffee';
 
 export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot0 as React.FC, config: cfg0 },
@@ -244,4 +245,5 @@ export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot118 as React.FC, config: cfg118 },
   { Comp: Shot119 as React.FC, config: cfg119 },
   { Comp: Shot120 as React.FC, config: cfg120 },
+  { Comp: Shot121 as React.FC, config: cfg121 },
 ];
