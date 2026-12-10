@@ -664,6 +664,14 @@
   "transparent": false
  },
  {
+  "id": "Short83Flip",
+  "durationInSeconds": 65.2,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short9Chords",
   "durationInSeconds": 42,
   "fps": 30,
