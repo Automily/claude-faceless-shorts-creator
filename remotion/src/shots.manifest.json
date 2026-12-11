@@ -680,6 +680,14 @@
   "transparent": false
  },
  {
+  "id": "Short85Espp",
+  "durationInSeconds": 64.6,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short9Chords",
   "durationInSeconds": 42,
   "fps": 30,
