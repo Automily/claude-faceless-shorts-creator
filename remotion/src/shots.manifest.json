@@ -688,6 +688,14 @@
   "transparent": false
  },
  {
+  "id": "Short86OnePercent",
+  "durationInSeconds": 63.9,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short9Chords",
   "durationInSeconds": 42,
   "fps": 30,
