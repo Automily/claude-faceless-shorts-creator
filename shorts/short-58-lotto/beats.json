@@ -1,0 +1,840 @@
+{
+  "id": "short-58-lotto",
+  "title": "Weekly lottery habit",
+  "composition": "Short58Lotto",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 61.6
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Twenty dollars a week on lottery tickets. Your little shot at a better life. Over thirty years, that shot costs you about a hundred thousand dollars.",
+      "start": 0.4,
+      "end": 8.76,
+      "words": [
+        {
+          "w": "Twenty",
+          "start": 0.4,
+          "end": 0.702
+        },
+        {
+          "w": "dollars",
+          "start": 0.737,
+          "end": 0.992
+        },
+        {
+          "w": "a",
+          "start": 1.027,
+          "end": 1.05
+        },
+        {
+          "w": "week",
+          "start": 1.108,
+          "end": 1.282
+        },
+        {
+          "w": "on",
+          "start": 1.34,
+          "end": 1.41
+        },
+        {
+          "w": "lottery",
+          "start": 1.503,
+          "end": 1.828
+        },
+        {
+          "w": "tickets.",
+          "start": 1.874,
+          "end": 2.467
+        },
+        {
+          "w": "Your",
+          "start": 2.71,
+          "end": 2.873
+        },
+        {
+          "w": "little",
+          "start": 2.919,
+          "end": 3.105
+        },
+        {
+          "w": "shot",
+          "start": 3.152,
+          "end": 3.372
+        },
+        {
+          "w": "at",
+          "start": 3.407,
+          "end": 3.465
+        },
+        {
+          "w": "a",
+          "start": 3.5,
+          "end": 3.523
+        },
+        {
+          "w": "better",
+          "start": 3.57,
+          "end": 3.755
+        },
+        {
+          "w": "life.",
+          "start": 3.825,
+          "end": 4.278
+        },
+        {
+          "w": "Over",
+          "start": 4.719,
+          "end": 4.974
+        },
+        {
+          "w": "thirty",
+          "start": 5.044,
+          "end": 5.334
+        },
+        {
+          "w": "years,",
+          "start": 5.392,
+          "end": 5.648
+        },
+        {
+          "w": "that",
+          "start": 5.671,
+          "end": 5.799
+        },
+        {
+          "w": "shot",
+          "start": 5.857,
+          "end": 6.089
+        },
+        {
+          "w": "costs",
+          "start": 6.159,
+          "end": 6.484
+        },
+        {
+          "w": "you",
+          "start": 6.53,
+          "end": 6.611
+        },
+        {
+          "w": "about",
+          "start": 6.658,
+          "end": 6.855
+        },
+        {
+          "w": "a",
+          "start": 6.878,
+          "end": 6.902
+        },
+        {
+          "w": "hundred",
+          "start": 6.96,
+          "end": 7.18
+        },
+        {
+          "w": "thousand",
+          "start": 7.215,
+          "end": 7.54
+        },
+        {
+          "w": "dollars.",
+          "start": 7.587,
+          "end": 8.759
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "The jackpot odds are about one in two hundred ninety million. You know that. But twenty bucks feels like nothing.",
+      "start": 9.34,
+      "end": 16.53,
+      "words": [
+        {
+          "w": "The",
+          "start": 9.34,
+          "end": 9.514
+        },
+        {
+          "w": "jackpot",
+          "start": 9.584,
+          "end": 10.06
+        },
+        {
+          "w": "odds",
+          "start": 10.129,
+          "end": 10.397
+        },
+        {
+          "w": "are",
+          "start": 10.431,
+          "end": 10.547
+        },
+        {
+          "w": "about",
+          "start": 10.582,
+          "end": 10.803
+        },
+        {
+          "w": "one",
+          "start": 10.884,
+          "end": 11.105
+        },
+        {
+          "w": "in",
+          "start": 11.14,
+          "end": 11.198
+        },
+        {
+          "w": "two",
+          "start": 11.256,
+          "end": 11.418
+        },
+        {
+          "w": "hundred",
+          "start": 11.488,
+          "end": 11.72
+        },
+        {
+          "w": "ninety",
+          "start": 11.778,
+          "end": 12.01
+        },
+        {
+          "w": "million.",
+          "start": 12.08,
+          "end": 12.649
+        },
+        {
+          "w": "You",
+          "start": 12.927,
+          "end": 13.055
+        },
+        {
+          "w": "know",
+          "start": 13.102,
+          "end": 13.229
+        },
+        {
+          "w": "that.",
+          "start": 13.276,
+          "end": 13.636
+        },
+        {
+          "w": "But",
+          "start": 14.448,
+          "end": 14.611
+        },
+        {
+          "w": "twenty",
+          "start": 14.646,
+          "end": 14.913
+        },
+        {
+          "w": "bucks",
+          "start": 14.982,
+          "end": 15.215
+        },
+        {
+          "w": "feels",
+          "start": 15.261,
+          "end": 15.505
+        },
+        {
+          "w": "like",
+          "start": 15.54,
+          "end": 15.679
+        },
+        {
+          "w": "nothing.",
+          "start": 15.725,
+          "end": 16.538
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "So you play every single week. Same lucky numbers, since you were twenty-five.",
+      "start": 16.84,
+      "end": 20.96,
+      "words": [
+        {
+          "w": "So",
+          "start": 16.84,
+          "end": 16.979
+        },
+        {
+          "w": "you",
+          "start": 17.026,
+          "end": 17.095
+        },
+        {
+          "w": "play",
+          "start": 17.142,
+          "end": 17.281
+        },
+        {
+          "w": "every",
+          "start": 17.328,
+          "end": 17.49
+        },
+        {
+          "w": "single",
+          "start": 17.525,
+          "end": 17.769
+        },
+        {
+          "w": "week.",
+          "start": 17.804,
+          "end": 18.14
+        },
+        {
+          "w": "Same",
+          "start": 18.465,
+          "end": 18.698
+        },
+        {
+          "w": "lucky",
+          "start": 18.732,
+          "end": 18.941
+        },
+        {
+          "w": "numbers,",
+          "start": 18.999,
+          "end": 19.278
+        },
+        {
+          "w": "since",
+          "start": 19.301,
+          "end": 19.464
+        },
+        {
+          "w": "you",
+          "start": 19.499,
+          "end": 19.568
+        },
+        {
+          "w": "were",
+          "start": 19.603,
+          "end": 19.719
+        },
+        {
+          "w": "twenty-five.",
+          "start": 19.742,
+          "end": 20.973
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. Thirty years of twenty dollar weeks. What does it really cost you?",
+      "start": 21.57,
+      "end": 27.28,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.57,
+          "end": 22.104
+        },
+        {
+          "w": "Thirty",
+          "start": 22.708,
+          "end": 23.021
+        },
+        {
+          "w": "years",
+          "start": 23.068,
+          "end": 23.288
+        },
+        {
+          "w": "of",
+          "start": 23.335,
+          "end": 23.393
+        },
+        {
+          "w": "twenty",
+          "start": 23.451,
+          "end": 23.671
+        },
+        {
+          "w": "dollar",
+          "start": 23.706,
+          "end": 23.927
+        },
+        {
+          "w": "weeks.",
+          "start": 23.973,
+          "end": 24.438
+        },
+        {
+          "w": "What",
+          "start": 25.134,
+          "end": 25.285
+        },
+        {
+          "w": "does",
+          "start": 25.308,
+          "end": 25.413
+        },
+        {
+          "w": "it",
+          "start": 25.448,
+          "end": 25.517
+        },
+        {
+          "w": "really",
+          "start": 25.587,
+          "end": 25.854
+        },
+        {
+          "w": "cost",
+          "start": 25.912,
+          "end": 26.214
+        },
+        {
+          "w": "you?",
+          "start": 26.272,
+          "end": 27.282
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "In straight cash: thirty-one thousand, two hundred dollars.",
+      "start": 28.87,
+      "end": 33.23,
+      "pad_before": 1.0,
+      "words": [
+        {
+          "w": "In",
+          "start": 28.87,
+          "end": 29.091
+        },
+        {
+          "w": "straight",
+          "start": 29.16,
+          "end": 29.462
+        },
+        {
+          "w": "cash:",
+          "start": 29.509,
+          "end": 29.985
+        },
+        {
+          "w": "thirty-one",
+          "start": 30.426,
+          "end": 30.913
+        },
+        {
+          "w": "thousand,",
+          "start": 30.948,
+          "end": 31.436
+        },
+        {
+          "w": "two",
+          "start": 31.494,
+          "end": 31.68
+        },
+        {
+          "w": "hundred",
+          "start": 31.749,
+          "end": 31.993
+        },
+        {
+          "w": "dollars.",
+          "start": 32.016,
+          "end": 33.235
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "But if you'd invested that twenty a week at seven percent, it would have grown to about a hundred and six thousand.",
+      "start": 33.95,
+      "end": 39.29,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "But",
+          "start": 33.95,
+          "end": 34.124
+        },
+        {
+          "w": "if",
+          "start": 34.147,
+          "end": 34.205
+        },
+        {
+          "w": "you'd",
+          "start": 34.24,
+          "end": 34.391
+        },
+        {
+          "w": "invested",
+          "start": 34.426,
+          "end": 34.821
+        },
+        {
+          "w": "that",
+          "start": 34.867,
+          "end": 34.995
+        },
+        {
+          "w": "twenty",
+          "start": 35.041,
+          "end": 35.332
+        },
+        {
+          "w": "a",
+          "start": 35.366,
+          "end": 35.39
+        },
+        {
+          "w": "week",
+          "start": 35.436,
+          "end": 35.599
+        },
+        {
+          "w": "at",
+          "start": 35.645,
+          "end": 35.703
+        },
+        {
+          "w": "seven",
+          "start": 35.75,
+          "end": 35.982
+        },
+        {
+          "w": "percent,",
+          "start": 36.04,
+          "end": 36.527
+        },
+        {
+          "w": "it",
+          "start": 36.852,
+          "end": 36.945
+        },
+        {
+          "w": "would",
+          "start": 36.969,
+          "end": 37.085
+        },
+        {
+          "w": "have",
+          "start": 37.108,
+          "end": 37.201
+        },
+        {
+          "w": "grown",
+          "start": 37.224,
+          "end": 37.433
+        },
+        {
+          "w": "to",
+          "start": 37.468,
+          "end": 37.514
+        },
+        {
+          "w": "about",
+          "start": 37.584,
+          "end": 37.746
+        },
+        {
+          "w": "a",
+          "start": 37.77,
+          "end": 37.793
+        },
+        {
+          "w": "hundred",
+          "start": 37.851,
+          "end": 38.048
+        },
+        {
+          "w": "and",
+          "start": 38.072,
+          "end": 38.141
+        },
+        {
+          "w": "six",
+          "start": 38.188,
+          "end": 38.373
+        },
+        {
+          "w": "thousand.",
+          "start": 38.42,
+          "end": 39.291
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "That's not a jackpot. But it's a hundred and six thousand you actually get to keep.",
+      "start": 40.0,
+      "end": 45.42,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "That's",
+          "start": 40.0,
+          "end": 40.244
+        },
+        {
+          "w": "not",
+          "start": 40.29,
+          "end": 40.406
+        },
+        {
+          "w": "a",
+          "start": 40.441,
+          "end": 40.464
+        },
+        {
+          "w": "jackpot.",
+          "start": 40.511,
+          "end": 41.161
+        },
+        {
+          "w": "But",
+          "start": 41.858,
+          "end": 42.009
+        },
+        {
+          "w": "it's",
+          "start": 42.043,
+          "end": 42.171
+        },
+        {
+          "w": "a",
+          "start": 42.194,
+          "end": 42.229
+        },
+        {
+          "w": "hundred",
+          "start": 42.345,
+          "end": 42.612
+        },
+        {
+          "w": "and",
+          "start": 42.635,
+          "end": 42.705
+        },
+        {
+          "w": "six",
+          "start": 42.763,
+          "end": 42.961
+        },
+        {
+          "w": "thousand",
+          "start": 43.019,
+          "end": 43.355
+        },
+        {
+          "w": "you",
+          "start": 43.402,
+          "end": 43.483
+        },
+        {
+          "w": "actually",
+          "start": 43.576,
+          "end": 44.017
+        },
+        {
+          "w": "get",
+          "start": 44.075,
+          "end": 44.214
+        },
+        {
+          "w": "to",
+          "start": 44.249,
+          "end": 44.296
+        },
+        {
+          "w": "keep.",
+          "start": 44.354,
+          "end": 45.433
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Still want the thrill? Buy one dollar ticket. Invest the other nineteen. Your odds of retiring comfortably just went way up.",
+      "start": 46.71,
+      "end": 55.76,
+      "pad_before": 0.7,
+      "words": [
+        {
+          "w": "Still",
+          "start": 46.71,
+          "end": 47.0
+        },
+        {
+          "w": "want",
+          "start": 47.047,
+          "end": 47.209
+        },
+        {
+          "w": "the",
+          "start": 47.244,
+          "end": 47.314
+        },
+        {
+          "w": "thrill?",
+          "start": 47.349,
+          "end": 47.813
+        },
+        {
+          "w": "Buy",
+          "start": 48.765,
+          "end": 48.951
+        },
+        {
+          "w": "one",
+          "start": 49.032,
+          "end": 49.183
+        },
+        {
+          "w": "dollar",
+          "start": 49.218,
+          "end": 49.45
+        },
+        {
+          "w": "ticket.",
+          "start": 49.496,
+          "end": 49.949
+        },
+        {
+          "w": "Invest",
+          "start": 50.46,
+          "end": 50.89
+        },
+        {
+          "w": "the",
+          "start": 50.936,
+          "end": 51.006
+        },
+        {
+          "w": "other",
+          "start": 51.075,
+          "end": 51.238
+        },
+        {
+          "w": "nineteen.",
+          "start": 51.296,
+          "end": 51.958
+        },
+        {
+          "w": "Your",
+          "start": 52.654,
+          "end": 52.84
+        },
+        {
+          "w": "odds",
+          "start": 52.887,
+          "end": 53.13
+        },
+        {
+          "w": "of",
+          "start": 53.165,
+          "end": 53.223
+        },
+        {
+          "w": "retiring",
+          "start": 53.281,
+          "end": 53.792
+        },
+        {
+          "w": "comfortably",
+          "start": 53.85,
+          "end": 54.268
+        },
+        {
+          "w": "just",
+          "start": 54.326,
+          "end": 54.489
+        },
+        {
+          "w": "went",
+          "start": 54.535,
+          "end": 54.686
+        },
+        {
+          "w": "way",
+          "start": 54.767,
+          "end": 54.988
+        },
+        {
+          "w": "up.",
+          "start": 55.058,
+          "end": 55.766
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Twenty dollars a week. A hundred and six thousand.",
+      "start": 57.15,
+      "end": 60.07,
+      "pad_before": 0.8,
+      "words": [
+        {
+          "w": "Twenty",
+          "start": 57.15,
+          "end": 57.463
+        },
+        {
+          "w": "dollars",
+          "start": 57.498,
+          "end": 57.777
+        },
+        {
+          "w": "a",
+          "start": 57.823,
+          "end": 57.847
+        },
+        {
+          "w": "week.",
+          "start": 57.893,
+          "end": 58.241
+        },
+        {
+          "w": "A",
+          "start": 58.566,
+          "end": 58.648
+        },
+        {
+          "w": "hundred",
+          "start": 58.717,
+          "end": 58.938
+        },
+        {
+          "w": "and",
+          "start": 58.973,
+          "end": 59.042
+        },
+        {
+          "w": "six",
+          "start": 59.089,
+          "end": 59.263
+        },
+        {
+          "w": "thousand.",
+          "start": 59.321,
+          "end": 60.076
+        }
+      ]
+    }
+  ],
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "habit": "$20/week x 52 x 30 = $31,200",
+    "invested": "$20/wk @7%/yr compounded weekly 30 yrs = $106,298",
+    "odds": "Powerball jackpot 1 in 292.2M; Mega Millions ~1 in 290M -> 'about 1 in 290 million'",
+    "caveat": "7% illustrative, not guaranteed; not advice"
+  },
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

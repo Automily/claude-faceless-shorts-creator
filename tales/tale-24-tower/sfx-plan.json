@@ -1,0 +1,200 @@
+{
+ "master": "remotion/out/Tale24Tower-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Tale24Tower-voiced.mp4",
+  "out": "tales/tale-24-tower/output/tale-24-sfx.mp4",
+  "end_s": 64.2,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.2,
+   "sfx_id": "wind-soft",
+   "gain_db": -16,
+   "cue": "dusk"
+  },
+  {
+   "at_s": 0.5,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -8,
+   "cue": "hook"
+  },
+  {
+   "at_s": 3.3,
+   "sfx_id": "chime-magic",
+   "gain_db": -16,
+   "cue": "tonight"
+  },
+  {
+   "at_s": 6.5,
+   "sfx_id": "impact-soft",
+   "gain_db": -8,
+   "cue": "the tower"
+  },
+  {
+   "at_s": 7.8,
+   "sfx_id": "scan-hum",
+   "gain_db": -16,
+   "cue": "dream"
+  },
+  {
+   "at_s": 9.5,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -16,
+   "cue": "silent tea"
+  },
+  {
+   "at_s": 11.2,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "mother looks"
+  },
+  {
+   "at_s": 13.4,
+   "sfx_id": "wind-soft",
+   "gain_db": -14,
+   "cue": "the room"
+  },
+  {
+   "at_s": 16.9,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -4,
+   "cue": "scream"
+  },
+  {
+   "at_s": 19.64,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 21.6,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 23.5,
+   "sfx_id": "knock-solid",
+   "gain_db": -14,
+   "cue": "stair"
+  },
+  {
+   "at_s": 24.2,
+   "sfx_id": "knock-solid",
+   "gain_db": -14,
+   "cue": "stair"
+  },
+  {
+   "at_s": 26.6,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "arrive"
+  },
+  {
+   "at_s": 29.2,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "same house"
+  },
+  {
+   "at_s": 31.0,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -12,
+   "cue": "doorway"
+  },
+  {
+   "at_s": 33.5,
+   "sfx_id": "impact-soft",
+   "gain_db": -10,
+   "cue": "tower"
+  },
+  {
+   "at_s": 34.7,
+   "sfx_id": "page-flip",
+   "gain_db": -12,
+   "cue": "tower room"
+  },
+  {
+   "at_s": 36.7,
+   "sfx_id": "impact-soft",
+   "gain_db": -12,
+   "cue": "portrait"
+  },
+  {
+   "at_s": 39.05,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "long dead"
+  },
+  {
+   "at_s": 41.2,
+   "sfx_id": "wind-soft",
+   "gain_db": -14,
+   "cue": "night"
+  },
+  {
+   "at_s": 43.3,
+   "sfx_id": "stream-soft",
+   "gain_db": -18,
+   "cue": "damp earth"
+  },
+  {
+   "at_s": 44.5,
+   "sfx_id": "glitch-zap",
+   "gain_db": -8,
+   "cue": "standing"
+  },
+  {
+   "at_s": 47.2,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "it's her"
+  },
+  {
+   "at_s": 48.7,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -10,
+   "cue": "leans"
+  },
+  {
+   "at_s": 50.4,
+   "sfx_id": "wind-soft",
+   "gain_db": -12,
+   "cue": "whisper"
+  },
+  {
+   "at_s": 52.0,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -4,
+   "cue": "tower"
+  },
+  {
+   "at_s": 54.0,
+   "sfx_id": "owl-hoot",
+   "gain_db": -18,
+   "cue": "morning"
+  },
+  {
+   "at_s": 55.3,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "portrait gone"
+  },
+  {
+   "at_s": 57.6,
+   "sfx_id": "impact-soft",
+   "gain_db": -8,
+   "cue": "soil"
+  },
+  {
+   "at_s": 60.5,
+   "sfx_id": "wind-soft",
+   "gain_db": -16,
+   "cue": "loop dusk"
+  }
+ ]
+}

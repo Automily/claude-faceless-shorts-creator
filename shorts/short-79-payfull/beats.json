@@ -1,0 +1,978 @@
+{
+  "id": "short-79-payfull",
+  "title": "Insurance: monthly vs pay in full",
+  "composition": "Short79PayFull",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.2
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "example": "illustrative annual policy: pay-in-full $1,140 vs monthly 12 x $105 = $1,260 (installment fees + lost paid-in-full discount)",
+    "apr": "borrow 1140-105=1035, repay 11 x 105 -> IRR ~1.87%/mo -> ~22.5% APR",
+    "sinking": "$1,140/12 = $95/mo",
+    "caveat": "many policies are 6-month terms; fees/discounts vary by insurer and state; illustrative"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Your car insurance is a hundred and five dollars a month. Easy. Except you're quietly paying for a loan you never applied for.",
+      "start": 0.4,
+      "end": 7.5,
+      "words": [
+        {
+          "w": "Your",
+          "start": 0.4,
+          "end": 0.609
+        },
+        {
+          "w": "car",
+          "start": 0.679,
+          "end": 0.888
+        },
+        {
+          "w": "insurance",
+          "start": 0.934,
+          "end": 1.352
+        },
+        {
+          "w": "is",
+          "start": 1.375,
+          "end": 1.445
+        },
+        {
+          "w": "a",
+          "start": 1.491,
+          "end": 1.515
+        },
+        {
+          "w": "hundred",
+          "start": 1.573,
+          "end": 1.816
+        },
+        {
+          "w": "and",
+          "start": 1.84,
+          "end": 1.909
+        },
+        {
+          "w": "five",
+          "start": 1.967,
+          "end": 2.2
+        },
+        {
+          "w": "dollars",
+          "start": 2.234,
+          "end": 2.513
+        },
+        {
+          "w": "a",
+          "start": 2.536,
+          "end": 2.559
+        },
+        {
+          "w": "month.",
+          "start": 2.606,
+          "end": 2.989
+        },
+        {
+          "w": "Easy.",
+          "start": 3.5,
+          "end": 4.022
+        },
+        {
+          "w": "Except",
+          "start": 4.301,
+          "end": 4.626
+        },
+        {
+          "w": "you're",
+          "start": 4.649,
+          "end": 4.8
+        },
+        {
+          "w": "quietly",
+          "start": 4.835,
+          "end": 5.241
+        },
+        {
+          "w": "paying",
+          "start": 5.288,
+          "end": 5.52
+        },
+        {
+          "w": "for",
+          "start": 5.578,
+          "end": 5.683
+        },
+        {
+          "w": "a",
+          "start": 5.729,
+          "end": 5.752
+        },
+        {
+          "w": "loan",
+          "start": 5.81,
+          "end": 6.019
+        },
+        {
+          "w": "you",
+          "start": 6.066,
+          "end": 6.135
+        },
+        {
+          "w": "never",
+          "start": 6.217,
+          "end": 6.414
+        },
+        {
+          "w": "applied",
+          "start": 6.472,
+          "end": 6.797
+        },
+        {
+          "w": "for.",
+          "start": 6.832,
+          "end": 7.505
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Ask for the pay-in-full price. In this example, it's eleven forty for the whole year.",
+      "start": 7.68,
+      "end": 13.02,
+      "words": [
+        {
+          "w": "Ask",
+          "start": 7.68,
+          "end": 7.993
+        },
+        {
+          "w": "for",
+          "start": 8.052,
+          "end": 8.144
+        },
+        {
+          "w": "the",
+          "start": 8.179,
+          "end": 8.249
+        },
+        {
+          "w": "pay-in-full",
+          "start": 8.307,
+          "end": 8.783
+        },
+        {
+          "w": "price.",
+          "start": 8.841,
+          "end": 9.387
+        },
+        {
+          "w": "In",
+          "start": 9.77,
+          "end": 9.874
+        },
+        {
+          "w": "this",
+          "start": 9.921,
+          "end": 10.06
+        },
+        {
+          "w": "example,",
+          "start": 10.118,
+          "end": 10.571
+        },
+        {
+          "w": "it's",
+          "start": 10.606,
+          "end": 10.757
+        },
+        {
+          "w": "eleven",
+          "start": 10.826,
+          "end": 11.117
+        },
+        {
+          "w": "forty",
+          "start": 11.186,
+          "end": 11.43
+        },
+        {
+          "w": "for",
+          "start": 11.476,
+          "end": 11.569
+        },
+        {
+          "w": "the",
+          "start": 11.604,
+          "end": 11.674
+        },
+        {
+          "w": "whole",
+          "start": 11.709,
+          "end": 11.906
+        },
+        {
+          "w": "year.",
+          "start": 11.952,
+          "end": 13.021
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Monthly, you pay twelve sixty. That's a hundred twenty dollars more, for the same exact policy.",
+      "start": 13.25,
+      "end": 19.37,
+      "words": [
+        {
+          "w": "Monthly,",
+          "start": 13.25,
+          "end": 13.738
+        },
+        {
+          "w": "you",
+          "start": 13.761,
+          "end": 13.83
+        },
+        {
+          "w": "pay",
+          "start": 13.912,
+          "end": 14.086
+        },
+        {
+          "w": "twelve",
+          "start": 14.144,
+          "end": 14.481
+        },
+        {
+          "w": "sixty.",
+          "start": 14.515,
+          "end": 15.015
+        },
+        {
+          "w": "That's",
+          "start": 15.34,
+          "end": 15.584
+        },
+        {
+          "w": "a",
+          "start": 15.618,
+          "end": 15.642
+        },
+        {
+          "w": "hundred",
+          "start": 15.711,
+          "end": 15.99
+        },
+        {
+          "w": "twenty",
+          "start": 16.013,
+          "end": 16.245
+        },
+        {
+          "w": "dollars",
+          "start": 16.28,
+          "end": 16.536
+        },
+        {
+          "w": "more,",
+          "start": 16.582,
+          "end": 16.965
+        },
+        {
+          "w": "for",
+          "start": 17.348,
+          "end": 17.476
+        },
+        {
+          "w": "the",
+          "start": 17.522,
+          "end": 17.592
+        },
+        {
+          "w": "same",
+          "start": 17.65,
+          "end": 17.882
+        },
+        {
+          "w": "exact",
+          "start": 17.917,
+          "end": 18.3
+        },
+        {
+          "w": "policy.",
+          "start": 18.358,
+          "end": 19.38
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "The extra comes from installment fees and a lost pay-in-full discount. It's not on the bill as interest. But that's what it is.",
+      "start": 19.57,
+      "end": 27.27,
+      "words": [
+        {
+          "w": "The",
+          "start": 19.57,
+          "end": 19.756
+        },
+        {
+          "w": "extra",
+          "start": 19.849,
+          "end": 20.116
+        },
+        {
+          "w": "comes",
+          "start": 20.162,
+          "end": 20.359
+        },
+        {
+          "w": "from",
+          "start": 20.394,
+          "end": 20.534
+        },
+        {
+          "w": "installment",
+          "start": 20.58,
+          "end": 21.103
+        },
+        {
+          "w": "fees",
+          "start": 21.149,
+          "end": 21.497
+        },
+        {
+          "w": "and",
+          "start": 21.555,
+          "end": 21.753
+        },
+        {
+          "w": "a",
+          "start": 21.799,
+          "end": 21.822
+        },
+        {
+          "w": "lost",
+          "start": 21.892,
+          "end": 22.217
+        },
+        {
+          "w": "pay-in-full",
+          "start": 22.287,
+          "end": 22.809
+        },
+        {
+          "w": "discount.",
+          "start": 22.867,
+          "end": 23.436
+        },
+        {
+          "w": "It's",
+          "start": 23.68,
+          "end": 23.866
+        },
+        {
+          "w": "not",
+          "start": 23.924,
+          "end": 24.051
+        },
+        {
+          "w": "on",
+          "start": 24.098,
+          "end": 24.156
+        },
+        {
+          "w": "the",
+          "start": 24.191,
+          "end": 24.26
+        },
+        {
+          "w": "bill",
+          "start": 24.295,
+          "end": 24.493
+        },
+        {
+          "w": "as",
+          "start": 24.539,
+          "end": 24.644
+        },
+        {
+          "w": "interest.",
+          "start": 24.702,
+          "end": 25.294
+        },
+        {
+          "w": "But",
+          "start": 25.897,
+          "end": 26.048
+        },
+        {
+          "w": "that's",
+          "start": 26.072,
+          "end": 26.257
+        },
+        {
+          "w": "what",
+          "start": 26.292,
+          "end": 26.408
+        },
+        {
+          "w": "it",
+          "start": 26.443,
+          "end": 26.501
+        },
+        {
+          "w": "is.",
+          "start": 26.548,
+          "end": 27.279
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. Treat that hundred twenty like interest on the money you didn't pay up front. What's the rate?",
+      "start": 27.44,
+      "end": 33.94,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 27.44,
+          "end": 28.067
+        },
+        {
+          "w": "Treat",
+          "start": 28.764,
+          "end": 29.054
+        },
+        {
+          "w": "that",
+          "start": 29.089,
+          "end": 29.228
+        },
+        {
+          "w": "hundred",
+          "start": 29.286,
+          "end": 29.553
+        },
+        {
+          "w": "twenty",
+          "start": 29.576,
+          "end": 29.82
+        },
+        {
+          "w": "like",
+          "start": 29.866,
+          "end": 29.994
+        },
+        {
+          "w": "interest",
+          "start": 30.041,
+          "end": 30.401
+        },
+        {
+          "w": "on",
+          "start": 30.459,
+          "end": 30.54
+        },
+        {
+          "w": "the",
+          "start": 30.575,
+          "end": 30.644
+        },
+        {
+          "w": "money",
+          "start": 30.679,
+          "end": 30.83
+        },
+        {
+          "w": "you",
+          "start": 30.865,
+          "end": 30.946
+        },
+        {
+          "w": "didn't",
+          "start": 31.004,
+          "end": 31.225
+        },
+        {
+          "w": "pay",
+          "start": 31.26,
+          "end": 31.399
+        },
+        {
+          "w": "up",
+          "start": 31.434,
+          "end": 31.515
+        },
+        {
+          "w": "front.",
+          "start": 31.573,
+          "end": 31.921
+        },
+        {
+          "w": "What's",
+          "start": 32.734,
+          "end": 32.978
+        },
+        {
+          "w": "the",
+          "start": 33.013,
+          "end": 33.082
+        },
+        {
+          "w": "rate?",
+          "start": 33.129,
+          "end": 33.942
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Around twenty-two percent a year. Credit card territory.",
+      "start": 34.15,
+      "end": 37.72,
+      "words": [
+        {
+          "w": "Around",
+          "start": 34.15,
+          "end": 34.522
+        },
+        {
+          "w": "twenty-two",
+          "start": 34.568,
+          "end": 34.974
+        },
+        {
+          "w": "percent",
+          "start": 35.044,
+          "end": 35.299
+        },
+        {
+          "w": "a",
+          "start": 35.334,
+          "end": 35.357
+        },
+        {
+          "w": "year.",
+          "start": 35.427,
+          "end": 35.764
+        },
+        {
+          "w": "Credit",
+          "start": 36.275,
+          "end": 36.553
+        },
+        {
+          "w": "card",
+          "start": 36.588,
+          "end": 36.762
+        },
+        {
+          "w": "territory.",
+          "start": 36.797,
+          "end": 37.726
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "On a bill you pay every single year, for as long as you drive.",
+      "start": 38.05,
+      "end": 41.76,
+      "words": [
+        {
+          "w": "On",
+          "start": 38.05,
+          "end": 38.259
+        },
+        {
+          "w": "a",
+          "start": 38.305,
+          "end": 38.34
+        },
+        {
+          "w": "bill",
+          "start": 38.398,
+          "end": 38.619
+        },
+        {
+          "w": "you",
+          "start": 38.712,
+          "end": 38.805
+        },
+        {
+          "w": "pay",
+          "start": 38.863,
+          "end": 39.048
+        },
+        {
+          "w": "every",
+          "start": 39.13,
+          "end": 39.385
+        },
+        {
+          "w": "single",
+          "start": 39.432,
+          "end": 39.71
+        },
+        {
+          "w": "year,",
+          "start": 39.757,
+          "end": 39.977
+        },
+        {
+          "w": "for",
+          "start": 40.012,
+          "end": 40.14
+        },
+        {
+          "w": "as",
+          "start": 40.186,
+          "end": 40.256
+        },
+        {
+          "w": "long",
+          "start": 40.326,
+          "end": 40.5
+        },
+        {
+          "w": "as",
+          "start": 40.535,
+          "end": 40.593
+        },
+        {
+          "w": "you",
+          "start": 40.639,
+          "end": 40.72
+        },
+        {
+          "w": "drive.",
+          "start": 40.778,
+          "end": 41.765
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Here's the fine print. Call your insurer and ask for both prices. Not every company charges this. Some do, a lot.",
+      "start": 42.15,
+      "end": 50.21,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 42.15,
+          "end": 42.462
+        },
+        {
+          "w": "the",
+          "start": 42.486,
+          "end": 42.555
+        },
+        {
+          "w": "fine",
+          "start": 42.59,
+          "end": 42.799
+        },
+        {
+          "w": "print.",
+          "start": 42.834,
+          "end": 43.216
+        },
+        {
+          "w": "Call",
+          "start": 43.541,
+          "end": 43.772
+        },
+        {
+          "w": "your",
+          "start": 43.83,
+          "end": 43.947
+        },
+        {
+          "w": "insurer",
+          "start": 43.993,
+          "end": 44.387
+        },
+        {
+          "w": "and",
+          "start": 44.456,
+          "end": 44.561
+        },
+        {
+          "w": "ask",
+          "start": 44.631,
+          "end": 44.931
+        },
+        {
+          "w": "for",
+          "start": 44.989,
+          "end": 45.082
+        },
+        {
+          "w": "both",
+          "start": 45.152,
+          "end": 45.337
+        },
+        {
+          "w": "prices.",
+          "start": 45.383,
+          "end": 45.986
+        },
+        {
+          "w": "Not",
+          "start": 46.16,
+          "end": 46.346
+        },
+        {
+          "w": "every",
+          "start": 46.392,
+          "end": 46.565
+        },
+        {
+          "w": "company",
+          "start": 46.623,
+          "end": 46.949
+        },
+        {
+          "w": "charges",
+          "start": 47.007,
+          "end": 47.365
+        },
+        {
+          "w": "this.",
+          "start": 47.412,
+          "end": 47.84
+        },
+        {
+          "w": "Some",
+          "start": 48.166,
+          "end": 48.432
+        },
+        {
+          "w": "do,",
+          "start": 48.466,
+          "end": 48.837
+        },
+        {
+          "w": "a",
+          "start": 49.011,
+          "end": 49.069
+        },
+        {
+          "w": "lot.",
+          "start": 49.162,
+          "end": 50.217
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "If paying in full isn't possible now, set aside ninety-five a month in savings. At renewal, pay the whole year, and keep the hundred twenty.",
+      "start": 50.31,
+      "end": 59.04,
+      "words": [
+        {
+          "w": "If",
+          "start": 50.31,
+          "end": 50.496
+        },
+        {
+          "w": "paying",
+          "start": 50.554,
+          "end": 50.844
+        },
+        {
+          "w": "in",
+          "start": 50.89,
+          "end": 50.937
+        },
+        {
+          "w": "full",
+          "start": 51.018,
+          "end": 51.25
+        },
+        {
+          "w": "isn't",
+          "start": 51.308,
+          "end": 51.494
+        },
+        {
+          "w": "possible",
+          "start": 51.541,
+          "end": 51.97
+        },
+        {
+          "w": "now,",
+          "start": 52.005,
+          "end": 52.365
+        },
+        {
+          "w": "set",
+          "start": 52.539,
+          "end": 52.725
+        },
+        {
+          "w": "aside",
+          "start": 52.771,
+          "end": 53.062
+        },
+        {
+          "w": "ninety-five",
+          "start": 53.131,
+          "end": 53.654
+        },
+        {
+          "w": "a",
+          "start": 53.677,
+          "end": 53.7
+        },
+        {
+          "w": "month",
+          "start": 53.747,
+          "end": 53.921
+        },
+        {
+          "w": "in",
+          "start": 53.967,
+          "end": 54.037
+        },
+        {
+          "w": "savings.",
+          "start": 54.106,
+          "end": 54.722
+        },
+        {
+          "w": "At",
+          "start": 55.0,
+          "end": 55.151
+        },
+        {
+          "w": "renewal,",
+          "start": 55.209,
+          "end": 55.802
+        },
+        {
+          "w": "pay",
+          "start": 55.976,
+          "end": 56.15
+        },
+        {
+          "w": "the",
+          "start": 56.185,
+          "end": 56.266
+        },
+        {
+          "w": "whole",
+          "start": 56.324,
+          "end": 56.51
+        },
+        {
+          "w": "year,",
+          "start": 56.545,
+          "end": 56.928
+        },
+        {
+          "w": "and",
+          "start": 57.044,
+          "end": 57.183
+        },
+        {
+          "w": "keep",
+          "start": 57.241,
+          "end": 57.404
+        },
+        {
+          "w": "the",
+          "start": 57.45,
+          "end": 57.52
+        },
+        {
+          "w": "hundred",
+          "start": 57.555,
+          "end": 57.81
+        },
+        {
+          "w": "twenty.",
+          "start": 57.833,
+          "end": 59.041
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Your car insurance is a hundred and five dollars a month. Easy.",
+      "start": 59.14,
+      "end": 62.94,
+      "words": [
+        {
+          "w": "Your",
+          "start": 59.14,
+          "end": 59.326
+        },
+        {
+          "w": "car",
+          "start": 59.384,
+          "end": 59.546
+        },
+        {
+          "w": "insurance",
+          "start": 59.593,
+          "end": 59.976
+        },
+        {
+          "w": "is",
+          "start": 60.011,
+          "end": 60.092
+        },
+        {
+          "w": "a",
+          "start": 60.138,
+          "end": 60.162
+        },
+        {
+          "w": "hundred",
+          "start": 60.231,
+          "end": 60.487
+        },
+        {
+          "w": "and",
+          "start": 60.51,
+          "end": 60.58
+        },
+        {
+          "w": "five",
+          "start": 60.638,
+          "end": 60.87
+        },
+        {
+          "w": "dollars",
+          "start": 60.905,
+          "end": 61.172
+        },
+        {
+          "w": "a",
+          "start": 61.207,
+          "end": 61.23
+        },
+        {
+          "w": "month.",
+          "start": 61.276,
+          "end": 61.578
+        },
+        {
+          "w": "Easy.",
+          "start": 62.275,
+          "end": 62.948
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

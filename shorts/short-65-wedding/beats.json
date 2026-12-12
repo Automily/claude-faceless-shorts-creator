@@ -1,0 +1,756 @@
+{
+  "id": "short-65-wedding",
+  "title": "Wedding vs down payment",
+  "composition": "Short65Wedding",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 62.1
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "One day. About thirty-three thousand dollars. That's what the average wedding costs. And it's the same as a ten percent down payment on a three hundred thirty thousand dollar house.",
+      "start": 0.4,
+      "end": 10.1,
+      "words": [
+        {
+          "w": "One",
+          "start": 0.4,
+          "end": 0.574
+        },
+        {
+          "w": "day.",
+          "start": 0.609,
+          "end": 0.969
+        },
+        {
+          "w": "About",
+          "start": 1.213,
+          "end": 1.491
+        },
+        {
+          "w": "thirty-three",
+          "start": 1.549,
+          "end": 2.072
+        },
+        {
+          "w": "thousand",
+          "start": 2.118,
+          "end": 2.443
+        },
+        {
+          "w": "dollars.",
+          "start": 2.49,
+          "end": 3.035
+        },
+        {
+          "w": "That's",
+          "start": 3.314,
+          "end": 3.535
+        },
+        {
+          "w": "what",
+          "start": 3.558,
+          "end": 3.662
+        },
+        {
+          "w": "the",
+          "start": 3.697,
+          "end": 3.767
+        },
+        {
+          "w": "average",
+          "start": 3.825,
+          "end": 4.138
+        },
+        {
+          "w": "wedding",
+          "start": 4.173,
+          "end": 4.405
+        },
+        {
+          "w": "costs.",
+          "start": 4.463,
+          "end": 5.021
+        },
+        {
+          "w": "And",
+          "start": 5.346,
+          "end": 5.474
+        },
+        {
+          "w": "it's",
+          "start": 5.532,
+          "end": 5.659
+        },
+        {
+          "w": "the",
+          "start": 5.706,
+          "end": 5.775
+        },
+        {
+          "w": "same",
+          "start": 5.833,
+          "end": 6.089
+        },
+        {
+          "w": "as",
+          "start": 6.112,
+          "end": 6.182
+        },
+        {
+          "w": "a",
+          "start": 6.24,
+          "end": 6.275
+        },
+        {
+          "w": "ten",
+          "start": 6.333,
+          "end": 6.565
+        },
+        {
+          "w": "percent",
+          "start": 6.635,
+          "end": 6.948
+        },
+        {
+          "w": "down",
+          "start": 6.994,
+          "end": 7.18
+        },
+        {
+          "w": "payment",
+          "start": 7.238,
+          "end": 7.552
+        },
+        {
+          "w": "on",
+          "start": 7.61,
+          "end": 7.691
+        },
+        {
+          "w": "a",
+          "start": 7.726,
+          "end": 7.749
+        },
+        {
+          "w": "three",
+          "start": 7.819,
+          "end": 8.051
+        },
+        {
+          "w": "hundred",
+          "start": 8.086,
+          "end": 8.33
+        },
+        {
+          "w": "thirty",
+          "start": 8.364,
+          "end": 8.585
+        },
+        {
+          "w": "thousand",
+          "start": 8.631,
+          "end": 8.91
+        },
+        {
+          "w": "dollar",
+          "start": 8.945,
+          "end": 9.166
+        },
+        {
+          "w": "house.",
+          "start": 9.212,
+          "end": 10.106
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Venue. Catering. Photos. The dress. Flowers. A band. Every line item feels reasonable on its own.",
+      "start": 10.74,
+      "end": 19.23,
+      "words": [
+        {
+          "w": "Venue.",
+          "start": 10.74,
+          "end": 11.344
+        },
+        {
+          "w": "Catering.",
+          "start": 11.785,
+          "end": 12.412
+        },
+        {
+          "w": "Photos.",
+          "start": 12.528,
+          "end": 13.12
+        },
+        {
+          "w": "The",
+          "start": 13.236,
+          "end": 13.352
+        },
+        {
+          "w": "dress.",
+          "start": 13.399,
+          "end": 13.933
+        },
+        {
+          "w": "Flowers.",
+          "start": 14.084,
+          "end": 14.757
+        },
+        {
+          "w": "A",
+          "start": 14.885,
+          "end": 14.966
+        },
+        {
+          "w": "band.",
+          "start": 15.036,
+          "end": 15.523
+        },
+        {
+          "w": "Every",
+          "start": 16.336,
+          "end": 16.638
+        },
+        {
+          "w": "line",
+          "start": 16.708,
+          "end": 16.951
+        },
+        {
+          "w": "item",
+          "start": 16.998,
+          "end": 17.195
+        },
+        {
+          "w": "feels",
+          "start": 17.253,
+          "end": 17.509
+        },
+        {
+          "w": "reasonable",
+          "start": 17.59,
+          "end": 18.089
+        },
+        {
+          "w": "on",
+          "start": 18.136,
+          "end": 18.228
+        },
+        {
+          "w": "its",
+          "start": 18.275,
+          "end": 18.391
+        },
+        {
+          "w": "own.",
+          "start": 18.449,
+          "end": 19.239
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Together, they add up to a car. Or a house deposit. Or a head start that never stops growing.",
+      "start": 19.59,
+      "end": 27.16,
+      "words": [
+        {
+          "w": "Together,",
+          "start": 19.59,
+          "end": 20.229
+        },
+        {
+          "w": "they",
+          "start": 20.554,
+          "end": 20.716
+        },
+        {
+          "w": "add",
+          "start": 20.763,
+          "end": 20.902
+        },
+        {
+          "w": "up",
+          "start": 20.925,
+          "end": 21.006
+        },
+        {
+          "w": "to",
+          "start": 21.064,
+          "end": 21.123
+        },
+        {
+          "w": "a",
+          "start": 21.204,
+          "end": 21.239
+        },
+        {
+          "w": "car.",
+          "start": 21.285,
+          "end": 21.726
+        },
+        {
+          "w": "Or",
+          "start": 22.423,
+          "end": 22.585
+        },
+        {
+          "w": "a",
+          "start": 22.643,
+          "end": 22.667
+        },
+        {
+          "w": "house",
+          "start": 22.725,
+          "end": 22.957
+        },
+        {
+          "w": "deposit.",
+          "start": 22.992,
+          "end": 23.63
+        },
+        {
+          "w": "Or",
+          "start": 24.141,
+          "end": 24.338
+        },
+        {
+          "w": "a",
+          "start": 24.397,
+          "end": 24.431
+        },
+        {
+          "w": "head",
+          "start": 24.513,
+          "end": 24.687
+        },
+        {
+          "w": "start",
+          "start": 24.756,
+          "end": 25.116
+        },
+        {
+          "w": "that",
+          "start": 25.186,
+          "end": 25.372
+        },
+        {
+          "w": "never",
+          "start": 25.441,
+          "end": 25.662
+        },
+        {
+          "w": "stops",
+          "start": 25.708,
+          "end": 26.01
+        },
+        {
+          "w": "growing.",
+          "start": 26.057,
+          "end": 27.16
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. If that thirty-three thousand were invested instead, what would it grow to in thirty years?",
+      "start": 27.79,
+      "end": 34.71,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 27.79,
+          "end": 28.405
+        },
+        {
+          "w": "If",
+          "start": 29.102,
+          "end": 29.311
+        },
+        {
+          "w": "that",
+          "start": 29.369,
+          "end": 29.543
+        },
+        {
+          "w": "thirty-three",
+          "start": 29.613,
+          "end": 30.17
+        },
+        {
+          "w": "thousand",
+          "start": 30.216,
+          "end": 30.588
+        },
+        {
+          "w": "were",
+          "start": 30.634,
+          "end": 30.762
+        },
+        {
+          "w": "invested",
+          "start": 30.797,
+          "end": 31.273
+        },
+        {
+          "w": "instead,",
+          "start": 31.319,
+          "end": 31.865
+        },
+        {
+          "w": "what",
+          "start": 32.19,
+          "end": 32.376
+        },
+        {
+          "w": "would",
+          "start": 32.399,
+          "end": 32.538
+        },
+        {
+          "w": "it",
+          "start": 32.573,
+          "end": 32.631
+        },
+        {
+          "w": "grow",
+          "start": 32.666,
+          "end": 32.84
+        },
+        {
+          "w": "to",
+          "start": 32.898,
+          "end": 32.991
+        },
+        {
+          "w": "in",
+          "start": 33.049,
+          "end": 33.107
+        },
+        {
+          "w": "thirty",
+          "start": 33.154,
+          "end": 33.409
+        },
+        {
+          "w": "years?",
+          "start": 33.467,
+          "end": 34.71
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "At seven percent a year, about two hundred fifty thousand dollars.",
+      "start": 36.34,
+      "end": 40.19,
+      "pad_before": 1.0,
+      "words": [
+        {
+          "w": "At",
+          "start": 36.34,
+          "end": 36.526
+        },
+        {
+          "w": "seven",
+          "start": 36.677,
+          "end": 36.909
+        },
+        {
+          "w": "percent",
+          "start": 36.967,
+          "end": 37.234
+        },
+        {
+          "w": "a",
+          "start": 37.28,
+          "end": 37.315
+        },
+        {
+          "w": "year,",
+          "start": 37.385,
+          "end": 37.756
+        },
+        {
+          "w": "about",
+          "start": 38.0,
+          "end": 38.267
+        },
+        {
+          "w": "two",
+          "start": 38.29,
+          "end": 38.418
+        },
+        {
+          "w": "hundred",
+          "start": 38.476,
+          "end": 38.674
+        },
+        {
+          "w": "fifty",
+          "start": 38.732,
+          "end": 38.975
+        },
+        {
+          "w": "thousand",
+          "start": 39.022,
+          "end": 39.324
+        },
+        {
+          "w": "dollars.",
+          "start": 39.37,
+          "end": 40.195
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "That's not a guilt trip. It's the price tag nobody prints on the invitation.",
+      "start": 41.03,
+      "end": 46.54,
+      "pad_before": 0.5,
+      "words": [
+        {
+          "w": "That's",
+          "start": 41.03,
+          "end": 41.343
+        },
+        {
+          "w": "not",
+          "start": 41.39,
+          "end": 41.494
+        },
+        {
+          "w": "a",
+          "start": 41.529,
+          "end": 41.552
+        },
+        {
+          "w": "guilt",
+          "start": 41.599,
+          "end": 41.808
+        },
+        {
+          "w": "trip.",
+          "start": 41.831,
+          "end": 42.237
+        },
+        {
+          "w": "It's",
+          "start": 43.05,
+          "end": 43.236
+        },
+        {
+          "w": "the",
+          "start": 43.271,
+          "end": 43.34
+        },
+        {
+          "w": "price",
+          "start": 43.387,
+          "end": 43.654
+        },
+        {
+          "w": "tag",
+          "start": 43.689,
+          "end": 43.909
+        },
+        {
+          "w": "nobody",
+          "start": 43.991,
+          "end": 44.269
+        },
+        {
+          "w": "prints",
+          "start": 44.327,
+          "end": 44.559
+        },
+        {
+          "w": "on",
+          "start": 44.594,
+          "end": 44.652
+        },
+        {
+          "w": "the",
+          "start": 44.687,
+          "end": 44.757
+        },
+        {
+          "w": "invitation.",
+          "start": 44.792,
+          "end": 46.556
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Spend what makes you happy. Just pick on purpose. Maybe a smaller guest list, and the difference goes to your first home.",
+      "start": 47.89,
+      "end": 56.47,
+      "pad_before": 0.7,
+      "words": [
+        {
+          "w": "Spend",
+          "start": 47.89,
+          "end": 48.238
+        },
+        {
+          "w": "what",
+          "start": 48.296,
+          "end": 48.447
+        },
+        {
+          "w": "makes",
+          "start": 48.505,
+          "end": 48.714
+        },
+        {
+          "w": "you",
+          "start": 48.749,
+          "end": 48.842
+        },
+        {
+          "w": "happy.",
+          "start": 48.912,
+          "end": 49.481
+        },
+        {
+          "w": "Just",
+          "start": 50.084,
+          "end": 50.305
+        },
+        {
+          "w": "pick",
+          "start": 50.351,
+          "end": 50.502
+        },
+        {
+          "w": "on",
+          "start": 50.56,
+          "end": 50.618
+        },
+        {
+          "w": "purpose.",
+          "start": 50.688,
+          "end": 51.28
+        },
+        {
+          "w": "Maybe",
+          "start": 51.977,
+          "end": 52.244
+        },
+        {
+          "w": "a",
+          "start": 52.279,
+          "end": 52.302
+        },
+        {
+          "w": "smaller",
+          "start": 52.36,
+          "end": 52.662
+        },
+        {
+          "w": "guest",
+          "start": 52.72,
+          "end": 52.929
+        },
+        {
+          "w": "list,",
+          "start": 52.998,
+          "end": 53.44
+        },
+        {
+          "w": "and",
+          "start": 53.649,
+          "end": 53.788
+        },
+        {
+          "w": "the",
+          "start": 53.834,
+          "end": 53.904
+        },
+        {
+          "w": "difference",
+          "start": 53.95,
+          "end": 54.287
+        },
+        {
+          "w": "goes",
+          "start": 54.31,
+          "end": 54.508
+        },
+        {
+          "w": "to",
+          "start": 54.543,
+          "end": 54.589
+        },
+        {
+          "w": "your",
+          "start": 54.647,
+          "end": 54.751
+        },
+        {
+          "w": "first",
+          "start": 54.821,
+          "end": 55.088
+        },
+        {
+          "w": "home.",
+          "start": 55.135,
+          "end": 56.481
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "One day. Thirty-three thousand dollars.",
+      "start": 57.91,
+      "end": 60.55,
+      "pad_before": 0.8,
+      "words": [
+        {
+          "w": "One",
+          "start": 57.91,
+          "end": 58.142
+        },
+        {
+          "w": "day.",
+          "start": 58.177,
+          "end": 58.502
+        },
+        {
+          "w": "Thirty-three",
+          "start": 58.943,
+          "end": 59.466
+        },
+        {
+          "w": "thousand",
+          "start": 59.501,
+          "end": 59.814
+        },
+        {
+          "w": "dollars.",
+          "start": 59.86,
+          "end": 60.557
+        }
+      ]
+    }
+  ],
+  "style": "immersive second person; 61-67s; neutral, not judgmental",
+  "money": {
+    "avg_wedding": "~$33,000 (The Knot Real Weddings Study 2024 avg ~$33,000)",
+    "down_payment": "10% of $330,000",
+    "invested": "33,000 x 1.07^30 = $251,250",
+    "caveat": "7% illustrative, not guaranteed; averages vary by region; not advice"
+  },
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
