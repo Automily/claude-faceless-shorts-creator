@@ -1,0 +1,1003 @@
+{
+  "id": "tale-39-pit-pendulum",
+  "title": "The Pit and the Pendulum (Poe, 1842)",
+  "composition": "Tale39Pendulum",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.3
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "Edgar Allan Poe, The Pit and the Pendulum, 1842 — public domain. Prisoner POV; paraphrased.",
+  "style": "torchlit dungeon, swinging crescent blade, red-hot closing walls; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "A blade is swinging over my chest. Every pass, it drops a little lower. And I am strapped to the floor.",
+      "start": 0.4,
+      "end": 7.08,
+      "words": [
+        {
+          "w": "A",
+          "start": 0.4,
+          "end": 0.493
+        },
+        {
+          "w": "blade",
+          "start": 0.551,
+          "end": 0.876
+        },
+        {
+          "w": "is",
+          "start": 0.911,
+          "end": 0.98
+        },
+        {
+          "w": "swinging",
+          "start": 1.015,
+          "end": 1.34
+        },
+        {
+          "w": "over",
+          "start": 1.398,
+          "end": 1.561
+        },
+        {
+          "w": "my",
+          "start": 1.619,
+          "end": 1.712
+        },
+        {
+          "w": "chest.",
+          "start": 1.782,
+          "end": 2.316
+        },
+        {
+          "w": "Every",
+          "start": 2.699,
+          "end": 3.001
+        },
+        {
+          "w": "pass,",
+          "start": 3.059,
+          "end": 3.407
+        },
+        {
+          "w": "it",
+          "start": 3.442,
+          "end": 3.523
+        },
+        {
+          "w": "drops",
+          "start": 3.558,
+          "end": 3.825
+        },
+        {
+          "w": "a",
+          "start": 3.86,
+          "end": 3.883
+        },
+        {
+          "w": "little",
+          "start": 3.929,
+          "end": 4.15
+        },
+        {
+          "w": "lower.",
+          "start": 4.185,
+          "end": 4.649
+        },
+        {
+          "w": "And",
+          "start": 5.16,
+          "end": 5.299
+        },
+        {
+          "w": "I",
+          "start": 5.369,
+          "end": 5.392
+        },
+        {
+          "w": "am",
+          "start": 5.45,
+          "end": 5.532
+        },
+        {
+          "w": "strapped",
+          "start": 5.59,
+          "end": 5.903
+        },
+        {
+          "w": "to",
+          "start": 5.926,
+          "end": 5.973
+        },
+        {
+          "w": "the",
+          "start": 6.031,
+          "end": 6.1
+        },
+        {
+          "w": "floor.",
+          "start": 6.147,
+          "end": 7.087
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "The Inquisition sentenced me. Then darkness. I woke on cold stone, in a cell with no light at all.",
+      "start": 7.22,
+      "end": 14.32,
+      "words": [
+        {
+          "w": "The",
+          "start": 7.22,
+          "end": 7.406
+        },
+        {
+          "w": "Inquisition",
+          "start": 7.475,
+          "end": 8.033
+        },
+        {
+          "w": "sentenced",
+          "start": 8.114,
+          "end": 8.555
+        },
+        {
+          "w": "me.",
+          "start": 8.613,
+          "end": 8.938
+        },
+        {
+          "w": "Then",
+          "start": 9.321,
+          "end": 9.519
+        },
+        {
+          "w": "darkness.",
+          "start": 9.588,
+          "end": 10.273
+        },
+        {
+          "w": "I",
+          "start": 10.482,
+          "end": 10.54
+        },
+        {
+          "w": "woke",
+          "start": 10.633,
+          "end": 10.9
+        },
+        {
+          "w": "on",
+          "start": 10.935,
+          "end": 11.028
+        },
+        {
+          "w": "cold",
+          "start": 11.109,
+          "end": 11.4
+        },
+        {
+          "w": "stone,",
+          "start": 11.458,
+          "end": 11.945
+        },
+        {
+          "w": "in",
+          "start": 12.038,
+          "end": 12.166
+        },
+        {
+          "w": "a",
+          "start": 12.212,
+          "end": 12.236
+        },
+        {
+          "w": "cell",
+          "start": 12.294,
+          "end": 12.584
+        },
+        {
+          "w": "with",
+          "start": 12.653,
+          "end": 12.793
+        },
+        {
+          "w": "no",
+          "start": 12.851,
+          "end": 12.967
+        },
+        {
+          "w": "light",
+          "start": 13.048,
+          "end": 13.269
+        },
+        {
+          "w": "at",
+          "start": 13.304,
+          "end": 13.373
+        },
+        {
+          "w": "all.",
+          "start": 13.431,
+          "end": 14.325
+        }
+      ]
+    },
+    {
+      "beat": "pit",
+      "text": "I crawled the walls to measure them. Then I tripped. My face hung over the edge of a pit.",
+      "start": 14.42,
+      "end": 19.81,
+      "words": [
+        {
+          "w": "I",
+          "start": 14.42,
+          "end": 14.524
+        },
+        {
+          "w": "crawled",
+          "start": 14.617,
+          "end": 14.919
+        },
+        {
+          "w": "the",
+          "start": 14.942,
+          "end": 15.012
+        },
+        {
+          "w": "walls",
+          "start": 15.047,
+          "end": 15.36
+        },
+        {
+          "w": "to",
+          "start": 15.407,
+          "end": 15.465
+        },
+        {
+          "w": "measure",
+          "start": 15.535,
+          "end": 15.778
+        },
+        {
+          "w": "them.",
+          "start": 15.813,
+          "end": 16.103
+        },
+        {
+          "w": "Then",
+          "start": 16.254,
+          "end": 16.417
+        },
+        {
+          "w": "I",
+          "start": 16.463,
+          "end": 16.498
+        },
+        {
+          "w": "tripped.",
+          "start": 16.568,
+          "end": 17.125
+        },
+        {
+          "w": "My",
+          "start": 17.566,
+          "end": 17.694
+        },
+        {
+          "w": "face",
+          "start": 17.764,
+          "end": 18.007
+        },
+        {
+          "w": "hung",
+          "start": 18.042,
+          "end": 18.193
+        },
+        {
+          "w": "over",
+          "start": 18.251,
+          "end": 18.391
+        },
+        {
+          "w": "the",
+          "start": 18.437,
+          "end": 18.507
+        },
+        {
+          "w": "edge",
+          "start": 18.576,
+          "end": 18.751
+        },
+        {
+          "w": "of",
+          "start": 18.774,
+          "end": 18.82
+        },
+        {
+          "w": "a",
+          "start": 18.867,
+          "end": 18.89
+        },
+        {
+          "w": "pit.",
+          "start": 18.948,
+          "end": 19.807
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. You're in total darkness, and one step forward is the pit. Do you move?",
+      "start": 20.05,
+      "end": 25.52,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.05,
+          "end": 20.596
+        },
+        {
+          "w": "You're",
+          "start": 20.642,
+          "end": 20.851
+        },
+        {
+          "w": "in",
+          "start": 20.886,
+          "end": 20.944
+        },
+        {
+          "w": "total",
+          "start": 21.002,
+          "end": 21.304
+        },
+        {
+          "w": "darkness,",
+          "start": 21.374,
+          "end": 22.035
+        },
+        {
+          "w": "and",
+          "start": 22.209,
+          "end": 22.372
+        },
+        {
+          "w": "one",
+          "start": 22.453,
+          "end": 22.627
+        },
+        {
+          "w": "step",
+          "start": 22.674,
+          "end": 22.906
+        },
+        {
+          "w": "forward",
+          "start": 22.976,
+          "end": 23.301
+        },
+        {
+          "w": "is",
+          "start": 23.347,
+          "end": 23.429
+        },
+        {
+          "w": "the",
+          "start": 23.487,
+          "end": 23.556
+        },
+        {
+          "w": "pit.",
+          "start": 23.603,
+          "end": 23.986
+        },
+        {
+          "w": "Do",
+          "start": 24.369,
+          "end": 24.473
+        },
+        {
+          "w": "you",
+          "start": 24.531,
+          "end": 24.601
+        },
+        {
+          "w": "move?",
+          "start": 24.671,
+          "end": 25.53
+        }
+      ]
+    },
+    {
+      "beat": "blade",
+      "text": "I slept. I woke tied down, and above me a crescent of steel was swinging. Lower. Every swing, lower.",
+      "start": 25.75,
+      "end": 33.03,
+      "words": [
+        {
+          "w": "I",
+          "start": 25.75,
+          "end": 25.831
+        },
+        {
+          "w": "slept.",
+          "start": 25.947,
+          "end": 26.493
+        },
+        {
+          "w": "I",
+          "start": 26.772,
+          "end": 26.83
+        },
+        {
+          "w": "woke",
+          "start": 26.923,
+          "end": 27.19
+        },
+        {
+          "w": "tied",
+          "start": 27.236,
+          "end": 27.526
+        },
+        {
+          "w": "down,",
+          "start": 27.573,
+          "end": 28.026
+        },
+        {
+          "w": "and",
+          "start": 28.118,
+          "end": 28.258
+        },
+        {
+          "w": "above",
+          "start": 28.316,
+          "end": 28.583
+        },
+        {
+          "w": "me",
+          "start": 28.618,
+          "end": 28.699
+        },
+        {
+          "w": "a",
+          "start": 28.745,
+          "end": 28.78
+        },
+        {
+          "w": "crescent",
+          "start": 28.838,
+          "end": 29.198
+        },
+        {
+          "w": "of",
+          "start": 29.233,
+          "end": 29.291
+        },
+        {
+          "w": "steel",
+          "start": 29.349,
+          "end": 29.686
+        },
+        {
+          "w": "was",
+          "start": 29.755,
+          "end": 29.872
+        },
+        {
+          "w": "swinging.",
+          "start": 29.918,
+          "end": 30.475
+        },
+        {
+          "w": "Lower.",
+          "start": 30.8,
+          "end": 31.3
+        },
+        {
+          "w": "Every",
+          "start": 31.509,
+          "end": 31.787
+        },
+        {
+          "w": "swing,",
+          "start": 31.845,
+          "end": 32.252
+        },
+        {
+          "w": "lower.",
+          "start": 32.368,
+          "end": 33.041
+        }
+      ]
+    },
+    {
+      "beat": "rats",
+      "text": "They had left me meat. I smeared it on my straps. The rats came, hundreds of them, and chewed.",
+      "start": 33.15,
+      "end": 38.95,
+      "words": [
+        {
+          "w": "They",
+          "start": 33.15,
+          "end": 33.371
+        },
+        {
+          "w": "had",
+          "start": 33.405,
+          "end": 33.498
+        },
+        {
+          "w": "left",
+          "start": 33.545,
+          "end": 33.73
+        },
+        {
+          "w": "me",
+          "start": 33.789,
+          "end": 33.87
+        },
+        {
+          "w": "meat.",
+          "start": 33.939,
+          "end": 34.288
+        },
+        {
+          "w": "I",
+          "start": 34.357,
+          "end": 34.415
+        },
+        {
+          "w": "smeared",
+          "start": 34.532,
+          "end": 34.845
+        },
+        {
+          "w": "it",
+          "start": 34.88,
+          "end": 34.938
+        },
+        {
+          "w": "on",
+          "start": 34.984,
+          "end": 35.054
+        },
+        {
+          "w": "my",
+          "start": 35.1,
+          "end": 35.182
+        },
+        {
+          "w": "straps.",
+          "start": 35.251,
+          "end": 35.867
+        },
+        {
+          "w": "The",
+          "start": 36.192,
+          "end": 36.308
+        },
+        {
+          "w": "rats",
+          "start": 36.378,
+          "end": 36.645
+        },
+        {
+          "w": "came,",
+          "start": 36.691,
+          "end": 37.074
+        },
+        {
+          "w": "hundreds",
+          "start": 37.144,
+          "end": 37.504
+        },
+        {
+          "w": "of",
+          "start": 37.539,
+          "end": 37.597
+        },
+        {
+          "w": "them,",
+          "start": 37.643,
+          "end": 37.806
+        },
+        {
+          "w": "and",
+          "start": 37.829,
+          "end": 37.945
+        },
+        {
+          "w": "chewed.",
+          "start": 38.015,
+          "end": 38.955
+        }
+      ]
+    },
+    {
+      "beat": "free",
+      "text": "The straps fell. I slid away, just as the blade cut my robe. Then it rose into the ceiling.",
+      "start": 39.17,
+      "end": 45.52,
+      "words": [
+        {
+          "w": "The",
+          "start": 39.17,
+          "end": 39.298
+        },
+        {
+          "w": "straps",
+          "start": 39.344,
+          "end": 39.727
+        },
+        {
+          "w": "fell.",
+          "start": 39.797,
+          "end": 40.308
+        },
+        {
+          "w": "I",
+          "start": 40.586,
+          "end": 40.633
+        },
+        {
+          "w": "slid",
+          "start": 40.726,
+          "end": 40.97
+        },
+        {
+          "w": "away,",
+          "start": 41.004,
+          "end": 41.469
+        },
+        {
+          "w": "just",
+          "start": 41.62,
+          "end": 41.852
+        },
+        {
+          "w": "as",
+          "start": 41.898,
+          "end": 41.98
+        },
+        {
+          "w": "the",
+          "start": 42.038,
+          "end": 42.107
+        },
+        {
+          "w": "blade",
+          "start": 42.154,
+          "end": 42.49
+        },
+        {
+          "w": "cut",
+          "start": 42.537,
+          "end": 42.711
+        },
+        {
+          "w": "my",
+          "start": 42.769,
+          "end": 42.862
+        },
+        {
+          "w": "robe.",
+          "start": 42.955,
+          "end": 43.431
+        },
+        {
+          "w": "Then",
+          "start": 43.71,
+          "end": 43.884
+        },
+        {
+          "w": "it",
+          "start": 43.93,
+          "end": 43.988
+        },
+        {
+          "w": "rose",
+          "start": 44.046,
+          "end": 44.325
+        },
+        {
+          "w": "into",
+          "start": 44.348,
+          "end": 44.487
+        },
+        {
+          "w": "the",
+          "start": 44.557,
+          "end": 44.627
+        },
+        {
+          "w": "ceiling.",
+          "start": 44.662,
+          "end": 45.532
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "And the iron walls began to glow red hot. And close in. Pushing me toward the pit.",
+      "start": 45.69,
+      "end": 51.59,
+      "words": [
+        {
+          "w": "And",
+          "start": 45.69,
+          "end": 45.876
+        },
+        {
+          "w": "the",
+          "start": 45.922,
+          "end": 45.992
+        },
+        {
+          "w": "iron",
+          "start": 46.073,
+          "end": 46.329
+        },
+        {
+          "w": "walls",
+          "start": 46.387,
+          "end": 46.7
+        },
+        {
+          "w": "began",
+          "start": 46.758,
+          "end": 46.99
+        },
+        {
+          "w": "to",
+          "start": 47.048,
+          "end": 47.106
+        },
+        {
+          "w": "glow",
+          "start": 47.164,
+          "end": 47.385
+        },
+        {
+          "w": "red",
+          "start": 47.466,
+          "end": 47.64
+        },
+        {
+          "w": "hot.",
+          "start": 47.71,
+          "end": 48.175
+        },
+        {
+          "w": "And",
+          "start": 48.558,
+          "end": 48.709
+        },
+        {
+          "w": "close",
+          "start": 48.778,
+          "end": 49.069
+        },
+        {
+          "w": "in.",
+          "start": 49.127,
+          "end": 49.475
+        },
+        {
+          "w": "Pushing",
+          "start": 49.719,
+          "end": 50.044
+        },
+        {
+          "w": "me",
+          "start": 50.09,
+          "end": 50.171
+        },
+        {
+          "w": "toward",
+          "start": 50.218,
+          "end": 50.52
+        },
+        {
+          "w": "the",
+          "start": 50.566,
+          "end": 50.636
+        },
+        {
+          "w": "pit.",
+          "start": 50.671,
+          "end": 51.588
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "My foot slipped over the edge. Then, trumpets. A hand caught my arm. Toledo had fallen. I was saved.",
+      "start": 51.79,
+      "end": 59.3,
+      "words": [
+        {
+          "w": "My",
+          "start": 51.79,
+          "end": 51.929
+        },
+        {
+          "w": "foot",
+          "start": 51.999,
+          "end": 52.219
+        },
+        {
+          "w": "slipped",
+          "start": 52.277,
+          "end": 52.59
+        },
+        {
+          "w": "over",
+          "start": 52.625,
+          "end": 52.787
+        },
+        {
+          "w": "the",
+          "start": 52.834,
+          "end": 52.904
+        },
+        {
+          "w": "edge.",
+          "start": 52.985,
+          "end": 53.425
+        },
+        {
+          "w": "Then,",
+          "start": 53.704,
+          "end": 54.121
+        },
+        {
+          "w": "trumpets.",
+          "start": 54.202,
+          "end": 54.909
+        },
+        {
+          "w": "A",
+          "start": 55.419,
+          "end": 55.512
+        },
+        {
+          "w": "hand",
+          "start": 55.605,
+          "end": 55.872
+        },
+        {
+          "w": "caught",
+          "start": 55.941,
+          "end": 56.162
+        },
+        {
+          "w": "my",
+          "start": 56.207,
+          "end": 56.312
+        },
+        {
+          "w": "arm.",
+          "start": 56.393,
+          "end": 56.811
+        },
+        {
+          "w": "Toledo",
+          "start": 56.985,
+          "end": 57.402
+        },
+        {
+          "w": "had",
+          "start": 57.46,
+          "end": 57.565
+        },
+        {
+          "w": "fallen.",
+          "start": 57.623,
+          "end": 58.144
+        },
+        {
+          "w": "I",
+          "start": 58.295,
+          "end": 58.353
+        },
+        {
+          "w": "was",
+          "start": 58.423,
+          "end": 58.539
+        },
+        {
+          "w": "saved.",
+          "start": 58.585,
+          "end": 59.304
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "A blade is swinging over my chest. Every pass, it drops a little lower.",
+      "start": 59.38,
+      "end": 63.5,
+      "words": [
+        {
+          "w": "A",
+          "start": 59.38,
+          "end": 59.473
+        },
+        {
+          "w": "blade",
+          "start": 59.531,
+          "end": 59.821
+        },
+        {
+          "w": "is",
+          "start": 59.844,
+          "end": 59.914
+        },
+        {
+          "w": "swinging",
+          "start": 59.949,
+          "end": 60.274
+        },
+        {
+          "w": "over",
+          "start": 60.32,
+          "end": 60.471
+        },
+        {
+          "w": "my",
+          "start": 60.529,
+          "end": 60.622
+        },
+        {
+          "w": "chest.",
+          "start": 60.692,
+          "end": 61.156
+        },
+        {
+          "w": "Every",
+          "start": 61.4,
+          "end": 61.714
+        },
+        {
+          "w": "pass,",
+          "start": 61.772,
+          "end": 62.132
+        },
+        {
+          "w": "it",
+          "start": 62.166,
+          "end": 62.248
+        },
+        {
+          "w": "drops",
+          "start": 62.282,
+          "end": 62.55
+        },
+        {
+          "w": "a",
+          "start": 62.584,
+          "end": 62.608
+        },
+        {
+          "w": "little",
+          "start": 62.642,
+          "end": 62.863
+        },
+        {
+          "w": "lower.",
+          "start": 62.898,
+          "end": 63.513
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}
