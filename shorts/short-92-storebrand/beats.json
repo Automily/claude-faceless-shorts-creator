@@ -1,0 +1,867 @@
+{
+  "id": "short-92-storebrand",
+  "title": "The Fine Print #73: store brand vs name brand",
+  "composition": "Short92StoreBrand",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.1
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "cart": "$150/wk, half name brand = $75",
+    "swap": "25% off $75 = $18.75/wk = $975/yr",
+    "fv": "975*((1.07^10-1)/0.07) = $13,471"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You spend a hundred fifty dollars on groceries every week. Half that cart is name brands. And some are made in the same factories as the store brand.",
+      "start": 0.4,
+      "end": 9.39,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.574
+        },
+        {
+          "w": "spend",
+          "start": 0.644,
+          "end": 0.864
+        },
+        {
+          "w": "a",
+          "start": 0.899,
+          "end": 0.922
+        },
+        {
+          "w": "hundred",
+          "start": 0.992,
+          "end": 1.248
+        },
+        {
+          "w": "fifty",
+          "start": 1.306,
+          "end": 1.526
+        },
+        {
+          "w": "dollars",
+          "start": 1.573,
+          "end": 1.863
+        },
+        {
+          "w": "on",
+          "start": 1.909,
+          "end": 1.979
+        },
+        {
+          "w": "groceries",
+          "start": 2.037,
+          "end": 2.443
+        },
+        {
+          "w": "every",
+          "start": 2.513,
+          "end": 2.722
+        },
+        {
+          "w": "week.",
+          "start": 2.78,
+          "end": 3.163
+        },
+        {
+          "w": "Half",
+          "start": 3.488,
+          "end": 3.72
+        },
+        {
+          "w": "that",
+          "start": 3.767,
+          "end": 3.895
+        },
+        {
+          "w": "cart",
+          "start": 3.953,
+          "end": 4.173
+        },
+        {
+          "w": "is",
+          "start": 4.22,
+          "end": 4.301
+        },
+        {
+          "w": "name",
+          "start": 4.382,
+          "end": 4.58
+        },
+        {
+          "w": "brands.",
+          "start": 4.603,
+          "end": 5.125
+        },
+        {
+          "w": "And",
+          "start": 5.729,
+          "end": 5.88
+        },
+        {
+          "w": "some",
+          "start": 5.961,
+          "end": 6.251
+        },
+        {
+          "w": "are",
+          "start": 6.298,
+          "end": 6.414
+        },
+        {
+          "w": "made",
+          "start": 6.437,
+          "end": 6.6
+        },
+        {
+          "w": "in",
+          "start": 6.623,
+          "end": 6.681
+        },
+        {
+          "w": "the",
+          "start": 6.704,
+          "end": 6.774
+        },
+        {
+          "w": "same",
+          "start": 6.82,
+          "end": 7.076
+        },
+        {
+          "w": "factories",
+          "start": 7.122,
+          "end": 7.598
+        },
+        {
+          "w": "as",
+          "start": 7.645,
+          "end": 7.749
+        },
+        {
+          "w": "the",
+          "start": 7.796,
+          "end": 7.865
+        },
+        {
+          "w": "store",
+          "start": 7.912,
+          "end": 8.167
+        },
+        {
+          "w": "brand.",
+          "start": 8.19,
+          "end": 9.409
+        }
+      ]
+    },
+    {
+      "beat": "cheaper",
+      "text": "Store brands usually run twenty to thirty percent cheaper. Same aisle. Often the same ingredients.",
+      "start": 9.56,
+      "end": 17.35,
+      "words": [
+        {
+          "w": "Store",
+          "start": 9.56,
+          "end": 9.908
+        },
+        {
+          "w": "brands",
+          "start": 9.943,
+          "end": 10.233
+        },
+        {
+          "w": "usually",
+          "start": 10.291,
+          "end": 10.57
+        },
+        {
+          "w": "run",
+          "start": 10.628,
+          "end": 10.791
+        },
+        {
+          "w": "twenty",
+          "start": 10.837,
+          "end": 11.104
+        },
+        {
+          "w": "to",
+          "start": 11.139,
+          "end": 11.185
+        },
+        {
+          "w": "thirty",
+          "start": 11.243,
+          "end": 11.464
+        },
+        {
+          "w": "percent",
+          "start": 11.51,
+          "end": 11.789
+        },
+        {
+          "w": "cheaper.",
+          "start": 11.836,
+          "end": 12.358
+        },
+        {
+          "w": "Same",
+          "start": 13.31,
+          "end": 13.623
+        },
+        {
+          "w": "aisle.",
+          "start": 13.647,
+          "end": 14.041
+        },
+        {
+          "w": "Often",
+          "start": 14.738,
+          "end": 15.179
+        },
+        {
+          "w": "the",
+          "start": 15.272,
+          "end": 15.4
+        },
+        {
+          "w": "same",
+          "start": 15.469,
+          "end": 15.737
+        },
+        {
+          "w": "ingredients.",
+          "start": 15.771,
+          "end": 17.362
+        }
+      ]
+    },
+    {
+      "beat": "swap",
+      "text": "Swap just the name-brand half. At twenty-five percent off, that's about nineteen dollars a week.",
+      "start": 17.57,
+      "end": 23.83,
+      "words": [
+        {
+          "w": "Swap",
+          "start": 17.57,
+          "end": 17.976
+        },
+        {
+          "w": "just",
+          "start": 18.046,
+          "end": 18.232
+        },
+        {
+          "w": "the",
+          "start": 18.267,
+          "end": 18.336
+        },
+        {
+          "w": "name-brand",
+          "start": 18.406,
+          "end": 18.894
+        },
+        {
+          "w": "half.",
+          "start": 18.963,
+          "end": 19.439
+        },
+        {
+          "w": "At",
+          "start": 20.136,
+          "end": 20.298
+        },
+        {
+          "w": "twenty-five",
+          "start": 20.322,
+          "end": 20.832
+        },
+        {
+          "w": "percent",
+          "start": 20.856,
+          "end": 21.169
+        },
+        {
+          "w": "off,",
+          "start": 21.216,
+          "end": 21.413
+        },
+        {
+          "w": "that's",
+          "start": 21.436,
+          "end": 21.645
+        },
+        {
+          "w": "about",
+          "start": 21.68,
+          "end": 21.912
+        },
+        {
+          "w": "nineteen",
+          "start": 21.982,
+          "end": 22.377
+        },
+        {
+          "w": "dollars",
+          "start": 22.423,
+          "end": 22.713
+        },
+        {
+          "w": "a",
+          "start": 22.748,
+          "end": 22.771
+        },
+        {
+          "w": "week.",
+          "start": 22.829,
+          "end": 23.839
+        }
+      ]
+    },
+    {
+      "beat": "small",
+      "text": "Nineteen dollars won't change your life. It's a lunch. But a year of it is nine seventy-five.",
+      "start": 24.12,
+      "end": 29.87,
+      "words": [
+        {
+          "w": "Nineteen",
+          "start": 24.12,
+          "end": 24.515
+        },
+        {
+          "w": "dollars",
+          "start": 24.561,
+          "end": 24.828
+        },
+        {
+          "w": "won't",
+          "start": 24.863,
+          "end": 25.014
+        },
+        {
+          "w": "change",
+          "start": 25.049,
+          "end": 25.235
+        },
+        {
+          "w": "your",
+          "start": 25.258,
+          "end": 25.351
+        },
+        {
+          "w": "life.",
+          "start": 25.385,
+          "end": 25.583
+        },
+        {
+          "w": "It's",
+          "start": 25.606,
+          "end": 25.734
+        },
+        {
+          "w": "a",
+          "start": 25.769,
+          "end": 25.792
+        },
+        {
+          "w": "lunch.",
+          "start": 25.827,
+          "end": 26.198
+        },
+        {
+          "w": "But",
+          "start": 27.15,
+          "end": 27.313
+        },
+        {
+          "w": "a",
+          "start": 27.348,
+          "end": 27.371
+        },
+        {
+          "w": "year",
+          "start": 27.44,
+          "end": 27.615
+        },
+        {
+          "w": "of",
+          "start": 27.649,
+          "end": 27.707
+        },
+        {
+          "w": "it",
+          "start": 27.754,
+          "end": 27.835
+        },
+        {
+          "w": "is",
+          "start": 27.893,
+          "end": 27.998
+        },
+        {
+          "w": "nine",
+          "start": 28.091,
+          "end": 28.334
+        },
+        {
+          "w": "seventy-five.",
+          "start": 28.381,
+          "end": 29.879
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. Nine seventy-five a year, invested for ten years at seven percent. What does it grow to?",
+      "start": 30.19,
+      "end": 37.66,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 30.19,
+          "end": 30.736
+        },
+        {
+          "w": "Nine",
+          "start": 31.548,
+          "end": 31.804
+        },
+        {
+          "w": "seventy-five",
+          "start": 31.839,
+          "end": 32.419
+        },
+        {
+          "w": "a",
+          "start": 32.454,
+          "end": 32.477
+        },
+        {
+          "w": "year,",
+          "start": 32.547,
+          "end": 32.918
+        },
+        {
+          "w": "invested",
+          "start": 33.127,
+          "end": 33.557
+        },
+        {
+          "w": "for",
+          "start": 33.592,
+          "end": 33.685
+        },
+        {
+          "w": "ten",
+          "start": 33.731,
+          "end": 33.894
+        },
+        {
+          "w": "years",
+          "start": 33.952,
+          "end": 34.149
+        },
+        {
+          "w": "at",
+          "start": 34.195,
+          "end": 34.265
+        },
+        {
+          "w": "seven",
+          "start": 34.312,
+          "end": 34.544
+        },
+        {
+          "w": "percent.",
+          "start": 34.59,
+          "end": 35.113
+        },
+        {
+          "w": "What",
+          "start": 36.065,
+          "end": 36.216
+        },
+        {
+          "w": "does",
+          "start": 36.239,
+          "end": 36.332
+        },
+        {
+          "w": "it",
+          "start": 36.367,
+          "end": 36.413
+        },
+        {
+          "w": "grow",
+          "start": 36.448,
+          "end": 36.599
+        },
+        {
+          "w": "to?",
+          "start": 36.645,
+          "end": 37.667
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "About thirteen and a half thousand dollars. From cereal, pasta, and paper towels.",
+      "start": 37.91,
+      "end": 43.29,
+      "words": [
+        {
+          "w": "About",
+          "start": 37.91,
+          "end": 38.189
+        },
+        {
+          "w": "thirteen",
+          "start": 38.235,
+          "end": 38.63
+        },
+        {
+          "w": "and",
+          "start": 38.665,
+          "end": 38.734
+        },
+        {
+          "w": "a",
+          "start": 38.769,
+          "end": 38.792
+        },
+        {
+          "w": "half",
+          "start": 38.85,
+          "end": 39.013
+        },
+        {
+          "w": "thousand",
+          "start": 39.048,
+          "end": 39.361
+        },
+        {
+          "w": "dollars.",
+          "start": 39.408,
+          "end": 39.93
+        },
+        {
+          "w": "From",
+          "start": 40.255,
+          "end": 40.429
+        },
+        {
+          "w": "cereal,",
+          "start": 40.499,
+          "end": 41.091
+        },
+        {
+          "w": "pasta,",
+          "start": 41.184,
+          "end": 41.799
+        },
+        {
+          "w": "and",
+          "start": 41.857,
+          "end": 42.008
+        },
+        {
+          "w": "paper",
+          "start": 42.078,
+          "end": 42.345
+        },
+        {
+          "w": "towels.",
+          "start": 42.403,
+          "end": 43.297
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "text": "Same food. Plainer box. Different price.",
+      "start": 43.63,
+      "end": 47.38,
+      "words": [
+        {
+          "w": "Same",
+          "start": 43.63,
+          "end": 43.943
+        },
+        {
+          "w": "food.",
+          "start": 44.002,
+          "end": 44.408
+        },
+        {
+          "w": "Plainer",
+          "start": 44.849,
+          "end": 45.174
+        },
+        {
+          "w": "box.",
+          "start": 45.232,
+          "end": 45.731
+        },
+        {
+          "w": "Different",
+          "start": 45.824,
+          "end": 46.149
+        },
+        {
+          "w": "price.",
+          "start": 46.184,
+          "end": 47.392
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. Not everything is equal. If you hate the store-brand coffee, keep yours.",
+      "start": 47.79,
+      "end": 54.61,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 47.79,
+          "end": 48.08
+        },
+        {
+          "w": "the",
+          "start": 48.115,
+          "end": 48.185
+        },
+        {
+          "w": "fine",
+          "start": 48.231,
+          "end": 48.498
+        },
+        {
+          "w": "print.",
+          "start": 48.545,
+          "end": 49.009
+        },
+        {
+          "w": "Not",
+          "start": 49.706,
+          "end": 49.903
+        },
+        {
+          "w": "everything",
+          "start": 49.949,
+          "end": 50.298
+        },
+        {
+          "w": "is",
+          "start": 50.356,
+          "end": 50.437
+        },
+        {
+          "w": "equal.",
+          "start": 50.495,
+          "end": 50.971
+        },
+        {
+          "w": "If",
+          "start": 51.215,
+          "end": 51.354
+        },
+        {
+          "w": "you",
+          "start": 51.401,
+          "end": 51.482
+        },
+        {
+          "w": "hate",
+          "start": 51.552,
+          "end": 51.737
+        },
+        {
+          "w": "the",
+          "start": 51.761,
+          "end": 51.83
+        },
+        {
+          "w": "store-brand",
+          "start": 51.865,
+          "end": 52.399
+        },
+        {
+          "w": "coffee,",
+          "start": 52.469,
+          "end": 52.98
+        },
+        {
+          "w": "keep",
+          "start": 53.154,
+          "end": 53.374
+        },
+        {
+          "w": "yours.",
+          "start": 53.421,
+          "end": 54.617
+        }
+      ]
+    },
+    {
+      "beat": "read",
+      "text": "Compare the ingredients side by side. Swap where they match. Keep the few you'd really miss.",
+      "start": 54.88,
+      "end": 60.4,
+      "words": [
+        {
+          "w": "Compare",
+          "start": 54.88,
+          "end": 55.31
+        },
+        {
+          "w": "the",
+          "start": 55.333,
+          "end": 55.402
+        },
+        {
+          "w": "ingredients",
+          "start": 55.449,
+          "end": 55.937
+        },
+        {
+          "w": "side",
+          "start": 55.96,
+          "end": 56.204
+        },
+        {
+          "w": "by",
+          "start": 56.238,
+          "end": 56.343
+        },
+        {
+          "w": "side.",
+          "start": 56.424,
+          "end": 56.865
+        },
+        {
+          "w": "Swap",
+          "start": 57.19,
+          "end": 57.481
+        },
+        {
+          "w": "where",
+          "start": 57.527,
+          "end": 57.655
+        },
+        {
+          "w": "they",
+          "start": 57.69,
+          "end": 57.806
+        },
+        {
+          "w": "match.",
+          "start": 57.864,
+          "end": 58.282
+        },
+        {
+          "w": "Keep",
+          "start": 58.665,
+          "end": 58.885
+        },
+        {
+          "w": "the",
+          "start": 58.932,
+          "end": 59.002
+        },
+        {
+          "w": "few",
+          "start": 59.06,
+          "end": 59.222
+        },
+        {
+          "w": "you'd",
+          "start": 59.269,
+          "end": 59.408
+        },
+        {
+          "w": "really",
+          "start": 59.443,
+          "end": 59.652
+        },
+        {
+          "w": "miss.",
+          "start": 59.698,
+          "end": 60.406
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "You spend a hundred fifty dollars on groceries every week.",
+      "start": 60.73,
+      "end": 63.74,
+      "words": [
+        {
+          "w": "You",
+          "start": 60.73,
+          "end": 60.869
+        },
+        {
+          "w": "spend",
+          "start": 60.939,
+          "end": 61.171
+        },
+        {
+          "w": "a",
+          "start": 61.218,
+          "end": 61.241
+        },
+        {
+          "w": "hundred",
+          "start": 61.31,
+          "end": 61.543
+        },
+        {
+          "w": "fifty",
+          "start": 61.601,
+          "end": 61.833
+        },
+        {
+          "w": "dollars",
+          "start": 61.879,
+          "end": 62.181
+        },
+        {
+          "w": "on",
+          "start": 62.239,
+          "end": 62.309
+        },
+        {
+          "w": "groceries",
+          "start": 62.379,
+          "end": 62.843
+        },
+        {
+          "w": "every",
+          "start": 62.889,
+          "end": 63.075
+        },
+        {
+          "w": "week.",
+          "start": 63.133,
+          "end": 63.749
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

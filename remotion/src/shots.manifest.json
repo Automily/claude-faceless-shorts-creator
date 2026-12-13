@@ -744,6 +744,14 @@
   "transparent": false
  },
  {
+  "id": "Short92StoreBrand",
+  "durationInSeconds": 65.1,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "StyleSamples",
   "durationInSeconds": 4,
   "fps": 30,
