@@ -1064,6 +1064,14 @@
   "transparent": false
  },
  {
+  "id": "Tale43Snake",
+  "durationInSeconds": 63.1,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale5RobberBridegroom",
   "durationInSeconds": 80.5,
   "fps": 30,
