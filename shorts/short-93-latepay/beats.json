@@ -1,0 +1,883 @@
+{
+  "id": "short-93-latepay",
+  "title": "The Fine Print #74: one late credit card payment",
+  "composition": "Short93LatePay",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.8
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "fee": "up to ~$40 (US safe-harbor late fee ~$32-41)",
+    "penalty": "21% -> 29.99% on $5,000 = +$37.46/mo",
+    "six_months": "6 x 37.46 = $224.75 + $40 = ~$265",
+    "report": "reported once 30+ days late; stays up to 7 years"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You forgot one credit card payment. Just one. You've never been late before. Here's what that costs.",
+      "start": 0.4,
+      "end": 7.63,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "forgot",
+          "start": 0.655,
+          "end": 0.992
+        },
+        {
+          "w": "one",
+          "start": 1.073,
+          "end": 1.271
+        },
+        {
+          "w": "credit",
+          "start": 1.317,
+          "end": 1.561
+        },
+        {
+          "w": "card",
+          "start": 1.596,
+          "end": 1.805
+        },
+        {
+          "w": "payment.",
+          "start": 1.84,
+          "end": 2.292
+        },
+        {
+          "w": "Just",
+          "start": 2.734,
+          "end": 2.954
+        },
+        {
+          "w": "one.",
+          "start": 3.035,
+          "end": 3.384
+        },
+        {
+          "w": "You've",
+          "start": 3.767,
+          "end": 3.964
+        },
+        {
+          "w": "never",
+          "start": 3.999,
+          "end": 4.162
+        },
+        {
+          "w": "been",
+          "start": 4.208,
+          "end": 4.336
+        },
+        {
+          "w": "late",
+          "start": 4.382,
+          "end": 4.533
+        },
+        {
+          "w": "before.",
+          "start": 4.568,
+          "end": 5.009
+        },
+        {
+          "w": "Here's",
+          "start": 5.45,
+          "end": 5.671
+        },
+        {
+          "w": "what",
+          "start": 5.694,
+          "end": 5.799
+        },
+        {
+          "w": "that",
+          "start": 5.822,
+          "end": 5.95
+        },
+        {
+          "w": "costs.",
+          "start": 6.019,
+          "end": 7.645
+        }
+      ]
+    },
+    {
+      "beat": "fee",
+      "text": "First, the late fee. Up to about forty dollars, the day after it's due.",
+      "start": 8.03,
+      "end": 12.48,
+      "words": [
+        {
+          "w": "First,",
+          "start": 8.03,
+          "end": 8.402
+        },
+        {
+          "w": "the",
+          "start": 8.46,
+          "end": 8.552
+        },
+        {
+          "w": "late",
+          "start": 8.599,
+          "end": 8.796
+        },
+        {
+          "w": "fee.",
+          "start": 8.831,
+          "end": 9.214
+        },
+        {
+          "w": "Up",
+          "start": 9.597,
+          "end": 9.737
+        },
+        {
+          "w": "to",
+          "start": 9.783,
+          "end": 9.841
+        },
+        {
+          "w": "about",
+          "start": 9.911,
+          "end": 10.131
+        },
+        {
+          "w": "forty",
+          "start": 10.213,
+          "end": 10.48
+        },
+        {
+          "w": "dollars,",
+          "start": 10.526,
+          "end": 10.909
+        },
+        {
+          "w": "the",
+          "start": 10.932,
+          "end": 11.002
+        },
+        {
+          "w": "day",
+          "start": 11.049,
+          "end": 11.176
+        },
+        {
+          "w": "after",
+          "start": 11.223,
+          "end": 11.409
+        },
+        {
+          "w": "it's",
+          "start": 11.455,
+          "end": 11.583
+        },
+        {
+          "w": "due.",
+          "start": 11.629,
+          "end": 12.488
+        }
+      ]
+    },
+    {
+      "beat": "penalty",
+      "text": "Then the fine print kicks in. Your twenty-one percent rate can jump to a penalty rate. Almost thirty percent.",
+      "start": 12.94,
+      "end": 19.06,
+      "words": [
+        {
+          "w": "Then",
+          "start": 12.94,
+          "end": 13.161
+        },
+        {
+          "w": "the",
+          "start": 13.207,
+          "end": 13.277
+        },
+        {
+          "w": "fine",
+          "start": 13.323,
+          "end": 13.555
+        },
+        {
+          "w": "print",
+          "start": 13.59,
+          "end": 13.799
+        },
+        {
+          "w": "kicks",
+          "start": 13.846,
+          "end": 14.101
+        },
+        {
+          "w": "in.",
+          "start": 14.147,
+          "end": 14.414
+        },
+        {
+          "w": "Your",
+          "start": 14.74,
+          "end": 14.937
+        },
+        {
+          "w": "twenty-one",
+          "start": 14.983,
+          "end": 15.355
+        },
+        {
+          "w": "percent",
+          "start": 15.39,
+          "end": 15.692
+        },
+        {
+          "w": "rate",
+          "start": 15.75,
+          "end": 15.935
+        },
+        {
+          "w": "can",
+          "start": 15.97,
+          "end": 16.075
+        },
+        {
+          "w": "jump",
+          "start": 16.133,
+          "end": 16.295
+        },
+        {
+          "w": "to",
+          "start": 16.342,
+          "end": 16.388
+        },
+        {
+          "w": "a",
+          "start": 16.469,
+          "end": 16.493
+        },
+        {
+          "w": "penalty",
+          "start": 16.551,
+          "end": 16.899
+        },
+        {
+          "w": "rate.",
+          "start": 16.957,
+          "end": 17.259
+        },
+        {
+          "w": "Almost",
+          "start": 17.503,
+          "end": 17.851
+        },
+        {
+          "w": "thirty",
+          "start": 17.897,
+          "end": 18.141
+        },
+        {
+          "w": "percent.",
+          "start": 18.199,
+          "end": 19.07
+        }
+      ]
+    },
+    {
+      "beat": "monthly",
+      "text": "On a five thousand dollar balance, that's about thirty-seven dollars more interest. Every month.",
+      "start": 19.47,
+      "end": 25.6,
+      "words": [
+        {
+          "w": "On",
+          "start": 19.47,
+          "end": 19.679
+        },
+        {
+          "w": "a",
+          "start": 19.714,
+          "end": 19.737
+        },
+        {
+          "w": "five",
+          "start": 19.795,
+          "end": 20.062
+        },
+        {
+          "w": "thousand",
+          "start": 20.097,
+          "end": 20.434
+        },
+        {
+          "w": "dollar",
+          "start": 20.468,
+          "end": 20.712
+        },
+        {
+          "w": "balance,",
+          "start": 20.77,
+          "end": 21.153
+        },
+        {
+          "w": "that's",
+          "start": 21.177,
+          "end": 21.362
+        },
+        {
+          "w": "about",
+          "start": 21.397,
+          "end": 21.629
+        },
+        {
+          "w": "thirty-seven",
+          "start": 21.688,
+          "end": 22.21
+        },
+        {
+          "w": "dollars",
+          "start": 22.245,
+          "end": 22.523
+        },
+        {
+          "w": "more",
+          "start": 22.593,
+          "end": 22.767
+        },
+        {
+          "w": "interest.",
+          "start": 22.825,
+          "end": 23.359
+        },
+        {
+          "w": "Every",
+          "start": 24.056,
+          "end": 24.346
+        },
+        {
+          "w": "month.",
+          "start": 24.404,
+          "end": 25.6
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. The penalty rate lasts at least six months. Plus the fee. What did one forgotten payment cost?",
+      "start": 26.01,
+      "end": 33.85,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 26.01,
+          "end": 26.579
+        },
+        {
+          "w": "The",
+          "start": 27.275,
+          "end": 27.392
+        },
+        {
+          "w": "penalty",
+          "start": 27.438,
+          "end": 27.775
+        },
+        {
+          "w": "rate",
+          "start": 27.833,
+          "end": 28.019
+        },
+        {
+          "w": "lasts",
+          "start": 28.053,
+          "end": 28.309
+        },
+        {
+          "w": "at",
+          "start": 28.344,
+          "end": 28.402
+        },
+        {
+          "w": "least",
+          "start": 28.448,
+          "end": 28.611
+        },
+        {
+          "w": "six",
+          "start": 28.645,
+          "end": 28.831
+        },
+        {
+          "w": "months.",
+          "start": 28.912,
+          "end": 29.389
+        },
+        {
+          "w": "Plus",
+          "start": 29.992,
+          "end": 30.271
+        },
+        {
+          "w": "the",
+          "start": 30.317,
+          "end": 30.387
+        },
+        {
+          "w": "fee.",
+          "start": 30.433,
+          "end": 30.828
+        },
+        {
+          "w": "What",
+          "start": 31.641,
+          "end": 31.815
+        },
+        {
+          "w": "did",
+          "start": 31.85,
+          "end": 31.954
+        },
+        {
+          "w": "one",
+          "start": 32.024,
+          "end": 32.198
+        },
+        {
+          "w": "forgotten",
+          "start": 32.245,
+          "end": 32.593
+        },
+        {
+          "w": "payment",
+          "start": 32.639,
+          "end": 32.93
+        },
+        {
+          "w": "cost?",
+          "start": 32.976,
+          "end": 33.858
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "About two hundred sixty-five dollars. For one missed date.",
+      "start": 34.22,
+      "end": 38.44,
+      "words": [
+        {
+          "w": "About",
+          "start": 34.22,
+          "end": 34.522
+        },
+        {
+          "w": "two",
+          "start": 34.557,
+          "end": 34.661
+        },
+        {
+          "w": "hundred",
+          "start": 34.696,
+          "end": 34.893
+        },
+        {
+          "w": "sixty-five",
+          "start": 34.928,
+          "end": 35.358
+        },
+        {
+          "w": "dollars.",
+          "start": 35.393,
+          "end": 35.903
+        },
+        {
+          "w": "For",
+          "start": 36.716,
+          "end": 36.867
+        },
+        {
+          "w": "one",
+          "start": 36.937,
+          "end": 37.146
+        },
+        {
+          "w": "missed",
+          "start": 37.181,
+          "end": 37.436
+        },
+        {
+          "w": "date.",
+          "start": 37.506,
+          "end": 38.446
+        }
+      ]
+    },
+    {
+      "beat": "report",
+      "text": "And if it hits thirty days late, it goes on your credit report. That can follow you for seven years.",
+      "start": 38.9,
+      "end": 44.52,
+      "words": [
+        {
+          "w": "And",
+          "start": 38.9,
+          "end": 39.039
+        },
+        {
+          "w": "if",
+          "start": 39.086,
+          "end": 39.144
+        },
+        {
+          "w": "it",
+          "start": 39.179,
+          "end": 39.225
+        },
+        {
+          "w": "hits",
+          "start": 39.26,
+          "end": 39.422
+        },
+        {
+          "w": "thirty",
+          "start": 39.457,
+          "end": 39.678
+        },
+        {
+          "w": "days",
+          "start": 39.713,
+          "end": 39.887
+        },
+        {
+          "w": "late,",
+          "start": 39.945,
+          "end": 40.224
+        },
+        {
+          "w": "it",
+          "start": 40.27,
+          "end": 40.386
+        },
+        {
+          "w": "goes",
+          "start": 40.433,
+          "end": 40.607
+        },
+        {
+          "w": "on",
+          "start": 40.641,
+          "end": 40.711
+        },
+        {
+          "w": "your",
+          "start": 40.746,
+          "end": 40.839
+        },
+        {
+          "w": "credit",
+          "start": 40.874,
+          "end": 41.083
+        },
+        {
+          "w": "report.",
+          "start": 41.118,
+          "end": 41.547
+        },
+        {
+          "w": "That",
+          "start": 42.151,
+          "end": 42.348
+        },
+        {
+          "w": "can",
+          "start": 42.395,
+          "end": 42.499
+        },
+        {
+          "w": "follow",
+          "start": 42.546,
+          "end": 42.778
+        },
+        {
+          "w": "you",
+          "start": 42.836,
+          "end": 42.917
+        },
+        {
+          "w": "for",
+          "start": 42.987,
+          "end": 43.114
+        },
+        {
+          "w": "seven",
+          "start": 43.196,
+          "end": 43.498
+        },
+        {
+          "w": "years.",
+          "start": 43.556,
+          "end": 44.519
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. Under thirty days? Pay it today. Then call and ask them to waive the fee. First-timers often get it.",
+      "start": 44.96,
+      "end": 54.52,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 44.96,
+          "end": 45.239
+        },
+        {
+          "w": "the",
+          "start": 45.262,
+          "end": 45.332
+        },
+        {
+          "w": "fine",
+          "start": 45.366,
+          "end": 45.587
+        },
+        {
+          "w": "print.",
+          "start": 45.622,
+          "end": 45.993
+        },
+        {
+          "w": "Under",
+          "start": 46.69,
+          "end": 46.934
+        },
+        {
+          "w": "thirty",
+          "start": 47.003,
+          "end": 47.294
+        },
+        {
+          "w": "days?",
+          "start": 47.363,
+          "end": 47.886
+        },
+        {
+          "w": "Pay",
+          "start": 48.269,
+          "end": 48.478
+        },
+        {
+          "w": "it",
+          "start": 48.524,
+          "end": 48.594
+        },
+        {
+          "w": "today.",
+          "start": 48.629,
+          "end": 49.082
+        },
+        {
+          "w": "Then",
+          "start": 49.685,
+          "end": 49.883
+        },
+        {
+          "w": "call",
+          "start": 49.952,
+          "end": 50.208
+        },
+        {
+          "w": "and",
+          "start": 50.266,
+          "end": 50.335
+        },
+        {
+          "w": "ask",
+          "start": 50.393,
+          "end": 50.556
+        },
+        {
+          "w": "them",
+          "start": 50.602,
+          "end": 50.707
+        },
+        {
+          "w": "to",
+          "start": 50.753,
+          "end": 50.8
+        },
+        {
+          "w": "waive",
+          "start": 50.869,
+          "end": 51.078
+        },
+        {
+          "w": "the",
+          "start": 51.102,
+          "end": 51.171
+        },
+        {
+          "w": "fee.",
+          "start": 51.218,
+          "end": 51.566
+        },
+        {
+          "w": "First-timers",
+          "start": 52.379,
+          "end": 52.971
+        },
+        {
+          "w": "often",
+          "start": 53.064,
+          "end": 53.366
+        },
+        {
+          "w": "get",
+          "start": 53.424,
+          "end": 53.563
+        },
+        {
+          "w": "it.",
+          "start": 53.598,
+          "end": 54.527
+        }
+      ]
+    },
+    {
+      "beat": "auto",
+      "text": "Then set autopay for at least the minimum. So forgetting never costs you again.",
+      "start": 54.84,
+      "end": 60.13,
+      "words": [
+        {
+          "w": "Then",
+          "start": 54.84,
+          "end": 55.13
+        },
+        {
+          "w": "set",
+          "start": 55.223,
+          "end": 55.42
+        },
+        {
+          "w": "autopay",
+          "start": 55.49,
+          "end": 55.931
+        },
+        {
+          "w": "for",
+          "start": 55.989,
+          "end": 56.094
+        },
+        {
+          "w": "at",
+          "start": 56.129,
+          "end": 56.187
+        },
+        {
+          "w": "least",
+          "start": 56.233,
+          "end": 56.431
+        },
+        {
+          "w": "the",
+          "start": 56.465,
+          "end": 56.535
+        },
+        {
+          "w": "minimum.",
+          "start": 56.57,
+          "end": 57.058
+        },
+        {
+          "w": "So",
+          "start": 57.499,
+          "end": 57.766
+        },
+        {
+          "w": "forgetting",
+          "start": 57.882,
+          "end": 58.311
+        },
+        {
+          "w": "never",
+          "start": 58.369,
+          "end": 58.555
+        },
+        {
+          "w": "costs",
+          "start": 58.613,
+          "end": 58.892
+        },
+        {
+          "w": "you",
+          "start": 58.927,
+          "end": 59.02
+        },
+        {
+          "w": "again.",
+          "start": 59.078,
+          "end": 60.134
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "You forgot one credit card payment. Just one.",
+      "start": 60.56,
+      "end": 63.39,
+      "words": [
+        {
+          "w": "You",
+          "start": 60.56,
+          "end": 60.699
+        },
+        {
+          "w": "forgot",
+          "start": 60.781,
+          "end": 61.082
+        },
+        {
+          "w": "one",
+          "start": 61.164,
+          "end": 61.349
+        },
+        {
+          "w": "credit",
+          "start": 61.396,
+          "end": 61.64
+        },
+        {
+          "w": "card",
+          "start": 61.675,
+          "end": 61.872
+        },
+        {
+          "w": "payment.",
+          "start": 61.918,
+          "end": 62.336
+        },
+        {
+          "w": "Just",
+          "start": 62.464,
+          "end": 62.685
+        },
+        {
+          "w": "one.",
+          "start": 62.766,
+          "end": 63.393
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

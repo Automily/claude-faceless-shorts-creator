@@ -752,6 +752,14 @@
   "transparent": false
  },
  {
+  "id": "Short93LatePay",
+  "durationInSeconds": 64.8,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "StyleSamples",
   "durationInSeconds": 4,
   "fps": 30,
