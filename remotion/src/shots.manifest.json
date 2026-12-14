@@ -784,6 +784,14 @@
   "transparent": false
  },
  {
+  "id": "Short97Fees",
+  "durationInSeconds": 65,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "StyleSamples",
   "durationInSeconds": 4,
   "fps": 30,

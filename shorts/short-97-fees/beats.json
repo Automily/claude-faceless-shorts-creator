@@ -1,0 +1,902 @@
+{
+  "id": "short-97-fees",
+  "title": "The Fine Print #78: fund expense ratio",
+  "composition": "Short97Fees",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.0
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "high_fee": "$500/mo x 360 mo at 6.0% net (7% - 1%) = ~$502,258",
+    "low_fee": "at 6.95% net (7% - 0.05%) = ~$604,002",
+    "difference": "~$101,744"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "start": 0.4,
+      "end": 7.5,
+      "text": "You put five hundred dollars a month into a fund at work. The fee line says one percent. Sounds like nothing.",
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "put",
+          "start": 0.632,
+          "end": 0.795
+        },
+        {
+          "w": "five",
+          "start": 0.853,
+          "end": 1.097
+        },
+        {
+          "w": "hundred",
+          "start": 1.12,
+          "end": 1.329
+        },
+        {
+          "w": "dollars",
+          "start": 1.352,
+          "end": 1.631
+        },
+        {
+          "w": "a",
+          "start": 1.677,
+          "end": 1.7
+        },
+        {
+          "w": "month",
+          "start": 1.747,
+          "end": 1.933
+        },
+        {
+          "w": "into",
+          "start": 1.979,
+          "end": 2.118
+        },
+        {
+          "w": "a",
+          "start": 2.211,
+          "end": 2.234
+        },
+        {
+          "w": "fund",
+          "start": 2.316,
+          "end": 2.548
+        },
+        {
+          "w": "at",
+          "start": 2.594,
+          "end": 2.652
+        },
+        {
+          "w": "work.",
+          "start": 2.71,
+          "end": 3.105
+        },
+        {
+          "w": "The",
+          "start": 3.546,
+          "end": 3.674
+        },
+        {
+          "w": "fee",
+          "start": 3.732,
+          "end": 3.906
+        },
+        {
+          "w": "line",
+          "start": 3.941,
+          "end": 4.185
+        },
+        {
+          "w": "says",
+          "start": 4.22,
+          "end": 4.452
+        },
+        {
+          "w": "one",
+          "start": 4.603,
+          "end": 4.835
+        },
+        {
+          "w": "percent.",
+          "start": 4.881,
+          "end": 5.497
+        },
+        {
+          "w": "Sounds",
+          "start": 6.193,
+          "end": 6.484
+        },
+        {
+          "w": "like",
+          "start": 6.518,
+          "end": 6.646
+        },
+        {
+          "w": "nothing.",
+          "start": 6.681,
+          "end": 7.505
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "start": 7.68,
+      "end": 13.99,
+      "text": "That's the expense ratio. A cut of your whole balance, every year, good year or bad.",
+      "words": [
+        {
+          "w": "That's",
+          "start": 7.68,
+          "end": 7.97
+        },
+        {
+          "w": "the",
+          "start": 8.017,
+          "end": 8.098
+        },
+        {
+          "w": "expense",
+          "start": 8.156,
+          "end": 8.539
+        },
+        {
+          "w": "ratio.",
+          "start": 8.586,
+          "end": 9.143
+        },
+        {
+          "w": "A",
+          "start": 9.839,
+          "end": 9.921
+        },
+        {
+          "w": "cut",
+          "start": 9.99,
+          "end": 10.141
+        },
+        {
+          "w": "of",
+          "start": 10.188,
+          "end": 10.234
+        },
+        {
+          "w": "your",
+          "start": 10.281,
+          "end": 10.408
+        },
+        {
+          "w": "whole",
+          "start": 10.455,
+          "end": 10.641
+        },
+        {
+          "w": "balance,",
+          "start": 10.675,
+          "end": 11.151
+        },
+        {
+          "w": "every",
+          "start": 11.267,
+          "end": 11.535
+        },
+        {
+          "w": "year,",
+          "start": 11.581,
+          "end": 11.906
+        },
+        {
+          "w": "good",
+          "start": 12.08,
+          "end": 12.289
+        },
+        {
+          "w": "year",
+          "start": 12.336,
+          "end": 12.556
+        },
+        {
+          "w": "or",
+          "start": 12.672,
+          "end": 12.823
+        },
+        {
+          "w": "bad.",
+          "start": 12.893,
+          "end": 13.996
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "start": 14.22,
+      "end": 19.46,
+      "text": "Over thirty years at seven percent, that one percent leaves you around five hundred thousand.",
+      "words": [
+        {
+          "w": "Over",
+          "start": 14.22,
+          "end": 14.499
+        },
+        {
+          "w": "thirty",
+          "start": 14.568,
+          "end": 14.847
+        },
+        {
+          "w": "years",
+          "start": 14.893,
+          "end": 15.137
+        },
+        {
+          "w": "at",
+          "start": 15.184,
+          "end": 15.265
+        },
+        {
+          "w": "seven",
+          "start": 15.335,
+          "end": 15.59
+        },
+        {
+          "w": "percent,",
+          "start": 15.648,
+          "end": 16.136
+        },
+        {
+          "w": "that",
+          "start": 16.345,
+          "end": 16.565
+        },
+        {
+          "w": "one",
+          "start": 16.635,
+          "end": 16.809
+        },
+        {
+          "w": "percent",
+          "start": 16.855,
+          "end": 17.169
+        },
+        {
+          "w": "leaves",
+          "start": 17.227,
+          "end": 17.413
+        },
+        {
+          "w": "you",
+          "start": 17.448,
+          "end": 17.517
+        },
+        {
+          "w": "around",
+          "start": 17.564,
+          "end": 17.784
+        },
+        {
+          "w": "five",
+          "start": 17.842,
+          "end": 18.063
+        },
+        {
+          "w": "hundred",
+          "start": 18.086,
+          "end": 18.307
+        },
+        {
+          "w": "thousand.",
+          "start": 18.33,
+          "end": 19.468
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "start": 19.74,
+      "end": 27.29,
+      "text": "A plain index fund can charge five hundredths of a percent. Same five hundred a month. About six hundred thousand.",
+      "words": [
+        {
+          "w": "A",
+          "start": 19.74,
+          "end": 19.833
+        },
+        {
+          "w": "plain",
+          "start": 19.903,
+          "end": 20.135
+        },
+        {
+          "w": "index",
+          "start": 20.204,
+          "end": 20.506
+        },
+        {
+          "w": "fund",
+          "start": 20.576,
+          "end": 20.773
+        },
+        {
+          "w": "can",
+          "start": 20.831,
+          "end": 20.936
+        },
+        {
+          "w": "charge",
+          "start": 20.982,
+          "end": 21.261
+        },
+        {
+          "w": "five",
+          "start": 21.296,
+          "end": 21.528
+        },
+        {
+          "w": "hundredths",
+          "start": 21.551,
+          "end": 21.853
+        },
+        {
+          "w": "of",
+          "start": 21.876,
+          "end": 21.934
+        },
+        {
+          "w": "a",
+          "start": 21.981,
+          "end": 22.004
+        },
+        {
+          "w": "percent.",
+          "start": 22.039,
+          "end": 22.619
+        },
+        {
+          "w": "Same",
+          "start": 23.316,
+          "end": 23.583
+        },
+        {
+          "w": "five",
+          "start": 23.629,
+          "end": 23.862
+        },
+        {
+          "w": "hundred",
+          "start": 23.885,
+          "end": 24.117
+        },
+        {
+          "w": "a",
+          "start": 24.14,
+          "end": 24.163
+        },
+        {
+          "w": "month.",
+          "start": 24.21,
+          "end": 24.616
+        },
+        {
+          "w": "About",
+          "start": 25.127,
+          "end": 25.417
+        },
+        {
+          "w": "six",
+          "start": 25.475,
+          "end": 25.684
+        },
+        {
+          "w": "hundred",
+          "start": 25.742,
+          "end": 25.986
+        },
+        {
+          "w": "thousand.",
+          "start": 26.021,
+          "end": 27.31
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "start": 27.47,
+      "end": 34.48,
+      "text": "One percent, versus five hundredths of a percent. Thirty years. What does the fee cost you?",
+      "words": [
+        {
+          "w": "One",
+          "start": 27.47,
+          "end": 27.691
+        },
+        {
+          "w": "percent,",
+          "start": 27.737,
+          "end": 28.12
+        },
+        {
+          "w": "versus",
+          "start": 28.155,
+          "end": 28.445
+        },
+        {
+          "w": "five",
+          "start": 28.515,
+          "end": 28.747
+        },
+        {
+          "w": "hundredths",
+          "start": 28.782,
+          "end": 29.061
+        },
+        {
+          "w": "of",
+          "start": 29.095,
+          "end": 29.142
+        },
+        {
+          "w": "a",
+          "start": 29.188,
+          "end": 29.211
+        },
+        {
+          "w": "percent.",
+          "start": 29.246,
+          "end": 29.734
+        },
+        {
+          "w": "Thirty",
+          "start": 30.686,
+          "end": 31.023
+        },
+        {
+          "w": "years.",
+          "start": 31.081,
+          "end": 31.568
+        },
+        {
+          "w": "What",
+          "start": 32.52,
+          "end": 32.671
+        },
+        {
+          "w": "does",
+          "start": 32.706,
+          "end": 32.822
+        },
+        {
+          "w": "the",
+          "start": 32.845,
+          "end": 32.915
+        },
+        {
+          "w": "fee",
+          "start": 32.962,
+          "end": 33.112
+        },
+        {
+          "w": "cost",
+          "start": 33.159,
+          "end": 33.461
+        },
+        {
+          "w": "you?",
+          "start": 33.507,
+          "end": 34.482
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "start": 34.67,
+      "end": 39.49,
+      "text": "About a hundred thousand dollars. For a number that looked like nothing.",
+      "words": [
+        {
+          "w": "About",
+          "start": 34.67,
+          "end": 34.96
+        },
+        {
+          "w": "a",
+          "start": 34.983,
+          "end": 35.007
+        },
+        {
+          "w": "hundred",
+          "start": 35.053,
+          "end": 35.274
+        },
+        {
+          "w": "thousand",
+          "start": 35.309,
+          "end": 35.634
+        },
+        {
+          "w": "dollars.",
+          "start": 35.68,
+          "end": 36.249
+        },
+        {
+          "w": "For",
+          "start": 37.201,
+          "end": 37.364
+        },
+        {
+          "w": "a",
+          "start": 37.41,
+          "end": 37.433
+        },
+        {
+          "w": "number",
+          "start": 37.48,
+          "end": 37.677
+        },
+        {
+          "w": "that",
+          "start": 37.723,
+          "end": 37.816
+        },
+        {
+          "w": "looked",
+          "start": 37.851,
+          "end": 38.014
+        },
+        {
+          "w": "like",
+          "start": 38.037,
+          "end": 38.165
+        },
+        {
+          "w": "nothing.",
+          "start": 38.199,
+          "end": 39.5
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "start": 39.8,
+      "end": 45.65,
+      "text": "Same money in. Same market. Same thirty years.",
+      "words": [
+        {
+          "w": "Same",
+          "start": 39.8,
+          "end": 40.125
+        },
+        {
+          "w": "money",
+          "start": 40.172,
+          "end": 40.404
+        },
+        {
+          "w": "in.",
+          "start": 40.485,
+          "end": 40.845
+        },
+        {
+          "w": "Same",
+          "start": 41.541,
+          "end": 41.855
+        },
+        {
+          "w": "market.",
+          "start": 41.901,
+          "end": 42.494
+        },
+        {
+          "w": "Same",
+          "start": 43.19,
+          "end": 43.538
+        },
+        {
+          "w": "thirty",
+          "start": 43.596,
+          "end": 43.922
+        },
+        {
+          "w": "years.",
+          "start": 43.98,
+          "end": 45.651
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "start": 45.9,
+      "end": 53.7,
+      "text": "Here's the fine print. Returns aren't guaranteed, and your plan may not offer every fund. But the fee, you know in advance.",
+      "words": [
+        {
+          "w": "Here's",
+          "start": 45.9,
+          "end": 46.19
+        },
+        {
+          "w": "the",
+          "start": 46.213,
+          "end": 46.283
+        },
+        {
+          "w": "fine",
+          "start": 46.318,
+          "end": 46.55
+        },
+        {
+          "w": "print.",
+          "start": 46.585,
+          "end": 46.991
+        },
+        {
+          "w": "Returns",
+          "start": 47.2,
+          "end": 47.723
+        },
+        {
+          "w": "aren't",
+          "start": 47.792,
+          "end": 48.071
+        },
+        {
+          "w": "guaranteed,",
+          "start": 48.106,
+          "end": 48.675
+        },
+        {
+          "w": "and",
+          "start": 48.698,
+          "end": 48.768
+        },
+        {
+          "w": "your",
+          "start": 48.826,
+          "end": 48.977
+        },
+        {
+          "w": "plan",
+          "start": 49.046,
+          "end": 49.325
+        },
+        {
+          "w": "may",
+          "start": 49.395,
+          "end": 49.546
+        },
+        {
+          "w": "not",
+          "start": 49.615,
+          "end": 49.778
+        },
+        {
+          "w": "offer",
+          "start": 49.824,
+          "end": 50.103
+        },
+        {
+          "w": "every",
+          "start": 50.184,
+          "end": 50.463
+        },
+        {
+          "w": "fund.",
+          "start": 50.532,
+          "end": 50.997
+        },
+        {
+          "w": "But",
+          "start": 51.322,
+          "end": 51.484
+        },
+        {
+          "w": "the",
+          "start": 51.519,
+          "end": 51.589
+        },
+        {
+          "w": "fee,",
+          "start": 51.647,
+          "end": 52.077
+        },
+        {
+          "w": "you",
+          "start": 52.402,
+          "end": 52.518
+        },
+        {
+          "w": "know",
+          "start": 52.576,
+          "end": 52.703
+        },
+        {
+          "w": "in",
+          "start": 52.761,
+          "end": 52.808
+        },
+        {
+          "w": "advance.",
+          "start": 52.843,
+          "end": 53.702
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "start": 53.84,
+      "end": 60.25,
+      "text": "So look up the expense ratio on every fund you own. Near one percent? Ask what it's buying you.",
+      "words": [
+        {
+          "w": "So",
+          "start": 53.84,
+          "end": 54.037
+        },
+        {
+          "w": "look",
+          "start": 54.095,
+          "end": 54.235
+        },
+        {
+          "w": "up",
+          "start": 54.27,
+          "end": 54.339
+        },
+        {
+          "w": "the",
+          "start": 54.374,
+          "end": 54.444
+        },
+        {
+          "w": "expense",
+          "start": 54.502,
+          "end": 54.897
+        },
+        {
+          "w": "ratio",
+          "start": 54.955,
+          "end": 55.303
+        },
+        {
+          "w": "on",
+          "start": 55.384,
+          "end": 55.489
+        },
+        {
+          "w": "every",
+          "start": 55.605,
+          "end": 55.895
+        },
+        {
+          "w": "fund",
+          "start": 55.965,
+          "end": 56.174
+        },
+        {
+          "w": "you",
+          "start": 56.22,
+          "end": 56.301
+        },
+        {
+          "w": "own.",
+          "start": 56.383,
+          "end": 56.708
+        },
+        {
+          "w": "Near",
+          "start": 57.149,
+          "end": 57.346
+        },
+        {
+          "w": "one",
+          "start": 57.416,
+          "end": 57.602
+        },
+        {
+          "w": "percent?",
+          "start": 57.636,
+          "end": 58.171
+        },
+        {
+          "w": "Ask",
+          "start": 58.612,
+          "end": 58.879
+        },
+        {
+          "w": "what",
+          "start": 58.925,
+          "end": 59.041
+        },
+        {
+          "w": "it's",
+          "start": 59.076,
+          "end": 59.181
+        },
+        {
+          "w": "buying",
+          "start": 59.227,
+          "end": 59.517
+        },
+        {
+          "w": "you.",
+          "start": 59.564,
+          "end": 60.249
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "start": 60.48,
+      "end": 63.73,
+      "text": "Because next month, five hundred dollars goes into that fund again.",
+      "words": [
+        {
+          "w": "Because",
+          "start": 60.48,
+          "end": 60.817
+        },
+        {
+          "w": "next",
+          "start": 60.852,
+          "end": 61.037
+        },
+        {
+          "w": "month,",
+          "start": 61.095,
+          "end": 61.409
+        },
+        {
+          "w": "five",
+          "start": 61.56,
+          "end": 61.815
+        },
+        {
+          "w": "hundred",
+          "start": 61.838,
+          "end": 62.024
+        },
+        {
+          "w": "dollars",
+          "start": 62.047,
+          "end": 62.326
+        },
+        {
+          "w": "goes",
+          "start": 62.372,
+          "end": 62.547
+        },
+        {
+          "w": "into",
+          "start": 62.581,
+          "end": 62.698
+        },
+        {
+          "w": "that",
+          "start": 62.744,
+          "end": 62.86
+        },
+        {
+          "w": "fund",
+          "start": 62.906,
+          "end": 63.081
+        },
+        {
+          "w": "again.",
+          "start": 63.127,
+          "end": 63.731
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
