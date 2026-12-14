@@ -1308,11 +1308,11 @@
       "channel": "The Fine Print",
       "short": "shorts/short-92-storebrand",
       "video": "posting/ready/fp-073.mp4",
-      "status": "ready",
+      "status": "sent",
       "title": "Always buying name brands? 🛒",
       "caption": "Swap just the name-brand half of a $150 weekly cart for store brand: ~$19 a week, $975 a year. Invested for 10 years at 7%, that's about $13,500. Keep the few you'd really miss. #money #groceries #savemoney",
       "hashtags": "#money #groceries #savemoney #frugal #personalfinance #shorts",
-      "sent_at": null
+      "sent_at": "2026-12-14T13:47:10Z"
     },
     {
       "id": "fp-074",
@@ -1331,15 +1331,9 @@
       "short": "shorts/short-94-gap",
       "video": "posting/ready/fp-075.mp4",
       "status": "ready",
-      "title": "The Fine Print #75: GAP insurance at the dealer",
-      "caption": "The finance office adds GAP insurance: $900, rolled into your loan. With interest that's about $1,140. Your own car insurer often sells the same coverage for around $40 a year. Already bought it? You can usually cancel for a partial refund. Illustrative, not advice.",
-      "hashtags": [
-        "#carbuying",
-        "#gapinsurance",
-        "#personalfinance",
-        "#moneytips",
-        "#shorts"
-      ],
+      "title": "GAP insurance at the dealer? 🚗",
+      "caption": "The finance office adds GAP insurance: $900, rolled into a 72-month loan at 8%. That's about $1,136 with interest. Your own car insurer often sells the same coverage for ~$40 a year. Already bought it? You can usually cancel for a partial refund. #money #carbuying #gapinsurance",
+      "hashtags": "#money #carbuying #gapinsurance #personalfinance #moneytips #shorts",
       "sent_at": null
     },
     {
@@ -1348,15 +1342,9 @@
       "short": "shorts/short-95-cdw",
       "video": "posting/ready/fp-076.mp4",
       "status": "ready",
-      "title": "The Fine Print #76: rental car counter insurance",
-      "caption": "At the rental counter: collision damage waiver, $30 a day. A 7-day trip is $210, almost as much as the car. The card you pay with, or your own auto policy, may already cover rental damage. Two trips a year, that's about $420. Call and ask before you fly. Illustrative, not advice.",
-      "hashtags": [
-        "#travel",
-        "#rentalcar",
-        "#personalfinance",
-        "#moneytips",
-        "#shorts"
-      ],
+      "title": "Buying insurance at the rental counter? 🔑",
+      "caption": "Collision damage waiver: ~$30 a day. A 7-day trip is $210, almost as much as the car. The card you pay with, or your own auto policy, may already cover rental damage. Two trips a year = ~$420. Call and ask before you fly. #money #travel #rentalcar",
+      "hashtags": "#money #travel #rentalcar #personalfinance #moneytips #shorts",
       "sent_at": null
     },
     {
@@ -1464,15 +1452,9 @@
       "short": "tales/tale-44-steps",
       "video": "posting/ready/tale-044.mp4",
       "status": "ready",
-      "title": "1,400 Steps (a Candlelit original)",
-      "caption": "My watch says I walked 1,400 steps last night. I never got out of bed. And I sleep alone. A Candlelit Tales original. Fiction.",
-      "hashtags": [
-        "#horrorstory",
-        "#scarystories",
-        "#creepy",
-        "#smartwatch",
-        "#shorts"
-      ],
+      "title": "My watch logged 1,400 steps while I slept ⌚",
+      "caption": "My watch says I walked 1,400 steps last night. I never got out of bed. And I sleep alone. A Candlelit Tales original. #horrorstory #scarystories #creepy",
+      "hashtags": "#horrorstory #scarystories #creepy #smartwatch #candlelittales #shorts",
       "sent_at": null
     }
   ]
