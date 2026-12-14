@@ -1,0 +1,892 @@
+{
+  "id": "short-100-deferred",
+  "title": "The Fine Print #81: deferred interest",
+  "composition": "Short100Deferred",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.2
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "plan": "$2,400 at 29.99% deferred, 12 mo; pay $190/mo -> $120 left",
+    "backcharge": "monthly interest on declining balance = ~$406",
+    "tip": "$2,400/11 = ~$218/mo"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "start": 0.4,
+      "end": 6.06,
+      "text": "The furniture store says no interest for twelve months. You take the twenty four hundred dollar couch home today.",
+      "words": [
+        {
+          "w": "The",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "furniture",
+          "start": 0.609,
+          "end": 1.004
+        },
+        {
+          "w": "store",
+          "start": 1.027,
+          "end": 1.294
+        },
+        {
+          "w": "says",
+          "start": 1.34,
+          "end": 1.549
+        },
+        {
+          "w": "no",
+          "start": 1.631,
+          "end": 1.735
+        },
+        {
+          "w": "interest",
+          "start": 1.805,
+          "end": 2.095
+        },
+        {
+          "w": "for",
+          "start": 2.13,
+          "end": 2.223
+        },
+        {
+          "w": "twelve",
+          "start": 2.269,
+          "end": 2.559
+        },
+        {
+          "w": "months.",
+          "start": 2.594,
+          "end": 3.012
+        },
+        {
+          "w": "You",
+          "start": 3.291,
+          "end": 3.419
+        },
+        {
+          "w": "take",
+          "start": 3.465,
+          "end": 3.628
+        },
+        {
+          "w": "the",
+          "start": 3.662,
+          "end": 3.732
+        },
+        {
+          "w": "twenty",
+          "start": 3.767,
+          "end": 3.999
+        },
+        {
+          "w": "four",
+          "start": 4.046,
+          "end": 4.208
+        },
+        {
+          "w": "hundred",
+          "start": 4.243,
+          "end": 4.452
+        },
+        {
+          "w": "dollar",
+          "start": 4.487,
+          "end": 4.696
+        },
+        {
+          "w": "couch",
+          "start": 4.765,
+          "end": 5.009
+        },
+        {
+          "w": "home",
+          "start": 5.056,
+          "end": 5.218
+        },
+        {
+          "w": "today.",
+          "start": 5.253,
+          "end": 6.066
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "start": 6.64,
+      "end": 14.3,
+      "text": "The small words say, if paid in full. That's deferred interest. The interest is still counting. Just quietly.",
+      "words": [
+        {
+          "w": "The",
+          "start": 6.64,
+          "end": 6.814
+        },
+        {
+          "w": "small",
+          "start": 6.861,
+          "end": 7.139
+        },
+        {
+          "w": "words",
+          "start": 7.186,
+          "end": 7.453
+        },
+        {
+          "w": "say,",
+          "start": 7.499,
+          "end": 7.952
+        },
+        {
+          "w": "if",
+          "start": 8.068,
+          "end": 8.219
+        },
+        {
+          "w": "paid",
+          "start": 8.3,
+          "end": 8.521
+        },
+        {
+          "w": "in",
+          "start": 8.556,
+          "end": 8.625
+        },
+        {
+          "w": "full.",
+          "start": 8.695,
+          "end": 9.194
+        },
+        {
+          "w": "That's",
+          "start": 9.577,
+          "end": 9.844
+        },
+        {
+          "w": "deferred",
+          "start": 9.891,
+          "end": 10.286
+        },
+        {
+          "w": "interest.",
+          "start": 10.32,
+          "end": 10.936
+        },
+        {
+          "w": "The",
+          "start": 11.261,
+          "end": 11.4
+        },
+        {
+          "w": "interest",
+          "start": 11.47,
+          "end": 11.76
+        },
+        {
+          "w": "is",
+          "start": 11.818,
+          "end": 11.888
+        },
+        {
+          "w": "still",
+          "start": 11.934,
+          "end": 12.166
+        },
+        {
+          "w": "counting.",
+          "start": 12.236,
+          "end": 12.747
+        },
+        {
+          "w": "Just",
+          "start": 13.072,
+          "end": 13.281
+        },
+        {
+          "w": "quietly.",
+          "start": 13.316,
+          "end": 14.303
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "start": 14.9,
+      "end": 21.16,
+      "text": "You pay a hundred ninety a month. On day three sixty five, you still owe a hundred twenty.",
+      "words": [
+        {
+          "w": "You",
+          "start": 14.9,
+          "end": 15.086
+        },
+        {
+          "w": "pay",
+          "start": 15.167,
+          "end": 15.411
+        },
+        {
+          "w": "a",
+          "start": 15.492,
+          "end": 15.527
+        },
+        {
+          "w": "hundred",
+          "start": 15.643,
+          "end": 15.968
+        },
+        {
+          "w": "ninety",
+          "start": 16.026,
+          "end": 16.305
+        },
+        {
+          "w": "a",
+          "start": 16.351,
+          "end": 16.374
+        },
+        {
+          "w": "month.",
+          "start": 16.433,
+          "end": 16.816
+        },
+        {
+          "w": "On",
+          "start": 17.141,
+          "end": 17.303
+        },
+        {
+          "w": "day",
+          "start": 17.361,
+          "end": 17.512
+        },
+        {
+          "w": "three",
+          "start": 17.582,
+          "end": 17.802
+        },
+        {
+          "w": "sixty",
+          "start": 17.849,
+          "end": 18.151
+        },
+        {
+          "w": "five,",
+          "start": 18.209,
+          "end": 18.604
+        },
+        {
+          "w": "you",
+          "start": 18.755,
+          "end": 18.859
+        },
+        {
+          "w": "still",
+          "start": 18.94,
+          "end": 19.207
+        },
+        {
+          "w": "owe",
+          "start": 19.277,
+          "end": 19.474
+        },
+        {
+          "w": "a",
+          "start": 19.532,
+          "end": 19.579
+        },
+        {
+          "w": "hundred",
+          "start": 19.66,
+          "end": 19.939
+        },
+        {
+          "w": "twenty.",
+          "start": 19.962,
+          "end": 21.169
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "start": 21.75,
+      "end": 27.04,
+      "text": "Now the store charges all the interest, back to day one. At about thirty percent, for the whole year.",
+      "words": [
+        {
+          "w": "Now",
+          "start": 21.75,
+          "end": 21.982
+        },
+        {
+          "w": "the",
+          "start": 22.04,
+          "end": 22.11
+        },
+        {
+          "w": "store",
+          "start": 22.156,
+          "end": 22.377
+        },
+        {
+          "w": "charges",
+          "start": 22.412,
+          "end": 22.748
+        },
+        {
+          "w": "all",
+          "start": 22.83,
+          "end": 23.039
+        },
+        {
+          "w": "the",
+          "start": 23.085,
+          "end": 23.155
+        },
+        {
+          "w": "interest,",
+          "start": 23.213,
+          "end": 23.573
+        },
+        {
+          "w": "back",
+          "start": 23.608,
+          "end": 23.77
+        },
+        {
+          "w": "to",
+          "start": 23.817,
+          "end": 23.863
+        },
+        {
+          "w": "day",
+          "start": 23.909,
+          "end": 24.026
+        },
+        {
+          "w": "one.",
+          "start": 24.107,
+          "end": 24.455
+        },
+        {
+          "w": "At",
+          "start": 24.838,
+          "end": 24.966
+        },
+        {
+          "w": "about",
+          "start": 25.001,
+          "end": 25.198
+        },
+        {
+          "w": "thirty",
+          "start": 25.233,
+          "end": 25.465
+        },
+        {
+          "w": "percent,",
+          "start": 25.512,
+          "end": 25.872
+        },
+        {
+          "w": "for",
+          "start": 25.895,
+          "end": 25.988
+        },
+        {
+          "w": "the",
+          "start": 26.011,
+          "end": 26.081
+        },
+        {
+          "w": "whole",
+          "start": 26.127,
+          "end": 26.324
+        },
+        {
+          "w": "year.",
+          "start": 26.359,
+          "end": 27.044
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "start": 27.63,
+      "end": 33.76,
+      "text": "A hundred twenty dollars short. A year of thirty percent interest. What lands on your bill?",
+      "words": [
+        {
+          "w": "A",
+          "start": 27.63,
+          "end": 27.723
+        },
+        {
+          "w": "hundred",
+          "start": 27.793,
+          "end": 28.013
+        },
+        {
+          "w": "twenty",
+          "start": 28.036,
+          "end": 28.257
+        },
+        {
+          "w": "dollars",
+          "start": 28.292,
+          "end": 28.547
+        },
+        {
+          "w": "short.",
+          "start": 28.582,
+          "end": 28.988
+        },
+        {
+          "w": "A",
+          "start": 29.313,
+          "end": 29.395
+        },
+        {
+          "w": "year",
+          "start": 29.464,
+          "end": 29.615
+        },
+        {
+          "w": "of",
+          "start": 29.673,
+          "end": 29.731
+        },
+        {
+          "w": "thirty",
+          "start": 29.801,
+          "end": 30.045
+        },
+        {
+          "w": "percent",
+          "start": 30.103,
+          "end": 30.428
+        },
+        {
+          "w": "interest.",
+          "start": 30.486,
+          "end": 31.078
+        },
+        {
+          "w": "What",
+          "start": 31.775,
+          "end": 31.972
+        },
+        {
+          "w": "lands",
+          "start": 32.03,
+          "end": 32.262
+        },
+        {
+          "w": "on",
+          "start": 32.309,
+          "end": 32.367
+        },
+        {
+          "w": "your",
+          "start": 32.413,
+          "end": 32.518
+        },
+        {
+          "w": "bill?",
+          "start": 32.553,
+          "end": 33.76
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "start": 34.34,
+      "end": 38.0,
+      "text": "About four hundred dollars. Because of a hundred twenty.",
+      "words": [
+        {
+          "w": "About",
+          "start": 34.34,
+          "end": 34.63
+        },
+        {
+          "w": "four",
+          "start": 34.712,
+          "end": 34.909
+        },
+        {
+          "w": "hundred",
+          "start": 34.944,
+          "end": 35.141
+        },
+        {
+          "w": "dollars.",
+          "start": 35.164,
+          "end": 35.664
+        },
+        {
+          "w": "Because",
+          "start": 36.36,
+          "end": 36.685
+        },
+        {
+          "w": "of",
+          "start": 36.708,
+          "end": 36.755
+        },
+        {
+          "w": "a",
+          "start": 36.801,
+          "end": 36.825
+        },
+        {
+          "w": "hundred",
+          "start": 36.871,
+          "end": 37.092
+        },
+        {
+          "w": "twenty.",
+          "start": 37.126,
+          "end": 38.009
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "start": 38.6,
+      "end": 42.73,
+      "text": "Same couch. Same payments. One month short.",
+      "words": [
+        {
+          "w": "Same",
+          "start": 38.6,
+          "end": 38.913
+        },
+        {
+          "w": "couch.",
+          "start": 38.96,
+          "end": 39.389
+        },
+        {
+          "w": "Same",
+          "start": 39.564,
+          "end": 39.807
+        },
+        {
+          "w": "payments.",
+          "start": 39.831,
+          "end": 40.365
+        },
+        {
+          "w": "One",
+          "start": 41.061,
+          "end": 41.294
+        },
+        {
+          "w": "month",
+          "start": 41.34,
+          "end": 41.549
+        },
+        {
+          "w": "short.",
+          "start": 41.595,
+          "end": 42.733
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "start": 43.33,
+      "end": 54.38,
+      "text": "Here's the fine print. A true zero percent card only charges interest going forward. Deferred interest reaches backward. Look for the words, if paid in full.",
+      "words": [
+        {
+          "w": "Here's",
+          "start": 43.33,
+          "end": 43.643
+        },
+        {
+          "w": "the",
+          "start": 43.678,
+          "end": 43.748
+        },
+        {
+          "w": "fine",
+          "start": 43.794,
+          "end": 44.015
+        },
+        {
+          "w": "print.",
+          "start": 44.05,
+          "end": 44.433
+        },
+        {
+          "w": "A",
+          "start": 45.13,
+          "end": 45.222
+        },
+        {
+          "w": "true",
+          "start": 45.292,
+          "end": 45.548
+        },
+        {
+          "w": "zero",
+          "start": 45.594,
+          "end": 45.826
+        },
+        {
+          "w": "percent",
+          "start": 45.896,
+          "end": 46.209
+        },
+        {
+          "w": "card",
+          "start": 46.267,
+          "end": 46.523
+        },
+        {
+          "w": "only",
+          "start": 46.604,
+          "end": 46.859
+        },
+        {
+          "w": "charges",
+          "start": 46.917,
+          "end": 47.266
+        },
+        {
+          "w": "interest",
+          "start": 47.335,
+          "end": 47.649
+        },
+        {
+          "w": "going",
+          "start": 47.707,
+          "end": 47.928
+        },
+        {
+          "w": "forward.",
+          "start": 47.986,
+          "end": 48.52
+        },
+        {
+          "w": "Deferred",
+          "start": 49.123,
+          "end": 49.565
+        },
+        {
+          "w": "interest",
+          "start": 49.599,
+          "end": 49.866
+        },
+        {
+          "w": "reaches",
+          "start": 49.924,
+          "end": 50.18
+        },
+        {
+          "w": "backward.",
+          "start": 50.238,
+          "end": 50.807
+        },
+        {
+          "w": "Look",
+          "start": 51.503,
+          "end": 51.678
+        },
+        {
+          "w": "for",
+          "start": 51.724,
+          "end": 51.805
+        },
+        {
+          "w": "the",
+          "start": 51.84,
+          "end": 51.91
+        },
+        {
+          "w": "words,",
+          "start": 51.956,
+          "end": 52.444
+        },
+        {
+          "w": "if",
+          "start": 52.595,
+          "end": 52.746
+        },
+        {
+          "w": "paid",
+          "start": 52.815,
+          "end": 53.036
+        },
+        {
+          "w": "in",
+          "start": 53.071,
+          "end": 53.129
+        },
+        {
+          "w": "full.",
+          "start": 53.21,
+          "end": 54.383
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "start": 54.98,
+      "end": 60.36,
+      "text": "So divide the price by eleven, not twelve. Pay that every month, and finish early.",
+      "words": [
+        {
+          "w": "So",
+          "start": 54.98,
+          "end": 55.189
+        },
+        {
+          "w": "divide",
+          "start": 55.247,
+          "end": 55.549
+        },
+        {
+          "w": "the",
+          "start": 55.572,
+          "end": 55.642
+        },
+        {
+          "w": "price",
+          "start": 55.677,
+          "end": 55.932
+        },
+        {
+          "w": "by",
+          "start": 55.978,
+          "end": 56.095
+        },
+        {
+          "w": "eleven,",
+          "start": 56.164,
+          "end": 56.629
+        },
+        {
+          "w": "not",
+          "start": 56.71,
+          "end": 56.896
+        },
+        {
+          "w": "twelve.",
+          "start": 56.919,
+          "end": 57.43
+        },
+        {
+          "w": "Pay",
+          "start": 58.126,
+          "end": 58.312
+        },
+        {
+          "w": "that",
+          "start": 58.37,
+          "end": 58.509
+        },
+        {
+          "w": "every",
+          "start": 58.567,
+          "end": 58.753
+        },
+        {
+          "w": "month,",
+          "start": 58.811,
+          "end": 59.078
+        },
+        {
+          "w": "and",
+          "start": 59.102,
+          "end": 59.229
+        },
+        {
+          "w": "finish",
+          "start": 59.299,
+          "end": 59.578
+        },
+        {
+          "w": "early.",
+          "start": 59.647,
+          "end": 60.367
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "start": 60.96,
+      "end": 63.74,
+      "text": "Because the next store will say no interest for twelve months.",
+      "words": [
+        {
+          "w": "Because",
+          "start": 60.96,
+          "end": 61.297
+        },
+        {
+          "w": "the",
+          "start": 61.332,
+          "end": 61.401
+        },
+        {
+          "w": "next",
+          "start": 61.448,
+          "end": 61.622
+        },
+        {
+          "w": "store",
+          "start": 61.645,
+          "end": 61.842
+        },
+        {
+          "w": "will",
+          "start": 61.866,
+          "end": 61.993
+        },
+        {
+          "w": "say",
+          "start": 62.028,
+          "end": 62.156
+        },
+        {
+          "w": "no",
+          "start": 62.225,
+          "end": 62.33
+        },
+        {
+          "w": "interest",
+          "start": 62.4,
+          "end": 62.678
+        },
+        {
+          "w": "for",
+          "start": 62.713,
+          "end": 62.806
+        },
+        {
+          "w": "twelve",
+          "start": 62.852,
+          "end": 63.108
+        },
+        {
+          "w": "months.",
+          "start": 63.143,
+          "end": 63.746
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
