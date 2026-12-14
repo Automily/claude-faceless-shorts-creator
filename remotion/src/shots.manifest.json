@@ -776,6 +776,14 @@
   "transparent": false
  },
  {
+  "id": "Short96Fx",
+  "durationInSeconds": 65.3,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "StyleSamples",
   "durationInSeconds": 4,
   "fps": 30,
