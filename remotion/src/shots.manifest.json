@@ -48,6 +48,14 @@
   "transparent": false
  },
  {
+  "id": "Short102CheckCash",
+  "durationInSeconds": 65.4,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short11Map",
   "durationInSeconds": 42,
   "fps": 30,
