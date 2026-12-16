@@ -1,0 +1,932 @@
+{
+  "id": "short-105-refund",
+  "title": "The Fine Print #86: the big tax refund",
+  "composition": "Short105Refund",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 66.5
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "refund": "$3,000 refund / 12 = $250/mo overwithheld",
+    "card": "$250/mo applied monthly to a 24% APR (2%/mo) balance vs $3,000 lump at year end: 250*sum(1.02^j, j=0..11) - 3000 = ~$353 interest saved",
+    "hysa": "(not used) 4% savings ~$56-66"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "start": 0.4,
+      "end": 5.64,
+      "text": "Tax season. Your refund hits. Three thousand dollars. It feels like a bonus.",
+      "words": [
+        {
+          "w": "Tax",
+          "start": 0.4,
+          "end": 0.737
+        },
+        {
+          "w": "season.",
+          "start": 0.783,
+          "end": 1.189
+        },
+        {
+          "w": "Your",
+          "start": 1.515,
+          "end": 1.677
+        },
+        {
+          "w": "refund",
+          "start": 1.735,
+          "end": 2.083
+        },
+        {
+          "w": "hits.",
+          "start": 2.13,
+          "end": 2.513
+        },
+        {
+          "w": "Three",
+          "start": 2.722,
+          "end": 2.966
+        },
+        {
+          "w": "thousand",
+          "start": 3.001,
+          "end": 3.314
+        },
+        {
+          "w": "dollars.",
+          "start": 3.361,
+          "end": 3.848
+        },
+        {
+          "w": "It",
+          "start": 4.289,
+          "end": 4.405
+        },
+        {
+          "w": "feels",
+          "start": 4.44,
+          "end": 4.638
+        },
+        {
+          "w": "like",
+          "start": 4.661,
+          "end": 4.777
+        },
+        {
+          "w": "a",
+          "start": 4.8,
+          "end": 4.823
+        },
+        {
+          "w": "bonus.",
+          "start": 4.87,
+          "end": 5.648
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "start": 6.23,
+      "end": 12.82,
+      "text": "But it's not a bonus. It's your own paycheck, overwithheld all year, and handed back with zero interest.",
+      "words": [
+        {
+          "w": "But",
+          "start": 6.23,
+          "end": 6.427
+        },
+        {
+          "w": "it's",
+          "start": 6.462,
+          "end": 6.59
+        },
+        {
+          "w": "not",
+          "start": 6.648,
+          "end": 6.81
+        },
+        {
+          "w": "a",
+          "start": 6.845,
+          "end": 6.869
+        },
+        {
+          "w": "bonus.",
+          "start": 6.903,
+          "end": 7.403
+        },
+        {
+          "w": "It's",
+          "start": 7.612,
+          "end": 7.797
+        },
+        {
+          "w": "your",
+          "start": 7.832,
+          "end": 7.971
+        },
+        {
+          "w": "own",
+          "start": 8.041,
+          "end": 8.227
+        },
+        {
+          "w": "paycheck,",
+          "start": 8.297,
+          "end": 8.831
+        },
+        {
+          "w": "overwithheld",
+          "start": 8.865,
+          "end": 9.527
+        },
+        {
+          "w": "all",
+          "start": 9.62,
+          "end": 9.876
+        },
+        {
+          "w": "year,",
+          "start": 9.957,
+          "end": 10.293
+        },
+        {
+          "w": "and",
+          "start": 10.468,
+          "end": 10.607
+        },
+        {
+          "w": "handed",
+          "start": 10.688,
+          "end": 10.99
+        },
+        {
+          "w": "back",
+          "start": 11.025,
+          "end": 11.199
+        },
+        {
+          "w": "with",
+          "start": 11.257,
+          "end": 11.385
+        },
+        {
+          "w": "zero",
+          "start": 11.454,
+          "end": 11.791
+        },
+        {
+          "w": "interest.",
+          "start": 11.872,
+          "end": 12.824
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "start": 13.41,
+      "end": 20.5,
+      "text": "Three thousand divided by twelve. That's two hundred fifty dollars a month you lent the government, interest free.",
+      "words": [
+        {
+          "w": "Three",
+          "start": 13.41,
+          "end": 13.747
+        },
+        {
+          "w": "thousand",
+          "start": 13.793,
+          "end": 14.176
+        },
+        {
+          "w": "divided",
+          "start": 14.234,
+          "end": 14.594
+        },
+        {
+          "w": "by",
+          "start": 14.641,
+          "end": 14.745
+        },
+        {
+          "w": "twelve.",
+          "start": 14.803,
+          "end": 15.326
+        },
+        {
+          "w": "That's",
+          "start": 15.929,
+          "end": 16.185
+        },
+        {
+          "w": "two",
+          "start": 16.243,
+          "end": 16.405
+        },
+        {
+          "w": "hundred",
+          "start": 16.475,
+          "end": 16.684
+        },
+        {
+          "w": "fifty",
+          "start": 16.73,
+          "end": 16.951
+        },
+        {
+          "w": "dollars",
+          "start": 16.997,
+          "end": 17.299
+        },
+        {
+          "w": "a",
+          "start": 17.334,
+          "end": 17.369
+        },
+        {
+          "w": "month",
+          "start": 17.415,
+          "end": 17.613
+        },
+        {
+          "w": "you",
+          "start": 17.659,
+          "end": 17.729
+        },
+        {
+          "w": "lent",
+          "start": 17.799,
+          "end": 17.938
+        },
+        {
+          "w": "the",
+          "start": 17.961,
+          "end": 18.031
+        },
+        {
+          "w": "government,",
+          "start": 18.066,
+          "end": 18.53
+        },
+        {
+          "w": "interest",
+          "start": 18.855,
+          "end": 19.227
+        },
+        {
+          "w": "free.",
+          "start": 19.273,
+          "end": 20.515
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "start": 21.09,
+      "end": 27.82,
+      "text": "Two fifty a month is a car payment, or most of a grocery bill. Every single month, sitting with the IRS.",
+      "words": [
+        {
+          "w": "Two",
+          "start": 21.09,
+          "end": 21.311
+        },
+        {
+          "w": "fifty",
+          "start": 21.38,
+          "end": 21.659
+        },
+        {
+          "w": "a",
+          "start": 21.705,
+          "end": 21.729
+        },
+        {
+          "w": "month",
+          "start": 21.775,
+          "end": 21.949
+        },
+        {
+          "w": "is",
+          "start": 21.984,
+          "end": 22.054
+        },
+        {
+          "w": "a",
+          "start": 22.088,
+          "end": 22.123
+        },
+        {
+          "w": "car",
+          "start": 22.17,
+          "end": 22.355
+        },
+        {
+          "w": "payment,",
+          "start": 22.425,
+          "end": 22.843
+        },
+        {
+          "w": "or",
+          "start": 23.052,
+          "end": 23.203
+        },
+        {
+          "w": "most",
+          "start": 23.273,
+          "end": 23.458
+        },
+        {
+          "w": "of",
+          "start": 23.493,
+          "end": 23.54
+        },
+        {
+          "w": "a",
+          "start": 23.586,
+          "end": 23.609
+        },
+        {
+          "w": "grocery",
+          "start": 23.656,
+          "end": 24.016
+        },
+        {
+          "w": "bill.",
+          "start": 24.062,
+          "end": 24.387
+        },
+        {
+          "w": "Every",
+          "start": 24.898,
+          "end": 25.223
+        },
+        {
+          "w": "single",
+          "start": 25.293,
+          "end": 25.606
+        },
+        {
+          "w": "month,",
+          "start": 25.641,
+          "end": 25.897
+        },
+        {
+          "w": "sitting",
+          "start": 25.92,
+          "end": 26.152
+        },
+        {
+          "w": "with",
+          "start": 26.175,
+          "end": 26.268
+        },
+        {
+          "w": "the",
+          "start": 26.291,
+          "end": 26.361
+        },
+        {
+          "w": "IRS.",
+          "start": 26.407,
+          "end": 27.824
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "start": 28.41,
+      "end": 36.9,
+      "text": "Now say you carry a credit card at twenty four percent. Put that two fifty toward it every month instead. How much interest do you save?",
+      "words": [
+        {
+          "w": "Now",
+          "start": 28.41,
+          "end": 28.619
+        },
+        {
+          "w": "say",
+          "start": 28.7,
+          "end": 28.863
+        },
+        {
+          "w": "you",
+          "start": 28.909,
+          "end": 28.99
+        },
+        {
+          "w": "carry",
+          "start": 29.072,
+          "end": 29.304
+        },
+        {
+          "w": "a",
+          "start": 29.35,
+          "end": 29.374
+        },
+        {
+          "w": "credit",
+          "start": 29.42,
+          "end": 29.652
+        },
+        {
+          "w": "card",
+          "start": 29.687,
+          "end": 29.873
+        },
+        {
+          "w": "at",
+          "start": 29.908,
+          "end": 29.977
+        },
+        {
+          "w": "twenty",
+          "start": 30.001,
+          "end": 30.244
+        },
+        {
+          "w": "four",
+          "start": 30.291,
+          "end": 30.43
+        },
+        {
+          "w": "percent.",
+          "start": 30.477,
+          "end": 30.976
+        },
+        {
+          "w": "Put",
+          "start": 31.417,
+          "end": 31.614
+        },
+        {
+          "w": "that",
+          "start": 31.649,
+          "end": 31.789
+        },
+        {
+          "w": "two",
+          "start": 31.835,
+          "end": 32.009
+        },
+        {
+          "w": "fifty",
+          "start": 32.079,
+          "end": 32.334
+        },
+        {
+          "w": "toward",
+          "start": 32.392,
+          "end": 32.601
+        },
+        {
+          "w": "it",
+          "start": 32.636,
+          "end": 32.706
+        },
+        {
+          "w": "every",
+          "start": 32.775,
+          "end": 33.019
+        },
+        {
+          "w": "month",
+          "start": 33.077,
+          "end": 33.286
+        },
+        {
+          "w": "instead.",
+          "start": 33.344,
+          "end": 33.913
+        },
+        {
+          "w": "How",
+          "start": 34.726,
+          "end": 34.888
+        },
+        {
+          "w": "much",
+          "start": 34.935,
+          "end": 35.109
+        },
+        {
+          "w": "interest",
+          "start": 35.19,
+          "end": 35.539
+        },
+        {
+          "w": "do",
+          "start": 35.573,
+          "end": 35.631
+        },
+        {
+          "w": "you",
+          "start": 35.689,
+          "end": 35.771
+        },
+        {
+          "w": "save?",
+          "start": 35.84,
+          "end": 36.909
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "start": 37.5,
+      "end": 41.9,
+      "text": "About three hundred fifty dollars. Just by getting your own money sooner.",
+      "words": [
+        {
+          "w": "About",
+          "start": 37.5,
+          "end": 37.802
+        },
+        {
+          "w": "three",
+          "start": 37.837,
+          "end": 38.022
+        },
+        {
+          "w": "hundred",
+          "start": 38.046,
+          "end": 38.255
+        },
+        {
+          "w": "fifty",
+          "start": 38.301,
+          "end": 38.51
+        },
+        {
+          "w": "dollars.",
+          "start": 38.557,
+          "end": 39.125
+        },
+        {
+          "w": "Just",
+          "start": 39.636,
+          "end": 39.81
+        },
+        {
+          "w": "by",
+          "start": 39.845,
+          "end": 39.926
+        },
+        {
+          "w": "getting",
+          "start": 39.985,
+          "end": 40.17
+        },
+        {
+          "w": "your",
+          "start": 40.205,
+          "end": 40.31
+        },
+        {
+          "w": "own",
+          "start": 40.344,
+          "end": 40.449
+        },
+        {
+          "w": "money",
+          "start": 40.495,
+          "end": 40.67
+        },
+        {
+          "w": "sooner.",
+          "start": 40.728,
+          "end": 41.912
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "start": 42.49,
+      "end": 45.87,
+      "text": "Same paycheck. Same taxes. Different timing.",
+      "words": [
+        {
+          "w": "Same",
+          "start": 42.49,
+          "end": 42.803
+        },
+        {
+          "w": "paycheck.",
+          "start": 42.838,
+          "end": 43.419
+        },
+        {
+          "w": "Same",
+          "start": 43.535,
+          "end": 43.779
+        },
+        {
+          "w": "taxes.",
+          "start": 43.814,
+          "end": 44.429
+        },
+        {
+          "w": "Different",
+          "start": 44.545,
+          "end": 44.847
+        },
+        {
+          "w": "timing.",
+          "start": 44.87,
+          "end": 45.88
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "start": 46.46,
+      "end": 55.42,
+      "text": "Here's the fine print. Withhold too little, and you could owe, or even pay a penalty. And some refunds come from credits you only get when you file.",
+      "words": [
+        {
+          "w": "Here's",
+          "start": 46.46,
+          "end": 46.762
+        },
+        {
+          "w": "the",
+          "start": 46.797,
+          "end": 46.866
+        },
+        {
+          "w": "fine",
+          "start": 46.901,
+          "end": 47.11
+        },
+        {
+          "w": "print.",
+          "start": 47.145,
+          "end": 47.528
+        },
+        {
+          "w": "Withhold",
+          "start": 48.341,
+          "end": 48.794
+        },
+        {
+          "w": "too",
+          "start": 48.852,
+          "end": 49.014
+        },
+        {
+          "w": "little,",
+          "start": 49.095,
+          "end": 49.386
+        },
+        {
+          "w": "and",
+          "start": 49.409,
+          "end": 49.513
+        },
+        {
+          "w": "you",
+          "start": 49.571,
+          "end": 49.641
+        },
+        {
+          "w": "could",
+          "start": 49.699,
+          "end": 49.827
+        },
+        {
+          "w": "owe,",
+          "start": 49.897,
+          "end": 50.291
+        },
+        {
+          "w": "or",
+          "start": 50.616,
+          "end": 50.744
+        },
+        {
+          "w": "even",
+          "start": 50.802,
+          "end": 50.953
+        },
+        {
+          "w": "pay",
+          "start": 51.0,
+          "end": 51.15
+        },
+        {
+          "w": "a",
+          "start": 51.197,
+          "end": 51.22
+        },
+        {
+          "w": "penalty.",
+          "start": 51.267,
+          "end": 51.824
+        },
+        {
+          "w": "And",
+          "start": 52.207,
+          "end": 52.346
+        },
+        {
+          "w": "some",
+          "start": 52.416,
+          "end": 52.602
+        },
+        {
+          "w": "refunds",
+          "start": 52.648,
+          "end": 53.054
+        },
+        {
+          "w": "come",
+          "start": 53.113,
+          "end": 53.275
+        },
+        {
+          "w": "from",
+          "start": 53.298,
+          "end": 53.414
+        },
+        {
+          "w": "credits",
+          "start": 53.484,
+          "end": 53.774
+        },
+        {
+          "w": "you",
+          "start": 53.821,
+          "end": 53.925
+        },
+        {
+          "w": "only",
+          "start": 54.041,
+          "end": 54.297
+        },
+        {
+          "w": "get",
+          "start": 54.355,
+          "end": 54.482
+        },
+        {
+          "w": "when",
+          "start": 54.517,
+          "end": 54.633
+        },
+        {
+          "w": "you",
+          "start": 54.668,
+          "end": 54.738
+        },
+        {
+          "w": "file.",
+          "start": 54.808,
+          "end": 55.423
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "start": 56.03,
+      "end": 62.44,
+      "text": "So run the IRS withholding estimator. Then update your W four at work. It takes ten minutes.",
+      "words": [
+        {
+          "w": "So",
+          "start": 56.03,
+          "end": 56.274
+        },
+        {
+          "w": "run",
+          "start": 56.343,
+          "end": 56.494
+        },
+        {
+          "w": "the",
+          "start": 56.529,
+          "end": 56.61
+        },
+        {
+          "w": "IRS",
+          "start": 56.68,
+          "end": 57.098
+        },
+        {
+          "w": "withholding",
+          "start": 57.168,
+          "end": 57.621
+        },
+        {
+          "w": "estimator.",
+          "start": 57.69,
+          "end": 58.352
+        },
+        {
+          "w": "Then",
+          "start": 58.793,
+          "end": 58.979
+        },
+        {
+          "w": "update",
+          "start": 59.037,
+          "end": 59.35
+        },
+        {
+          "w": "your",
+          "start": 59.374,
+          "end": 59.501
+        },
+        {
+          "w": "W",
+          "start": 59.571,
+          "end": 59.896
+        },
+        {
+          "w": "four",
+          "start": 59.977,
+          "end": 60.186
+        },
+        {
+          "w": "at",
+          "start": 60.233,
+          "end": 60.302
+        },
+        {
+          "w": "work.",
+          "start": 60.349,
+          "end": 60.732
+        },
+        {
+          "w": "It",
+          "start": 60.906,
+          "end": 61.046
+        },
+        {
+          "w": "takes",
+          "start": 61.08,
+          "end": 61.301
+        },
+        {
+          "w": "ten",
+          "start": 61.359,
+          "end": 61.556
+        },
+        {
+          "w": "minutes.",
+          "start": 61.614,
+          "end": 62.439
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "start": 63.03,
+      "end": 65.02,
+      "text": "And next year, it's tax season again.",
+      "words": [
+        {
+          "w": "And",
+          "start": 63.03,
+          "end": 63.216
+        },
+        {
+          "w": "next",
+          "start": 63.274,
+          "end": 63.483
+        },
+        {
+          "w": "year,",
+          "start": 63.518,
+          "end": 63.68
+        },
+        {
+          "w": "it's",
+          "start": 63.703,
+          "end": 63.808
+        },
+        {
+          "w": "tax",
+          "start": 63.854,
+          "end": 64.11
+        },
+        {
+          "w": "season",
+          "start": 64.156,
+          "end": 64.412
+        },
+        {
+          "w": "again.",
+          "start": 64.446,
+          "end": 65.027
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

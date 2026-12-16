@@ -72,6 +72,14 @@
   "transparent": false
  },
  {
+  "id": "Short105Refund",
+  "durationInSeconds": 66.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short11Map",
   "durationInSeconds": 42,
   "fps": 30,
