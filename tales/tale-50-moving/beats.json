@@ -1,0 +1,845 @@
+{
+  "id": "tale-50-moving",
+  "title": "Moving With You (Candlelit Tales original)",
+  "composition": "Tale50Moving",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 63.5
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "ORIGINAL story (Candlelit Tales). Generic item-tracker alert; no brands.",
+  "style": "bright phone alert at frame 0; map pins, chirp, under-the-bed reveal; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "start": 0.4,
+      "end": 6.34,
+      "text": "My phone said, unknown tracker found moving with you. Seen with you for twenty three days.",
+      "words": [
+        {
+          "w": "My",
+          "start": 0.4,
+          "end": 0.586
+        },
+        {
+          "w": "phone",
+          "start": 0.644,
+          "end": 0.934
+        },
+        {
+          "w": "said,",
+          "start": 0.969,
+          "end": 1.329
+        },
+        {
+          "w": "unknown",
+          "start": 1.573,
+          "end": 1.944
+        },
+        {
+          "w": "tracker",
+          "start": 1.991,
+          "end": 2.35
+        },
+        {
+          "w": "found",
+          "start": 2.409,
+          "end": 2.641
+        },
+        {
+          "w": "moving",
+          "start": 2.71,
+          "end": 2.966
+        },
+        {
+          "w": "with",
+          "start": 3.012,
+          "end": 3.128
+        },
+        {
+          "w": "you.",
+          "start": 3.175,
+          "end": 3.477
+        },
+        {
+          "w": "Seen",
+          "start": 3.86,
+          "end": 4.115
+        },
+        {
+          "w": "with",
+          "start": 4.162,
+          "end": 4.289
+        },
+        {
+          "w": "you",
+          "start": 4.336,
+          "end": 4.417
+        },
+        {
+          "w": "for",
+          "start": 4.475,
+          "end": 4.58
+        },
+        {
+          "w": "twenty",
+          "start": 4.614,
+          "end": 4.881
+        },
+        {
+          "w": "three",
+          "start": 4.916,
+          "end": 5.137
+        },
+        {
+          "w": "days.",
+          "start": 5.183,
+          "end": 6.344
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "start": 6.98,
+      "end": 13.2,
+      "text": "I emptied my bag. Checked my car, my coat. Nothing. Then I opened the map.",
+      "words": [
+        {
+          "w": "I",
+          "start": 6.98,
+          "end": 7.084
+        },
+        {
+          "w": "emptied",
+          "start": 7.201,
+          "end": 7.526
+        },
+        {
+          "w": "my",
+          "start": 7.572,
+          "end": 7.665
+        },
+        {
+          "w": "bag.",
+          "start": 7.735,
+          "end": 8.187
+        },
+        {
+          "w": "Checked",
+          "start": 8.304,
+          "end": 8.605
+        },
+        {
+          "w": "my",
+          "start": 8.663,
+          "end": 8.756
+        },
+        {
+          "w": "car,",
+          "start": 8.838,
+          "end": 9.221
+        },
+        {
+          "w": "my",
+          "start": 9.279,
+          "end": 9.395
+        },
+        {
+          "w": "coat.",
+          "start": 9.476,
+          "end": 9.906
+        },
+        {
+          "w": "Nothing.",
+          "start": 10.289,
+          "end": 10.811
+        },
+        {
+          "w": "Then",
+          "start": 11.508,
+          "end": 11.682
+        },
+        {
+          "w": "I",
+          "start": 11.74,
+          "end": 11.763
+        },
+        {
+          "w": "opened",
+          "start": 11.845,
+          "end": 12.112
+        },
+        {
+          "w": "the",
+          "start": 12.135,
+          "end": 12.204
+        },
+        {
+          "w": "map.",
+          "start": 12.251,
+          "end": 13.203
+        }
+      ]
+    },
+    {
+      "beat": "map",
+      "start": 13.85,
+      "end": 20.07,
+      "text": "Work. The gym. My mother's house. And every single night, my apartment. It never left me.",
+      "words": [
+        {
+          "w": "Work.",
+          "start": 13.85,
+          "end": 14.454
+        },
+        {
+          "w": "The",
+          "start": 14.628,
+          "end": 14.767
+        },
+        {
+          "w": "gym.",
+          "start": 14.825,
+          "end": 15.243
+        },
+        {
+          "w": "My",
+          "start": 15.336,
+          "end": 15.441
+        },
+        {
+          "w": "mother's",
+          "start": 15.51,
+          "end": 15.789
+        },
+        {
+          "w": "house.",
+          "start": 15.835,
+          "end": 16.311
+        },
+        {
+          "w": "And",
+          "start": 16.462,
+          "end": 16.602
+        },
+        {
+          "w": "every",
+          "start": 16.671,
+          "end": 16.869
+        },
+        {
+          "w": "single",
+          "start": 16.915,
+          "end": 17.217
+        },
+        {
+          "w": "night,",
+          "start": 17.263,
+          "end": 17.53
+        },
+        {
+          "w": "my",
+          "start": 17.577,
+          "end": 17.693
+        },
+        {
+          "w": "apartment.",
+          "start": 17.751,
+          "end": 18.424
+        },
+        {
+          "w": "It",
+          "start": 18.668,
+          "end": 18.807
+        },
+        {
+          "w": "never",
+          "start": 18.854,
+          "end": 19.04
+        },
+        {
+          "w": "left",
+          "start": 19.098,
+          "end": 19.307
+        },
+        {
+          "w": "me.",
+          "start": 19.365,
+          "end": 20.073
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "start": 20.72,
+      "end": 26.8,
+      "text": "Pause. Something has followed you for twenty three days. You can't find it. What do you do?",
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.72,
+          "end": 21.277
+        },
+        {
+          "w": "Something",
+          "start": 21.324,
+          "end": 21.66
+        },
+        {
+          "w": "has",
+          "start": 21.695,
+          "end": 21.788
+        },
+        {
+          "w": "followed",
+          "start": 21.846,
+          "end": 22.16
+        },
+        {
+          "w": "you",
+          "start": 22.206,
+          "end": 22.276
+        },
+        {
+          "w": "for",
+          "start": 22.334,
+          "end": 22.438
+        },
+        {
+          "w": "twenty",
+          "start": 22.473,
+          "end": 22.787
+        },
+        {
+          "w": "three",
+          "start": 22.833,
+          "end": 23.042
+        },
+        {
+          "w": "days.",
+          "start": 23.088,
+          "end": 23.634
+        },
+        {
+          "w": "You",
+          "start": 23.959,
+          "end": 24.075
+        },
+        {
+          "w": "can't",
+          "start": 24.133,
+          "end": 24.342
+        },
+        {
+          "w": "find",
+          "start": 24.4,
+          "end": 24.644
+        },
+        {
+          "w": "it.",
+          "start": 24.714,
+          "end": 24.992
+        },
+        {
+          "w": "What",
+          "start": 25.434,
+          "end": 25.596
+        },
+        {
+          "w": "do",
+          "start": 25.619,
+          "end": 25.666
+        },
+        {
+          "w": "you",
+          "start": 25.712,
+          "end": 25.782
+        },
+        {
+          "w": "do?",
+          "start": 25.84,
+          "end": 26.804
+        }
+      ]
+    },
+    {
+      "beat": "sound",
+      "start": 27.43,
+      "end": 33.56,
+      "text": "I tapped play sound. A tiny chirp. Not my bag. Not my coat. It came from the bedroom.",
+      "words": [
+        {
+          "w": "I",
+          "start": 27.43,
+          "end": 27.523
+        },
+        {
+          "w": "tapped",
+          "start": 27.616,
+          "end": 27.871
+        },
+        {
+          "w": "play",
+          "start": 27.918,
+          "end": 28.103
+        },
+        {
+          "w": "sound.",
+          "start": 28.161,
+          "end": 28.603
+        },
+        {
+          "w": "A",
+          "start": 28.719,
+          "end": 28.788
+        },
+        {
+          "w": "tiny",
+          "start": 28.858,
+          "end": 29.125
+        },
+        {
+          "w": "chirp.",
+          "start": 29.183,
+          "end": 29.694
+        },
+        {
+          "w": "Not",
+          "start": 30.205,
+          "end": 30.379
+        },
+        {
+          "w": "my",
+          "start": 30.425,
+          "end": 30.53
+        },
+        {
+          "w": "bag.",
+          "start": 30.6,
+          "end": 30.959
+        },
+        {
+          "w": "Not",
+          "start": 31.029,
+          "end": 31.18
+        },
+        {
+          "w": "my",
+          "start": 31.226,
+          "end": 31.308
+        },
+        {
+          "w": "coat.",
+          "start": 31.389,
+          "end": 31.819
+        },
+        {
+          "w": "It",
+          "start": 32.202,
+          "end": 32.329
+        },
+        {
+          "w": "came",
+          "start": 32.376,
+          "end": 32.562
+        },
+        {
+          "w": "from",
+          "start": 32.596,
+          "end": 32.713
+        },
+        {
+          "w": "the",
+          "start": 32.747,
+          "end": 32.817
+        },
+        {
+          "w": "bedroom.",
+          "start": 32.863,
+          "end": 33.56
+        }
+      ]
+    },
+    {
+      "beat": "search",
+      "start": 34.2,
+      "end": 41.8,
+      "text": "I tore the bed apart. Pillows. Sheets. The mattress. The chirp kept going. Low. Close to the floor.",
+      "words": [
+        {
+          "w": "I",
+          "start": 34.2,
+          "end": 34.281
+        },
+        {
+          "w": "tore",
+          "start": 34.374,
+          "end": 34.583
+        },
+        {
+          "w": "the",
+          "start": 34.63,
+          "end": 34.699
+        },
+        {
+          "w": "bed",
+          "start": 34.734,
+          "end": 34.885
+        },
+        {
+          "w": "apart.",
+          "start": 34.92,
+          "end": 35.465
+        },
+        {
+          "w": "Pillows.",
+          "start": 35.674,
+          "end": 36.185
+        },
+        {
+          "w": "Sheets.",
+          "start": 36.267,
+          "end": 36.824
+        },
+        {
+          "w": "The",
+          "start": 36.859,
+          "end": 36.986
+        },
+        {
+          "w": "mattress.",
+          "start": 37.033,
+          "end": 37.671
+        },
+        {
+          "w": "The",
+          "start": 38.275,
+          "end": 38.403
+        },
+        {
+          "w": "chirp",
+          "start": 38.461,
+          "end": 38.751
+        },
+        {
+          "w": "kept",
+          "start": 38.821,
+          "end": 39.03
+        },
+        {
+          "w": "going.",
+          "start": 39.088,
+          "end": 39.61
+        },
+        {
+          "w": "Low.",
+          "start": 39.854,
+          "end": 40.353
+        },
+        {
+          "w": "Close",
+          "start": 40.446,
+          "end": 40.736
+        },
+        {
+          "w": "to",
+          "start": 40.771,
+          "end": 40.818
+        },
+        {
+          "w": "the",
+          "start": 40.876,
+          "end": 40.945
+        },
+        {
+          "w": "floor.",
+          "start": 40.992,
+          "end": 41.816
+        }
+      ]
+    },
+    {
+      "beat": "under",
+      "start": 42.45,
+      "end": 48.48,
+      "text": "I knelt down, slowly, and looked under the bed. The tracker was there. Resting in an open hand.",
+      "words": [
+        {
+          "w": "I",
+          "start": 42.45,
+          "end": 42.554
+        },
+        {
+          "w": "knelt",
+          "start": 42.647,
+          "end": 42.868
+        },
+        {
+          "w": "down,",
+          "start": 42.926,
+          "end": 43.263
+        },
+        {
+          "w": "slowly,",
+          "start": 43.309,
+          "end": 43.797
+        },
+        {
+          "w": "and",
+          "start": 43.82,
+          "end": 43.948
+        },
+        {
+          "w": "looked",
+          "start": 44.006,
+          "end": 44.215
+        },
+        {
+          "w": "under",
+          "start": 44.25,
+          "end": 44.435
+        },
+        {
+          "w": "the",
+          "start": 44.482,
+          "end": 44.551
+        },
+        {
+          "w": "bed.",
+          "start": 44.609,
+          "end": 45.051
+        },
+        {
+          "w": "The",
+          "start": 45.434,
+          "end": 45.55
+        },
+        {
+          "w": "tracker",
+          "start": 45.596,
+          "end": 45.921
+        },
+        {
+          "w": "was",
+          "start": 45.979,
+          "end": 46.084
+        },
+        {
+          "w": "there.",
+          "start": 46.142,
+          "end": 46.618
+        },
+        {
+          "w": "Resting",
+          "start": 46.862,
+          "end": 47.233
+        },
+        {
+          "w": "in",
+          "start": 47.28,
+          "end": 47.338
+        },
+        {
+          "w": "an",
+          "start": 47.384,
+          "end": 47.442
+        },
+        {
+          "w": "open",
+          "start": 47.5,
+          "end": 47.791
+        },
+        {
+          "w": "hand.",
+          "start": 47.872,
+          "end": 48.487
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "start": 49.14,
+      "end": 55.96,
+      "text": "The hand slid it toward me. My phone buzzed again. Owner of this item is nearby. It was never lost.",
+      "words": [
+        {
+          "w": "The",
+          "start": 49.14,
+          "end": 49.279
+        },
+        {
+          "w": "hand",
+          "start": 49.349,
+          "end": 49.57
+        },
+        {
+          "w": "slid",
+          "start": 49.639,
+          "end": 49.883
+        },
+        {
+          "w": "it",
+          "start": 49.918,
+          "end": 49.988
+        },
+        {
+          "w": "toward",
+          "start": 50.022,
+          "end": 50.347
+        },
+        {
+          "w": "me.",
+          "start": 50.394,
+          "end": 50.731
+        },
+        {
+          "w": "My",
+          "start": 51.172,
+          "end": 51.299
+        },
+        {
+          "w": "phone",
+          "start": 51.358,
+          "end": 51.648
+        },
+        {
+          "w": "buzzed",
+          "start": 51.683,
+          "end": 51.95
+        },
+        {
+          "w": "again.",
+          "start": 51.984,
+          "end": 52.426
+        },
+        {
+          "w": "Owner",
+          "start": 52.704,
+          "end": 52.96
+        },
+        {
+          "w": "of",
+          "start": 53.006,
+          "end": 53.053
+        },
+        {
+          "w": "this",
+          "start": 53.087,
+          "end": 53.227
+        },
+        {
+          "w": "item",
+          "start": 53.296,
+          "end": 53.54
+        },
+        {
+          "w": "is",
+          "start": 53.587,
+          "end": 53.645
+        },
+        {
+          "w": "nearby.",
+          "start": 53.703,
+          "end": 54.376
+        },
+        {
+          "w": "It",
+          "start": 54.492,
+          "end": 54.608
+        },
+        {
+          "w": "was",
+          "start": 54.643,
+          "end": 54.724
+        },
+        {
+          "w": "never",
+          "start": 54.771,
+          "end": 54.957
+        },
+        {
+          "w": "lost.",
+          "start": 55.015,
+          "end": 55.967
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "start": 56.61,
+      "end": 61.44,
+      "text": "Twenty three days. And my phone said, unknown tracker found moving with you.",
+      "words": [
+        {
+          "w": "Twenty",
+          "start": 56.61,
+          "end": 56.935
+        },
+        {
+          "w": "three",
+          "start": 56.97,
+          "end": 57.167
+        },
+        {
+          "w": "days.",
+          "start": 57.214,
+          "end": 57.713
+        },
+        {
+          "w": "And",
+          "start": 58.224,
+          "end": 58.363
+        },
+        {
+          "w": "my",
+          "start": 58.41,
+          "end": 58.502
+        },
+        {
+          "w": "phone",
+          "start": 58.549,
+          "end": 58.804
+        },
+        {
+          "w": "said,",
+          "start": 58.828,
+          "end": 59.164
+        },
+        {
+          "w": "unknown",
+          "start": 59.338,
+          "end": 59.721
+        },
+        {
+          "w": "tracker",
+          "start": 59.768,
+          "end": 60.093
+        },
+        {
+          "w": "found",
+          "start": 60.163,
+          "end": 60.406
+        },
+        {
+          "w": "moving",
+          "start": 60.488,
+          "end": 60.766
+        },
+        {
+          "w": "with",
+          "start": 60.801,
+          "end": 60.906
+        },
+        {
+          "w": "you.",
+          "start": 60.952,
+          "end": 61.44
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

@@ -1224,6 +1224,14 @@
   "transparent": false
  },
  {
+  "id": "Tale50Moving",
+  "durationInSeconds": 63.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale6BabaYaga",
   "durationInSeconds": 79.2,
   "fps": 30,
