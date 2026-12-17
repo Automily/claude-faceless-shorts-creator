@@ -1,0 +1,900 @@
+{
+  "id": "tale-51-hand",
+  "title": "The Hand (Guy de Maupassant)",
+  "composition": "Tale51Hand",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 62.8
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "Guy de Maupassant, 'La Main' (The Hand, 1883), public domain. Magistrate POV, condensed.",
+  "style": "sunny Corsican villa + chained hand at frame 0; study, broken chain, grave; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "start": 0.4,
+      "end": 8.6,
+      "text": "In Corsica, an Englishman kept a severed hand chained to his wall. One morning, he was found strangled. The hand was gone.",
+      "words": [
+        {
+          "w": "In",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "Corsica,",
+          "start": 0.644,
+          "end": 1.271
+        },
+        {
+          "w": "an",
+          "start": 1.387,
+          "end": 1.515
+        },
+        {
+          "w": "Englishman",
+          "start": 1.573,
+          "end": 2.002
+        },
+        {
+          "w": "kept",
+          "start": 2.06,
+          "end": 2.269
+        },
+        {
+          "w": "a",
+          "start": 2.304,
+          "end": 2.327
+        },
+        {
+          "w": "severed",
+          "start": 2.397,
+          "end": 2.722
+        },
+        {
+          "w": "hand",
+          "start": 2.78,
+          "end": 3.094
+        },
+        {
+          "w": "chained",
+          "start": 3.186,
+          "end": 3.511
+        },
+        {
+          "w": "to",
+          "start": 3.535,
+          "end": 3.581
+        },
+        {
+          "w": "his",
+          "start": 3.651,
+          "end": 3.755
+        },
+        {
+          "w": "wall.",
+          "start": 3.813,
+          "end": 4.301
+        },
+        {
+          "w": "One",
+          "start": 4.742,
+          "end": 4.951
+        },
+        {
+          "w": "morning,",
+          "start": 4.998,
+          "end": 5.392
+        },
+        {
+          "w": "he",
+          "start": 5.427,
+          "end": 5.508
+        },
+        {
+          "w": "was",
+          "start": 5.555,
+          "end": 5.659
+        },
+        {
+          "w": "found",
+          "start": 5.717,
+          "end": 5.95
+        },
+        {
+          "w": "strangled.",
+          "start": 6.008,
+          "end": 6.681
+        },
+        {
+          "w": "The",
+          "start": 7.192,
+          "end": 7.296
+        },
+        {
+          "w": "hand",
+          "start": 7.343,
+          "end": 7.505
+        },
+        {
+          "w": "was",
+          "start": 7.563,
+          "end": 7.668
+        },
+        {
+          "w": "gone.",
+          "start": 7.726,
+          "end": 8.62
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "start": 9.25,
+      "end": 14.82,
+      "text": "I was the magistrate. Sir John showed it to me. Black and dried. Chained at the wrist.",
+      "words": [
+        {
+          "w": "I",
+          "start": 9.25,
+          "end": 9.378
+        },
+        {
+          "w": "was",
+          "start": 9.459,
+          "end": 9.563
+        },
+        {
+          "w": "the",
+          "start": 9.61,
+          "end": 9.68
+        },
+        {
+          "w": "magistrate.",
+          "start": 9.726,
+          "end": 10.399
+        },
+        {
+          "w": "Sir",
+          "start": 10.574,
+          "end": 10.736
+        },
+        {
+          "w": "John",
+          "start": 10.783,
+          "end": 10.968
+        },
+        {
+          "w": "showed",
+          "start": 11.038,
+          "end": 11.282
+        },
+        {
+          "w": "it",
+          "start": 11.317,
+          "end": 11.386
+        },
+        {
+          "w": "to",
+          "start": 11.421,
+          "end": 11.468
+        },
+        {
+          "w": "me.",
+          "start": 11.526,
+          "end": 11.781
+        },
+        {
+          "w": "Black",
+          "start": 11.932,
+          "end": 12.222
+        },
+        {
+          "w": "and",
+          "start": 12.269,
+          "end": 12.35
+        },
+        {
+          "w": "dried.",
+          "start": 12.408,
+          "end": 12.93
+        },
+        {
+          "w": "Chained",
+          "start": 13.139,
+          "end": 13.499
+        },
+        {
+          "w": "at",
+          "start": 13.522,
+          "end": 13.592
+        },
+        {
+          "w": "the",
+          "start": 13.627,
+          "end": 13.697
+        },
+        {
+          "w": "wrist.",
+          "start": 13.743,
+          "end": 14.823
+        }
+      ]
+    },
+    {
+      "beat": "why",
+      "start": 15.47,
+      "end": 20.2,
+      "text": "Why the chain, I asked. He smiled. Because it always wants to get away.",
+      "words": [
+        {
+          "w": "Why",
+          "start": 15.47,
+          "end": 15.725
+        },
+        {
+          "w": "the",
+          "start": 15.795,
+          "end": 15.876
+        },
+        {
+          "w": "chain,",
+          "start": 15.923,
+          "end": 16.248
+        },
+        {
+          "w": "I",
+          "start": 16.271,
+          "end": 16.306
+        },
+        {
+          "w": "asked.",
+          "start": 16.399,
+          "end": 16.863
+        },
+        {
+          "w": "He",
+          "start": 17.188,
+          "end": 17.304
+        },
+        {
+          "w": "smiled.",
+          "start": 17.374,
+          "end": 17.908
+        },
+        {
+          "w": "Because",
+          "start": 18.036,
+          "end": 18.28
+        },
+        {
+          "w": "it",
+          "start": 18.303,
+          "end": 18.372
+        },
+        {
+          "w": "always",
+          "start": 18.419,
+          "end": 18.628
+        },
+        {
+          "w": "wants",
+          "start": 18.663,
+          "end": 18.837
+        },
+        {
+          "w": "to",
+          "start": 18.883,
+          "end": 18.93
+        },
+        {
+          "w": "get",
+          "start": 18.976,
+          "end": 19.092
+        },
+        {
+          "w": "away.",
+          "start": 19.139,
+          "end": 20.207
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "start": 20.85,
+      "end": 27.48,
+      "text": "Pause. A dead hand, chained to a wall. Its owner says it wants to escape. Do you stay the night?",
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.85,
+          "end": 21.384
+        },
+        {
+          "w": "A",
+          "start": 21.535,
+          "end": 21.628
+        },
+        {
+          "w": "dead",
+          "start": 21.698,
+          "end": 21.895
+        },
+        {
+          "w": "hand,",
+          "start": 21.965,
+          "end": 22.394
+        },
+        {
+          "w": "chained",
+          "start": 22.452,
+          "end": 22.8
+        },
+        {
+          "w": "to",
+          "start": 22.824,
+          "end": 22.882
+        },
+        {
+          "w": "a",
+          "start": 22.963,
+          "end": 22.986
+        },
+        {
+          "w": "wall.",
+          "start": 23.044,
+          "end": 23.509
+        },
+        {
+          "w": "Its",
+          "start": 23.66,
+          "end": 23.845
+        },
+        {
+          "w": "owner",
+          "start": 23.892,
+          "end": 24.124
+        },
+        {
+          "w": "says",
+          "start": 24.17,
+          "end": 24.356
+        },
+        {
+          "w": "it",
+          "start": 24.403,
+          "end": 24.461
+        },
+        {
+          "w": "wants",
+          "start": 24.496,
+          "end": 24.681
+        },
+        {
+          "w": "to",
+          "start": 24.716,
+          "end": 24.786
+        },
+        {
+          "w": "escape.",
+          "start": 24.855,
+          "end": 25.506
+        },
+        {
+          "w": "Do",
+          "start": 26.016,
+          "end": 26.121
+        },
+        {
+          "w": "you",
+          "start": 26.167,
+          "end": 26.249
+        },
+        {
+          "w": "stay",
+          "start": 26.295,
+          "end": 26.481
+        },
+        {
+          "w": "the",
+          "start": 26.527,
+          "end": 26.597
+        },
+        {
+          "w": "night?",
+          "start": 26.655,
+          "end": 27.491
+        }
+      ]
+    },
+    {
+      "beat": "night",
+      "start": 28.14,
+      "end": 35.09,
+      "text": "A year later, his servant ran to me at dawn. Sir John lay on the floor. Eyes wide. Throat crushed.",
+      "words": [
+        {
+          "w": "A",
+          "start": 28.14,
+          "end": 28.268
+        },
+        {
+          "w": "year",
+          "start": 28.361,
+          "end": 28.558
+        },
+        {
+          "w": "later,",
+          "start": 28.628,
+          "end": 29.115
+        },
+        {
+          "w": "his",
+          "start": 29.231,
+          "end": 29.371
+        },
+        {
+          "w": "servant",
+          "start": 29.417,
+          "end": 29.777
+        },
+        {
+          "w": "ran",
+          "start": 29.835,
+          "end": 30.021
+        },
+        {
+          "w": "to",
+          "start": 30.079,
+          "end": 30.125
+        },
+        {
+          "w": "me",
+          "start": 30.183,
+          "end": 30.265
+        },
+        {
+          "w": "at",
+          "start": 30.311,
+          "end": 30.392
+        },
+        {
+          "w": "dawn.",
+          "start": 30.45,
+          "end": 30.961
+        },
+        {
+          "w": "Sir",
+          "start": 31.17,
+          "end": 31.333
+        },
+        {
+          "w": "John",
+          "start": 31.391,
+          "end": 31.611
+        },
+        {
+          "w": "lay",
+          "start": 31.681,
+          "end": 31.832
+        },
+        {
+          "w": "on",
+          "start": 31.89,
+          "end": 31.971
+        },
+        {
+          "w": "the",
+          "start": 32.006,
+          "end": 32.076
+        },
+        {
+          "w": "floor.",
+          "start": 32.134,
+          "end": 32.68
+        },
+        {
+          "w": "Eyes",
+          "start": 32.83,
+          "end": 33.121
+        },
+        {
+          "w": "wide.",
+          "start": 33.179,
+          "end": 33.724
+        },
+        {
+          "w": "Throat",
+          "start": 33.84,
+          "end": 34.166
+        },
+        {
+          "w": "crushed.",
+          "start": 34.247,
+          "end": 35.106
+        }
+      ]
+    },
+    {
+      "beat": "marks",
+      "start": 35.74,
+      "end": 41.68,
+      "text": "On his neck, five black marks. Five fingers. And in his teeth, a finger, bitten clean off.",
+      "words": [
+        {
+          "w": "On",
+          "start": 35.74,
+          "end": 35.914
+        },
+        {
+          "w": "his",
+          "start": 35.961,
+          "end": 36.077
+        },
+        {
+          "w": "neck,",
+          "start": 36.158,
+          "end": 36.448
+        },
+        {
+          "w": "five",
+          "start": 36.506,
+          "end": 36.831
+        },
+        {
+          "w": "black",
+          "start": 36.878,
+          "end": 37.098
+        },
+        {
+          "w": "marks.",
+          "start": 37.168,
+          "end": 37.563
+        },
+        {
+          "w": "Five",
+          "start": 37.621,
+          "end": 37.934
+        },
+        {
+          "w": "fingers.",
+          "start": 37.981,
+          "end": 38.503
+        },
+        {
+          "w": "And",
+          "start": 38.654,
+          "end": 38.805
+        },
+        {
+          "w": "in",
+          "start": 38.875,
+          "end": 38.933
+        },
+        {
+          "w": "his",
+          "start": 38.968,
+          "end": 39.072
+        },
+        {
+          "w": "teeth,",
+          "start": 39.119,
+          "end": 39.444
+        },
+        {
+          "w": "a",
+          "start": 39.467,
+          "end": 39.513
+        },
+        {
+          "w": "finger,",
+          "start": 39.595,
+          "end": 40.059
+        },
+        {
+          "w": "bitten",
+          "start": 40.175,
+          "end": 40.5
+        },
+        {
+          "w": "clean",
+          "start": 40.581,
+          "end": 40.837
+        },
+        {
+          "w": "off.",
+          "start": 40.906,
+          "end": 41.684
+        }
+      ]
+    },
+    {
+      "beat": "chain",
+      "start": 42.32,
+      "end": 48.63,
+      "text": "The chain hung from the wall. Broken, as if something had pulled, and pulled. The hand was gone.",
+      "words": [
+        {
+          "w": "The",
+          "start": 42.32,
+          "end": 42.448
+        },
+        {
+          "w": "chain",
+          "start": 42.506,
+          "end": 42.773
+        },
+        {
+          "w": "hung",
+          "start": 42.842,
+          "end": 43.028
+        },
+        {
+          "w": "from",
+          "start": 43.098,
+          "end": 43.226
+        },
+        {
+          "w": "the",
+          "start": 43.272,
+          "end": 43.342
+        },
+        {
+          "w": "wall.",
+          "start": 43.388,
+          "end": 43.864
+        },
+        {
+          "w": "Broken,",
+          "start": 44.189,
+          "end": 44.688
+        },
+        {
+          "w": "as",
+          "start": 44.712,
+          "end": 44.863
+        },
+        {
+          "w": "if",
+          "start": 44.909,
+          "end": 44.979
+        },
+        {
+          "w": "something",
+          "start": 45.037,
+          "end": 45.339
+        },
+        {
+          "w": "had",
+          "start": 45.385,
+          "end": 45.478
+        },
+        {
+          "w": "pulled,",
+          "start": 45.524,
+          "end": 45.907
+        },
+        {
+          "w": "and",
+          "start": 45.931,
+          "end": 46.058
+        },
+        {
+          "w": "pulled.",
+          "start": 46.128,
+          "end": 46.616
+        },
+        {
+          "w": "The",
+          "start": 46.825,
+          "end": 46.941
+        },
+        {
+          "w": "hand",
+          "start": 46.999,
+          "end": 47.173
+        },
+        {
+          "w": "was",
+          "start": 47.243,
+          "end": 47.347
+        },
+        {
+          "w": "gone.",
+          "start": 47.417,
+          "end": 48.636
+        }
+      ]
+    },
+    {
+      "beat": "grave",
+      "start": 49.27,
+      "end": 55.63,
+      "text": "Three months later, they found it. Lying on Sir John's grave. Missing one finger. It had come for him.",
+      "words": [
+        {
+          "w": "Three",
+          "start": 49.27,
+          "end": 49.56
+        },
+        {
+          "w": "months",
+          "start": 49.607,
+          "end": 49.839
+        },
+        {
+          "w": "later,",
+          "start": 49.885,
+          "end": 50.176
+        },
+        {
+          "w": "they",
+          "start": 50.199,
+          "end": 50.327
+        },
+        {
+          "w": "found",
+          "start": 50.385,
+          "end": 50.64
+        },
+        {
+          "w": "it.",
+          "start": 50.698,
+          "end": 50.965
+        },
+        {
+          "w": "Lying",
+          "start": 51.406,
+          "end": 51.743
+        },
+        {
+          "w": "on",
+          "start": 51.801,
+          "end": 51.871
+        },
+        {
+          "w": "Sir",
+          "start": 51.929,
+          "end": 52.056
+        },
+        {
+          "w": "John's",
+          "start": 52.103,
+          "end": 52.37
+        },
+        {
+          "w": "grave.",
+          "start": 52.416,
+          "end": 52.95
+        },
+        {
+          "w": "Missing",
+          "start": 53.125,
+          "end": 53.45
+        },
+        {
+          "w": "one",
+          "start": 53.519,
+          "end": 53.705
+        },
+        {
+          "w": "finger.",
+          "start": 53.763,
+          "end": 54.274
+        },
+        {
+          "w": "It",
+          "start": 54.483,
+          "end": 54.611
+        },
+        {
+          "w": "had",
+          "start": 54.645,
+          "end": 54.727
+        },
+        {
+          "w": "come",
+          "start": 54.785,
+          "end": 54.97
+        },
+        {
+          "w": "for",
+          "start": 55.005,
+          "end": 55.11
+        },
+        {
+          "w": "him.",
+          "start": 55.156,
+          "end": 55.632
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "start": 56.27,
+      "end": 60.72,
+      "text": "That was the Englishman in Corsica, who kept a severed hand chained to his wall.",
+      "words": [
+        {
+          "w": "That",
+          "start": 56.27,
+          "end": 56.537
+        },
+        {
+          "w": "was",
+          "start": 56.595,
+          "end": 56.7
+        },
+        {
+          "w": "the",
+          "start": 56.746,
+          "end": 56.816
+        },
+        {
+          "w": "Englishman",
+          "start": 56.897,
+          "end": 57.338
+        },
+        {
+          "w": "in",
+          "start": 57.385,
+          "end": 57.443
+        },
+        {
+          "w": "Corsica,",
+          "start": 57.512,
+          "end": 58.128
+        },
+        {
+          "w": "who",
+          "start": 58.186,
+          "end": 58.325
+        },
+        {
+          "w": "kept",
+          "start": 58.383,
+          "end": 58.592
+        },
+        {
+          "w": "a",
+          "start": 58.627,
+          "end": 58.662
+        },
+        {
+          "w": "severed",
+          "start": 58.72,
+          "end": 59.033
+        },
+        {
+          "w": "hand",
+          "start": 59.091,
+          "end": 59.393
+        },
+        {
+          "w": "chained",
+          "start": 59.474,
+          "end": 59.823
+        },
+        {
+          "w": "to",
+          "start": 59.846,
+          "end": 59.892
+        },
+        {
+          "w": "his",
+          "start": 59.962,
+          "end": 60.066
+        },
+        {
+          "w": "wall.",
+          "start": 60.125,
+          "end": 60.728
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

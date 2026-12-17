@@ -1240,6 +1240,14 @@
   "transparent": false
  },
  {
+  "id": "Tale51Hand",
+  "durationInSeconds": 62.8,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale6BabaYaga",
   "durationInSeconds": 79.2,
   "fps": 30,
