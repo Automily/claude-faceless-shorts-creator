@@ -1418,11 +1418,11 @@
       "channel": "The Fine Print",
       "short": "shorts/short-102-checkcash",
       "video": "posting/ready/fp-083.mp4",
-      "status": "ready",
+      "status": "sent",
       "title": "💵 Cashing your paycheck costs $650 a year",
       "caption": "A 2.5% check cashing fee feels like nothing. 26 paychecks later it's $650 a year to get your own money. A free account + direct deposit = $0. #personalfinance #moneytips #banking",
       "hashtags": "#personalfinance #moneytips #banking #paycheck #directdeposit #thefineprint",
-      "sent_at": null
+      "sent_at": "2026-12-17T17:47:00Z"
     },
     {
       "id": "fp-084",
