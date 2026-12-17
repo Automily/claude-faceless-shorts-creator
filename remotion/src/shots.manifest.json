@@ -104,6 +104,14 @@
   "transparent": false
  },
  {
+  "id": "Short109AnnualFee",
+  "durationInSeconds": 64.9,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short11Map",
   "durationInSeconds": 42,
   "fps": 30,

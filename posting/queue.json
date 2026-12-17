@@ -1491,6 +1491,24 @@
       "sent_at": null
     },
     {
+      "id": "fp-090",
+      "channel": "The Fine Print",
+      "short": "shorts/short-109-annualfee",
+      "video": "posting/ready/fp-090.mp4",
+      "status": "ready",
+      "title": "Your 2% Card Is Losing to the Free One",
+      "caption": "$95 fee, 2% back vs a free 1.5% card. On $800 a month the free card wins by $47 a year. Break-even is $19,000 of spending. #personalfinance #creditcards #moneytips",
+      "hashtags": [
+        "#personalfinance",
+        "#creditcards",
+        "#moneytips",
+        "#finance",
+        "#cashback",
+        "#money101"
+      ],
+      "sent_at": null
+    },
+    {
       "id": "tale-035",
       "channel": "Candlelit Tales",
       "short": "tales/tale-35-door-code",
