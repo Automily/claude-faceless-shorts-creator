@@ -120,6 +120,14 @@
   "transparent": false
  },
  {
+  "id": "Short110ResortFee",
+  "durationInSeconds": 65.6,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short12Orbit",
   "durationInSeconds": 42,
   "fps": 30,
