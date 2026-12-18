@@ -1498,14 +1498,7 @@
       "status": "ready",
       "title": "Your 2% Card Is Losing to the Free One",
       "caption": "$95 fee, 2% back vs a free 1.5% card. On $800 a month the free card wins by $47 a year. Break-even is $19,000 of spending. #personalfinance #creditcards #moneytips",
-      "hashtags": [
-        "#personalfinance",
-        "#creditcards",
-        "#moneytips",
-        "#finance",
-        "#cashback",
-        "#money101"
-      ],
+      "hashtags": "#personalfinance #creditcards #moneytips #finance #cashback #money101",
       "sent_at": null
     },
     {
@@ -1667,11 +1660,11 @@
       "channel": "Candlelit Tales",
       "short": "tales/tale-49-baba-yaga",
       "video": "posting/ready/tale-049.mp4",
-      "status": "ready",
+      "status": "sent",
       "title": "Her fence was made of human bones \ud83d\udc80",
       "caption": "My stepmother sent me into the forest to ask Baba Yaga for fire. I came home with a glowing skull. By morning, my stepmother was ash. After the Russian folk tale. #horrorstory #scarystories #folklore",
       "hashtags": "#horrorstory #scarystories #folklore #babayaga #candlelittales #shorts",
-      "sent_at": null
+      "sent_at": "2026-12-18T01:47:30Z"
     },
     {
       "id": "tale-050",
@@ -1703,14 +1696,7 @@
       "status": "ready",
       "title": "Something Invisible Was Choking Me | What Was It? (1859)",
       "caption": "I pinned it in the dark. Cold skin, breathing. Then I lit the gas and my hands held nothing. Fitz-James O'Brien, 1859. #scarystories #horrortok #shorts",
-      "hashtags": [
-        "#scarystories",
-        "#horrortok",
-        "#shorts",
-        "#classichorror",
-        "#storytime",
-        "#creepy"
-      ],
+      "hashtags": "#scarystories #horrortok #shorts #classichorror #storytime #creepy",
       "sent_at": null
     }
   ]
