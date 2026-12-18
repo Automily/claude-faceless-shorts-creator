@@ -1304,6 +1304,14 @@
   "transparent": false
  },
  {
+  "id": "Tale54Surgeons",
+  "durationInSeconds": 64.4,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale6BabaYaga",
   "durationInSeconds": 79.2,
   "fps": 30,

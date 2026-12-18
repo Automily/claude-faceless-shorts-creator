@@ -1,0 +1,953 @@
+{
+  "id": "tale-54-surgeons",
+  "title": "The Three Army Surgeons (Grimm)",
+  "composition": "Tale54Surgeons",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.4
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "Brothers Grimm, KHM 118 \"The Three Army Surgeons\" (public domain); inn maid POV",
+  "style": "bright inn table + three parts on a plate at frame 0; cat, gallows, salve, pickpocket hand, pig heart, cat eyes; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Three surgeons cut themselves apart at my inn. A hand. A heart. Two eyes. And I was told to guard them overnight.",
+      "start": 0.4,
+      "end": 8.57,
+      "words": [
+        {
+          "w": "Three",
+          "start": 0.4,
+          "end": 0.713
+        },
+        {
+          "w": "surgeons",
+          "start": 0.76,
+          "end": 1.201
+        },
+        {
+          "w": "cut",
+          "start": 1.259,
+          "end": 1.433
+        },
+        {
+          "w": "themselves",
+          "start": 1.468,
+          "end": 1.898
+        },
+        {
+          "w": "apart",
+          "start": 1.933,
+          "end": 2.316
+        },
+        {
+          "w": "at",
+          "start": 2.362,
+          "end": 2.432
+        },
+        {
+          "w": "my",
+          "start": 2.478,
+          "end": 2.583
+        },
+        {
+          "w": "inn.",
+          "start": 2.664,
+          "end": 3.07
+        },
+        {
+          "w": "A",
+          "start": 3.279,
+          "end": 3.372
+        },
+        {
+          "w": "hand.",
+          "start": 3.453,
+          "end": 3.964
+        },
+        {
+          "w": "A",
+          "start": 4.08,
+          "end": 4.173
+        },
+        {
+          "w": "heart.",
+          "start": 4.289,
+          "end": 4.765
+        },
+        {
+          "w": "Two",
+          "start": 4.94,
+          "end": 5.137
+        },
+        {
+          "w": "eyes.",
+          "start": 5.23,
+          "end": 5.706
+        },
+        {
+          "w": "And",
+          "start": 5.915,
+          "end": 6.054
+        },
+        {
+          "w": "I",
+          "start": 6.124,
+          "end": 6.147
+        },
+        {
+          "w": "was",
+          "start": 6.217,
+          "end": 6.321
+        },
+        {
+          "w": "told",
+          "start": 6.379,
+          "end": 6.588
+        },
+        {
+          "w": "to",
+          "start": 6.623,
+          "end": 6.681
+        },
+        {
+          "w": "guard",
+          "start": 6.739,
+          "end": 6.983
+        },
+        {
+          "w": "them",
+          "start": 7.018,
+          "end": 7.134
+        },
+        {
+          "w": "overnight.",
+          "start": 7.203,
+          "end": 8.573
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "They bragged about a salve that healed anything. By morning, they'd put themselves back together.",
+      "start": 8.96,
+      "end": 14.67,
+      "words": [
+        {
+          "w": "They",
+          "start": 8.96,
+          "end": 9.181
+        },
+        {
+          "w": "bragged",
+          "start": 9.239,
+          "end": 9.575
+        },
+        {
+          "w": "about",
+          "start": 9.599,
+          "end": 9.819
+        },
+        {
+          "w": "a",
+          "start": 9.866,
+          "end": 9.889
+        },
+        {
+          "w": "salve",
+          "start": 9.97,
+          "end": 10.342
+        },
+        {
+          "w": "that",
+          "start": 10.376,
+          "end": 10.504
+        },
+        {
+          "w": "healed",
+          "start": 10.562,
+          "end": 10.876
+        },
+        {
+          "w": "anything.",
+          "start": 10.934,
+          "end": 11.514
+        },
+        {
+          "w": "By",
+          "start": 11.955,
+          "end": 12.13
+        },
+        {
+          "w": "morning,",
+          "start": 12.211,
+          "end": 12.606
+        },
+        {
+          "w": "they'd",
+          "start": 12.629,
+          "end": 12.838
+        },
+        {
+          "w": "put",
+          "start": 12.873,
+          "end": 13.012
+        },
+        {
+          "w": "themselves",
+          "start": 13.047,
+          "end": 13.476
+        },
+        {
+          "w": "back",
+          "start": 13.534,
+          "end": 13.72
+        },
+        {
+          "w": "together.",
+          "start": 13.767,
+          "end": 14.672
+        }
+      ]
+    },
+    {
+      "beat": "cat",
+      "text": "I left the cupboard open for one minute. When I came back, the cat was licking the empty plate.",
+      "start": 15.14,
+      "end": 20.75,
+      "words": [
+        {
+          "w": "I",
+          "start": 15.14,
+          "end": 15.21
+        },
+        {
+          "w": "left",
+          "start": 15.303,
+          "end": 15.488
+        },
+        {
+          "w": "the",
+          "start": 15.523,
+          "end": 15.593
+        },
+        {
+          "w": "cupboard",
+          "start": 15.639,
+          "end": 15.918
+        },
+        {
+          "w": "open",
+          "start": 15.976,
+          "end": 16.266
+        },
+        {
+          "w": "for",
+          "start": 16.324,
+          "end": 16.417
+        },
+        {
+          "w": "one",
+          "start": 16.487,
+          "end": 16.626
+        },
+        {
+          "w": "minute.",
+          "start": 16.661,
+          "end": 17.102
+        },
+        {
+          "w": "When",
+          "start": 17.427,
+          "end": 17.601
+        },
+        {
+          "w": "I",
+          "start": 17.648,
+          "end": 17.671
+        },
+        {
+          "w": "came",
+          "start": 17.764,
+          "end": 17.961
+        },
+        {
+          "w": "back,",
+          "start": 17.996,
+          "end": 18.333
+        },
+        {
+          "w": "the",
+          "start": 18.391,
+          "end": 18.484
+        },
+        {
+          "w": "cat",
+          "start": 18.542,
+          "end": 18.762
+        },
+        {
+          "w": "was",
+          "start": 18.809,
+          "end": 18.913
+        },
+        {
+          "w": "licking",
+          "start": 18.983,
+          "end": 19.262
+        },
+        {
+          "w": "the",
+          "start": 19.308,
+          "end": 19.378
+        },
+        {
+          "w": "empty",
+          "start": 19.424,
+          "end": 19.68
+        },
+        {
+          "w": "plate.",
+          "start": 19.738,
+          "end": 20.759
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. Three men wake at dawn wanting their body parts back. What do you put on the plate?",
+      "start": 21.25,
+      "end": 28.07,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.25,
+          "end": 21.9
+        },
+        {
+          "w": "Three",
+          "start": 22.109,
+          "end": 22.399
+        },
+        {
+          "w": "men",
+          "start": 22.457,
+          "end": 22.643
+        },
+        {
+          "w": "wake",
+          "start": 22.724,
+          "end": 22.991
+        },
+        {
+          "w": "at",
+          "start": 23.015,
+          "end": 23.084
+        },
+        {
+          "w": "dawn",
+          "start": 23.142,
+          "end": 23.514
+        },
+        {
+          "w": "wanting",
+          "start": 23.688,
+          "end": 24.025
+        },
+        {
+          "w": "their",
+          "start": 24.071,
+          "end": 24.211
+        },
+        {
+          "w": "body",
+          "start": 24.257,
+          "end": 24.478
+        },
+        {
+          "w": "parts",
+          "start": 24.536,
+          "end": 24.826
+        },
+        {
+          "w": "back.",
+          "start": 24.884,
+          "end": 25.406
+        },
+        {
+          "w": "What",
+          "start": 26.103,
+          "end": 26.277
+        },
+        {
+          "w": "do",
+          "start": 26.312,
+          "end": 26.358
+        },
+        {
+          "w": "you",
+          "start": 26.405,
+          "end": 26.474
+        },
+        {
+          "w": "put",
+          "start": 26.521,
+          "end": 26.672
+        },
+        {
+          "w": "on",
+          "start": 26.718,
+          "end": 26.788
+        },
+        {
+          "w": "the",
+          "start": 26.823,
+          "end": 26.892
+        },
+        {
+          "w": "plate?",
+          "start": 26.927,
+          "end": 28.077
+        }
+      ]
+    },
+    {
+      "beat": "replace",
+      "text": "My soldier went out into the night. He came back with a hand from the gallows, a pig's heart, and the cat's eyes.",
+      "start": 28.52,
+      "end": 35.39,
+      "words": [
+        {
+          "w": "My",
+          "start": 28.52,
+          "end": 28.706
+        },
+        {
+          "w": "soldier",
+          "start": 28.787,
+          "end": 29.17
+        },
+        {
+          "w": "went",
+          "start": 29.228,
+          "end": 29.414
+        },
+        {
+          "w": "out",
+          "start": 29.472,
+          "end": 29.623
+        },
+        {
+          "w": "into",
+          "start": 29.669,
+          "end": 29.797
+        },
+        {
+          "w": "the",
+          "start": 29.855,
+          "end": 29.925
+        },
+        {
+          "w": "night.",
+          "start": 29.983,
+          "end": 30.412
+        },
+        {
+          "w": "He",
+          "start": 30.587,
+          "end": 30.703
+        },
+        {
+          "w": "came",
+          "start": 30.761,
+          "end": 30.958
+        },
+        {
+          "w": "back",
+          "start": 30.993,
+          "end": 31.19
+        },
+        {
+          "w": "with",
+          "start": 31.237,
+          "end": 31.353
+        },
+        {
+          "w": "a",
+          "start": 31.388,
+          "end": 31.422
+        },
+        {
+          "w": "hand",
+          "start": 31.504,
+          "end": 31.794
+        },
+        {
+          "w": "from",
+          "start": 31.852,
+          "end": 31.991
+        },
+        {
+          "w": "the",
+          "start": 32.026,
+          "end": 32.096
+        },
+        {
+          "w": "gallows,",
+          "start": 32.142,
+          "end": 32.653
+        },
+        {
+          "w": "a",
+          "start": 32.734,
+          "end": 32.804
+        },
+        {
+          "w": "pig's",
+          "start": 32.885,
+          "end": 33.164
+        },
+        {
+          "w": "heart,",
+          "start": 33.21,
+          "end": 33.605
+        },
+        {
+          "w": "and",
+          "start": 33.686,
+          "end": 33.826
+        },
+        {
+          "w": "the",
+          "start": 33.872,
+          "end": 33.942
+        },
+        {
+          "w": "cat's",
+          "start": 33.977,
+          "end": 34.267
+        },
+        {
+          "w": "eyes.",
+          "start": 34.337,
+          "end": 35.393
+        }
+      ]
+    },
+    {
+      "beat": "morning",
+      "text": "At dawn, they smeared on the salve. Everything grew back. They thanked me and rode away.",
+      "start": 35.84,
+      "end": 41.36,
+      "words": [
+        {
+          "w": "At",
+          "start": 35.84,
+          "end": 36.049
+        },
+        {
+          "w": "dawn,",
+          "start": 36.107,
+          "end": 36.42
+        },
+        {
+          "w": "they",
+          "start": 36.444,
+          "end": 36.571
+        },
+        {
+          "w": "smeared",
+          "start": 36.629,
+          "end": 36.989
+        },
+        {
+          "w": "on",
+          "start": 37.024,
+          "end": 37.094
+        },
+        {
+          "w": "the",
+          "start": 37.129,
+          "end": 37.198
+        },
+        {
+          "w": "salve.",
+          "start": 37.245,
+          "end": 37.744
+        },
+        {
+          "w": "Everything",
+          "start": 37.918,
+          "end": 38.336
+        },
+        {
+          "w": "grew",
+          "start": 38.394,
+          "end": 38.58
+        },
+        {
+          "w": "back.",
+          "start": 38.638,
+          "end": 39.068
+        },
+        {
+          "w": "They",
+          "start": 39.277,
+          "end": 39.451
+        },
+        {
+          "w": "thanked",
+          "start": 39.509,
+          "end": 39.799
+        },
+        {
+          "w": "me",
+          "start": 39.857,
+          "end": 39.985
+        },
+        {
+          "w": "and",
+          "start": 40.043,
+          "end": 40.182
+        },
+        {
+          "w": "rode",
+          "start": 40.252,
+          "end": 40.461
+        },
+        {
+          "w": "away.",
+          "start": 40.496,
+          "end": 41.366
+        }
+      ]
+    },
+    {
+      "beat": "hand",
+      "text": "But the first one's new hand kept slipping into other people's pockets.",
+      "start": 41.84,
+      "end": 46.11,
+      "words": [
+        {
+          "w": "But",
+          "start": 41.84,
+          "end": 42.026
+        },
+        {
+          "w": "the",
+          "start": 42.049,
+          "end": 42.119
+        },
+        {
+          "w": "first",
+          "start": 42.165,
+          "end": 42.409
+        },
+        {
+          "w": "one's",
+          "start": 42.467,
+          "end": 42.688
+        },
+        {
+          "w": "new",
+          "start": 42.757,
+          "end": 42.897
+        },
+        {
+          "w": "hand",
+          "start": 42.966,
+          "end": 43.303
+        },
+        {
+          "w": "kept",
+          "start": 43.512,
+          "end": 43.732
+        },
+        {
+          "w": "slipping",
+          "start": 43.779,
+          "end": 44.116
+        },
+        {
+          "w": "into",
+          "start": 44.162,
+          "end": 44.301
+        },
+        {
+          "w": "other",
+          "start": 44.383,
+          "end": 44.58
+        },
+        {
+          "w": "people's",
+          "start": 44.626,
+          "end": 44.975
+        },
+        {
+          "w": "pockets.",
+          "start": 45.021,
+          "end": 46.112
+        }
+      ]
+    },
+    {
+      "beat": "heart",
+      "text": "The second dropped to his knees and rooted through the mud like a pig.",
+      "start": 46.62,
+      "end": 50.42,
+      "words": [
+        {
+          "w": "The",
+          "start": 46.62,
+          "end": 46.771
+        },
+        {
+          "w": "second",
+          "start": 46.841,
+          "end": 47.177
+        },
+        {
+          "w": "dropped",
+          "start": 47.235,
+          "end": 47.491
+        },
+        {
+          "w": "to",
+          "start": 47.514,
+          "end": 47.56
+        },
+        {
+          "w": "his",
+          "start": 47.642,
+          "end": 47.746
+        },
+        {
+          "w": "knees",
+          "start": 47.804,
+          "end": 48.164
+        },
+        {
+          "w": "and",
+          "start": 48.292,
+          "end": 48.478
+        },
+        {
+          "w": "rooted",
+          "start": 48.547,
+          "end": 48.849
+        },
+        {
+          "w": "through",
+          "start": 48.884,
+          "end": 49.105
+        },
+        {
+          "w": "the",
+          "start": 49.139,
+          "end": 49.209
+        },
+        {
+          "w": "mud",
+          "start": 49.255,
+          "end": 49.453
+        },
+        {
+          "w": "like",
+          "start": 49.511,
+          "end": 49.673
+        },
+        {
+          "w": "a",
+          "start": 49.697,
+          "end": 49.731
+        },
+        {
+          "w": "pig.",
+          "start": 49.79,
+          "end": 50.428
+        }
+      ]
+    },
+    {
+      "beat": "eyes",
+      "text": "And the third could see perfectly in the dark. But at noon, he was blind.",
+      "start": 50.95,
+      "end": 56.1,
+      "words": [
+        {
+          "w": "And",
+          "start": 50.95,
+          "end": 51.101
+        },
+        {
+          "w": "the",
+          "start": 51.147,
+          "end": 51.217
+        },
+        {
+          "w": "third",
+          "start": 51.275,
+          "end": 51.542
+        },
+        {
+          "w": "could",
+          "start": 51.6,
+          "end": 51.739
+        },
+        {
+          "w": "see",
+          "start": 51.774,
+          "end": 51.925
+        },
+        {
+          "w": "perfectly",
+          "start": 51.972,
+          "end": 52.459
+        },
+        {
+          "w": "in",
+          "start": 52.529,
+          "end": 52.61
+        },
+        {
+          "w": "the",
+          "start": 52.657,
+          "end": 52.726
+        },
+        {
+          "w": "dark.",
+          "start": 52.761,
+          "end": 53.307
+        },
+        {
+          "w": "But",
+          "start": 54.003,
+          "end": 54.166
+        },
+        {
+          "w": "at",
+          "start": 54.212,
+          "end": 54.294
+        },
+        {
+          "w": "noon,",
+          "start": 54.352,
+          "end": 54.746
+        },
+        {
+          "w": "he",
+          "start": 54.805,
+          "end": 54.874
+        },
+        {
+          "w": "was",
+          "start": 54.921,
+          "end": 55.025
+        },
+        {
+          "w": "blind.",
+          "start": 55.083,
+          "end": 56.105
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "They came back for my master's gold. All because three surgeons cut themselves apart at my inn.",
+      "start": 56.6,
+      "end": 62.45,
+      "words": [
+        {
+          "w": "They",
+          "start": 56.6,
+          "end": 56.786
+        },
+        {
+          "w": "came",
+          "start": 56.832,
+          "end": 57.03
+        },
+        {
+          "w": "back",
+          "start": 57.064,
+          "end": 57.273
+        },
+        {
+          "w": "for",
+          "start": 57.331,
+          "end": 57.436
+        },
+        {
+          "w": "my",
+          "start": 57.482,
+          "end": 57.564
+        },
+        {
+          "w": "master's",
+          "start": 57.633,
+          "end": 58.028
+        },
+        {
+          "w": "gold.",
+          "start": 58.074,
+          "end": 58.562
+        },
+        {
+          "w": "All",
+          "start": 58.841,
+          "end": 59.061
+        },
+        {
+          "w": "because",
+          "start": 59.119,
+          "end": 59.479
+        },
+        {
+          "w": "three",
+          "start": 59.526,
+          "end": 59.793
+        },
+        {
+          "w": "surgeons",
+          "start": 59.851,
+          "end": 60.338
+        },
+        {
+          "w": "cut",
+          "start": 60.408,
+          "end": 60.582
+        },
+        {
+          "w": "themselves",
+          "start": 60.629,
+          "end": 61.058
+        },
+        {
+          "w": "apart",
+          "start": 61.105,
+          "end": 61.488
+        },
+        {
+          "w": "at",
+          "start": 61.534,
+          "end": 61.604
+        },
+        {
+          "w": "my",
+          "start": 61.662,
+          "end": 61.778
+        },
+        {
+          "w": "inn.",
+          "start": 61.871,
+          "end": 62.451
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}
