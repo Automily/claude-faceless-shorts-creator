@@ -160,6 +160,14 @@
   "transparent": false
  },
  {
+  "id": "Short115Atm",
+  "durationInSeconds": 62.4,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short12Orbit",
   "durationInSeconds": 42,
   "fps": 30,
