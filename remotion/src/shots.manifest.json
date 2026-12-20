@@ -184,6 +184,14 @@
   "transparent": false
  },
  {
+  "id": "Short118Roundup",
+  "durationInSeconds": 64.7,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short12Orbit",
   "durationInSeconds": 42,
   "fps": 30,

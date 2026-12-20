@@ -1,0 +1,899 @@
+{
+  "id": "short-118-roundup",
+  "title": "The Fine Print #99: flat fees on round-up investing apps",
+  "composition": "Short118Roundup",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.7
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "fee": "illustrative flat $3/mo subscription (common tier for round-up/micro-investing apps; no brand named) = $36/yr",
+    "pct": "$36 / $500 = 7.2% per year; at $2,000 = 1.8%",
+    "alt": "broad index fund expense ratios ~0.03-0.05%; 0.05% x $500 = $0.25/yr",
+    "market": "US stocks' long-run average ~10%/yr nominal with large variance; 7.2% fee consumes most of a typical year",
+    "print": "flat fees fall as % as balance grows; some tiers bundle retirement/kids accounts"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Your round-up app charges three dollars a month. On your five hundred dollar balance, that's a seven percent fee.",
+      "start": 0.4,
+      "end": 7.36,
+      "words": [
+        {
+          "w": "Your",
+          "start": 0.4,
+          "end": 0.632
+        },
+        {
+          "w": "round-up",
+          "start": 0.713,
+          "end": 1.108
+        },
+        {
+          "w": "app",
+          "start": 1.201,
+          "end": 1.375
+        },
+        {
+          "w": "charges",
+          "start": 1.433,
+          "end": 1.828
+        },
+        {
+          "w": "three",
+          "start": 1.898,
+          "end": 2.118
+        },
+        {
+          "w": "dollars",
+          "start": 2.153,
+          "end": 2.455
+        },
+        {
+          "w": "a",
+          "start": 2.49,
+          "end": 2.513
+        },
+        {
+          "w": "month.",
+          "start": 2.559,
+          "end": 2.943
+        },
+        {
+          "w": "On",
+          "start": 3.639,
+          "end": 3.825
+        },
+        {
+          "w": "your",
+          "start": 3.871,
+          "end": 3.999
+        },
+        {
+          "w": "five",
+          "start": 4.057,
+          "end": 4.313
+        },
+        {
+          "w": "hundred",
+          "start": 4.347,
+          "end": 4.556
+        },
+        {
+          "w": "dollar",
+          "start": 4.58,
+          "end": 4.789
+        },
+        {
+          "w": "balance,",
+          "start": 4.847,
+          "end": 5.23
+        },
+        {
+          "w": "that's",
+          "start": 5.253,
+          "end": 5.474
+        },
+        {
+          "w": "a",
+          "start": 5.52,
+          "end": 5.543
+        },
+        {
+          "w": "seven",
+          "start": 5.624,
+          "end": 5.892
+        },
+        {
+          "w": "percent",
+          "start": 5.95,
+          "end": 6.286
+        },
+        {
+          "w": "fee.",
+          "start": 6.356,
+          "end": 7.366
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "Every coffee rounds up to the next dollar. It feels like free money, piling up in the background.",
+      "start": 7.95,
+      "end": 13.1,
+      "words": [
+        {
+          "w": "Every",
+          "start": 7.95,
+          "end": 8.205
+        },
+        {
+          "w": "coffee",
+          "start": 8.263,
+          "end": 8.565
+        },
+        {
+          "w": "rounds",
+          "start": 8.612,
+          "end": 8.832
+        },
+        {
+          "w": "up",
+          "start": 8.867,
+          "end": 8.948
+        },
+        {
+          "w": "to",
+          "start": 8.983,
+          "end": 9.03
+        },
+        {
+          "w": "the",
+          "start": 9.076,
+          "end": 9.146
+        },
+        {
+          "w": "next",
+          "start": 9.204,
+          "end": 9.39
+        },
+        {
+          "w": "dollar.",
+          "start": 9.436,
+          "end": 9.842
+        },
+        {
+          "w": "It",
+          "start": 10.017,
+          "end": 10.133
+        },
+        {
+          "w": "feels",
+          "start": 10.179,
+          "end": 10.388
+        },
+        {
+          "w": "like",
+          "start": 10.435,
+          "end": 10.574
+        },
+        {
+          "w": "free",
+          "start": 10.62,
+          "end": 10.829
+        },
+        {
+          "w": "money,",
+          "start": 10.864,
+          "end": 11.178
+        },
+        {
+          "w": "piling",
+          "start": 11.236,
+          "end": 11.561
+        },
+        {
+          "w": "up",
+          "start": 11.596,
+          "end": 11.665
+        },
+        {
+          "w": "in",
+          "start": 11.7,
+          "end": 11.746
+        },
+        {
+          "w": "the",
+          "start": 11.77,
+          "end": 11.839
+        },
+        {
+          "w": "background.",
+          "start": 11.874,
+          "end": 13.105
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "But that flat fee comes out every single month, whether you saved a lot or a little.",
+      "start": 13.7,
+      "end": 18.39,
+      "words": [
+        {
+          "w": "But",
+          "start": 13.7,
+          "end": 13.886
+        },
+        {
+          "w": "that",
+          "start": 13.921,
+          "end": 14.06
+        },
+        {
+          "w": "flat",
+          "start": 14.13,
+          "end": 14.373
+        },
+        {
+          "w": "fee",
+          "start": 14.443,
+          "end": 14.606
+        },
+        {
+          "w": "comes",
+          "start": 14.652,
+          "end": 14.861
+        },
+        {
+          "w": "out",
+          "start": 14.907,
+          "end": 15.058
+        },
+        {
+          "w": "every",
+          "start": 15.14,
+          "end": 15.395
+        },
+        {
+          "w": "single",
+          "start": 15.441,
+          "end": 15.72
+        },
+        {
+          "w": "month,",
+          "start": 15.755,
+          "end": 16.022
+        },
+        {
+          "w": "whether",
+          "start": 16.045,
+          "end": 16.301
+        },
+        {
+          "w": "you",
+          "start": 16.359,
+          "end": 16.463
+        },
+        {
+          "w": "saved",
+          "start": 16.579,
+          "end": 16.87
+        },
+        {
+          "w": "a",
+          "start": 16.893,
+          "end": 16.928
+        },
+        {
+          "w": "lot",
+          "start": 16.986,
+          "end": 17.218
+        },
+        {
+          "w": "or",
+          "start": 17.264,
+          "end": 17.357
+        },
+        {
+          "w": "a",
+          "start": 17.404,
+          "end": 17.427
+        },
+        {
+          "w": "little.",
+          "start": 17.473,
+          "end": 18.39
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Three dollars a month, on five hundred dollars. What percent are you paying every year?",
+      "start": 18.98,
+      "end": 24.21,
+      "words": [
+        {
+          "w": "Three",
+          "start": 18.98,
+          "end": 19.259
+        },
+        {
+          "w": "dollars",
+          "start": 19.293,
+          "end": 19.572
+        },
+        {
+          "w": "a",
+          "start": 19.607,
+          "end": 19.642
+        },
+        {
+          "w": "month,",
+          "start": 19.688,
+          "end": 20.048
+        },
+        {
+          "w": "on",
+          "start": 20.199,
+          "end": 20.338
+        },
+        {
+          "w": "five",
+          "start": 20.408,
+          "end": 20.629
+        },
+        {
+          "w": "hundred",
+          "start": 20.652,
+          "end": 20.849
+        },
+        {
+          "w": "dollars.",
+          "start": 20.872,
+          "end": 21.36
+        },
+        {
+          "w": "What",
+          "start": 21.964,
+          "end": 22.138
+        },
+        {
+          "w": "percent",
+          "start": 22.184,
+          "end": 22.463
+        },
+        {
+          "w": "are",
+          "start": 22.486,
+          "end": 22.556
+        },
+        {
+          "w": "you",
+          "start": 22.579,
+          "end": 22.649
+        },
+        {
+          "w": "paying",
+          "start": 22.707,
+          "end": 22.927
+        },
+        {
+          "w": "every",
+          "start": 22.974,
+          "end": 23.16
+        },
+        {
+          "w": "year?",
+          "start": 23.206,
+          "end": 24.228
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Seven point two percent. That's most of what the stock market earns in a typical year.",
+      "start": 24.8,
+      "end": 30.46,
+      "words": [
+        {
+          "w": "Seven",
+          "start": 24.8,
+          "end": 25.16
+        },
+        {
+          "w": "point",
+          "start": 25.23,
+          "end": 25.462
+        },
+        {
+          "w": "two",
+          "start": 25.497,
+          "end": 25.624
+        },
+        {
+          "w": "percent.",
+          "start": 25.694,
+          "end": 26.205
+        },
+        {
+          "w": "That's",
+          "start": 26.901,
+          "end": 27.168
+        },
+        {
+          "w": "most",
+          "start": 27.238,
+          "end": 27.447
+        },
+        {
+          "w": "of",
+          "start": 27.482,
+          "end": 27.528
+        },
+        {
+          "w": "what",
+          "start": 27.563,
+          "end": 27.668
+        },
+        {
+          "w": "the",
+          "start": 27.691,
+          "end": 27.761
+        },
+        {
+          "w": "stock",
+          "start": 27.784,
+          "end": 28.051
+        },
+        {
+          "w": "market",
+          "start": 28.109,
+          "end": 28.364
+        },
+        {
+          "w": "earns",
+          "start": 28.422,
+          "end": 28.678
+        },
+        {
+          "w": "in",
+          "start": 28.713,
+          "end": 28.771
+        },
+        {
+          "w": "a",
+          "start": 28.805,
+          "end": 28.84
+        },
+        {
+          "w": "typical",
+          "start": 28.887,
+          "end": 29.27
+        },
+        {
+          "w": "year.",
+          "start": 29.339,
+          "end": 30.466
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "A plain index fund charges about point zero five percent. On five hundred dollars, that's twenty five cents.",
+      "start": 31.05,
+      "end": 38.33,
+      "words": [
+        {
+          "w": "A",
+          "start": 31.05,
+          "end": 31.178
+        },
+        {
+          "w": "plain",
+          "start": 31.259,
+          "end": 31.526
+        },
+        {
+          "w": "index",
+          "start": 31.607,
+          "end": 31.956
+        },
+        {
+          "w": "fund",
+          "start": 32.025,
+          "end": 32.223
+        },
+        {
+          "w": "charges",
+          "start": 32.269,
+          "end": 32.606
+        },
+        {
+          "w": "about",
+          "start": 32.641,
+          "end": 32.861
+        },
+        {
+          "w": "point",
+          "start": 32.919,
+          "end": 33.163
+        },
+        {
+          "w": "zero",
+          "start": 33.221,
+          "end": 33.5
+        },
+        {
+          "w": "five",
+          "start": 33.581,
+          "end": 33.836
+        },
+        {
+          "w": "percent.",
+          "start": 33.883,
+          "end": 34.463
+        },
+        {
+          "w": "On",
+          "start": 35.067,
+          "end": 35.241
+        },
+        {
+          "w": "five",
+          "start": 35.322,
+          "end": 35.601
+        },
+        {
+          "w": "hundred",
+          "start": 35.636,
+          "end": 35.857
+        },
+        {
+          "w": "dollars,",
+          "start": 35.891,
+          "end": 36.24
+        },
+        {
+          "w": "that's",
+          "start": 36.263,
+          "end": 36.46
+        },
+        {
+          "w": "twenty",
+          "start": 36.507,
+          "end": 36.785
+        },
+        {
+          "w": "five",
+          "start": 36.832,
+          "end": 37.052
+        },
+        {
+          "w": "cents.",
+          "start": 37.099,
+          "end": 38.341
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "text": "Same five hundred dollars. Thirty six dollars, or a quarter.",
+      "start": 38.94,
+      "end": 43.58,
+      "words": [
+        {
+          "w": "Same",
+          "start": 38.94,
+          "end": 39.184
+        },
+        {
+          "w": "five",
+          "start": 39.219,
+          "end": 39.404
+        },
+        {
+          "w": "hundred",
+          "start": 39.428,
+          "end": 39.637
+        },
+        {
+          "w": "dollars.",
+          "start": 39.66,
+          "end": 40.089
+        },
+        {
+          "w": "Thirty",
+          "start": 40.786,
+          "end": 41.099
+        },
+        {
+          "w": "six",
+          "start": 41.158,
+          "end": 41.355
+        },
+        {
+          "w": "dollars,",
+          "start": 41.413,
+          "end": 41.901
+        },
+        {
+          "w": "or",
+          "start": 42.075,
+          "end": 42.214
+        },
+        {
+          "w": "a",
+          "start": 42.249,
+          "end": 42.272
+        },
+        {
+          "w": "quarter.",
+          "start": 42.307,
+          "end": 43.584
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. Flat fees shrink as your balance grows. And some plans bundle extras. Do the math on yours.",
+      "start": 44.17,
+      "end": 53.4,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 44.17,
+          "end": 44.472
+        },
+        {
+          "w": "the",
+          "start": 44.507,
+          "end": 44.576
+        },
+        {
+          "w": "fine",
+          "start": 44.611,
+          "end": 44.832
+        },
+        {
+          "w": "print.",
+          "start": 44.867,
+          "end": 45.296
+        },
+        {
+          "w": "Flat",
+          "start": 45.993,
+          "end": 46.26
+        },
+        {
+          "w": "fees",
+          "start": 46.329,
+          "end": 46.562
+        },
+        {
+          "w": "shrink",
+          "start": 46.631,
+          "end": 46.945
+        },
+        {
+          "w": "as",
+          "start": 47.003,
+          "end": 47.084
+        },
+        {
+          "w": "your",
+          "start": 47.131,
+          "end": 47.235
+        },
+        {
+          "w": "balance",
+          "start": 47.27,
+          "end": 47.572
+        },
+        {
+          "w": "grows.",
+          "start": 47.595,
+          "end": 48.094
+        },
+        {
+          "w": "And",
+          "start": 48.698,
+          "end": 48.849
+        },
+        {
+          "w": "some",
+          "start": 48.93,
+          "end": 49.151
+        },
+        {
+          "w": "plans",
+          "start": 49.186,
+          "end": 49.511
+        },
+        {
+          "w": "bundle",
+          "start": 49.58,
+          "end": 49.882
+        },
+        {
+          "w": "extras.",
+          "start": 49.917,
+          "end": 50.544
+        },
+        {
+          "w": "Do",
+          "start": 51.24,
+          "end": 51.38
+        },
+        {
+          "w": "the",
+          "start": 51.438,
+          "end": 51.508
+        },
+        {
+          "w": "math",
+          "start": 51.542,
+          "end": 51.775
+        },
+        {
+          "w": "on",
+          "start": 51.821,
+          "end": 51.891
+        },
+        {
+          "w": "yours.",
+          "start": 51.949,
+          "end": 53.412
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So divide the yearly fee by your balance. If it's over one percent, move the money.",
+      "start": 53.99,
+      "end": 59.7,
+      "words": [
+        {
+          "w": "So",
+          "start": 53.99,
+          "end": 54.164
+        },
+        {
+          "w": "divide",
+          "start": 54.222,
+          "end": 54.524
+        },
+        {
+          "w": "the",
+          "start": 54.547,
+          "end": 54.617
+        },
+        {
+          "w": "yearly",
+          "start": 54.663,
+          "end": 54.942
+        },
+        {
+          "w": "fee",
+          "start": 55.023,
+          "end": 55.255
+        },
+        {
+          "w": "by",
+          "start": 55.314,
+          "end": 55.453
+        },
+        {
+          "w": "your",
+          "start": 55.523,
+          "end": 55.65
+        },
+        {
+          "w": "balance.",
+          "start": 55.72,
+          "end": 56.335
+        },
+        {
+          "w": "If",
+          "start": 56.939,
+          "end": 57.067
+        },
+        {
+          "w": "it's",
+          "start": 57.113,
+          "end": 57.241
+        },
+        {
+          "w": "over",
+          "start": 57.276,
+          "end": 57.461
+        },
+        {
+          "w": "one",
+          "start": 57.531,
+          "end": 57.705
+        },
+        {
+          "w": "percent,",
+          "start": 57.74,
+          "end": 58.274
+        },
+        {
+          "w": "move",
+          "start": 58.448,
+          "end": 58.692
+        },
+        {
+          "w": "the",
+          "start": 58.727,
+          "end": 58.797
+        },
+        {
+          "w": "money.",
+          "start": 58.831,
+          "end": 59.702
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because your round-up app charges three dollars a month.",
+      "start": 60.29,
+      "end": 63.25,
+      "words": [
+        {
+          "w": "Because",
+          "start": 60.29,
+          "end": 60.638
+        },
+        {
+          "w": "your",
+          "start": 60.685,
+          "end": 60.824
+        },
+        {
+          "w": "round-up",
+          "start": 60.905,
+          "end": 61.3
+        },
+        {
+          "w": "app",
+          "start": 61.381,
+          "end": 61.544
+        },
+        {
+          "w": "charges",
+          "start": 61.602,
+          "end": 61.973
+        },
+        {
+          "w": "three",
+          "start": 62.031,
+          "end": 62.229
+        },
+        {
+          "w": "dollars",
+          "start": 62.264,
+          "end": 62.542
+        },
+        {
+          "w": "a",
+          "start": 62.589,
+          "end": 62.624
+        },
+        {
+          "w": "month.",
+          "start": 62.67,
+          "end": 63.262
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
