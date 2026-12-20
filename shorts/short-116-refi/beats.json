@@ -1,0 +1,905 @@
+{
+  "id": "short-116-refi",
+  "title": "The Fine Print #97: mortgage refinance break-even",
+  "composition": "Short116Refi",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 62.9
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "payment": "illustrative: $300,000, 30-yr fixed: 7.00% = $1,995.91/mo; 6.25% = $1,847.15/mo; savings $148.76/mo",
+    "closing": "3% = $9,000 (refi closing costs commonly 2-6% of the loan, per Freddie Mac / CFPB guidance)",
+    "breakeven": "$9,000 / $148.76 = 60.5 months ~ 5 years",
+    "year3": "36 x $148.76 = $5,355 saved; $9,000 - $5,355 = $3,645 behind",
+    "year10": "120 x $148.76 = $17,851 - $9,000 = $8,851 ahead",
+    "print": "no-closing-cost refis typically carry a higher rate or roll costs into the balance; restarting a 30-yr term extends total interest"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You refinanced to save a hundred fifty a month. Move in three years, and you lose thirty six hundred.",
+      "start": 0.4,
+      "end": 6.75,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "refinanced",
+          "start": 0.655,
+          "end": 1.282
+        },
+        {
+          "w": "to",
+          "start": 1.306,
+          "end": 1.375
+        },
+        {
+          "w": "save",
+          "start": 1.433,
+          "end": 1.631
+        },
+        {
+          "w": "a",
+          "start": 1.665,
+          "end": 1.689
+        },
+        {
+          "w": "hundred",
+          "start": 1.758,
+          "end": 2.002
+        },
+        {
+          "w": "fifty",
+          "start": 2.06,
+          "end": 2.339
+        },
+        {
+          "w": "a",
+          "start": 2.385,
+          "end": 2.409
+        },
+        {
+          "w": "month.",
+          "start": 2.455,
+          "end": 2.838
+        },
+        {
+          "w": "Move",
+          "start": 3.349,
+          "end": 3.57
+        },
+        {
+          "w": "in",
+          "start": 3.593,
+          "end": 3.651
+        },
+        {
+          "w": "three",
+          "start": 3.709,
+          "end": 3.953
+        },
+        {
+          "w": "years,",
+          "start": 3.999,
+          "end": 4.475
+        },
+        {
+          "w": "and",
+          "start": 4.591,
+          "end": 4.719
+        },
+        {
+          "w": "you",
+          "start": 4.765,
+          "end": 4.835
+        },
+        {
+          "w": "lose",
+          "start": 4.905,
+          "end": 5.102
+        },
+        {
+          "w": "thirty",
+          "start": 5.148,
+          "end": 5.404
+        },
+        {
+          "w": "six",
+          "start": 5.462,
+          "end": 5.648
+        },
+        {
+          "w": "hundred.",
+          "start": 5.706,
+          "end": 6.762
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "Your rate on three hundred thousand dropped from seven percent to six and a quarter. You save a hundred forty nine a month.",
+      "start": 7.35,
+      "end": 13.85,
+      "words": [
+        {
+          "w": "Your",
+          "start": 7.35,
+          "end": 7.582
+        },
+        {
+          "w": "rate",
+          "start": 7.652,
+          "end": 7.826
+        },
+        {
+          "w": "on",
+          "start": 7.861,
+          "end": 7.93
+        },
+        {
+          "w": "three",
+          "start": 7.977,
+          "end": 8.186
+        },
+        {
+          "w": "hundred",
+          "start": 8.221,
+          "end": 8.453
+        },
+        {
+          "w": "thousand",
+          "start": 8.488,
+          "end": 8.824
+        },
+        {
+          "w": "dropped",
+          "start": 8.883,
+          "end": 9.126
+        },
+        {
+          "w": "from",
+          "start": 9.15,
+          "end": 9.266
+        },
+        {
+          "w": "seven",
+          "start": 9.347,
+          "end": 9.579
+        },
+        {
+          "w": "percent",
+          "start": 9.637,
+          "end": 9.962
+        },
+        {
+          "w": "to",
+          "start": 9.997,
+          "end": 10.055
+        },
+        {
+          "w": "six",
+          "start": 10.125,
+          "end": 10.322
+        },
+        {
+          "w": "and",
+          "start": 10.38,
+          "end": 10.45
+        },
+        {
+          "w": "a",
+          "start": 10.485,
+          "end": 10.508
+        },
+        {
+          "w": "quarter.",
+          "start": 10.554,
+          "end": 11.054
+        },
+        {
+          "w": "You",
+          "start": 11.564,
+          "end": 11.692
+        },
+        {
+          "w": "save",
+          "start": 11.773,
+          "end": 11.994
+        },
+        {
+          "w": "a",
+          "start": 12.029,
+          "end": 12.052
+        },
+        {
+          "w": "hundred",
+          "start": 12.122,
+          "end": 12.354
+        },
+        {
+          "w": "forty",
+          "start": 12.412,
+          "end": 12.621
+        },
+        {
+          "w": "nine",
+          "start": 12.667,
+          "end": 12.818
+        },
+        {
+          "w": "a",
+          "start": 12.842,
+          "end": 12.865
+        },
+        {
+          "w": "month.",
+          "start": 12.923,
+          "end": 13.852
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "But closing costs ran three percent. Nine thousand dollars, due at closing.",
+      "start": 14.43,
+      "end": 19.66,
+      "words": [
+        {
+          "w": "But",
+          "start": 14.43,
+          "end": 14.627
+        },
+        {
+          "w": "closing",
+          "start": 14.674,
+          "end": 15.01
+        },
+        {
+          "w": "costs",
+          "start": 15.069,
+          "end": 15.324
+        },
+        {
+          "w": "ran",
+          "start": 15.37,
+          "end": 15.521
+        },
+        {
+          "w": "three",
+          "start": 15.579,
+          "end": 15.765
+        },
+        {
+          "w": "percent.",
+          "start": 15.812,
+          "end": 16.334
+        },
+        {
+          "w": "Nine",
+          "start": 16.938,
+          "end": 17.17
+        },
+        {
+          "w": "thousand",
+          "start": 17.205,
+          "end": 17.518
+        },
+        {
+          "w": "dollars,",
+          "start": 17.565,
+          "end": 18.017
+        },
+        {
+          "w": "due",
+          "start": 18.192,
+          "end": 18.366
+        },
+        {
+          "w": "at",
+          "start": 18.389,
+          "end": 18.447
+        },
+        {
+          "w": "closing.",
+          "start": 18.482,
+          "end": 19.678
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Nine thousand dollars, earned back at a hundred forty nine a month. How long until you break even?",
+      "start": 20.26,
+      "end": 26.52,
+      "words": [
+        {
+          "w": "Nine",
+          "start": 20.26,
+          "end": 20.573
+        },
+        {
+          "w": "thousand",
+          "start": 20.608,
+          "end": 20.957
+        },
+        {
+          "w": "dollars,",
+          "start": 21.003,
+          "end": 21.525
+        },
+        {
+          "w": "earned",
+          "start": 21.769,
+          "end": 22.013
+        },
+        {
+          "w": "back",
+          "start": 22.071,
+          "end": 22.28
+        },
+        {
+          "w": "at",
+          "start": 22.327,
+          "end": 22.373
+        },
+        {
+          "w": "a",
+          "start": 22.419,
+          "end": 22.454
+        },
+        {
+          "w": "hundred",
+          "start": 22.547,
+          "end": 22.849
+        },
+        {
+          "w": "forty",
+          "start": 22.919,
+          "end": 23.186
+        },
+        {
+          "w": "nine",
+          "start": 23.255,
+          "end": 23.43
+        },
+        {
+          "w": "a",
+          "start": 23.453,
+          "end": 23.476
+        },
+        {
+          "w": "month.",
+          "start": 23.522,
+          "end": 23.94
+        },
+        {
+          "w": "How",
+          "start": 24.753,
+          "end": 24.939
+        },
+        {
+          "w": "long",
+          "start": 25.02,
+          "end": 25.229
+        },
+        {
+          "w": "until",
+          "start": 25.276,
+          "end": 25.484
+        },
+        {
+          "w": "you",
+          "start": 25.531,
+          "end": 25.601
+        },
+        {
+          "w": "break",
+          "start": 25.659,
+          "end": 25.868
+        },
+        {
+          "w": "even?",
+          "start": 25.926,
+          "end": 26.529
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Sixty months. Five full years before you're ahead by a single dollar.",
+      "start": 27.1,
+      "end": 32.15,
+      "words": [
+        {
+          "w": "Sixty",
+          "start": 27.1,
+          "end": 27.506
+        },
+        {
+          "w": "months.",
+          "start": 27.564,
+          "end": 27.994
+        },
+        {
+          "w": "Five",
+          "start": 28.598,
+          "end": 28.923
+        },
+        {
+          "w": "full",
+          "start": 28.969,
+          "end": 29.178
+        },
+        {
+          "w": "years",
+          "start": 29.248,
+          "end": 29.48
+        },
+        {
+          "w": "before",
+          "start": 29.538,
+          "end": 29.794
+        },
+        {
+          "w": "you're",
+          "start": 29.828,
+          "end": 30.002
+        },
+        {
+          "w": "ahead",
+          "start": 30.026,
+          "end": 30.27
+        },
+        {
+          "w": "by",
+          "start": 30.328,
+          "end": 30.444
+        },
+        {
+          "w": "a",
+          "start": 30.513,
+          "end": 30.548
+        },
+        {
+          "w": "single",
+          "start": 30.641,
+          "end": 30.978
+        },
+        {
+          "w": "dollar.",
+          "start": 31.013,
+          "end": 32.162
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "Sell in year three, and you're still thirty six hundred in the hole.",
+      "start": 32.75,
+      "end": 36.78,
+      "words": [
+        {
+          "w": "Sell",
+          "start": 32.75,
+          "end": 33.017
+        },
+        {
+          "w": "in",
+          "start": 33.075,
+          "end": 33.145
+        },
+        {
+          "w": "year",
+          "start": 33.203,
+          "end": 33.354
+        },
+        {
+          "w": "three,",
+          "start": 33.423,
+          "end": 33.876
+        },
+        {
+          "w": "and",
+          "start": 34.05,
+          "end": 34.178
+        },
+        {
+          "w": "you're",
+          "start": 34.224,
+          "end": 34.387
+        },
+        {
+          "w": "still",
+          "start": 34.422,
+          "end": 34.654
+        },
+        {
+          "w": "thirty",
+          "start": 34.735,
+          "end": 34.979
+        },
+        {
+          "w": "six",
+          "start": 35.037,
+          "end": 35.235
+        },
+        {
+          "w": "hundred",
+          "start": 35.281,
+          "end": 35.525
+        },
+        {
+          "w": "in",
+          "start": 35.56,
+          "end": 35.606
+        },
+        {
+          "w": "the",
+          "start": 35.641,
+          "end": 35.711
+        },
+        {
+          "w": "hole.",
+          "start": 35.757,
+          "end": 36.79
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "text": "Stay ten years, and you're up almost nine thousand.",
+      "start": 37.37,
+      "end": 40.85,
+      "words": [
+        {
+          "w": "Stay",
+          "start": 37.37,
+          "end": 37.637
+        },
+        {
+          "w": "ten",
+          "start": 37.695,
+          "end": 37.858
+        },
+        {
+          "w": "years,",
+          "start": 37.927,
+          "end": 38.368
+        },
+        {
+          "w": "and",
+          "start": 38.694,
+          "end": 38.856
+        },
+        {
+          "w": "you're",
+          "start": 38.891,
+          "end": 39.042
+        },
+        {
+          "w": "up",
+          "start": 39.065,
+          "end": 39.17
+        },
+        {
+          "w": "almost",
+          "start": 39.228,
+          "end": 39.541
+        },
+        {
+          "w": "nine",
+          "start": 39.634,
+          "end": 39.901
+        },
+        {
+          "w": "thousand.",
+          "start": 39.936,
+          "end": 40.853
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. A no closing cost refi usually hides the fee in a higher rate. And restarting a thirty year clock adds years of interest.",
+      "start": 41.45,
+      "end": 50.59,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 41.45,
+          "end": 41.74
+        },
+        {
+          "w": "the",
+          "start": 41.763,
+          "end": 41.833
+        },
+        {
+          "w": "fine",
+          "start": 41.868,
+          "end": 42.1
+        },
+        {
+          "w": "print.",
+          "start": 42.135,
+          "end": 42.507
+        },
+        {
+          "w": "A",
+          "start": 42.89,
+          "end": 42.959
+        },
+        {
+          "w": "no",
+          "start": 43.041,
+          "end": 43.145
+        },
+        {
+          "w": "closing",
+          "start": 43.215,
+          "end": 43.551
+        },
+        {
+          "w": "cost",
+          "start": 43.609,
+          "end": 43.888
+        },
+        {
+          "w": "refi",
+          "start": 43.946,
+          "end": 44.236
+        },
+        {
+          "w": "usually",
+          "start": 44.318,
+          "end": 44.643
+        },
+        {
+          "w": "hides",
+          "start": 44.712,
+          "end": 45.026
+        },
+        {
+          "w": "the",
+          "start": 45.061,
+          "end": 45.13
+        },
+        {
+          "w": "fee",
+          "start": 45.2,
+          "end": 45.374
+        },
+        {
+          "w": "in",
+          "start": 45.409,
+          "end": 45.455
+        },
+        {
+          "w": "a",
+          "start": 45.502,
+          "end": 45.525
+        },
+        {
+          "w": "higher",
+          "start": 45.595,
+          "end": 45.885
+        },
+        {
+          "w": "rate.",
+          "start": 45.955,
+          "end": 46.349
+        },
+        {
+          "w": "And",
+          "start": 46.86,
+          "end": 47.0
+        },
+        {
+          "w": "restarting",
+          "start": 47.069,
+          "end": 47.534
+        },
+        {
+          "w": "a",
+          "start": 47.58,
+          "end": 47.615
+        },
+        {
+          "w": "thirty",
+          "start": 47.731,
+          "end": 48.068
+        },
+        {
+          "w": "year",
+          "start": 48.114,
+          "end": 48.265
+        },
+        {
+          "w": "clock",
+          "start": 48.335,
+          "end": 48.637
+        },
+        {
+          "w": "adds",
+          "start": 48.718,
+          "end": 48.996
+        },
+        {
+          "w": "years",
+          "start": 49.113,
+          "end": 49.426
+        },
+        {
+          "w": "of",
+          "start": 49.472,
+          "end": 49.531
+        },
+        {
+          "w": "interest.",
+          "start": 49.589,
+          "end": 50.599
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So divide your closing costs by your monthly savings. If you'll move before then, don't sign.",
+      "start": 51.19,
+      "end": 57.55,
+      "words": [
+        {
+          "w": "So",
+          "start": 51.19,
+          "end": 51.399
+        },
+        {
+          "w": "divide",
+          "start": 51.457,
+          "end": 51.794
+        },
+        {
+          "w": "your",
+          "start": 51.817,
+          "end": 51.921
+        },
+        {
+          "w": "closing",
+          "start": 51.968,
+          "end": 52.293
+        },
+        {
+          "w": "costs",
+          "start": 52.351,
+          "end": 52.757
+        },
+        {
+          "w": "by",
+          "start": 53.036,
+          "end": 53.175
+        },
+        {
+          "w": "your",
+          "start": 53.233,
+          "end": 53.349
+        },
+        {
+          "w": "monthly",
+          "start": 53.408,
+          "end": 53.709
+        },
+        {
+          "w": "savings.",
+          "start": 53.767,
+          "end": 54.406
+        },
+        {
+          "w": "If",
+          "start": 55.01,
+          "end": 55.126
+        },
+        {
+          "w": "you'll",
+          "start": 55.149,
+          "end": 55.312
+        },
+        {
+          "w": "move",
+          "start": 55.346,
+          "end": 55.521
+        },
+        {
+          "w": "before",
+          "start": 55.567,
+          "end": 55.88
+        },
+        {
+          "w": "then,",
+          "start": 55.927,
+          "end": 56.264
+        },
+        {
+          "w": "don't",
+          "start": 56.438,
+          "end": 56.682
+        },
+        {
+          "w": "sign.",
+          "start": 56.728,
+          "end": 57.552
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because you refinanced to save a hundred fifty dollars a month.",
+      "start": 58.14,
+      "end": 61.44,
+      "words": [
+        {
+          "w": "Because",
+          "start": 58.14,
+          "end": 58.488
+        },
+        {
+          "w": "you",
+          "start": 58.523,
+          "end": 58.616
+        },
+        {
+          "w": "refinanced",
+          "start": 58.732,
+          "end": 59.359
+        },
+        {
+          "w": "to",
+          "start": 59.382,
+          "end": 59.452
+        },
+        {
+          "w": "save",
+          "start": 59.51,
+          "end": 59.731
+        },
+        {
+          "w": "a",
+          "start": 59.754,
+          "end": 59.777
+        },
+        {
+          "w": "hundred",
+          "start": 59.823,
+          "end": 60.044
+        },
+        {
+          "w": "fifty",
+          "start": 60.102,
+          "end": 60.334
+        },
+        {
+          "w": "dollars",
+          "start": 60.381,
+          "end": 60.683
+        },
+        {
+          "w": "a",
+          "start": 60.717,
+          "end": 60.752
+        },
+        {
+          "w": "month.",
+          "start": 60.799,
+          "end": 61.437
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

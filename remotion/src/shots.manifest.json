@@ -168,6 +168,14 @@
   "transparent": false
  },
  {
+  "id": "Short116Refi",
+  "durationInSeconds": 62.9,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short12Orbit",
   "durationInSeconds": 42,
   "fps": 30,

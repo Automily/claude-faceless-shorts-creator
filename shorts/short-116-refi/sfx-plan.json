@@ -1,0 +1,128 @@
+{
+  "master": "remotion/out/Short116Refi-voiced.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "remotion/out/Short116Refi-voiced.mp4",
+    "out": "shorts/short-116-refi/output/short116refi-sfx.mp4",
+    "end_s": 62.9,
+    "duck": true
+  },
+  "note": "FP #97 refinance break-even: card pop, loss stamp, rate drop, savings, $9K closing hit, pause riser, 60-month reveal, year-3 hole, 10-year win, fine print, action.",
+  "events": [
+    {
+      "at_s": 0.5,
+      "sfx_id": "pop-reveal",
+      "gain_db": -16,
+      "cue": "pop-reveal"
+    },
+    {
+      "at_s": 3.3,
+      "sfx_id": "stamp-hit",
+      "gain_db": -15,
+      "cue": "stamp-hit"
+    },
+    {
+      "at_s": 7.25,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -17,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 8.85,
+      "sfx_id": "ui-toggle-on",
+      "gain_db": -16,
+      "cue": "ui-toggle-on"
+    },
+    {
+      "at_s": 11.5,
+      "sfx_id": "chime-reward",
+      "gain_db": -17,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 14.35,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -17,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 16.9,
+      "sfx_id": "impact-soft",
+      "gain_db": -14,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 20.2,
+      "sfx_id": "riser-soft",
+      "gain_db": -17,
+      "cue": "riser-soft"
+    },
+    {
+      "at_s": 27.0,
+      "sfx_id": "impact-soft",
+      "gain_db": -13,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 28.55,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -16,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 32.65,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -17,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 34.7,
+      "sfx_id": "trap-snap",
+      "gain_db": -15,
+      "cue": "trap-snap"
+    },
+    {
+      "at_s": 37.3,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -17,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 38.65,
+      "sfx_id": "chime-reward",
+      "gain_db": -16,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 41.35,
+      "sfx_id": "page-flip",
+      "gain_db": -15,
+      "cue": "page-flip"
+    },
+    {
+      "at_s": 46.8,
+      "sfx_id": "glitch-zap",
+      "gain_db": -17,
+      "cue": "glitch-zap"
+    },
+    {
+      "at_s": 51.1,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -17,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 54.95,
+      "sfx_id": "stamp-hit",
+      "gain_db": -16,
+      "cue": "stamp-hit"
+    },
+    {
+      "at_s": 61.6,
+      "sfx_id": "wind-soft",
+      "gain_db": -18,
+      "cue": "wind-soft"
+    }
+  ]
+}
