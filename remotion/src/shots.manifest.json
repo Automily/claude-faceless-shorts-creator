@@ -192,6 +192,14 @@
   "transparent": false
  },
  {
+  "id": "Short119Cashout",
+  "durationInSeconds": 64.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short12Orbit",
   "durationInSeconds": 42,
   "fps": 30,
