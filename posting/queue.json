@@ -1623,6 +1623,17 @@
       "sent_at": null
     },
     {
+      "id": "fp-102",
+      "channel": "The Fine Print",
+      "short": "shorts/short-121-rentcard",
+      "video": "posting/ready/fp-102.mp4",
+      "status": "ready",
+      "title": "Your rent points cost you $194 a year 💳",
+      "caption": "A 2.9% card fee on $1,800 rent is $52.20 a month. 2% cash back returns $36. That's -$194 a year to earn points. Bank transfer is usually free. Fees and rewards vary. #personalfinance #creditcards #rent",
+      "hashtags": "#personalfinance #creditcards #rent #moneytips #fees #shorts",
+      "sent_at": null
+    },
+    {
       "id": "tale-035",
       "channel": "Candlelit Tales",
       "short": "tales/tale-35-door-code",
@@ -1869,11 +1880,11 @@
       "channel": "Candlelit Tales",
       "short": "tales/tale-57-yukionna",
       "video": "posting/ready/tale-057.mp4",
-      "status": "ready",
+      "status": "sent",
       "title": "She spared me in the snow. Then I married her. ❄️",
       "caption": "A woman in white froze my master with one breath and let me live, if I never told. Years later, I told my wife. Yuki-onna, from Lafcadio Hearn's Kwaidan. #horrorstory #scarystories #japanesefolklore",
       "hashtags": "#horrorstory #scarystories #japanesefolklore #yukionna #candlelittales #shorts",
-      "sent_at": null
+      "sent_at": "2026-12-22T01:47:21Z"
     },
     {
       "id": "tale-058",

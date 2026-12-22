@@ -1,0 +1,954 @@
+{
+  "id": "short-121-rentcard",
+  "title": "The Fine Print #102: paying rent by credit card",
+  "composition": "Short121RentCard",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.7
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "fee": "illustrative 2.9% card convenience fee on $1,800 rent = $52.20/mo (common range ~2.5-3.5% on rent portals)",
+    "rewards": "2% cash back = $36.00/mo",
+    "net": "-$16.20/mo x 12 = -$194.40/yr",
+    "alt": "ACH/bank transfer typically free or flat ~$0-2",
+    "print": "sign-up bonus math; carrying a balance at ~20%+ APR erases rewards"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You pay your eighteen hundred dollar rent with a credit card, for the points. You're losing almost two hundred dollars a year.",
+      "start": 0.4,
+      "end": 7.55,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.586
+        },
+        {
+          "w": "pay",
+          "start": 0.679,
+          "end": 0.876
+        },
+        {
+          "w": "your",
+          "start": 0.922,
+          "end": 1.05
+        },
+        {
+          "w": "eighteen",
+          "start": 1.097,
+          "end": 1.398
+        },
+        {
+          "w": "hundred",
+          "start": 1.433,
+          "end": 1.642
+        },
+        {
+          "w": "dollar",
+          "start": 1.677,
+          "end": 1.898
+        },
+        {
+          "w": "rent",
+          "start": 1.967,
+          "end": 2.118
+        },
+        {
+          "w": "with",
+          "start": 2.153,
+          "end": 2.246
+        },
+        {
+          "w": "a",
+          "start": 2.281,
+          "end": 2.304
+        },
+        {
+          "w": "credit",
+          "start": 2.339,
+          "end": 2.583
+        },
+        {
+          "w": "card,",
+          "start": 2.618,
+          "end": 3.024
+        },
+        {
+          "w": "for",
+          "start": 3.302,
+          "end": 3.419
+        },
+        {
+          "w": "the",
+          "start": 3.453,
+          "end": 3.523
+        },
+        {
+          "w": "points.",
+          "start": 3.57,
+          "end": 4.057
+        },
+        {
+          "w": "You're",
+          "start": 4.754,
+          "end": 4.951
+        },
+        {
+          "w": "losing",
+          "start": 4.986,
+          "end": 5.241
+        },
+        {
+          "w": "almost",
+          "start": 5.288,
+          "end": 5.566
+        },
+        {
+          "w": "two",
+          "start": 5.601,
+          "end": 5.752
+        },
+        {
+          "w": "hundred",
+          "start": 5.81,
+          "end": 6.019
+        },
+        {
+          "w": "dollars",
+          "start": 6.042,
+          "end": 6.321
+        },
+        {
+          "w": "a",
+          "start": 6.368,
+          "end": 6.391
+        },
+        {
+          "w": "year.",
+          "start": 6.46,
+          "end": 7.552
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "The rent portal charges a two point nine percent convenience fee. That's fifty two dollars, every month.",
+      "start": 8.13,
+      "end": 13.97,
+      "words": [
+        {
+          "w": "The",
+          "start": 8.13,
+          "end": 8.258
+        },
+        {
+          "w": "rent",
+          "start": 8.327,
+          "end": 8.49
+        },
+        {
+          "w": "portal",
+          "start": 8.536,
+          "end": 8.792
+        },
+        {
+          "w": "charges",
+          "start": 8.838,
+          "end": 9.163
+        },
+        {
+          "w": "a",
+          "start": 9.21,
+          "end": 9.245
+        },
+        {
+          "w": "two",
+          "start": 9.314,
+          "end": 9.488
+        },
+        {
+          "w": "point",
+          "start": 9.57,
+          "end": 9.779
+        },
+        {
+          "w": "nine",
+          "start": 9.848,
+          "end": 10.011
+        },
+        {
+          "w": "percent",
+          "start": 10.046,
+          "end": 10.348
+        },
+        {
+          "w": "convenience",
+          "start": 10.394,
+          "end": 10.893
+        },
+        {
+          "w": "fee.",
+          "start": 10.916,
+          "end": 11.253
+        },
+        {
+          "w": "That's",
+          "start": 11.497,
+          "end": 11.741
+        },
+        {
+          "w": "fifty",
+          "start": 11.787,
+          "end": 12.054
+        },
+        {
+          "w": "two",
+          "start": 12.101,
+          "end": 12.217
+        },
+        {
+          "w": "dollars,",
+          "start": 12.275,
+          "end": 12.728
+        },
+        {
+          "w": "every",
+          "start": 12.878,
+          "end": 13.111
+        },
+        {
+          "w": "month.",
+          "start": 13.157,
+          "end": 13.981
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "Your card pays two percent back. That's thirty six dollars in rewards.",
+      "start": 14.56,
+      "end": 19.47,
+      "words": [
+        {
+          "w": "Your",
+          "start": 14.56,
+          "end": 14.769
+        },
+        {
+          "w": "card",
+          "start": 14.827,
+          "end": 15.048
+        },
+        {
+          "w": "pays",
+          "start": 15.094,
+          "end": 15.303
+        },
+        {
+          "w": "two",
+          "start": 15.349,
+          "end": 15.466
+        },
+        {
+          "w": "percent",
+          "start": 15.524,
+          "end": 15.802
+        },
+        {
+          "w": "back.",
+          "start": 15.837,
+          "end": 16.209
+        },
+        {
+          "w": "That's",
+          "start": 16.905,
+          "end": 17.149
+        },
+        {
+          "w": "thirty",
+          "start": 17.195,
+          "end": 17.428
+        },
+        {
+          "w": "six",
+          "start": 17.474,
+          "end": 17.648
+        },
+        {
+          "w": "dollars",
+          "start": 17.706,
+          "end": 18.02
+        },
+        {
+          "w": "in",
+          "start": 18.055,
+          "end": 18.113
+        },
+        {
+          "w": "rewards.",
+          "start": 18.171,
+          "end": 19.483
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Fifty two out, thirty six back, every month for a year. What did those points really cost you?",
+      "start": 20.07,
+      "end": 26.75,
+      "words": [
+        {
+          "w": "Fifty",
+          "start": 20.07,
+          "end": 20.372
+        },
+        {
+          "w": "two",
+          "start": 20.418,
+          "end": 20.546
+        },
+        {
+          "w": "out,",
+          "start": 20.616,
+          "end": 20.929
+        },
+        {
+          "w": "thirty",
+          "start": 21.138,
+          "end": 21.394
+        },
+        {
+          "w": "six",
+          "start": 21.44,
+          "end": 21.614
+        },
+        {
+          "w": "back,",
+          "start": 21.684,
+          "end": 22.079
+        },
+        {
+          "w": "every",
+          "start": 22.357,
+          "end": 22.613
+        },
+        {
+          "w": "month",
+          "start": 22.659,
+          "end": 22.845
+        },
+        {
+          "w": "for",
+          "start": 22.88,
+          "end": 22.996
+        },
+        {
+          "w": "a",
+          "start": 23.042,
+          "end": 23.065
+        },
+        {
+          "w": "year.",
+          "start": 23.123,
+          "end": 23.495
+        },
+        {
+          "w": "What",
+          "start": 24.61,
+          "end": 24.795
+        },
+        {
+          "w": "did",
+          "start": 24.83,
+          "end": 24.923
+        },
+        {
+          "w": "those",
+          "start": 24.946,
+          "end": 25.109
+        },
+        {
+          "w": "points",
+          "start": 25.155,
+          "end": 25.399
+        },
+        {
+          "w": "really",
+          "start": 25.434,
+          "end": 25.62
+        },
+        {
+          "w": "cost",
+          "start": 25.678,
+          "end": 26.014
+        },
+        {
+          "w": "you?",
+          "start": 26.072,
+          "end": 26.757
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "A hundred ninety four dollars. You paid extra, just to earn points.",
+      "start": 27.34,
+      "end": 31.47,
+      "words": [
+        {
+          "w": "A",
+          "start": 27.34,
+          "end": 27.433
+        },
+        {
+          "w": "hundred",
+          "start": 27.503,
+          "end": 27.723
+        },
+        {
+          "w": "ninety",
+          "start": 27.839,
+          "end": 28.025
+        },
+        {
+          "w": "four",
+          "start": 28.083,
+          "end": 28.234
+        },
+        {
+          "w": "dollars.",
+          "start": 28.28,
+          "end": 28.78
+        },
+        {
+          "w": "You",
+          "start": 29.383,
+          "end": 29.499
+        },
+        {
+          "w": "paid",
+          "start": 29.558,
+          "end": 29.708
+        },
+        {
+          "w": "extra,",
+          "start": 29.766,
+          "end": 30.092
+        },
+        {
+          "w": "just",
+          "start": 30.138,
+          "end": 30.301
+        },
+        {
+          "w": "to",
+          "start": 30.324,
+          "end": 30.37
+        },
+        {
+          "w": "earn",
+          "start": 30.405,
+          "end": 30.556
+        },
+        {
+          "w": "points.",
+          "start": 30.626,
+          "end": 31.473
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "Pay straight from your bank account instead, and the fee is usually zero, or a dollar or two.",
+      "start": 32.07,
+      "end": 37.81,
+      "words": [
+        {
+          "w": "Pay",
+          "start": 32.07,
+          "end": 32.337
+        },
+        {
+          "w": "straight",
+          "start": 32.418,
+          "end": 32.732
+        },
+        {
+          "w": "from",
+          "start": 32.767,
+          "end": 32.871
+        },
+        {
+          "w": "your",
+          "start": 32.918,
+          "end": 33.022
+        },
+        {
+          "w": "bank",
+          "start": 33.068,
+          "end": 33.254
+        },
+        {
+          "w": "account",
+          "start": 33.301,
+          "end": 33.568
+        },
+        {
+          "w": "instead,",
+          "start": 33.614,
+          "end": 34.16
+        },
+        {
+          "w": "and",
+          "start": 34.334,
+          "end": 34.485
+        },
+        {
+          "w": "the",
+          "start": 34.531,
+          "end": 34.601
+        },
+        {
+          "w": "fee",
+          "start": 34.647,
+          "end": 34.81
+        },
+        {
+          "w": "is",
+          "start": 34.856,
+          "end": 34.926
+        },
+        {
+          "w": "usually",
+          "start": 35.007,
+          "end": 35.332
+        },
+        {
+          "w": "zero,",
+          "start": 35.39,
+          "end": 35.89
+        },
+        {
+          "w": "or",
+          "start": 36.064,
+          "end": 36.238
+        },
+        {
+          "w": "a",
+          "start": 36.273,
+          "end": 36.296
+        },
+        {
+          "w": "dollar",
+          "start": 36.342,
+          "end": 36.621
+        },
+        {
+          "w": "or",
+          "start": 36.656,
+          "end": 36.714
+        },
+        {
+          "w": "two.",
+          "start": 36.749,
+          "end": 37.829
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "text": "Same rent. Same apartment. No fee.",
+      "start": 38.42,
+      "end": 42.73,
+      "words": [
+        {
+          "w": "Same",
+          "start": 38.42,
+          "end": 38.745
+        },
+        {
+          "w": "rent.",
+          "start": 38.792,
+          "end": 39.186
+        },
+        {
+          "w": "Same",
+          "start": 39.883,
+          "end": 40.138
+        },
+        {
+          "w": "apartment.",
+          "start": 40.161,
+          "end": 40.73
+        },
+        {
+          "w": "No",
+          "start": 41.427,
+          "end": 41.601
+        },
+        {
+          "w": "fee.",
+          "start": 41.717,
+          "end": 42.739
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. A big sign-up bonus can be worth a month or two of fees. And if you carry a balance, the interest wipes out everything.",
+      "start": 43.33,
+      "end": 51.02,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 43.33,
+          "end": 43.643
+        },
+        {
+          "w": "the",
+          "start": 43.678,
+          "end": 43.748
+        },
+        {
+          "w": "fine",
+          "start": 43.794,
+          "end": 44.027
+        },
+        {
+          "w": "print.",
+          "start": 44.061,
+          "end": 44.456
+        },
+        {
+          "w": "A",
+          "start": 44.7,
+          "end": 44.77
+        },
+        {
+          "w": "big",
+          "start": 44.839,
+          "end": 44.99
+        },
+        {
+          "w": "sign-up",
+          "start": 45.048,
+          "end": 45.362
+        },
+        {
+          "w": "bonus",
+          "start": 45.408,
+          "end": 45.687
+        },
+        {
+          "w": "can",
+          "start": 45.745,
+          "end": 45.849
+        },
+        {
+          "w": "be",
+          "start": 45.896,
+          "end": 45.977
+        },
+        {
+          "w": "worth",
+          "start": 46.024,
+          "end": 46.232
+        },
+        {
+          "w": "a",
+          "start": 46.279,
+          "end": 46.302
+        },
+        {
+          "w": "month",
+          "start": 46.383,
+          "end": 46.581
+        },
+        {
+          "w": "or",
+          "start": 46.627,
+          "end": 46.697
+        },
+        {
+          "w": "two",
+          "start": 46.732,
+          "end": 46.859
+        },
+        {
+          "w": "of",
+          "start": 46.917,
+          "end": 46.976
+        },
+        {
+          "w": "fees.",
+          "start": 47.034,
+          "end": 47.521
+        },
+        {
+          "w": "And",
+          "start": 47.8,
+          "end": 47.939
+        },
+        {
+          "w": "if",
+          "start": 47.986,
+          "end": 48.055
+        },
+        {
+          "w": "you",
+          "start": 48.09,
+          "end": 48.171
+        },
+        {
+          "w": "carry",
+          "start": 48.253,
+          "end": 48.543
+        },
+        {
+          "w": "a",
+          "start": 48.589,
+          "end": 48.613
+        },
+        {
+          "w": "balance,",
+          "start": 48.671,
+          "end": 49.042
+        },
+        {
+          "w": "the",
+          "start": 49.065,
+          "end": 49.147
+        },
+        {
+          "w": "interest",
+          "start": 49.228,
+          "end": 49.541
+        },
+        {
+          "w": "wipes",
+          "start": 49.623,
+          "end": 49.878
+        },
+        {
+          "w": "out",
+          "start": 49.924,
+          "end": 50.064
+        },
+        {
+          "w": "everything.",
+          "start": 50.18,
+          "end": 51.039
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So check the fee before you swipe. If it's bigger than your rewards, pay from your bank, and keep the two hundred.",
+      "start": 51.64,
+      "end": 59.53,
+      "words": [
+        {
+          "w": "So",
+          "start": 51.64,
+          "end": 51.814
+        },
+        {
+          "w": "check",
+          "start": 51.884,
+          "end": 52.081
+        },
+        {
+          "w": "the",
+          "start": 52.139,
+          "end": 52.209
+        },
+        {
+          "w": "fee",
+          "start": 52.279,
+          "end": 52.499
+        },
+        {
+          "w": "before",
+          "start": 52.557,
+          "end": 52.94
+        },
+        {
+          "w": "you",
+          "start": 52.975,
+          "end": 53.056
+        },
+        {
+          "w": "swipe.",
+          "start": 53.126,
+          "end": 53.602
+        },
+        {
+          "w": "If",
+          "start": 54.113,
+          "end": 54.229
+        },
+        {
+          "w": "it's",
+          "start": 54.287,
+          "end": 54.415
+        },
+        {
+          "w": "bigger",
+          "start": 54.461,
+          "end": 54.682
+        },
+        {
+          "w": "than",
+          "start": 54.728,
+          "end": 54.844
+        },
+        {
+          "w": "your",
+          "start": 54.902,
+          "end": 55.03
+        },
+        {
+          "w": "rewards,",
+          "start": 55.1,
+          "end": 55.843
+        },
+        {
+          "w": "pay",
+          "start": 56.168,
+          "end": 56.342
+        },
+        {
+          "w": "from",
+          "start": 56.388,
+          "end": 56.493
+        },
+        {
+          "w": "your",
+          "start": 56.539,
+          "end": 56.644
+        },
+        {
+          "w": "bank,",
+          "start": 56.69,
+          "end": 57.097
+        },
+        {
+          "w": "and",
+          "start": 57.34,
+          "end": 57.491
+        },
+        {
+          "w": "keep",
+          "start": 57.561,
+          "end": 57.747
+        },
+        {
+          "w": "the",
+          "start": 57.793,
+          "end": 57.863
+        },
+        {
+          "w": "two",
+          "start": 57.886,
+          "end": 58.025
+        },
+        {
+          "w": "hundred.",
+          "start": 58.095,
+          "end": 59.535
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because you pay your eighteen hundred dollar rent with a credit card, for the points.",
+      "start": 60.13,
+      "end": 64.21,
+      "words": [
+        {
+          "w": "Because",
+          "start": 60.13,
+          "end": 60.513
+        },
+        {
+          "w": "you",
+          "start": 60.548,
+          "end": 60.629
+        },
+        {
+          "w": "pay",
+          "start": 60.71,
+          "end": 60.873
+        },
+        {
+          "w": "your",
+          "start": 60.931,
+          "end": 61.082
+        },
+        {
+          "w": "eighteen",
+          "start": 61.163,
+          "end": 61.546
+        },
+        {
+          "w": "hundred",
+          "start": 61.593,
+          "end": 61.802
+        },
+        {
+          "w": "dollar",
+          "start": 61.825,
+          "end": 62.057
+        },
+        {
+          "w": "rent",
+          "start": 62.115,
+          "end": 62.278
+        },
+        {
+          "w": "with",
+          "start": 62.301,
+          "end": 62.394
+        },
+        {
+          "w": "a",
+          "start": 62.429,
+          "end": 62.452
+        },
+        {
+          "w": "credit",
+          "start": 62.498,
+          "end": 62.754
+        },
+        {
+          "w": "card,",
+          "start": 62.8,
+          "end": 63.16
+        },
+        {
+          "w": "for",
+          "start": 63.253,
+          "end": 63.381
+        },
+        {
+          "w": "the",
+          "start": 63.416,
+          "end": 63.485
+        },
+        {
+          "w": "points.",
+          "start": 63.532,
+          "end": 64.217
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
