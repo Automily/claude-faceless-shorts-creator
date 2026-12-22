@@ -1472,6 +1472,14 @@
   "transparent": false
  },
  {
+  "id": "Tale62Gps",
+  "durationInSeconds": 65.1,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale7TellTaleHeart",
   "durationInSeconds": 80.2,
   "fps": 30,

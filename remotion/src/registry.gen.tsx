@@ -184,10 +184,11 @@ import Shot180, { compositionConfig as cfg180 } from './shots/tale-59/Tale59Slee
 import Shot181, { compositionConfig as cfg181 } from './shots/tale-6/Tale6BabaYaga';
 import Shot182, { compositionConfig as cfg182 } from './shots/tale-60/Tale60Tailypo';
 import Shot183, { compositionConfig as cfg183 } from './shots/tale-61/Tale61GoldenArm';
-import Shot184, { compositionConfig as cfg184 } from './shots/tale-7/Tale7TellTaleHeart';
-import Shot185, { compositionConfig as cfg185 } from './shots/tale-8/Tale8Amontillado';
-import Shot186, { compositionConfig as cfg186 } from './shots/tale-9/Tale9RedDeath';
-import Shot187, { compositionConfig as cfg187 } from './shots/vox-1/Vox1Coffee';
+import Shot184, { compositionConfig as cfg184 } from './shots/tale-62/Tale62Gps';
+import Shot185, { compositionConfig as cfg185 } from './shots/tale-7/Tale7TellTaleHeart';
+import Shot186, { compositionConfig as cfg186 } from './shots/tale-8/Tale8Amontillado';
+import Shot187, { compositionConfig as cfg187 } from './shots/tale-9/Tale9RedDeath';
+import Shot188, { compositionConfig as cfg188 } from './shots/vox-1/Vox1Coffee';
 
 export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot0 as React.FC, config: cfg0 },
@@ -378,4 +379,5 @@ export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot185 as React.FC, config: cfg185 },
   { Comp: Shot186 as React.FC, config: cfg186 },
   { Comp: Shot187 as React.FC, config: cfg187 },
+  { Comp: Shot188 as React.FC, config: cfg188 },
 ];
