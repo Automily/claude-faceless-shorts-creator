@@ -240,6 +240,14 @@
   "transparent": false
  },
  {
+  "id": "Short124Aum",
+  "durationInSeconds": 63.9,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short13Tax",
   "durationInSeconds": 40,
   "fps": 30,
