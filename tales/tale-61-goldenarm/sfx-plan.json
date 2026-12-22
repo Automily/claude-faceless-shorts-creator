@@ -1,0 +1,158 @@
+{
+  "master": "remotion/out/Tale61GoldenArm-voiced.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "remotion/out/Tale61GoldenArm-voiced.mp4",
+    "out": "tales/tale-61-goldenarm/output/tale61goldenarm-sfx.mp4",
+    "end_s": 64.8,
+    "duck": true
+  },
+  "note": "Tale #61 Golden Arm: snowy graveyard wind, gold shimmer, pause tick, shovel/lid, wind whisper, steps, door, jump-scare flash.",
+  "events": [
+    {
+      "at_s": 0.0,
+      "sfx_id": "wind-soft",
+      "gain_db": -20,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 3.0,
+      "sfx_id": "warm-shimmer",
+      "gain_db": -21,
+      "cue": "warm-shimmer"
+    },
+    {
+      "at_s": 4.13,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -17,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 7.2,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -20,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 10.1,
+      "sfx_id": "chime-magic",
+      "gain_db": -21,
+      "cue": "chime-magic"
+    },
+    {
+      "at_s": 14.6,
+      "sfx_id": "wind-soft",
+      "gain_db": -20,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 19.56,
+      "sfx_id": "warm-shimmer",
+      "gain_db": -21,
+      "cue": "warm-shimmer"
+    },
+    {
+      "at_s": 21.35,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -20,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 26.8,
+      "sfx_id": "owl-hoot",
+      "gain_db": -21,
+      "cue": "owl-hoot"
+    },
+    {
+      "at_s": 28.0,
+      "sfx_id": "impact-soft",
+      "gain_db": -17,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 30.34,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -16,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 31.8,
+      "sfx_id": "chime-magic",
+      "gain_db": -20,
+      "cue": "chime-magic"
+    },
+    {
+      "at_s": 33.2,
+      "sfx_id": "whoosh-wind",
+      "gain_db": -18,
+      "cue": "whoosh-wind"
+    },
+    {
+      "at_s": 37.49,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -18,
+      "cue": "whoosh-reverse"
+    },
+    {
+      "at_s": 40.44,
+      "sfx_id": "knock-solid",
+      "gain_db": -17,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 45.65,
+      "sfx_id": "knock-solid",
+      "gain_db": -18,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 47.34,
+      "sfx_id": "knock-solid",
+      "gain_db": -16,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 47.89,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -19,
+      "cue": "whoosh-reverse"
+    },
+    {
+      "at_s": 50.9,
+      "sfx_id": "riser-soft",
+      "gain_db": -19,
+      "cue": "riser-soft"
+    },
+    {
+      "at_s": 54.42,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -18,
+      "cue": "whoosh-reverse"
+    },
+    {
+      "at_s": 56.14,
+      "sfx_id": "trap-snap",
+      "gain_db": -13,
+      "cue": "trap-snap"
+    },
+    {
+      "at_s": 56.16,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -13,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 58.2,
+      "sfx_id": "wind-soft",
+      "gain_db": -20,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 63.3,
+      "sfx_id": "wind-soft",
+      "gain_db": -20,
+      "cue": "wind-soft"
+    }
+  ]
+}
