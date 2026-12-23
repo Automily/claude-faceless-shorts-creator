@@ -1623,6 +1623,18 @@
       "sent_at": "2026-12-23T17:47:04Z"
     },
     {
+      "id": "fp-107",
+      "channel": "The Fine Print",
+      "short": "shorts/short-126-holiday",
+      "video": "posting/ready/fp-107.mp4",
+      "status": "ready",
+      "title": "Your $1,000 of holiday gifts really cost $1,290 🎁",
+      "caption": "On a 24% card, paying $50 a month, $1,000 takes 26 months and about $290 in interest. Clear it in 3 months (~$347/mo) and the interest is about $40. Watch 0% promo end dates and deferred-interest store deals. Illustrative, not advice. #personalfinance #creditcards #holidays",
+      "hashtags": "#personalfinance #creditcards #holidays #debt #moneytips #shorts",
+      "sent_at": null,
+      "note": "seasonal: placed ahead of fp-102 so it posts before Christmas"
+    },
+    {
       "id": "fp-102",
       "channel": "The Fine Print",
       "short": "shorts/short-121-rentcard",
