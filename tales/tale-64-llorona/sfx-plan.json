@@ -1,0 +1,128 @@
+{
+  "master": "remotion/out/Tale64Llorona-voiced.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "remotion/out/Tale64Llorona-voiced.mp4",
+    "out": "tales/tale-64-llorona/output/tale64llorona-sfx.mp4",
+    "end_s": 63.2,
+    "duck": true
+  },
+  "note": "Tale 64 La Llorona: sunset river, weeping, gate shuts, pause, riverbank, reach, mud, shriek, bruise.",
+  "events": [
+    {
+      "at_s": 0.4,
+      "sfx_id": "wind-soft",
+      "gain_db": -22,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 5.8,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -19,
+      "cue": "whoosh-reverse"
+    },
+    {
+      "at_s": 7.8,
+      "sfx_id": "whoosh-wind",
+      "gain_db": -21,
+      "cue": "whoosh-wind"
+    },
+    {
+      "at_s": 9.66,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -17,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 14.0,
+      "sfx_id": "knock-solid",
+      "gain_db": -16,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 17.1,
+      "sfx_id": "wind-soft",
+      "gain_db": -22,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 20.17,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -20,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 26.9,
+      "sfx_id": "whoosh-wind",
+      "gain_db": -21,
+      "cue": "whoosh-wind"
+    },
+    {
+      "at_s": 33.1,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -19,
+      "cue": "whoosh-reverse"
+    },
+    {
+      "at_s": 36.6,
+      "sfx_id": "riser-soft",
+      "gain_db": -20,
+      "cue": "riser-soft"
+    },
+    {
+      "at_s": 38.9,
+      "sfx_id": "impact-soft",
+      "gain_db": -17,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 41.1,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -18,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 44.6,
+      "sfx_id": "owl-hoot",
+      "gain_db": -22,
+      "cue": "owl-hoot"
+    },
+    {
+      "at_s": 47.68,
+      "sfx_id": "glitch-zap",
+      "gain_db": -16,
+      "cue": "glitch-zap"
+    },
+    {
+      "at_s": 49.7,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -19,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 53.2,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -16,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 57.1,
+      "sfx_id": "warm-shimmer",
+      "gain_db": -21,
+      "cue": "warm-shimmer"
+    },
+    {
+      "at_s": 60.4,
+      "sfx_id": "wind-soft",
+      "gain_db": -18,
+      "cue": "tail bed"
+    },
+    {
+      "at_s": 61.6,
+      "sfx_id": "whoosh-wind",
+      "gain_db": -20,
+      "cue": "loop whoosh"
+    }
+  ]
+}

@@ -1,0 +1,883 @@
+{
+  "id": "tale-64-llorona",
+  "title": "La Llorona (Mexican folk legend)",
+  "composition": "Tale64Llorona",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 63.2
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "La Llorona, traditional Mexican / Latin American folk legend (public domain oral tradition): a woman who drowned her children is refused at heaven's gate and wanders rivers weeping 'ay, mis hijos', taking children who stray near the water at night.",
+  "style": "bright sunset river + village + grandmother's warning at frame 0; woman in white silhouette, river reeds, moon, mud, bruised wrist; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "My grandmother said never go near the river after dark. That night, I heard a woman crying, ay, mis hijos.",
+      "start": 0.4,
+      "end": 7.13,
+      "words": [
+        {
+          "w": "My",
+          "start": 0.4,
+          "end": 0.586
+        },
+        {
+          "w": "grandmother",
+          "start": 0.655,
+          "end": 1.097
+        },
+        {
+          "w": "said",
+          "start": 1.143,
+          "end": 1.317
+        },
+        {
+          "w": "never",
+          "start": 1.387,
+          "end": 1.573
+        },
+        {
+          "w": "go",
+          "start": 1.631,
+          "end": 1.735
+        },
+        {
+          "w": "near",
+          "start": 1.816,
+          "end": 1.991
+        },
+        {
+          "w": "the",
+          "start": 2.037,
+          "end": 2.107
+        },
+        {
+          "w": "river",
+          "start": 2.153,
+          "end": 2.385
+        },
+        {
+          "w": "after",
+          "start": 2.443,
+          "end": 2.687
+        },
+        {
+          "w": "dark.",
+          "start": 2.745,
+          "end": 3.268
+        },
+        {
+          "w": "That",
+          "start": 3.964,
+          "end": 4.196
+        },
+        {
+          "w": "night,",
+          "start": 4.266,
+          "end": 4.568
+        },
+        {
+          "w": "I",
+          "start": 4.614,
+          "end": 4.661
+        },
+        {
+          "w": "heard",
+          "start": 4.754,
+          "end": 4.916
+        },
+        {
+          "w": "a",
+          "start": 4.94,
+          "end": 4.963
+        },
+        {
+          "w": "woman",
+          "start": 5.009,
+          "end": 5.241
+        },
+        {
+          "w": "crying,",
+          "start": 5.299,
+          "end": 5.764
+        },
+        {
+          "w": "ay,",
+          "start": 5.81,
+          "end": 6.031
+        },
+        {
+          "w": "mis",
+          "start": 6.054,
+          "end": 6.217
+        },
+        {
+          "w": "hijos.",
+          "start": 6.263,
+          "end": 7.134
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Everyone knew her story. She drowned her own children, then herself.",
+      "start": 7.77,
+      "end": 12.41,
+      "words": [
+        {
+          "w": "Everyone",
+          "start": 7.77,
+          "end": 8.292
+        },
+        {
+          "w": "knew",
+          "start": 8.327,
+          "end": 8.513
+        },
+        {
+          "w": "her",
+          "start": 8.571,
+          "end": 8.676
+        },
+        {
+          "w": "story.",
+          "start": 8.734,
+          "end": 9.291
+        },
+        {
+          "w": "She",
+          "start": 9.442,
+          "end": 9.604
+        },
+        {
+          "w": "drowned",
+          "start": 9.662,
+          "end": 9.999
+        },
+        {
+          "w": "her",
+          "start": 10.046,
+          "end": 10.15
+        },
+        {
+          "w": "own",
+          "start": 10.208,
+          "end": 10.382
+        },
+        {
+          "w": "children,",
+          "start": 10.44,
+          "end": 11.021
+        },
+        {
+          "w": "then",
+          "start": 11.137,
+          "end": 11.346
+        },
+        {
+          "w": "herself.",
+          "start": 11.416,
+          "end": 12.414
+        }
+      ]
+    },
+    {
+      "beat": "gate",
+      "text": "Heaven turned her away. Go back and find your children. So she walks the rivers, searching.",
+      "start": 13.04,
+      "end": 19.54,
+      "words": [
+        {
+          "w": "Heaven",
+          "start": 13.04,
+          "end": 13.388
+        },
+        {
+          "w": "turned",
+          "start": 13.446,
+          "end": 13.725
+        },
+        {
+          "w": "her",
+          "start": 13.76,
+          "end": 13.853
+        },
+        {
+          "w": "away.",
+          "start": 13.911,
+          "end": 14.445
+        },
+        {
+          "w": "Go",
+          "start": 14.723,
+          "end": 14.886
+        },
+        {
+          "w": "back",
+          "start": 14.956,
+          "end": 15.176
+        },
+        {
+          "w": "and",
+          "start": 15.234,
+          "end": 15.316
+        },
+        {
+          "w": "find",
+          "start": 15.374,
+          "end": 15.583
+        },
+        {
+          "w": "your",
+          "start": 15.641,
+          "end": 15.757
+        },
+        {
+          "w": "children.",
+          "start": 15.803,
+          "end": 16.384
+        },
+        {
+          "w": "So",
+          "start": 17.08,
+          "end": 17.22
+        },
+        {
+          "w": "she",
+          "start": 17.278,
+          "end": 17.371
+        },
+        {
+          "w": "walks",
+          "start": 17.44,
+          "end": 17.73
+        },
+        {
+          "w": "the",
+          "start": 17.777,
+          "end": 17.847
+        },
+        {
+          "w": "rivers,",
+          "start": 17.905,
+          "end": 18.334
+        },
+        {
+          "w": "searching.",
+          "start": 18.45,
+          "end": 19.542
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. You hear a woman crying by the water at night. Do you go see if she's okay?",
+      "start": 20.17,
+      "end": 26.25,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.17,
+          "end": 20.832
+        },
+        {
+          "w": "You",
+          "start": 21.157,
+          "end": 21.285
+        },
+        {
+          "w": "hear",
+          "start": 21.354,
+          "end": 21.482
+        },
+        {
+          "w": "a",
+          "start": 21.528,
+          "end": 21.552
+        },
+        {
+          "w": "woman",
+          "start": 21.598,
+          "end": 21.842
+        },
+        {
+          "w": "crying",
+          "start": 21.911,
+          "end": 22.26
+        },
+        {
+          "w": "by",
+          "start": 22.306,
+          "end": 22.411
+        },
+        {
+          "w": "the",
+          "start": 22.457,
+          "end": 22.527
+        },
+        {
+          "w": "water",
+          "start": 22.573,
+          "end": 22.864
+        },
+        {
+          "w": "at",
+          "start": 22.91,
+          "end": 22.98
+        },
+        {
+          "w": "night.",
+          "start": 23.038,
+          "end": 23.479
+        },
+        {
+          "w": "Do",
+          "start": 24.175,
+          "end": 24.28
+        },
+        {
+          "w": "you",
+          "start": 24.303,
+          "end": 24.373
+        },
+        {
+          "w": "go",
+          "start": 24.419,
+          "end": 24.524
+        },
+        {
+          "w": "see",
+          "start": 24.605,
+          "end": 24.768
+        },
+        {
+          "w": "if",
+          "start": 24.802,
+          "end": 24.872
+        },
+        {
+          "w": "she's",
+          "start": 24.907,
+          "end": 25.081
+        },
+        {
+          "w": "okay?",
+          "start": 25.139,
+          "end": 26.254
+        }
+      ]
+    },
+    {
+      "beat": "closer",
+      "text": "I went closer. Her white dress was soaked through. Long black hair hid her face.",
+      "start": 26.88,
+      "end": 32.26,
+      "words": [
+        {
+          "w": "I",
+          "start": 26.88,
+          "end": 26.95
+        },
+        {
+          "w": "went",
+          "start": 27.019,
+          "end": 27.182
+        },
+        {
+          "w": "closer.",
+          "start": 27.24,
+          "end": 27.855
+        },
+        {
+          "w": "Her",
+          "start": 28.099,
+          "end": 28.238
+        },
+        {
+          "w": "white",
+          "start": 28.296,
+          "end": 28.529
+        },
+        {
+          "w": "dress",
+          "start": 28.575,
+          "end": 28.865
+        },
+        {
+          "w": "was",
+          "start": 28.912,
+          "end": 29.028
+        },
+        {
+          "w": "soaked",
+          "start": 29.086,
+          "end": 29.365
+        },
+        {
+          "w": "through.",
+          "start": 29.399,
+          "end": 29.864
+        },
+        {
+          "w": "Long",
+          "start": 30.073,
+          "end": 30.328
+        },
+        {
+          "w": "black",
+          "start": 30.386,
+          "end": 30.63
+        },
+        {
+          "w": "hair",
+          "start": 30.711,
+          "end": 31.002
+        },
+        {
+          "w": "hid",
+          "start": 31.083,
+          "end": 31.222
+        },
+        {
+          "w": "her",
+          "start": 31.28,
+          "end": 31.373
+        },
+        {
+          "w": "face.",
+          "start": 31.443,
+          "end": 32.267
+        }
+      ]
+    },
+    {
+      "beat": "lost",
+      "text": "She stopped crying. Are you lost, mijo? And she reached out her hand.",
+      "start": 32.92,
+      "end": 38.07,
+      "words": [
+        {
+          "w": "She",
+          "start": 32.92,
+          "end": 33.059
+        },
+        {
+          "w": "stopped",
+          "start": 33.117,
+          "end": 33.408
+        },
+        {
+          "w": "crying.",
+          "start": 33.466,
+          "end": 34.0
+        },
+        {
+          "w": "Are",
+          "start": 34.511,
+          "end": 34.65
+        },
+        {
+          "w": "you",
+          "start": 34.685,
+          "end": 34.754
+        },
+        {
+          "w": "lost,",
+          "start": 34.801,
+          "end": 35.068
+        },
+        {
+          "w": "mijo?",
+          "start": 35.091,
+          "end": 35.602
+        },
+        {
+          "w": "And",
+          "start": 36.206,
+          "end": 36.357
+        },
+        {
+          "w": "she",
+          "start": 36.403,
+          "end": 36.496
+        },
+        {
+          "w": "reached",
+          "start": 36.577,
+          "end": 36.844
+        },
+        {
+          "w": "out",
+          "start": 36.879,
+          "end": 37.018
+        },
+        {
+          "w": "her",
+          "start": 37.076,
+          "end": 37.169
+        },
+        {
+          "w": "hand.",
+          "start": 37.227,
+          "end": 38.075
+        }
+      ]
+    },
+    {
+      "beat": "pull",
+      "text": "Her fingers were cold as river water. She pulled, and my feet slid into the mud.",
+      "start": 38.72,
+      "end": 43.78,
+      "words": [
+        {
+          "w": "Her",
+          "start": 38.72,
+          "end": 38.871
+        },
+        {
+          "w": "fingers",
+          "start": 38.929,
+          "end": 39.242
+        },
+        {
+          "w": "were",
+          "start": 39.277,
+          "end": 39.405
+        },
+        {
+          "w": "cold",
+          "start": 39.451,
+          "end": 39.718
+        },
+        {
+          "w": "as",
+          "start": 39.765,
+          "end": 39.846
+        },
+        {
+          "w": "river",
+          "start": 39.927,
+          "end": 40.136
+        },
+        {
+          "w": "water.",
+          "start": 40.194,
+          "end": 40.682
+        },
+        {
+          "w": "She",
+          "start": 40.833,
+          "end": 40.961
+        },
+        {
+          "w": "pulled,",
+          "start": 41.042,
+          "end": 41.472
+        },
+        {
+          "w": "and",
+          "start": 41.564,
+          "end": 41.704
+        },
+        {
+          "w": "my",
+          "start": 41.762,
+          "end": 41.843
+        },
+        {
+          "w": "feet",
+          "start": 41.924,
+          "end": 42.145
+        },
+        {
+          "w": "slid",
+          "start": 42.203,
+          "end": 42.47
+        },
+        {
+          "w": "into",
+          "start": 42.505,
+          "end": 42.644
+        },
+        {
+          "w": "the",
+          "start": 42.714,
+          "end": 42.783
+        },
+        {
+          "w": "mud.",
+          "start": 42.83,
+          "end": 43.782
+        }
+      ]
+    },
+    {
+      "beat": "grandma",
+      "text": "Then I heard my grandmother shouting my name from the road. The woman shrieked, and let go.",
+      "start": 44.41,
+      "end": 48.96,
+      "words": [
+        {
+          "w": "Then",
+          "start": 44.41,
+          "end": 44.596
+        },
+        {
+          "w": "I",
+          "start": 44.642,
+          "end": 44.665
+        },
+        {
+          "w": "heard",
+          "start": 44.735,
+          "end": 44.909
+        },
+        {
+          "w": "my",
+          "start": 44.967,
+          "end": 45.049
+        },
+        {
+          "w": "grandmother",
+          "start": 45.107,
+          "end": 45.501
+        },
+        {
+          "w": "shouting",
+          "start": 45.559,
+          "end": 45.908
+        },
+        {
+          "w": "my",
+          "start": 45.966,
+          "end": 46.047
+        },
+        {
+          "w": "name",
+          "start": 46.128,
+          "end": 46.337
+        },
+        {
+          "w": "from",
+          "start": 46.372,
+          "end": 46.5
+        },
+        {
+          "w": "the",
+          "start": 46.546,
+          "end": 46.616
+        },
+        {
+          "w": "road.",
+          "start": 46.674,
+          "end": 47.069
+        },
+        {
+          "w": "The",
+          "start": 47.243,
+          "end": 47.359
+        },
+        {
+          "w": "woman",
+          "start": 47.405,
+          "end": 47.626
+        },
+        {
+          "w": "shrieked,",
+          "start": 47.684,
+          "end": 48.067
+        },
+        {
+          "w": "and",
+          "start": 48.09,
+          "end": 48.183
+        },
+        {
+          "w": "let",
+          "start": 48.23,
+          "end": 48.357
+        },
+        {
+          "w": "go.",
+          "start": 48.415,
+          "end": 48.961
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "I ran the whole way home. In the morning, my wrist was bruised blue. Five long, thin fingers.",
+      "start": 49.61,
+      "end": 56.39,
+      "words": [
+        {
+          "w": "I",
+          "start": 49.61,
+          "end": 49.703
+        },
+        {
+          "w": "ran",
+          "start": 49.819,
+          "end": 50.051
+        },
+        {
+          "w": "the",
+          "start": 50.109,
+          "end": 50.179
+        },
+        {
+          "w": "whole",
+          "start": 50.225,
+          "end": 50.411
+        },
+        {
+          "w": "way",
+          "start": 50.446,
+          "end": 50.585
+        },
+        {
+          "w": "home.",
+          "start": 50.643,
+          "end": 51.154
+        },
+        {
+          "w": "In",
+          "start": 51.758,
+          "end": 51.886
+        },
+        {
+          "w": "the",
+          "start": 51.92,
+          "end": 51.99
+        },
+        {
+          "w": "morning,",
+          "start": 52.036,
+          "end": 52.42
+        },
+        {
+          "w": "my",
+          "start": 52.501,
+          "end": 52.617
+        },
+        {
+          "w": "wrist",
+          "start": 52.687,
+          "end": 52.954
+        },
+        {
+          "w": "was",
+          "start": 53.012,
+          "end": 53.128
+        },
+        {
+          "w": "bruised",
+          "start": 53.186,
+          "end": 53.534
+        },
+        {
+          "w": "blue.",
+          "start": 53.581,
+          "end": 54.057
+        },
+        {
+          "w": "Five",
+          "start": 54.231,
+          "end": 54.591
+        },
+        {
+          "w": "long,",
+          "start": 54.637,
+          "end": 54.962
+        },
+        {
+          "w": "thin",
+          "start": 54.997,
+          "end": 55.241
+        },
+        {
+          "w": "fingers.",
+          "start": 55.357,
+          "end": 56.39
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Now I tell my own grandkids, never go near the river after dark.",
+      "start": 57.03,
+      "end": 61.11,
+      "words": [
+        {
+          "w": "Now",
+          "start": 57.03,
+          "end": 57.204
+        },
+        {
+          "w": "I",
+          "start": 57.274,
+          "end": 57.297
+        },
+        {
+          "w": "tell",
+          "start": 57.378,
+          "end": 57.541
+        },
+        {
+          "w": "my",
+          "start": 57.599,
+          "end": 57.692
+        },
+        {
+          "w": "own",
+          "start": 57.773,
+          "end": 57.947
+        },
+        {
+          "w": "grandkids,",
+          "start": 58.005,
+          "end": 58.737
+        },
+        {
+          "w": "never",
+          "start": 58.946,
+          "end": 59.155
+        },
+        {
+          "w": "go",
+          "start": 59.201,
+          "end": 59.306
+        },
+        {
+          "w": "near",
+          "start": 59.375,
+          "end": 59.549
+        },
+        {
+          "w": "the",
+          "start": 59.596,
+          "end": 59.665
+        },
+        {
+          "w": "river",
+          "start": 59.724,
+          "end": 59.956
+        },
+        {
+          "w": "after",
+          "start": 60.025,
+          "end": 60.292
+        },
+        {
+          "w": "dark.",
+          "start": 60.35,
+          "end": 61.117
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}
