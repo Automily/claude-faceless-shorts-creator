@@ -1,0 +1,170 @@
+{
+  "master": "remotion/out/Tale63MrFox-voiced.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "remotion/out/Tale63MrFox-voiced.mp4",
+    "out": "tales/tale-63-mrfox/output/tale63mrfox-sfx.mp4",
+    "end_s": 64.7,
+    "duck": true
+  },
+  "note": "Tale #63 Mr. Fox: garden birds/wind, portrait shimmer, gate creak, door, pause tick, chamber reveal, stairs, sword swing, hand thud, feast, swords drawn.",
+  "events": [
+    {
+      "at_s": 0.0,
+      "sfx_id": "wind-soft",
+      "gain_db": -21,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 1.84,
+      "sfx_id": "impact-soft",
+      "gain_db": -17,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 5.42,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -16,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 7.95,
+      "sfx_id": "warm-shimmer",
+      "gain_db": -21,
+      "cue": "warm-shimmer"
+    },
+    {
+      "at_s": 10.1,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -19,
+      "cue": "whoosh-reverse"
+    },
+    {
+      "at_s": 13.5,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -20,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 14.9,
+      "sfx_id": "knock-solid",
+      "gain_db": -18,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 17.35,
+      "sfx_id": "knock-solid",
+      "gain_db": -17,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 20.28,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -20,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 25.3,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -20,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 29.1,
+      "sfx_id": "riser-soft",
+      "gain_db": -18,
+      "cue": "riser-soft"
+    },
+    {
+      "at_s": 31.49,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -15,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 34.12,
+      "sfx_id": "knock-solid",
+      "gain_db": -17,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 35.5,
+      "sfx_id": "whoosh-wind",
+      "gain_db": -20,
+      "cue": "whoosh-wind"
+    },
+    {
+      "at_s": 37.96,
+      "sfx_id": "impact-soft",
+      "gain_db": -18,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 42.1,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -15,
+      "cue": "whoosh-reverse"
+    },
+    {
+      "at_s": 42.4,
+      "sfx_id": "trap-snap",
+      "gain_db": -14,
+      "cue": "trap-snap"
+    },
+    {
+      "at_s": 43.95,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -15,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 45.7,
+      "sfx_id": "warm-shimmer",
+      "gain_db": -21,
+      "cue": "warm-shimmer"
+    },
+    {
+      "at_s": 49.24,
+      "sfx_id": "chime-magic",
+      "gain_db": -21,
+      "cue": "chime-magic"
+    },
+    {
+      "at_s": 51.7,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -19,
+      "cue": "whoosh-reverse"
+    },
+    {
+      "at_s": 54.4,
+      "sfx_id": "riser-soft",
+      "gain_db": -19,
+      "cue": "riser-soft"
+    },
+    {
+      "at_s": 57.8,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -16,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 57.95,
+      "sfx_id": "impact-soft",
+      "gain_db": -15,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 59.8,
+      "sfx_id": "wind-soft",
+      "gain_db": -21,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 63.0,
+      "sfx_id": "wind-soft",
+      "gain_db": -21,
+      "cue": "wind-soft"
+    }
+  ]
+}

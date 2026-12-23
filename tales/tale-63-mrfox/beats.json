@@ -1,0 +1,943 @@
+{
+  "id": "tale-63-mrfox",
+  "title": "Mr. Fox (English folk tale)",
+  "composition": "Tale63MrFox",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.7
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "Mr. Fox, English folk tale (public domain; Joseph Jacobs, English Fairy Tales, 1890): Lady Mary visits her suitor's house, reads 'Be bold, be bold, but not too bold', finds the bodies of his brides, sees him sever a victim's hand, and exposes him at the feast.",
+  "style": "bright sunny garden + manor door carved 'BE BOLD, BE BOLD, BUT NOT TOO BOLD' at frame 0; gate, stairs, bloody chamber (bones, veils — non-graphic), barrel, ring, feast table; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Carved over my fiancé's door: be bold, be bold, but not too bold. Behind it were his other brides.",
+      "start": 0.4,
+      "end": 7.3,
+      "words": [
+        {
+          "w": "Carved",
+          "start": 0.4,
+          "end": 0.818
+        },
+        {
+          "w": "over",
+          "start": 0.864,
+          "end": 1.015
+        },
+        {
+          "w": "my",
+          "start": 1.085,
+          "end": 1.166
+        },
+        {
+          "w": "fiancé's",
+          "start": 1.224,
+          "end": 1.782
+        },
+        {
+          "w": "door:",
+          "start": 1.84,
+          "end": 2.292
+        },
+        {
+          "w": "be",
+          "start": 2.467,
+          "end": 2.629
+        },
+        {
+          "w": "bold,",
+          "start": 2.687,
+          "end": 3.105
+        },
+        {
+          "w": "be",
+          "start": 3.14,
+          "end": 3.302
+        },
+        {
+          "w": "bold,",
+          "start": 3.361,
+          "end": 3.767
+        },
+        {
+          "w": "but",
+          "start": 3.837,
+          "end": 3.987
+        },
+        {
+          "w": "not",
+          "start": 4.034,
+          "end": 4.185
+        },
+        {
+          "w": "too",
+          "start": 4.22,
+          "end": 4.382
+        },
+        {
+          "w": "bold.",
+          "start": 4.44,
+          "end": 4.905
+        },
+        {
+          "w": "Behind",
+          "start": 5.416,
+          "end": 5.775
+        },
+        {
+          "w": "it",
+          "start": 5.833,
+          "end": 5.903
+        },
+        {
+          "w": "were",
+          "start": 5.938,
+          "end": 6.077
+        },
+        {
+          "w": "his",
+          "start": 6.1,
+          "end": 6.205
+        },
+        {
+          "w": "other",
+          "start": 6.263,
+          "end": 6.46
+        },
+        {
+          "w": "brides.",
+          "start": 6.518,
+          "end": 7.32
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Mr. Fox was rich and charming. But he never let me see his house.",
+      "start": 7.95,
+      "end": 12.06,
+      "words": [
+        {
+          "w": "Mr.",
+          "start": 7.95,
+          "end": 8.275
+        },
+        {
+          "w": "Fox",
+          "start": 8.298,
+          "end": 8.565
+        },
+        {
+          "w": "was",
+          "start": 8.623,
+          "end": 8.739
+        },
+        {
+          "w": "rich",
+          "start": 8.809,
+          "end": 9.03
+        },
+        {
+          "w": "and",
+          "start": 9.076,
+          "end": 9.157
+        },
+        {
+          "w": "charming.",
+          "start": 9.215,
+          "end": 9.761
+        },
+        {
+          "w": "But",
+          "start": 10.086,
+          "end": 10.237
+        },
+        {
+          "w": "he",
+          "start": 10.272,
+          "end": 10.318
+        },
+        {
+          "w": "never",
+          "start": 10.365,
+          "end": 10.539
+        },
+        {
+          "w": "let",
+          "start": 10.585,
+          "end": 10.702
+        },
+        {
+          "w": "me",
+          "start": 10.748,
+          "end": 10.829
+        },
+        {
+          "w": "see",
+          "start": 10.887,
+          "end": 11.073
+        },
+        {
+          "w": "his",
+          "start": 11.12,
+          "end": 11.236
+        },
+        {
+          "w": "house.",
+          "start": 11.294,
+          "end": 12.083
+        }
+      ]
+    },
+    {
+      "beat": "go",
+      "text": "So one day, I went alone. Over the gate: be bold, be bold. Over the door: but not too bold.",
+      "start": 12.73,
+      "end": 19.65,
+      "words": [
+        {
+          "w": "So",
+          "start": 12.73,
+          "end": 12.916
+        },
+        {
+          "w": "one",
+          "start": 12.997,
+          "end": 13.171
+        },
+        {
+          "w": "day,",
+          "start": 13.206,
+          "end": 13.427
+        },
+        {
+          "w": "I",
+          "start": 13.473,
+          "end": 13.508
+        },
+        {
+          "w": "went",
+          "start": 13.589,
+          "end": 13.775
+        },
+        {
+          "w": "alone.",
+          "start": 13.821,
+          "end": 14.332
+        },
+        {
+          "w": "Over",
+          "start": 14.541,
+          "end": 14.762
+        },
+        {
+          "w": "the",
+          "start": 14.808,
+          "end": 14.878
+        },
+        {
+          "w": "gate:",
+          "start": 14.924,
+          "end": 15.307
+        },
+        {
+          "w": "be",
+          "start": 15.389,
+          "end": 15.528
+        },
+        {
+          "w": "bold,",
+          "start": 15.574,
+          "end": 16.004
+        },
+        {
+          "w": "be",
+          "start": 16.062,
+          "end": 16.201
+        },
+        {
+          "w": "bold.",
+          "start": 16.248,
+          "end": 16.747
+        },
+        {
+          "w": "Over",
+          "start": 17.351,
+          "end": 17.583
+        },
+        {
+          "w": "the",
+          "start": 17.629,
+          "end": 17.699
+        },
+        {
+          "w": "door:",
+          "start": 17.746,
+          "end": 18.105
+        },
+        {
+          "w": "but",
+          "start": 18.163,
+          "end": 18.314
+        },
+        {
+          "w": "not",
+          "start": 18.361,
+          "end": 18.5
+        },
+        {
+          "w": "too",
+          "start": 18.535,
+          "end": 18.686
+        },
+        {
+          "w": "bold.",
+          "start": 18.744,
+          "end": 19.65
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. He never let you see his house. Do you open the last door?",
+      "start": 20.28,
+      "end": 24.64,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.28,
+          "end": 20.884
+        },
+        {
+          "w": "He",
+          "start": 21.093,
+          "end": 21.197
+        },
+        {
+          "w": "never",
+          "start": 21.255,
+          "end": 21.429
+        },
+        {
+          "w": "let",
+          "start": 21.464,
+          "end": 21.592
+        },
+        {
+          "w": "you",
+          "start": 21.638,
+          "end": 21.72
+        },
+        {
+          "w": "see",
+          "start": 21.766,
+          "end": 21.917
+        },
+        {
+          "w": "his",
+          "start": 21.963,
+          "end": 22.068
+        },
+        {
+          "w": "house.",
+          "start": 22.126,
+          "end": 22.567
+        },
+        {
+          "w": "Do",
+          "start": 22.776,
+          "end": 22.881
+        },
+        {
+          "w": "you",
+          "start": 22.927,
+          "end": 22.997
+        },
+        {
+          "w": "open",
+          "start": 23.055,
+          "end": 23.264
+        },
+        {
+          "w": "the",
+          "start": 23.31,
+          "end": 23.38
+        },
+        {
+          "w": "last",
+          "start": 23.415,
+          "end": 23.659
+        },
+        {
+          "w": "door?",
+          "start": 23.705,
+          "end": 24.645
+        }
+      ]
+    },
+    {
+      "beat": "room",
+      "text": "The last door said, lest that your heart's blood should run cold. Inside, brides in their dresses. Only bones.",
+      "start": 25.29,
+      "end": 33.09,
+      "words": [
+        {
+          "w": "The",
+          "start": 25.29,
+          "end": 25.429
+        },
+        {
+          "w": "last",
+          "start": 25.476,
+          "end": 25.696
+        },
+        {
+          "w": "door",
+          "start": 25.731,
+          "end": 25.917
+        },
+        {
+          "w": "said,",
+          "start": 25.987,
+          "end": 26.381
+        },
+        {
+          "w": "lest",
+          "start": 26.555,
+          "end": 26.764
+        },
+        {
+          "w": "that",
+          "start": 26.799,
+          "end": 26.927
+        },
+        {
+          "w": "your",
+          "start": 26.962,
+          "end": 27.101
+        },
+        {
+          "w": "heart's",
+          "start": 27.182,
+          "end": 27.473
+        },
+        {
+          "w": "blood",
+          "start": 27.519,
+          "end": 27.809
+        },
+        {
+          "w": "should",
+          "start": 27.844,
+          "end": 28.03
+        },
+        {
+          "w": "run",
+          "start": 28.076,
+          "end": 28.251
+        },
+        {
+          "w": "cold.",
+          "start": 28.343,
+          "end": 28.889
+        },
+        {
+          "w": "Inside,",
+          "start": 29.168,
+          "end": 29.864
+        },
+        {
+          "w": "brides",
+          "start": 29.98,
+          "end": 30.398
+        },
+        {
+          "w": "in",
+          "start": 30.433,
+          "end": 30.491
+        },
+        {
+          "w": "their",
+          "start": 30.526,
+          "end": 30.665
+        },
+        {
+          "w": "dresses.",
+          "start": 30.712,
+          "end": 31.374
+        },
+        {
+          "w": "Only",
+          "start": 31.49,
+          "end": 31.757
+        },
+        {
+          "w": "bones.",
+          "start": 31.826,
+          "end": 33.092
+        }
+      ]
+    },
+    {
+      "beat": "hide",
+      "text": "Then the gate creaked. Mr. Fox, dragging a young lady up the stairs. I hid behind a barrel.",
+      "start": 33.73,
+      "end": 39.3,
+      "words": [
+        {
+          "w": "Then",
+          "start": 33.73,
+          "end": 33.974
+        },
+        {
+          "w": "the",
+          "start": 34.02,
+          "end": 34.09
+        },
+        {
+          "w": "gate",
+          "start": 34.125,
+          "end": 34.345
+        },
+        {
+          "w": "creaked.",
+          "start": 34.392,
+          "end": 34.879
+        },
+        {
+          "w": "Mr.",
+          "start": 35.204,
+          "end": 35.495
+        },
+        {
+          "w": "Fox,",
+          "start": 35.53,
+          "end": 35.843
+        },
+        {
+          "w": "dragging",
+          "start": 35.878,
+          "end": 36.226
+        },
+        {
+          "w": "a",
+          "start": 36.273,
+          "end": 36.296
+        },
+        {
+          "w": "young",
+          "start": 36.377,
+          "end": 36.54
+        },
+        {
+          "w": "lady",
+          "start": 36.598,
+          "end": 36.83
+        },
+        {
+          "w": "up",
+          "start": 36.888,
+          "end": 37.016
+        },
+        {
+          "w": "the",
+          "start": 37.074,
+          "end": 37.143
+        },
+        {
+          "w": "stairs.",
+          "start": 37.178,
+          "end": 37.747
+        },
+        {
+          "w": "I",
+          "start": 37.956,
+          "end": 38.026
+        },
+        {
+          "w": "hid",
+          "start": 38.119,
+          "end": 38.27
+        },
+        {
+          "w": "behind",
+          "start": 38.316,
+          "end": 38.571
+        },
+        {
+          "w": "a",
+          "start": 38.629,
+          "end": 38.653
+        },
+        {
+          "w": "barrel.",
+          "start": 38.711,
+          "end": 39.303
+        }
+      ]
+    },
+    {
+      "beat": "hand",
+      "text": "Her ring wouldn't come off. So he swung his sword, and her hand flew into my lap.",
+      "start": 39.94,
+      "end": 45.0,
+      "words": [
+        {
+          "w": "Her",
+          "start": 39.94,
+          "end": 40.137
+        },
+        {
+          "w": "ring",
+          "start": 40.195,
+          "end": 40.37
+        },
+        {
+          "w": "wouldn't",
+          "start": 40.428,
+          "end": 40.671
+        },
+        {
+          "w": "come",
+          "start": 40.718,
+          "end": 40.869
+        },
+        {
+          "w": "off.",
+          "start": 40.904,
+          "end": 41.252
+        },
+        {
+          "w": "So",
+          "start": 41.426,
+          "end": 41.542
+        },
+        {
+          "w": "he",
+          "start": 41.612,
+          "end": 41.67
+        },
+        {
+          "w": "swung",
+          "start": 41.728,
+          "end": 41.983
+        },
+        {
+          "w": "his",
+          "start": 42.053,
+          "end": 42.146
+        },
+        {
+          "w": "sword,",
+          "start": 42.192,
+          "end": 42.634
+        },
+        {
+          "w": "and",
+          "start": 42.703,
+          "end": 42.842
+        },
+        {
+          "w": "her",
+          "start": 42.912,
+          "end": 43.028
+        },
+        {
+          "w": "hand",
+          "start": 43.098,
+          "end": 43.365
+        },
+        {
+          "w": "flew",
+          "start": 43.435,
+          "end": 43.62
+        },
+        {
+          "w": "into",
+          "start": 43.655,
+          "end": 43.795
+        },
+        {
+          "w": "my",
+          "start": 43.864,
+          "end": 43.945
+        },
+        {
+          "w": "lap.",
+          "start": 44.027,
+          "end": 45.002
+        }
+      ]
+    },
+    {
+      "beat": "feast",
+      "text": "At our wedding feast, I told it all, like a dream. He smiled. It is not so, nor it was not so.",
+      "start": 45.64,
+      "end": 53.3,
+      "words": [
+        {
+          "w": "At",
+          "start": 45.64,
+          "end": 45.826
+        },
+        {
+          "w": "our",
+          "start": 45.884,
+          "end": 46.0
+        },
+        {
+          "w": "wedding",
+          "start": 46.046,
+          "end": 46.313
+        },
+        {
+          "w": "feast,",
+          "start": 46.383,
+          "end": 46.813
+        },
+        {
+          "w": "I",
+          "start": 46.894,
+          "end": 46.94
+        },
+        {
+          "w": "told",
+          "start": 47.033,
+          "end": 47.231
+        },
+        {
+          "w": "it",
+          "start": 47.277,
+          "end": 47.347
+        },
+        {
+          "w": "all,",
+          "start": 47.393,
+          "end": 47.718
+        },
+        {
+          "w": "like",
+          "start": 47.765,
+          "end": 47.95
+        },
+        {
+          "w": "a",
+          "start": 47.985,
+          "end": 48.008
+        },
+        {
+          "w": "dream.",
+          "start": 48.055,
+          "end": 48.612
+        },
+        {
+          "w": "He",
+          "start": 49.053,
+          "end": 49.169
+        },
+        {
+          "w": "smiled.",
+          "start": 49.239,
+          "end": 49.878
+        },
+        {
+          "w": "It",
+          "start": 50.388,
+          "end": 50.516
+        },
+        {
+          "w": "is",
+          "start": 50.563,
+          "end": 50.632
+        },
+        {
+          "w": "not",
+          "start": 50.69,
+          "end": 50.818
+        },
+        {
+          "w": "so,",
+          "start": 50.876,
+          "end": 51.352
+        },
+        {
+          "w": "nor",
+          "start": 51.677,
+          "end": 51.828
+        },
+        {
+          "w": "it",
+          "start": 51.875,
+          "end": 51.933
+        },
+        {
+          "w": "was",
+          "start": 51.979,
+          "end": 52.13
+        },
+        {
+          "w": "not",
+          "start": 52.2,
+          "end": 52.327
+        },
+        {
+          "w": "so.",
+          "start": 52.374,
+          "end": 53.303
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "Then I held up the hand, with the ring still on it. And my brothers drew their swords.",
+      "start": 53.94,
+      "end": 59.09,
+      "words": [
+        {
+          "w": "Then",
+          "start": 53.94,
+          "end": 54.184
+        },
+        {
+          "w": "I",
+          "start": 54.253,
+          "end": 54.288
+        },
+        {
+          "w": "held",
+          "start": 54.37,
+          "end": 54.567
+        },
+        {
+          "w": "up",
+          "start": 54.613,
+          "end": 54.718
+        },
+        {
+          "w": "the",
+          "start": 54.764,
+          "end": 54.834
+        },
+        {
+          "w": "hand,",
+          "start": 54.904,
+          "end": 55.264
+        },
+        {
+          "w": "with",
+          "start": 55.287,
+          "end": 55.461
+        },
+        {
+          "w": "the",
+          "start": 55.496,
+          "end": 55.565
+        },
+        {
+          "w": "ring",
+          "start": 55.635,
+          "end": 55.821
+        },
+        {
+          "w": "still",
+          "start": 55.914,
+          "end": 56.134
+        },
+        {
+          "w": "on",
+          "start": 56.192,
+          "end": 56.274
+        },
+        {
+          "w": "it.",
+          "start": 56.332,
+          "end": 56.61
+        },
+        {
+          "w": "And",
+          "start": 57.051,
+          "end": 57.191
+        },
+        {
+          "w": "my",
+          "start": 57.272,
+          "end": 57.365
+        },
+        {
+          "w": "brothers",
+          "start": 57.435,
+          "end": 57.771
+        },
+        {
+          "w": "drew",
+          "start": 57.818,
+          "end": 58.015
+        },
+        {
+          "w": "their",
+          "start": 58.073,
+          "end": 58.236
+        },
+        {
+          "w": "swords.",
+          "start": 58.282,
+          "end": 59.095
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "His door still says, be bold, be bold.",
+      "start": 59.74,
+      "end": 62.66,
+      "words": [
+        {
+          "w": "His",
+          "start": 59.74,
+          "end": 59.961
+        },
+        {
+          "w": "door",
+          "start": 60.019,
+          "end": 60.262
+        },
+        {
+          "w": "still",
+          "start": 60.332,
+          "end": 60.576
+        },
+        {
+          "w": "says,",
+          "start": 60.634,
+          "end": 60.994
+        },
+        {
+          "w": "be",
+          "start": 61.075,
+          "end": 61.214
+        },
+        {
+          "w": "bold,",
+          "start": 61.273,
+          "end": 61.69
+        },
+        {
+          "w": "be",
+          "start": 61.737,
+          "end": 61.876
+        },
+        {
+          "w": "bold.",
+          "start": 61.934,
+          "end": 62.666
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}
