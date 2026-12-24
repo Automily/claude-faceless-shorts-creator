@@ -1,0 +1,904 @@
+{
+  "id": "short-128-restock",
+  "title": "The Fine Print #109: restocking fees",
+  "composition": "Short128Restock",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 62.3
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s; post-Christmas returns",
+  "money": {
+    "fee": "restocking fees on opened electronics commonly ~15% at retailers that charge them (illustrative); many retailers charge none",
+    "math": "$600 x 15% = $90 fee -> $510 refund",
+    "exceptions": "defective items typically exempt; exchanges often exempt; return windows vary (holiday windows often extended, but some categories shorter)"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You opened the six hundred dollar gadget you got for Christmas, then decided to return it. The store kept ninety dollars.",
+      "start": 0.4,
+      "end": 6.89,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.574
+        },
+        {
+          "w": "opened",
+          "start": 0.69,
+          "end": 0.969
+        },
+        {
+          "w": "the",
+          "start": 1.004,
+          "end": 1.073
+        },
+        {
+          "w": "six",
+          "start": 1.131,
+          "end": 1.329
+        },
+        {
+          "w": "hundred",
+          "start": 1.387,
+          "end": 1.596
+        },
+        {
+          "w": "dollar",
+          "start": 1.619,
+          "end": 1.816
+        },
+        {
+          "w": "gadget",
+          "start": 1.886,
+          "end": 2.211
+        },
+        {
+          "w": "you",
+          "start": 2.246,
+          "end": 2.316
+        },
+        {
+          "w": "got",
+          "start": 2.385,
+          "end": 2.501
+        },
+        {
+          "w": "for",
+          "start": 2.548,
+          "end": 2.641
+        },
+        {
+          "w": "Christmas,",
+          "start": 2.687,
+          "end": 3.279
+        },
+        {
+          "w": "then",
+          "start": 3.453,
+          "end": 3.604
+        },
+        {
+          "w": "decided",
+          "start": 3.662,
+          "end": 3.999
+        },
+        {
+          "w": "to",
+          "start": 4.034,
+          "end": 4.08
+        },
+        {
+          "w": "return",
+          "start": 4.15,
+          "end": 4.429
+        },
+        {
+          "w": "it.",
+          "start": 4.463,
+          "end": 4.707
+        },
+        {
+          "w": "The",
+          "start": 5.218,
+          "end": 5.334
+        },
+        {
+          "w": "store",
+          "start": 5.381,
+          "end": 5.624
+        },
+        {
+          "w": "kept",
+          "start": 5.671,
+          "end": 5.88
+        },
+        {
+          "w": "ninety",
+          "start": 5.95,
+          "end": 6.205
+        },
+        {
+          "w": "dollars.",
+          "start": 6.251,
+          "end": 6.902
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "That's a restocking fee. Some stores charge it on opened electronics, often around fifteen percent.",
+      "start": 7.48,
+      "end": 13.98,
+      "words": [
+        {
+          "w": "That's",
+          "start": 7.48,
+          "end": 7.724
+        },
+        {
+          "w": "a",
+          "start": 7.759,
+          "end": 7.782
+        },
+        {
+          "w": "restocking",
+          "start": 7.852,
+          "end": 8.432
+        },
+        {
+          "w": "fee.",
+          "start": 8.502,
+          "end": 8.862
+        },
+        {
+          "w": "Some",
+          "start": 9.303,
+          "end": 9.512
+        },
+        {
+          "w": "stores",
+          "start": 9.535,
+          "end": 9.814
+        },
+        {
+          "w": "charge",
+          "start": 9.86,
+          "end": 10.127
+        },
+        {
+          "w": "it",
+          "start": 10.162,
+          "end": 10.22
+        },
+        {
+          "w": "on",
+          "start": 10.255,
+          "end": 10.336
+        },
+        {
+          "w": "opened",
+          "start": 10.417,
+          "end": 10.719
+        },
+        {
+          "w": "electronics,",
+          "start": 10.766,
+          "end": 11.59
+        },
+        {
+          "w": "often",
+          "start": 11.834,
+          "end": 12.112
+        },
+        {
+          "w": "around",
+          "start": 12.147,
+          "end": 12.368
+        },
+        {
+          "w": "fifteen",
+          "start": 12.437,
+          "end": 12.809
+        },
+        {
+          "w": "percent.",
+          "start": 12.855,
+          "end": 13.982
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "You used it once. Maybe never. But the box is open, and the fee is final.",
+      "start": 14.56,
+      "end": 20.45,
+      "words": [
+        {
+          "w": "You",
+          "start": 14.56,
+          "end": 14.746
+        },
+        {
+          "w": "used",
+          "start": 14.815,
+          "end": 15.013
+        },
+        {
+          "w": "it",
+          "start": 15.048,
+          "end": 15.117
+        },
+        {
+          "w": "once.",
+          "start": 15.187,
+          "end": 15.651
+        },
+        {
+          "w": "Maybe",
+          "start": 16.034,
+          "end": 16.301
+        },
+        {
+          "w": "never.",
+          "start": 16.348,
+          "end": 16.731
+        },
+        {
+          "w": "But",
+          "start": 17.335,
+          "end": 17.486
+        },
+        {
+          "w": "the",
+          "start": 17.521,
+          "end": 17.59
+        },
+        {
+          "w": "box",
+          "start": 17.637,
+          "end": 17.904
+        },
+        {
+          "w": "is",
+          "start": 17.962,
+          "end": 18.055
+        },
+        {
+          "w": "open,",
+          "start": 18.113,
+          "end": 18.496
+        },
+        {
+          "w": "and",
+          "start": 18.612,
+          "end": 18.74
+        },
+        {
+          "w": "the",
+          "start": 18.786,
+          "end": 18.856
+        },
+        {
+          "w": "fee",
+          "start": 18.925,
+          "end": 19.111
+        },
+        {
+          "w": "is",
+          "start": 19.146,
+          "end": 19.227
+        },
+        {
+          "w": "final.",
+          "start": 19.285,
+          "end": 20.458
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Fifteen percent of six hundred dollars. How much do you get back?",
+      "start": 21.04,
+      "end": 25.57,
+      "words": [
+        {
+          "w": "Fifteen",
+          "start": 21.04,
+          "end": 21.446
+        },
+        {
+          "w": "percent",
+          "start": 21.493,
+          "end": 21.76
+        },
+        {
+          "w": "of",
+          "start": 21.795,
+          "end": 21.841
+        },
+        {
+          "w": "six",
+          "start": 21.888,
+          "end": 22.062
+        },
+        {
+          "w": "hundred",
+          "start": 22.108,
+          "end": 22.317
+        },
+        {
+          "w": "dollars.",
+          "start": 22.34,
+          "end": 22.921
+        },
+        {
+          "w": "How",
+          "start": 23.525,
+          "end": 23.652
+        },
+        {
+          "w": "much",
+          "start": 23.675,
+          "end": 23.826
+        },
+        {
+          "w": "do",
+          "start": 23.861,
+          "end": 23.919
+        },
+        {
+          "w": "you",
+          "start": 23.942,
+          "end": 24.012
+        },
+        {
+          "w": "get",
+          "start": 24.047,
+          "end": 24.151
+        },
+        {
+          "w": "back?",
+          "start": 24.198,
+          "end": 25.591
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Five hundred ten. Ninety dollars gone, for a gift you didn't even want.",
+      "start": 26.19,
+      "end": 31.39,
+      "words": [
+        {
+          "w": "Five",
+          "start": 26.19,
+          "end": 26.48
+        },
+        {
+          "w": "hundred",
+          "start": 26.515,
+          "end": 26.77
+        },
+        {
+          "w": "ten.",
+          "start": 26.817,
+          "end": 27.258
+        },
+        {
+          "w": "Ninety",
+          "start": 27.862,
+          "end": 28.187
+        },
+        {
+          "w": "dollars",
+          "start": 28.245,
+          "end": 28.57
+        },
+        {
+          "w": "gone,",
+          "start": 28.628,
+          "end": 29.058
+        },
+        {
+          "w": "for",
+          "start": 29.336,
+          "end": 29.487
+        },
+        {
+          "w": "a",
+          "start": 29.522,
+          "end": 29.545
+        },
+        {
+          "w": "gift",
+          "start": 29.592,
+          "end": 29.777
+        },
+        {
+          "w": "you",
+          "start": 29.801,
+          "end": 29.87
+        },
+        {
+          "w": "didn't",
+          "start": 29.917,
+          "end": 30.103
+        },
+        {
+          "w": "even",
+          "start": 30.137,
+          "end": 30.312
+        },
+        {
+          "w": "want.",
+          "start": 30.37,
+          "end": 31.391
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "Keep the box sealed until you're sure, and you'll usually get all six hundred back. Or ask for an exchange, which often skips the fee.",
+      "start": 31.99,
+      "end": 40.11,
+      "words": [
+        {
+          "w": "Keep",
+          "start": 31.99,
+          "end": 32.234
+        },
+        {
+          "w": "the",
+          "start": 32.28,
+          "end": 32.35
+        },
+        {
+          "w": "box",
+          "start": 32.396,
+          "end": 32.675
+        },
+        {
+          "w": "sealed",
+          "start": 32.733,
+          "end": 33.035
+        },
+        {
+          "w": "until",
+          "start": 33.07,
+          "end": 33.29
+        },
+        {
+          "w": "you're",
+          "start": 33.337,
+          "end": 33.511
+        },
+        {
+          "w": "sure,",
+          "start": 33.534,
+          "end": 33.964
+        },
+        {
+          "w": "and",
+          "start": 34.242,
+          "end": 34.358
+        },
+        {
+          "w": "you'll",
+          "start": 34.405,
+          "end": 34.567
+        },
+        {
+          "w": "usually",
+          "start": 34.625,
+          "end": 34.904
+        },
+        {
+          "w": "get",
+          "start": 34.951,
+          "end": 35.078
+        },
+        {
+          "w": "all",
+          "start": 35.136,
+          "end": 35.287
+        },
+        {
+          "w": "six",
+          "start": 35.357,
+          "end": 35.554
+        },
+        {
+          "w": "hundred",
+          "start": 35.612,
+          "end": 35.856
+        },
+        {
+          "w": "back.",
+          "start": 35.891,
+          "end": 36.309
+        },
+        {
+          "w": "Or",
+          "start": 36.913,
+          "end": 37.087
+        },
+        {
+          "w": "ask",
+          "start": 37.168,
+          "end": 37.331
+        },
+        {
+          "w": "for",
+          "start": 37.389,
+          "end": 37.47
+        },
+        {
+          "w": "an",
+          "start": 37.505,
+          "end": 37.551
+        },
+        {
+          "w": "exchange,",
+          "start": 37.598,
+          "end": 38.108
+        },
+        {
+          "w": "which",
+          "start": 38.132,
+          "end": 38.329
+        },
+        {
+          "w": "often",
+          "start": 38.422,
+          "end": 38.712
+        },
+        {
+          "w": "skips",
+          "start": 38.759,
+          "end": 39.026
+        },
+        {
+          "w": "the",
+          "start": 39.06,
+          "end": 39.13
+        },
+        {
+          "w": "fee.",
+          "start": 39.177,
+          "end": 40.117
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. Defective items usually come back with no fee. Some stores charge nothing at all. And the return window can be shorter than you think.",
+      "start": 40.72,
+      "end": 50.1,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 40.72,
+          "end": 41.033
+        },
+        {
+          "w": "the",
+          "start": 41.068,
+          "end": 41.138
+        },
+        {
+          "w": "fine",
+          "start": 41.184,
+          "end": 41.417
+        },
+        {
+          "w": "print.",
+          "start": 41.451,
+          "end": 41.846
+        },
+        {
+          "w": "Defective",
+          "start": 42.171,
+          "end": 42.729
+        },
+        {
+          "w": "items",
+          "start": 42.775,
+          "end": 43.042
+        },
+        {
+          "w": "usually",
+          "start": 43.123,
+          "end": 43.495
+        },
+        {
+          "w": "come",
+          "start": 43.541,
+          "end": 43.692
+        },
+        {
+          "w": "back",
+          "start": 43.727,
+          "end": 43.901
+        },
+        {
+          "w": "with",
+          "start": 43.936,
+          "end": 44.064
+        },
+        {
+          "w": "no",
+          "start": 44.122,
+          "end": 44.261
+        },
+        {
+          "w": "fee.",
+          "start": 44.354,
+          "end": 44.714
+        },
+        {
+          "w": "Some",
+          "start": 45.225,
+          "end": 45.468
+        },
+        {
+          "w": "stores",
+          "start": 45.503,
+          "end": 45.817
+        },
+        {
+          "w": "charge",
+          "start": 45.875,
+          "end": 46.165
+        },
+        {
+          "w": "nothing",
+          "start": 46.212,
+          "end": 46.49
+        },
+        {
+          "w": "at",
+          "start": 46.537,
+          "end": 46.595
+        },
+        {
+          "w": "all.",
+          "start": 46.629,
+          "end": 46.989
+        },
+        {
+          "w": "And",
+          "start": 47.373,
+          "end": 47.512
+        },
+        {
+          "w": "the",
+          "start": 47.558,
+          "end": 47.628
+        },
+        {
+          "w": "return",
+          "start": 47.663,
+          "end": 47.965
+        },
+        {
+          "w": "window",
+          "start": 48.023,
+          "end": 48.301
+        },
+        {
+          "w": "can",
+          "start": 48.371,
+          "end": 48.475
+        },
+        {
+          "w": "be",
+          "start": 48.522,
+          "end": 48.603
+        },
+        {
+          "w": "shorter",
+          "start": 48.661,
+          "end": 48.94
+        },
+        {
+          "w": "than",
+          "start": 48.986,
+          "end": 49.091
+        },
+        {
+          "w": "you",
+          "start": 49.137,
+          "end": 49.219
+        },
+        {
+          "w": "think.",
+          "start": 49.277,
+          "end": 50.101
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So before you tear open that box, read the return policy on the receipt, and keep the receipt somewhere safe.",
+      "start": 50.7,
+      "end": 57.1,
+      "words": [
+        {
+          "w": "So",
+          "start": 50.7,
+          "end": 50.863
+        },
+        {
+          "w": "before",
+          "start": 50.932,
+          "end": 51.188
+        },
+        {
+          "w": "you",
+          "start": 51.222,
+          "end": 51.292
+        },
+        {
+          "w": "tear",
+          "start": 51.35,
+          "end": 51.536
+        },
+        {
+          "w": "open",
+          "start": 51.594,
+          "end": 51.768
+        },
+        {
+          "w": "that",
+          "start": 51.815,
+          "end": 51.931
+        },
+        {
+          "w": "box,",
+          "start": 52.0,
+          "end": 52.523
+        },
+        {
+          "w": "read",
+          "start": 52.848,
+          "end": 53.022
+        },
+        {
+          "w": "the",
+          "start": 53.057,
+          "end": 53.126
+        },
+        {
+          "w": "return",
+          "start": 53.173,
+          "end": 53.452
+        },
+        {
+          "w": "policy",
+          "start": 53.51,
+          "end": 53.916
+        },
+        {
+          "w": "on",
+          "start": 53.974,
+          "end": 54.044
+        },
+        {
+          "w": "the",
+          "start": 54.079,
+          "end": 54.148
+        },
+        {
+          "w": "receipt,",
+          "start": 54.195,
+          "end": 54.717
+        },
+        {
+          "w": "and",
+          "start": 54.961,
+          "end": 55.112
+        },
+        {
+          "w": "keep",
+          "start": 55.181,
+          "end": 55.356
+        },
+        {
+          "w": "the",
+          "start": 55.402,
+          "end": 55.472
+        },
+        {
+          "w": "receipt",
+          "start": 55.518,
+          "end": 55.843
+        },
+        {
+          "w": "somewhere",
+          "start": 55.89,
+          "end": 56.238
+        },
+        {
+          "w": "safe.",
+          "start": 56.296,
+          "end": 57.109
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because you opened the six hundred dollar gadget you got for Christmas.",
+      "start": 57.7,
+      "end": 60.81,
+      "words": [
+        {
+          "w": "Because",
+          "start": 57.7,
+          "end": 58.013
+        },
+        {
+          "w": "you",
+          "start": 58.048,
+          "end": 58.13
+        },
+        {
+          "w": "opened",
+          "start": 58.199,
+          "end": 58.42
+        },
+        {
+          "w": "the",
+          "start": 58.443,
+          "end": 58.513
+        },
+        {
+          "w": "six",
+          "start": 58.536,
+          "end": 58.722
+        },
+        {
+          "w": "hundred",
+          "start": 58.768,
+          "end": 58.965
+        },
+        {
+          "w": "dollar",
+          "start": 58.989,
+          "end": 59.198
+        },
+        {
+          "w": "gadget",
+          "start": 59.267,
+          "end": 59.569
+        },
+        {
+          "w": "you",
+          "start": 59.604,
+          "end": 59.674
+        },
+        {
+          "w": "got",
+          "start": 59.743,
+          "end": 59.871
+        },
+        {
+          "w": "for",
+          "start": 59.906,
+          "end": 59.999
+        },
+        {
+          "w": "Christmas.",
+          "start": 60.045,
+          "end": 60.811
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
