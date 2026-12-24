@@ -1,0 +1,134 @@
+{
+  "master": "remotion/out/Short129LateFee-voiced.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "remotion/out/Short129LateFee-voiced.mp4",
+    "out": "shorts/short-129-latefee/output/short129latefee-sfx.mp4",
+    "end_s": 64.3,
+    "duck": true
+  },
+  "note": "FP #110 late fees: statement, calendar due-day flip, pause, $710 bars, autopay chips, fine print, action.",
+  "events": [
+    {
+      "at_s": 0.4,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -19,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 1.97,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -19,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 3.2,
+      "sfx_id": "impact-soft",
+      "gain_db": -16,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 6.6,
+      "sfx_id": "impact-soft",
+      "gain_db": -15,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 8.55,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -20,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 11.9,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -18,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 14.0,
+      "sfx_id": "glitch-zap",
+      "gain_db": -19,
+      "cue": "glitch-zap"
+    },
+    {
+      "at_s": 18.8,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -21,
+      "cue": "whoosh-reverse"
+    },
+    {
+      "at_s": 21.35,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -20,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 28.3,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -15,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 30.8,
+      "sfx_id": "riser-soft",
+      "gain_db": -21,
+      "cue": "riser-soft"
+    },
+    {
+      "at_s": 36.9,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -20,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 37.3,
+      "sfx_id": "chime-reward",
+      "gain_db": -19,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 40.9,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 43.8,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 45.6,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 49.4,
+      "sfx_id": "glitch-zap",
+      "gain_db": -20,
+      "cue": "glitch-zap"
+    },
+    {
+      "at_s": 55.55,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -20,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 57.7,
+      "sfx_id": "chime-reward",
+      "gain_db": -18,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 60.25,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -20,
+      "cue": "whoosh-reverse"
+    }
+  ]
+}
