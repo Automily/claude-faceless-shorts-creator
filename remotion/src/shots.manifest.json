@@ -1552,6 +1552,14 @@
   "transparent": false
  },
  {
+  "id": "Tale66Krampus",
+  "durationInSeconds": 64.2,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale7TellTaleHeart",
   "durationInSeconds": 80.2,
   "fps": 30,
