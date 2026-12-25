@@ -1673,11 +1673,11 @@
       "channel": "The Fine Print",
       "short": "shorts/short-123-ftf",
       "video": "posting/ready/fp-104.mp4",
-      "status": "ready",
+      "status": "sent",
       "title": "Your card charged you $90 just for using it abroad ✈️",
       "caption": "Many cards add a 3% foreign transaction fee. On a $3,000 trip that's $90. Two trips a year for 10 years is $1,800. Plenty of cards charge 0%, many with no annual fee. Card terms vary. #personalfinance #travel #creditcards",
       "hashtags": "#personalfinance #travel #creditcards #traveltips #moneytips #shorts",
-      "sent_at": null
+      "sent_at": "2026-12-25T13:47:13Z"
     },
     {
       "id": "fp-105",
