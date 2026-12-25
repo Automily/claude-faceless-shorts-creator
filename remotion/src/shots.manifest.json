@@ -304,6 +304,14 @@
   "transparent": false
  },
  {
+  "id": "Short131Tolls",
+  "durationInSeconds": 63.3,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short14MinPay",
   "durationInSeconds": 39.5,
   "fps": 30,
