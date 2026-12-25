@@ -1,0 +1,895 @@
+{
+  "id": "tale-67-bellwitch",
+  "title": "The Bell Witch (Tennessee legend)",
+  "composition": "Tale67BellWitch",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 63.8
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "The Bell Witch, American folk legend (public domain), Adams, Tennessee, 1817-1821: scratching and gnawing, bedclothes pulled off Betsy Bell, a voice calling itself 'Kate' that hated John Bell; visitors incl. (legend) Gen. Andrew Jackson; John Bell died Dec 1820, a vial found, the voice claimed it gave him 'a big dose'; promised to return in seven years (1828).",
+  "style": "bright sunny Tennessee log farmhouse at frame 0 with claw marks on the wall, danger in line 1; lantern-lit cabin interiors, blanket pulled, sound waves, hymn notes, carriage, sickbed, vial, grave; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "In 1817, something started scratching on our farmhouse walls. Then it pulled the blankets off my sister, while she slept.",
+      "start": 0.4,
+      "end": 8.38,
+      "words": [
+        {
+          "w": "In",
+          "start": 0.4,
+          "end": 0.551
+        },
+        {
+          "w": "1817,",
+          "start": 0.586,
+          "end": 1.526
+        },
+        {
+          "w": "something",
+          "start": 1.596,
+          "end": 1.933
+        },
+        {
+          "w": "started",
+          "start": 1.991,
+          "end": 2.35
+        },
+        {
+          "w": "scratching",
+          "start": 2.409,
+          "end": 2.838
+        },
+        {
+          "w": "on",
+          "start": 2.896,
+          "end": 2.966
+        },
+        {
+          "w": "our",
+          "start": 3.012,
+          "end": 3.117
+        },
+        {
+          "w": "farmhouse",
+          "start": 3.175,
+          "end": 3.662
+        },
+        {
+          "w": "walls.",
+          "start": 3.709,
+          "end": 4.301
+        },
+        {
+          "w": "Then",
+          "start": 4.742,
+          "end": 4.928
+        },
+        {
+          "w": "it",
+          "start": 4.974,
+          "end": 5.044
+        },
+        {
+          "w": "pulled",
+          "start": 5.09,
+          "end": 5.334
+        },
+        {
+          "w": "the",
+          "start": 5.357,
+          "end": 5.427
+        },
+        {
+          "w": "blankets",
+          "start": 5.462,
+          "end": 5.833
+        },
+        {
+          "w": "off",
+          "start": 5.868,
+          "end": 5.984
+        },
+        {
+          "w": "my",
+          "start": 6.042,
+          "end": 6.124
+        },
+        {
+          "w": "sister,",
+          "start": 6.193,
+          "end": 6.646
+        },
+        {
+          "w": "while",
+          "start": 6.681,
+          "end": 6.902
+        },
+        {
+          "w": "she",
+          "start": 6.936,
+          "end": 7.053
+        },
+        {
+          "w": "slept.",
+          "start": 7.111,
+          "end": 8.388
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "First, only noises. Gnawing in the logs. Chains dragging.",
+      "start": 9.02,
+      "end": 13.42,
+      "words": [
+        {
+          "w": "First,",
+          "start": 9.02,
+          "end": 9.496
+        },
+        {
+          "w": "only",
+          "start": 9.531,
+          "end": 9.786
+        },
+        {
+          "w": "noises.",
+          "start": 9.856,
+          "end": 10.46
+        },
+        {
+          "w": "Gnawing",
+          "start": 10.843,
+          "end": 11.261
+        },
+        {
+          "w": "in",
+          "start": 11.307,
+          "end": 11.365
+        },
+        {
+          "w": "the",
+          "start": 11.4,
+          "end": 11.47
+        },
+        {
+          "w": "logs.",
+          "start": 11.516,
+          "end": 11.981
+        },
+        {
+          "w": "Chains",
+          "start": 12.155,
+          "end": 12.561
+        },
+        {
+          "w": "dragging.",
+          "start": 12.619,
+          "end": 13.432
+        }
+      ]
+    },
+    {
+      "beat": "voice",
+      "text": "Then it learned to talk. It sang hymns. It quoted sermons. And it hated my father.",
+      "start": 14.06,
+      "end": 19.76,
+      "words": [
+        {
+          "w": "Then",
+          "start": 14.06,
+          "end": 14.257
+        },
+        {
+          "w": "it",
+          "start": 14.304,
+          "end": 14.373
+        },
+        {
+          "w": "learned",
+          "start": 14.432,
+          "end": 14.687
+        },
+        {
+          "w": "to",
+          "start": 14.722,
+          "end": 14.78
+        },
+        {
+          "w": "talk.",
+          "start": 14.849,
+          "end": 15.314
+        },
+        {
+          "w": "It",
+          "start": 15.43,
+          "end": 15.569
+        },
+        {
+          "w": "sang",
+          "start": 15.616,
+          "end": 15.848
+        },
+        {
+          "w": "hymns.",
+          "start": 15.941,
+          "end": 16.452
+        },
+        {
+          "w": "It",
+          "start": 16.568,
+          "end": 16.707
+        },
+        {
+          "w": "quoted",
+          "start": 16.754,
+          "end": 17.067
+        },
+        {
+          "w": "sermons.",
+          "start": 17.125,
+          "end": 17.775
+        },
+        {
+          "w": "And",
+          "start": 17.891,
+          "end": 18.031
+        },
+        {
+          "w": "it",
+          "start": 18.089,
+          "end": 18.158
+        },
+        {
+          "w": "hated",
+          "start": 18.216,
+          "end": 18.495
+        },
+        {
+          "w": "my",
+          "start": 18.553,
+          "end": 18.646
+        },
+        {
+          "w": "father.",
+          "start": 18.716,
+          "end": 19.772
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. A voice in your house says it hates your father. Do you stay, or do you run?",
+      "start": 20.41,
+      "end": 26.58,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.41,
+          "end": 21.002
+        },
+        {
+          "w": "A",
+          "start": 21.176,
+          "end": 21.269
+        },
+        {
+          "w": "voice",
+          "start": 21.35,
+          "end": 21.594
+        },
+        {
+          "w": "in",
+          "start": 21.629,
+          "end": 21.687
+        },
+        {
+          "w": "your",
+          "start": 21.745,
+          "end": 21.873
+        },
+        {
+          "w": "house",
+          "start": 21.931,
+          "end": 22.256
+        },
+        {
+          "w": "says",
+          "start": 22.314,
+          "end": 22.535
+        },
+        {
+          "w": "it",
+          "start": 22.593,
+          "end": 22.662
+        },
+        {
+          "w": "hates",
+          "start": 22.709,
+          "end": 22.918
+        },
+        {
+          "w": "your",
+          "start": 22.964,
+          "end": 23.092
+        },
+        {
+          "w": "father.",
+          "start": 23.15,
+          "end": 23.672
+        },
+        {
+          "w": "Do",
+          "start": 23.881,
+          "end": 24.021
+        },
+        {
+          "w": "you",
+          "start": 24.102,
+          "end": 24.195
+        },
+        {
+          "w": "stay,",
+          "start": 24.265,
+          "end": 24.752
+        },
+        {
+          "w": "or",
+          "start": 24.868,
+          "end": 24.984
+        },
+        {
+          "w": "do",
+          "start": 25.031,
+          "end": 25.112
+        },
+        {
+          "w": "you",
+          "start": 25.193,
+          "end": 25.286
+        },
+        {
+          "w": "run?",
+          "start": 25.356,
+          "end": 26.587
+        }
+      ]
+    },
+    {
+      "beat": "kate",
+      "text": "It called itself Kate. Neighbors came from miles away to hear it. Even a general, who left by morning.",
+      "start": 27.22,
+      "end": 33.62,
+      "words": [
+        {
+          "w": "It",
+          "start": 27.22,
+          "end": 27.394
+        },
+        {
+          "w": "called",
+          "start": 27.441,
+          "end": 27.661
+        },
+        {
+          "w": "itself",
+          "start": 27.696,
+          "end": 27.963
+        },
+        {
+          "w": "Kate.",
+          "start": 28.033,
+          "end": 28.497
+        },
+        {
+          "w": "Neighbors",
+          "start": 28.671,
+          "end": 29.043
+        },
+        {
+          "w": "came",
+          "start": 29.101,
+          "end": 29.31
+        },
+        {
+          "w": "from",
+          "start": 29.345,
+          "end": 29.484
+        },
+        {
+          "w": "miles",
+          "start": 29.554,
+          "end": 29.844
+        },
+        {
+          "w": "away",
+          "start": 29.879,
+          "end": 30.099
+        },
+        {
+          "w": "to",
+          "start": 30.146,
+          "end": 30.204
+        },
+        {
+          "w": "hear",
+          "start": 30.273,
+          "end": 30.436
+        },
+        {
+          "w": "it.",
+          "start": 30.494,
+          "end": 30.749
+        },
+        {
+          "w": "Even",
+          "start": 31.028,
+          "end": 31.283
+        },
+        {
+          "w": "a",
+          "start": 31.33,
+          "end": 31.353
+        },
+        {
+          "w": "general,",
+          "start": 31.423,
+          "end": 31.876
+        },
+        {
+          "w": "who",
+          "start": 31.899,
+          "end": 32.038
+        },
+        {
+          "w": "left",
+          "start": 32.096,
+          "end": 32.27
+        },
+        {
+          "w": "by",
+          "start": 32.328,
+          "end": 32.444
+        },
+        {
+          "w": "morning.",
+          "start": 32.526,
+          "end": 33.629
+        }
+      ]
+    },
+    {
+      "beat": "father",
+      "text": "My father grew sick. His tongue swelled. His face twitched. And the voice laughed while he suffered.",
+      "start": 34.28,
+      "end": 40.86,
+      "words": [
+        {
+          "w": "My",
+          "start": 34.28,
+          "end": 34.466
+        },
+        {
+          "w": "father",
+          "start": 34.524,
+          "end": 34.802
+        },
+        {
+          "w": "grew",
+          "start": 34.849,
+          "end": 35.035
+        },
+        {
+          "w": "sick.",
+          "start": 35.093,
+          "end": 35.522
+        },
+        {
+          "w": "His",
+          "start": 35.696,
+          "end": 35.871
+        },
+        {
+          "w": "tongue",
+          "start": 35.929,
+          "end": 36.207
+        },
+        {
+          "w": "swelled.",
+          "start": 36.254,
+          "end": 36.857
+        },
+        {
+          "w": "His",
+          "start": 37.032,
+          "end": 37.194
+        },
+        {
+          "w": "face",
+          "start": 37.252,
+          "end": 37.542
+        },
+        {
+          "w": "twitched.",
+          "start": 37.577,
+          "end": 38.111
+        },
+        {
+          "w": "And",
+          "start": 38.227,
+          "end": 38.367
+        },
+        {
+          "w": "the",
+          "start": 38.413,
+          "end": 38.483
+        },
+        {
+          "w": "voice",
+          "start": 38.529,
+          "end": 38.796
+        },
+        {
+          "w": "laughed",
+          "start": 38.854,
+          "end": 39.226
+        },
+        {
+          "w": "while",
+          "start": 39.261,
+          "end": 39.446
+        },
+        {
+          "w": "he",
+          "start": 39.481,
+          "end": 39.539
+        },
+        {
+          "w": "suffered.",
+          "start": 39.597,
+          "end": 40.874
+        }
+      ]
+    },
+    {
+      "beat": "vial",
+      "text": "One morning we found him unconscious, and a small vial of dark liquid in the cabinet. None of us had put it there.",
+      "start": 41.51,
+      "end": 48.7,
+      "words": [
+        {
+          "w": "One",
+          "start": 41.51,
+          "end": 41.719
+        },
+        {
+          "w": "morning",
+          "start": 41.765,
+          "end": 42.021
+        },
+        {
+          "w": "we",
+          "start": 42.067,
+          "end": 42.16
+        },
+        {
+          "w": "found",
+          "start": 42.23,
+          "end": 42.427
+        },
+        {
+          "w": "him",
+          "start": 42.474,
+          "end": 42.567
+        },
+        {
+          "w": "unconscious,",
+          "start": 42.625,
+          "end": 43.379
+        },
+        {
+          "w": "and",
+          "start": 43.46,
+          "end": 43.611
+        },
+        {
+          "w": "a",
+          "start": 43.669,
+          "end": 43.704
+        },
+        {
+          "w": "small",
+          "start": 43.751,
+          "end": 44.053
+        },
+        {
+          "w": "vial",
+          "start": 44.111,
+          "end": 44.436
+        },
+        {
+          "w": "of",
+          "start": 44.494,
+          "end": 44.54
+        },
+        {
+          "w": "dark",
+          "start": 44.621,
+          "end": 44.9
+        },
+        {
+          "w": "liquid",
+          "start": 44.981,
+          "end": 45.341
+        },
+        {
+          "w": "in",
+          "start": 45.399,
+          "end": 45.492
+        },
+        {
+          "w": "the",
+          "start": 45.539,
+          "end": 45.608
+        },
+        {
+          "w": "cabinet.",
+          "start": 45.643,
+          "end": 46.27
+        },
+        {
+          "w": "None",
+          "start": 46.781,
+          "end": 46.978
+        },
+        {
+          "w": "of",
+          "start": 47.002,
+          "end": 47.06
+        },
+        {
+          "w": "us",
+          "start": 47.118,
+          "end": 47.21
+        },
+        {
+          "w": "had",
+          "start": 47.257,
+          "end": 47.361
+        },
+        {
+          "w": "put",
+          "start": 47.396,
+          "end": 47.559
+        },
+        {
+          "w": "it",
+          "start": 47.594,
+          "end": 47.663
+        },
+        {
+          "w": "there.",
+          "start": 47.698,
+          "end": 48.708
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "My father died that December. And the voice said, I gave him a big dose of that last night. Then it sang, all through his funeral.",
+      "start": 49.35,
+      "end": 57.33,
+      "words": [
+        {
+          "w": "My",
+          "start": 49.35,
+          "end": 49.524
+        },
+        {
+          "w": "father",
+          "start": 49.594,
+          "end": 49.884
+        },
+        {
+          "w": "died",
+          "start": 49.942,
+          "end": 50.198
+        },
+        {
+          "w": "that",
+          "start": 50.244,
+          "end": 50.372
+        },
+        {
+          "w": "December.",
+          "start": 50.43,
+          "end": 51.057
+        },
+        {
+          "w": "And",
+          "start": 51.138,
+          "end": 51.277
+        },
+        {
+          "w": "the",
+          "start": 51.324,
+          "end": 51.393
+        },
+        {
+          "w": "voice",
+          "start": 51.428,
+          "end": 51.66
+        },
+        {
+          "w": "said,",
+          "start": 51.684,
+          "end": 52.032
+        },
+        {
+          "w": "I",
+          "start": 52.16,
+          "end": 52.206
+        },
+        {
+          "w": "gave",
+          "start": 52.299,
+          "end": 52.461
+        },
+        {
+          "w": "him",
+          "start": 52.485,
+          "end": 52.578
+        },
+        {
+          "w": "a",
+          "start": 52.624,
+          "end": 52.647
+        },
+        {
+          "w": "big",
+          "start": 52.694,
+          "end": 52.856
+        },
+        {
+          "w": "dose",
+          "start": 52.914,
+          "end": 53.17
+        },
+        {
+          "w": "of",
+          "start": 53.193,
+          "end": 53.251
+        },
+        {
+          "w": "that",
+          "start": 53.297,
+          "end": 53.472
+        },
+        {
+          "w": "last",
+          "start": 53.541,
+          "end": 53.785
+        },
+        {
+          "w": "night.",
+          "start": 53.843,
+          "end": 54.284
+        },
+        {
+          "w": "Then",
+          "start": 54.888,
+          "end": 55.062
+        },
+        {
+          "w": "it",
+          "start": 55.109,
+          "end": 55.19
+        },
+        {
+          "w": "sang,",
+          "start": 55.248,
+          "end": 55.759
+        },
+        {
+          "w": "all",
+          "start": 55.805,
+          "end": 56.014
+        },
+        {
+          "w": "through",
+          "start": 56.072,
+          "end": 56.304
+        },
+        {
+          "w": "his",
+          "start": 56.339,
+          "end": 56.444
+        },
+        {
+          "w": "funeral.",
+          "start": 56.502,
+          "end": 57.338
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "It promised to come back in seven years. And it kept its promise.",
+      "start": 57.97,
+      "end": 61.68,
+      "words": [
+        {
+          "w": "It",
+          "start": 57.97,
+          "end": 58.121
+        },
+        {
+          "w": "promised",
+          "start": 58.167,
+          "end": 58.469
+        },
+        {
+          "w": "to",
+          "start": 58.492,
+          "end": 58.539
+        },
+        {
+          "w": "come",
+          "start": 58.597,
+          "end": 58.759
+        },
+        {
+          "w": "back",
+          "start": 58.794,
+          "end": 58.98
+        },
+        {
+          "w": "in",
+          "start": 59.05,
+          "end": 59.119
+        },
+        {
+          "w": "seven",
+          "start": 59.189,
+          "end": 59.456
+        },
+        {
+          "w": "years.",
+          "start": 59.514,
+          "end": 59.944
+        },
+        {
+          "w": "And",
+          "start": 60.188,
+          "end": 60.327
+        },
+        {
+          "w": "it",
+          "start": 60.373,
+          "end": 60.431
+        },
+        {
+          "w": "kept",
+          "start": 60.489,
+          "end": 60.722
+        },
+        {
+          "w": "its",
+          "start": 60.756,
+          "end": 60.884
+        },
+        {
+          "w": "promise.",
+          "start": 60.931,
+          "end": 61.685
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}
