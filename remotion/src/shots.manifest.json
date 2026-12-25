@@ -1592,6 +1592,14 @@
   "transparent": false
  },
  {
+  "id": "Tale68Voicemail",
+  "durationInSeconds": 62.8,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale7TellTaleHeart",
   "durationInSeconds": 80.2,
   "fps": 30,

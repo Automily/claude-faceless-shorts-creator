@@ -1,0 +1,170 @@
+{
+  "master": "remotion/out/Tale68Voicemail-voiced.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "remotion/out/Tale68Voicemail-voiced.mp4",
+    "out": "tales/tale-68-voicemail/output/tale68voicemail-sfx.mp4",
+    "end_s": 62.8,
+    "duck": true
+  },
+  "note": "Tale 68 voicemail: morning phone, favorites, 9:47 stamp + knocking, pause, disconnected/breathing, three knocks, buzz, my voice, door opens, another voicemail.",
+  "events": [
+    {
+      "at_s": 0.4,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 3.02,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -17,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 5.07,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -17,
+      "cue": "whoosh-reverse"
+    },
+    {
+      "at_s": 7.53,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -20,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 9.63,
+      "sfx_id": "wind-soft",
+      "gain_db": -21,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 14.75,
+      "sfx_id": "glitch-zap",
+      "gain_db": -19,
+      "cue": "glitch-zap"
+    },
+    {
+      "at_s": 18.87,
+      "sfx_id": "knock-solid",
+      "gain_db": -18,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 19.3,
+      "sfx_id": "knock-solid",
+      "gain_db": -19,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 20.49,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -20,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 26.75,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 28.51,
+      "sfx_id": "glitch-zap",
+      "gain_db": -17,
+      "cue": "glitch-zap"
+    },
+    {
+      "at_s": 30.71,
+      "sfx_id": "whoosh-wind",
+      "gain_db": -19,
+      "cue": "whoosh-wind"
+    },
+    {
+      "at_s": 35.51,
+      "sfx_id": "knock-solid",
+      "gain_db": -13,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 35.84,
+      "sfx_id": "knock-solid",
+      "gain_db": -13,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 36.17,
+      "sfx_id": "knock-solid",
+      "gain_db": -13,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 39.31,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -18,
+      "cue": "whoosh-reverse"
+    },
+    {
+      "at_s": 43.74,
+      "sfx_id": "wind-soft",
+      "gain_db": -20,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 45.75,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -15,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 47.14,
+      "sfx_id": "impact-soft",
+      "gain_db": -17,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 50.4,
+      "sfx_id": "chime-magic",
+      "gain_db": -21,
+      "cue": "chime-magic"
+    },
+    {
+      "at_s": 53.36,
+      "sfx_id": "riser-soft",
+      "gain_db": -18,
+      "cue": "riser-soft"
+    },
+    {
+      "at_s": 54.65,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -15,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 56.2,
+      "sfx_id": "wind-soft",
+      "gain_db": -19,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 59.83,
+      "sfx_id": "glitch-zap",
+      "gain_db": -19,
+      "cue": "glitch-zap"
+    },
+    {
+      "at_s": 60.9,
+      "sfx_id": "warm-shimmer",
+      "gain_db": -19,
+      "cue": "warm-shimmer"
+    },
+    {
+      "at_s": 61.8,
+      "sfx_id": "wind-soft",
+      "gain_db": -19,
+      "cue": "wind-soft"
+    }
+  ]
+}
