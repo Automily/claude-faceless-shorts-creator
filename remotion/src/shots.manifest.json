@@ -296,6 +296,14 @@
   "transparent": false
  },
  {
+  "id": "Short130PhoneIns",
+  "durationInSeconds": 64.7,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short14MinPay",
   "durationInSeconds": 39.5,
   "fps": 30,
