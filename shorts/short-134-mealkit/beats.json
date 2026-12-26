@@ -1,0 +1,894 @@
+{
+  "id": "short-134-mealkit",
+  "title": "The Fine Print #115: meal kit subscriptions",
+  "composition": "Short134MealKit",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.2
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "prices": "illustrative: meal kits commonly ~$9-$13/serving; 3 meals x 2 servings at $11.50 = $69/wk; comparable home-cooked ~$4/serving = $24/wk",
+    "math": "($69 - $24) = $45/wk x 52 = $2,340/yr",
+    "print": "intro discounts on first boxes; auto-ships weekly unless skipped by cutoff; cheaper than takeout (~$15-20/serving)"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Your meal kit box costs about sixty nine dollars a week. The same dinners from the grocery store? About twenty four.",
+      "start": 0.4,
+      "end": 6.76,
+      "words": [
+        {
+          "w": "Your",
+          "start": 0.4,
+          "end": 0.621
+        },
+        {
+          "w": "meal",
+          "start": 0.69,
+          "end": 0.853
+        },
+        {
+          "w": "kit",
+          "start": 0.899,
+          "end": 1.039
+        },
+        {
+          "w": "box",
+          "start": 1.085,
+          "end": 1.317
+        },
+        {
+          "w": "costs",
+          "start": 1.387,
+          "end": 1.665
+        },
+        {
+          "w": "about",
+          "start": 1.7,
+          "end": 1.909
+        },
+        {
+          "w": "sixty",
+          "start": 1.979,
+          "end": 2.316
+        },
+        {
+          "w": "nine",
+          "start": 2.374,
+          "end": 2.548
+        },
+        {
+          "w": "dollars",
+          "start": 2.571,
+          "end": 2.861
+        },
+        {
+          "w": "a",
+          "start": 2.896,
+          "end": 2.919
+        },
+        {
+          "w": "week.",
+          "start": 2.966,
+          "end": 3.291
+        },
+        {
+          "w": "The",
+          "start": 3.674,
+          "end": 3.79
+        },
+        {
+          "w": "same",
+          "start": 3.837,
+          "end": 4.057
+        },
+        {
+          "w": "dinners",
+          "start": 4.104,
+          "end": 4.394
+        },
+        {
+          "w": "from",
+          "start": 4.429,
+          "end": 4.545
+        },
+        {
+          "w": "the",
+          "start": 4.58,
+          "end": 4.649
+        },
+        {
+          "w": "grocery",
+          "start": 4.672,
+          "end": 4.974
+        },
+        {
+          "w": "store?",
+          "start": 5.021,
+          "end": 5.369
+        },
+        {
+          "w": "About",
+          "start": 5.694,
+          "end": 5.915
+        },
+        {
+          "w": "twenty",
+          "start": 5.938,
+          "end": 6.147
+        },
+        {
+          "w": "four.",
+          "start": 6.193,
+          "end": 6.762
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "The kit is convenient. Pre-measured spices, a recipe card, three dinners for two, delivered to your door.",
+      "start": 7.35,
+      "end": 14.08,
+      "words": [
+        {
+          "w": "The",
+          "start": 7.35,
+          "end": 7.513
+        },
+        {
+          "w": "kit",
+          "start": 7.547,
+          "end": 7.663
+        },
+        {
+          "w": "is",
+          "start": 7.698,
+          "end": 7.756
+        },
+        {
+          "w": "convenient.",
+          "start": 7.803,
+          "end": 8.43
+        },
+        {
+          "w": "Pre-measured",
+          "start": 8.871,
+          "end": 9.428
+        },
+        {
+          "w": "spices,",
+          "start": 9.463,
+          "end": 10.09
+        },
+        {
+          "w": "a",
+          "start": 10.125,
+          "end": 10.183
+        },
+        {
+          "w": "recipe",
+          "start": 10.276,
+          "end": 10.624
+        },
+        {
+          "w": "card,",
+          "start": 10.682,
+          "end": 11.123
+        },
+        {
+          "w": "three",
+          "start": 11.297,
+          "end": 11.541
+        },
+        {
+          "w": "dinners",
+          "start": 11.576,
+          "end": 11.831
+        },
+        {
+          "w": "for",
+          "start": 11.878,
+          "end": 11.971
+        },
+        {
+          "w": "two,",
+          "start": 12.017,
+          "end": 12.412
+        },
+        {
+          "w": "delivered",
+          "start": 12.621,
+          "end": 12.981
+        },
+        {
+          "w": "to",
+          "start": 13.004,
+          "end": 13.05
+        },
+        {
+          "w": "your",
+          "start": 13.097,
+          "end": 13.201
+        },
+        {
+          "w": "door.",
+          "start": 13.248,
+          "end": 14.084
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "But you're paying around eleven fifty a serving. Cooking the same meal from scratch runs about four.",
+      "start": 14.67,
+      "end": 21.26,
+      "words": [
+        {
+          "w": "But",
+          "start": 14.67,
+          "end": 14.867
+        },
+        {
+          "w": "you're",
+          "start": 14.902,
+          "end": 15.076
+        },
+        {
+          "w": "paying",
+          "start": 15.1,
+          "end": 15.355
+        },
+        {
+          "w": "around",
+          "start": 15.401,
+          "end": 15.68
+        },
+        {
+          "w": "eleven",
+          "start": 15.75,
+          "end": 16.04
+        },
+        {
+          "w": "fifty",
+          "start": 16.11,
+          "end": 16.435
+        },
+        {
+          "w": "a",
+          "start": 16.493,
+          "end": 16.516
+        },
+        {
+          "w": "serving.",
+          "start": 16.586,
+          "end": 17.085
+        },
+        {
+          "w": "Cooking",
+          "start": 17.781,
+          "end": 18.083
+        },
+        {
+          "w": "the",
+          "start": 18.13,
+          "end": 18.199
+        },
+        {
+          "w": "same",
+          "start": 18.246,
+          "end": 18.478
+        },
+        {
+          "w": "meal",
+          "start": 18.525,
+          "end": 18.733
+        },
+        {
+          "w": "from",
+          "start": 18.792,
+          "end": 18.931
+        },
+        {
+          "w": "scratch",
+          "start": 18.989,
+          "end": 19.372
+        },
+        {
+          "w": "runs",
+          "start": 19.418,
+          "end": 19.627
+        },
+        {
+          "w": "about",
+          "start": 19.662,
+          "end": 19.894
+        },
+        {
+          "w": "four.",
+          "start": 19.964,
+          "end": 21.264
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Forty five dollars a week extra, every week, for a year. What's the convenience costing you?",
+      "start": 21.85,
+      "end": 28.76,
+      "words": [
+        {
+          "w": "Forty",
+          "start": 21.85,
+          "end": 22.14
+        },
+        {
+          "w": "five",
+          "start": 22.198,
+          "end": 22.396
+        },
+        {
+          "w": "dollars",
+          "start": 22.43,
+          "end": 22.709
+        },
+        {
+          "w": "a",
+          "start": 22.756,
+          "end": 22.779
+        },
+        {
+          "w": "week",
+          "start": 22.837,
+          "end": 23.046
+        },
+        {
+          "w": "extra,",
+          "start": 23.127,
+          "end": 23.65
+        },
+        {
+          "w": "every",
+          "start": 23.975,
+          "end": 24.265
+        },
+        {
+          "w": "week,",
+          "start": 24.323,
+          "end": 24.66
+        },
+        {
+          "w": "for",
+          "start": 24.729,
+          "end": 24.88
+        },
+        {
+          "w": "a",
+          "start": 24.927,
+          "end": 24.961
+        },
+        {
+          "w": "year.",
+          "start": 25.02,
+          "end": 25.414
+        },
+        {
+          "w": "What's",
+          "start": 26.366,
+          "end": 26.633
+        },
+        {
+          "w": "the",
+          "start": 26.68,
+          "end": 26.749
+        },
+        {
+          "w": "convenience",
+          "start": 26.796,
+          "end": 27.318
+        },
+        {
+          "w": "costing",
+          "start": 27.353,
+          "end": 27.725
+        },
+        {
+          "w": "you?",
+          "start": 27.783,
+          "end": 28.77
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Twenty three hundred and forty dollars a year. For pre-measured spices.",
+      "start": 29.35,
+      "end": 34.64,
+      "words": [
+        {
+          "w": "Twenty",
+          "start": 29.35,
+          "end": 29.698
+        },
+        {
+          "w": "three",
+          "start": 29.733,
+          "end": 29.942
+        },
+        {
+          "w": "hundred",
+          "start": 29.989,
+          "end": 30.209
+        },
+        {
+          "w": "and",
+          "start": 30.232,
+          "end": 30.302
+        },
+        {
+          "w": "forty",
+          "start": 30.36,
+          "end": 30.581
+        },
+        {
+          "w": "dollars",
+          "start": 30.627,
+          "end": 30.917
+        },
+        {
+          "w": "a",
+          "start": 30.964,
+          "end": 30.987
+        },
+        {
+          "w": "year.",
+          "start": 31.045,
+          "end": 31.393
+        },
+        {
+          "w": "For",
+          "start": 32.09,
+          "end": 32.252
+        },
+        {
+          "w": "pre-measured",
+          "start": 32.322,
+          "end": 32.926
+        },
+        {
+          "w": "spices.",
+          "start": 32.961,
+          "end": 34.644
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "Steal the recipes. Most of them are online for free. Buy the ingredients, and plan three dinners on Sunday.",
+      "start": 35.23,
+      "end": 43.4,
+      "words": [
+        {
+          "w": "Steal",
+          "start": 35.23,
+          "end": 35.555
+        },
+        {
+          "w": "the",
+          "start": 35.602,
+          "end": 35.671
+        },
+        {
+          "w": "recipes.",
+          "start": 35.706,
+          "end": 36.437
+        },
+        {
+          "w": "Most",
+          "start": 37.134,
+          "end": 37.355
+        },
+        {
+          "w": "of",
+          "start": 37.389,
+          "end": 37.436
+        },
+        {
+          "w": "them",
+          "start": 37.471,
+          "end": 37.575
+        },
+        {
+          "w": "are",
+          "start": 37.61,
+          "end": 37.726
+        },
+        {
+          "w": "online",
+          "start": 37.773,
+          "end": 38.179
+        },
+        {
+          "w": "for",
+          "start": 38.214,
+          "end": 38.318
+        },
+        {
+          "w": "free.",
+          "start": 38.388,
+          "end": 38.817
+        },
+        {
+          "w": "Buy",
+          "start": 39.514,
+          "end": 39.735
+        },
+        {
+          "w": "the",
+          "start": 39.804,
+          "end": 39.886
+        },
+        {
+          "w": "ingredients,",
+          "start": 39.944,
+          "end": 40.745
+        },
+        {
+          "w": "and",
+          "start": 40.896,
+          "end": 41.047
+        },
+        {
+          "w": "plan",
+          "start": 41.105,
+          "end": 41.36
+        },
+        {
+          "w": "three",
+          "start": 41.441,
+          "end": 41.662
+        },
+        {
+          "w": "dinners",
+          "start": 41.697,
+          "end": 41.952
+        },
+        {
+          "w": "on",
+          "start": 42.01,
+          "end": 42.091
+        },
+        {
+          "w": "Sunday.",
+          "start": 42.161,
+          "end": 43.403
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. That cheap first box is a promo, and the box ships every week unless you skip it before the deadline. And if the kit replaces takeout, you might actually be saving money.",
+      "start": 43.98,
+      "end": 55.67,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 43.98,
+          "end": 44.27
+        },
+        {
+          "w": "the",
+          "start": 44.305,
+          "end": 44.375
+        },
+        {
+          "w": "fine",
+          "start": 44.421,
+          "end": 44.653
+        },
+        {
+          "w": "print.",
+          "start": 44.688,
+          "end": 45.071
+        },
+        {
+          "w": "That",
+          "start": 45.768,
+          "end": 45.989
+        },
+        {
+          "w": "cheap",
+          "start": 46.047,
+          "end": 46.267
+        },
+        {
+          "w": "first",
+          "start": 46.325,
+          "end": 46.569
+        },
+        {
+          "w": "box",
+          "start": 46.627,
+          "end": 46.882
+        },
+        {
+          "w": "is",
+          "start": 46.941,
+          "end": 47.022
+        },
+        {
+          "w": "a",
+          "start": 47.057,
+          "end": 47.08
+        },
+        {
+          "w": "promo,",
+          "start": 47.126,
+          "end": 47.753
+        },
+        {
+          "w": "and",
+          "start": 47.962,
+          "end": 48.09
+        },
+        {
+          "w": "the",
+          "start": 48.136,
+          "end": 48.206
+        },
+        {
+          "w": "box",
+          "start": 48.252,
+          "end": 48.485
+        },
+        {
+          "w": "ships",
+          "start": 48.531,
+          "end": 48.787
+        },
+        {
+          "w": "every",
+          "start": 48.868,
+          "end": 49.123
+        },
+        {
+          "w": "week",
+          "start": 49.181,
+          "end": 49.367
+        },
+        {
+          "w": "unless",
+          "start": 49.425,
+          "end": 49.669
+        },
+        {
+          "w": "you",
+          "start": 49.704,
+          "end": 49.785
+        },
+        {
+          "w": "skip",
+          "start": 49.855,
+          "end": 50.064
+        },
+        {
+          "w": "it",
+          "start": 50.11,
+          "end": 50.168
+        },
+        {
+          "w": "before",
+          "start": 50.215,
+          "end": 50.458
+        },
+        {
+          "w": "the",
+          "start": 50.493,
+          "end": 50.563
+        },
+        {
+          "w": "deadline.",
+          "start": 50.609,
+          "end": 51.143
+        },
+        {
+          "w": "And",
+          "start": 51.526,
+          "end": 51.654
+        },
+        {
+          "w": "if",
+          "start": 51.701,
+          "end": 51.77
+        },
+        {
+          "w": "the",
+          "start": 51.805,
+          "end": 51.875
+        },
+        {
+          "w": "kit",
+          "start": 51.91,
+          "end": 52.061
+        },
+        {
+          "w": "replaces",
+          "start": 52.107,
+          "end": 52.548
+        },
+        {
+          "w": "takeout,",
+          "start": 52.595,
+          "end": 53.129
+        },
+        {
+          "w": "you",
+          "start": 53.303,
+          "end": 53.396
+        },
+        {
+          "w": "might",
+          "start": 53.454,
+          "end": 53.628
+        },
+        {
+          "w": "actually",
+          "start": 53.674,
+          "end": 54.011
+        },
+        {
+          "w": "be",
+          "start": 54.057,
+          "end": 54.139
+        },
+        {
+          "w": "saving",
+          "start": 54.185,
+          "end": 54.487
+        },
+        {
+          "w": "money.",
+          "start": 54.557,
+          "end": 55.683
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So open the app tonight, and check your next delivery date.",
+      "start": 56.26,
+      "end": 59.64,
+      "words": [
+        {
+          "w": "So",
+          "start": 56.26,
+          "end": 56.504
+        },
+        {
+          "w": "open",
+          "start": 56.573,
+          "end": 56.794
+        },
+        {
+          "w": "the",
+          "start": 56.84,
+          "end": 56.91
+        },
+        {
+          "w": "app",
+          "start": 56.957,
+          "end": 57.108
+        },
+        {
+          "w": "tonight,",
+          "start": 57.166,
+          "end": 57.584
+        },
+        {
+          "w": "and",
+          "start": 57.793,
+          "end": 57.92
+        },
+        {
+          "w": "check",
+          "start": 57.978,
+          "end": 58.176
+        },
+        {
+          "w": "your",
+          "start": 58.222,
+          "end": 58.315
+        },
+        {
+          "w": "next",
+          "start": 58.373,
+          "end": 58.57
+        },
+        {
+          "w": "delivery",
+          "start": 58.605,
+          "end": 58.954
+        },
+        {
+          "w": "date.",
+          "start": 59.012,
+          "end": 59.65
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because your meal kit box costs about sixty nine dollars a week.",
+      "start": 60.23,
+      "end": 63.66,
+      "words": [
+        {
+          "w": "Because",
+          "start": 60.23,
+          "end": 60.602
+        },
+        {
+          "w": "your",
+          "start": 60.636,
+          "end": 60.741
+        },
+        {
+          "w": "meal",
+          "start": 60.787,
+          "end": 60.938
+        },
+        {
+          "w": "kit",
+          "start": 61.008,
+          "end": 61.159
+        },
+        {
+          "w": "box",
+          "start": 61.205,
+          "end": 61.461
+        },
+        {
+          "w": "costs",
+          "start": 61.519,
+          "end": 61.786
+        },
+        {
+          "w": "about",
+          "start": 61.809,
+          "end": 62.006
+        },
+        {
+          "w": "sixty",
+          "start": 62.076,
+          "end": 62.401
+        },
+        {
+          "w": "nine",
+          "start": 62.459,
+          "end": 62.633
+        },
+        {
+          "w": "dollars",
+          "start": 62.668,
+          "end": 62.97
+        },
+        {
+          "w": "a",
+          "start": 63.016,
+          "end": 63.04
+        },
+        {
+          "w": "week.",
+          "start": 63.086,
+          "end": 63.667
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
