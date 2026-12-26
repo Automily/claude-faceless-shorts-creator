@@ -1,0 +1,914 @@
+{
+  "id": "short-136-water",
+  "title": "The Fine Print #117: daily bottled water",
+  "composition": "Short136Water",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.7
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "prices": "illustrative: single-serve bottle ~$1.50 at convenience stores; filter pitcher ~$30 + filters ~$40/yr",
+    "math": "$1.50 x 365 = $547.50/yr; x 10 = $5,475",
+    "print": "US community water systems must publish an annual Consumer Confidence Report (EPA); quality varies by location"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You buy one bottle of water a day. A dollar fifty. It doesn't feel like money. It's five hundred forty eight dollars a year.",
+      "start": 0.4,
+      "end": 7.73,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "buy",
+          "start": 0.632,
+          "end": 0.76
+        },
+        {
+          "w": "one",
+          "start": 0.841,
+          "end": 1.015
+        },
+        {
+          "w": "bottle",
+          "start": 1.05,
+          "end": 1.294
+        },
+        {
+          "w": "of",
+          "start": 1.317,
+          "end": 1.375
+        },
+        {
+          "w": "water",
+          "start": 1.445,
+          "end": 1.689
+        },
+        {
+          "w": "a",
+          "start": 1.747,
+          "end": 1.782
+        },
+        {
+          "w": "day.",
+          "start": 1.84,
+          "end": 2.2
+        },
+        {
+          "w": "A",
+          "start": 2.525,
+          "end": 2.606
+        },
+        {
+          "w": "dollar",
+          "start": 2.664,
+          "end": 2.908
+        },
+        {
+          "w": "fifty.",
+          "start": 2.954,
+          "end": 3.43
+        },
+        {
+          "w": "It",
+          "start": 3.755,
+          "end": 3.86
+        },
+        {
+          "w": "doesn't",
+          "start": 3.883,
+          "end": 4.08
+        },
+        {
+          "w": "feel",
+          "start": 4.115,
+          "end": 4.255
+        },
+        {
+          "w": "like",
+          "start": 4.289,
+          "end": 4.417
+        },
+        {
+          "w": "money.",
+          "start": 4.475,
+          "end": 4.893
+        },
+        {
+          "w": "It's",
+          "start": 5.218,
+          "end": 5.404
+        },
+        {
+          "w": "five",
+          "start": 5.45,
+          "end": 5.648
+        },
+        {
+          "w": "hundred",
+          "start": 5.683,
+          "end": 5.88
+        },
+        {
+          "w": "forty",
+          "start": 5.915,
+          "end": 6.1
+        },
+        {
+          "w": "eight",
+          "start": 6.124,
+          "end": 6.251
+        },
+        {
+          "w": "dollars",
+          "start": 6.275,
+          "end": 6.553
+        },
+        {
+          "w": "a",
+          "start": 6.588,
+          "end": 6.611
+        },
+        {
+          "w": "year.",
+          "start": 6.669,
+          "end": 7.738
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "Grab one at the gas station, one at work, one at the gym. It's the most normal purchase in the world.",
+      "start": 8.32,
+      "end": 15.56,
+      "words": [
+        {
+          "w": "Grab",
+          "start": 8.32,
+          "end": 8.633
+        },
+        {
+          "w": "one",
+          "start": 8.703,
+          "end": 8.808
+        },
+        {
+          "w": "at",
+          "start": 8.831,
+          "end": 8.877
+        },
+        {
+          "w": "the",
+          "start": 8.912,
+          "end": 8.982
+        },
+        {
+          "w": "gas",
+          "start": 9.017,
+          "end": 9.249
+        },
+        {
+          "w": "station,",
+          "start": 9.295,
+          "end": 9.806
+        },
+        {
+          "w": "one",
+          "start": 9.98,
+          "end": 10.166
+        },
+        {
+          "w": "at",
+          "start": 10.189,
+          "end": 10.259
+        },
+        {
+          "w": "work,",
+          "start": 10.317,
+          "end": 10.781
+        },
+        {
+          "w": "one",
+          "start": 11.025,
+          "end": 11.199
+        },
+        {
+          "w": "at",
+          "start": 11.222,
+          "end": 11.281
+        },
+        {
+          "w": "the",
+          "start": 11.315,
+          "end": 11.385
+        },
+        {
+          "w": "gym.",
+          "start": 11.431,
+          "end": 11.884
+        },
+        {
+          "w": "It's",
+          "start": 12.395,
+          "end": 12.592
+        },
+        {
+          "w": "the",
+          "start": 12.639,
+          "end": 12.709
+        },
+        {
+          "w": "most",
+          "start": 12.767,
+          "end": 12.987
+        },
+        {
+          "w": "normal",
+          "start": 13.08,
+          "end": 13.394
+        },
+        {
+          "w": "purchase",
+          "start": 13.452,
+          "end": 13.788
+        },
+        {
+          "w": "in",
+          "start": 13.812,
+          "end": 13.858
+        },
+        {
+          "w": "the",
+          "start": 13.893,
+          "end": 13.962
+        },
+        {
+          "w": "world.",
+          "start": 13.997,
+          "end": 15.565
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "But a filter pitcher and a year of filters cost about seventy dollars.",
+      "start": 16.15,
+      "end": 20.51,
+      "words": [
+        {
+          "w": "But",
+          "start": 16.15,
+          "end": 16.324
+        },
+        {
+          "w": "a",
+          "start": 16.347,
+          "end": 16.371
+        },
+        {
+          "w": "filter",
+          "start": 16.429,
+          "end": 16.73
+        },
+        {
+          "w": "pitcher",
+          "start": 16.777,
+          "end": 17.125
+        },
+        {
+          "w": "and",
+          "start": 17.334,
+          "end": 17.543
+        },
+        {
+          "w": "a",
+          "start": 17.601,
+          "end": 17.624
+        },
+        {
+          "w": "year",
+          "start": 17.694,
+          "end": 17.868
+        },
+        {
+          "w": "of",
+          "start": 17.926,
+          "end": 17.973
+        },
+        {
+          "w": "filters",
+          "start": 18.031,
+          "end": 18.402
+        },
+        {
+          "w": "cost",
+          "start": 18.46,
+          "end": 18.704
+        },
+        {
+          "w": "about",
+          "start": 18.739,
+          "end": 18.96
+        },
+        {
+          "w": "seventy",
+          "start": 19.052,
+          "end": 19.412
+        },
+        {
+          "w": "dollars.",
+          "start": 19.459,
+          "end": 20.515
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "A dollar fifty a day, every day, for ten years. What did that water cost you?",
+      "start": 21.12,
+      "end": 26.83,
+      "words": [
+        {
+          "w": "A",
+          "start": 21.12,
+          "end": 21.248
+        },
+        {
+          "w": "dollar",
+          "start": 21.306,
+          "end": 21.573
+        },
+        {
+          "w": "fifty",
+          "start": 21.631,
+          "end": 21.921
+        },
+        {
+          "w": "a",
+          "start": 21.979,
+          "end": 22.002
+        },
+        {
+          "w": "day,",
+          "start": 22.06,
+          "end": 22.409
+        },
+        {
+          "w": "every",
+          "start": 22.618,
+          "end": 22.873
+        },
+        {
+          "w": "day,",
+          "start": 22.92,
+          "end": 23.233
+        },
+        {
+          "w": "for",
+          "start": 23.279,
+          "end": 23.419
+        },
+        {
+          "w": "ten",
+          "start": 23.477,
+          "end": 23.663
+        },
+        {
+          "w": "years.",
+          "start": 23.732,
+          "end": 24.162
+        },
+        {
+          "w": "What",
+          "start": 24.766,
+          "end": 24.928
+        },
+        {
+          "w": "did",
+          "start": 24.963,
+          "end": 25.056
+        },
+        {
+          "w": "that",
+          "start": 25.079,
+          "end": 25.195
+        },
+        {
+          "w": "water",
+          "start": 25.253,
+          "end": 25.474
+        },
+        {
+          "w": "cost",
+          "start": 25.532,
+          "end": 25.787
+        },
+        {
+          "w": "you?",
+          "start": 25.834,
+          "end": 26.832
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Fifty four hundred seventy five dollars. For something that comes out of your kitchen tap.",
+      "start": 27.42,
+      "end": 33.22,
+      "words": [
+        {
+          "w": "Fifty",
+          "start": 27.42,
+          "end": 27.78
+        },
+        {
+          "w": "four",
+          "start": 27.838,
+          "end": 28.035
+        },
+        {
+          "w": "hundred",
+          "start": 28.093,
+          "end": 28.314
+        },
+        {
+          "w": "seventy",
+          "start": 28.43,
+          "end": 28.72
+        },
+        {
+          "w": "five",
+          "start": 28.767,
+          "end": 28.976
+        },
+        {
+          "w": "dollars.",
+          "start": 29.011,
+          "end": 29.579
+        },
+        {
+          "w": "For",
+          "start": 30.276,
+          "end": 30.415
+        },
+        {
+          "w": "something",
+          "start": 30.462,
+          "end": 30.74
+        },
+        {
+          "w": "that",
+          "start": 30.775,
+          "end": 30.891
+        },
+        {
+          "w": "comes",
+          "start": 30.949,
+          "end": 31.193
+        },
+        {
+          "w": "out",
+          "start": 31.263,
+          "end": 31.425
+        },
+        {
+          "w": "of",
+          "start": 31.46,
+          "end": 31.507
+        },
+        {
+          "w": "your",
+          "start": 31.553,
+          "end": 31.669
+        },
+        {
+          "w": "kitchen",
+          "start": 31.727,
+          "end": 32.018
+        },
+        {
+          "w": "tap.",
+          "start": 32.064,
+          "end": 33.225
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "Get a filter pitcher and a reusable bottle. Fill it before you leave the house. That's it.",
+      "start": 33.82,
+      "end": 40.59,
+      "words": [
+        {
+          "w": "Get",
+          "start": 33.82,
+          "end": 34.029
+        },
+        {
+          "w": "a",
+          "start": 34.064,
+          "end": 34.087
+        },
+        {
+          "w": "filter",
+          "start": 34.145,
+          "end": 34.424
+        },
+        {
+          "w": "pitcher",
+          "start": 34.47,
+          "end": 34.784
+        },
+        {
+          "w": "and",
+          "start": 34.865,
+          "end": 34.981
+        },
+        {
+          "w": "a",
+          "start": 35.039,
+          "end": 35.062
+        },
+        {
+          "w": "reusable",
+          "start": 35.178,
+          "end": 35.747
+        },
+        {
+          "w": "bottle.",
+          "start": 35.782,
+          "end": 36.188
+        },
+        {
+          "w": "Fill",
+          "start": 36.885,
+          "end": 37.094
+        },
+        {
+          "w": "it",
+          "start": 37.14,
+          "end": 37.21
+        },
+        {
+          "w": "before",
+          "start": 37.257,
+          "end": 37.558
+        },
+        {
+          "w": "you",
+          "start": 37.605,
+          "end": 37.686
+        },
+        {
+          "w": "leave",
+          "start": 37.756,
+          "end": 37.942
+        },
+        {
+          "w": "the",
+          "start": 37.965,
+          "end": 38.034
+        },
+        {
+          "w": "house.",
+          "start": 38.081,
+          "end": 38.534
+        },
+        {
+          "w": "That's",
+          "start": 39.23,
+          "end": 39.486
+        },
+        {
+          "w": "it.",
+          "start": 39.544,
+          "end": 40.6
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. Tap water quality depends on where you live. Your water utility publishes a yearly water quality report, so look yours up. And if your tap isn't safe, bottled water is worth every penny.",
+      "start": 41.19,
+      "end": 55.86,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 41.19,
+          "end": 41.469
+        },
+        {
+          "w": "the",
+          "start": 41.503,
+          "end": 41.573
+        },
+        {
+          "w": "fine",
+          "start": 41.631,
+          "end": 41.863
+        },
+        {
+          "w": "print.",
+          "start": 41.91,
+          "end": 42.328
+        },
+        {
+          "w": "Tap",
+          "start": 43.024,
+          "end": 43.326
+        },
+        {
+          "w": "water",
+          "start": 43.419,
+          "end": 43.651
+        },
+        {
+          "w": "quality",
+          "start": 43.709,
+          "end": 44.104
+        },
+        {
+          "w": "depends",
+          "start": 44.162,
+          "end": 44.569
+        },
+        {
+          "w": "on",
+          "start": 44.627,
+          "end": 44.719
+        },
+        {
+          "w": "where",
+          "start": 44.777,
+          "end": 44.986
+        },
+        {
+          "w": "you",
+          "start": 45.033,
+          "end": 45.114
+        },
+        {
+          "w": "live.",
+          "start": 45.195,
+          "end": 45.613
+        },
+        {
+          "w": "Your",
+          "start": 46.31,
+          "end": 46.507
+        },
+        {
+          "w": "water",
+          "start": 46.589,
+          "end": 46.821
+        },
+        {
+          "w": "utility",
+          "start": 46.879,
+          "end": 47.285
+        },
+        {
+          "w": "publishes",
+          "start": 47.355,
+          "end": 47.784
+        },
+        {
+          "w": "a",
+          "start": 47.854,
+          "end": 47.901
+        },
+        {
+          "w": "yearly",
+          "start": 48.017,
+          "end": 48.319
+        },
+        {
+          "w": "water",
+          "start": 48.388,
+          "end": 48.632
+        },
+        {
+          "w": "quality",
+          "start": 48.69,
+          "end": 49.015
+        },
+        {
+          "w": "report,",
+          "start": 49.073,
+          "end": 49.596
+        },
+        {
+          "w": "so",
+          "start": 49.747,
+          "end": 49.886
+        },
+        {
+          "w": "look",
+          "start": 49.956,
+          "end": 50.095
+        },
+        {
+          "w": "yours",
+          "start": 50.141,
+          "end": 50.315
+        },
+        {
+          "w": "up.",
+          "start": 50.373,
+          "end": 50.675
+        },
+        {
+          "w": "And",
+          "start": 51.372,
+          "end": 51.523
+        },
+        {
+          "w": "if",
+          "start": 51.581,
+          "end": 51.639
+        },
+        {
+          "w": "your",
+          "start": 51.685,
+          "end": 51.802
+        },
+        {
+          "w": "tap",
+          "start": 51.848,
+          "end": 52.08
+        },
+        {
+          "w": "isn't",
+          "start": 52.161,
+          "end": 52.394
+        },
+        {
+          "w": "safe,",
+          "start": 52.463,
+          "end": 52.986
+        },
+        {
+          "w": "bottled",
+          "start": 53.311,
+          "end": 53.648
+        },
+        {
+          "w": "water",
+          "start": 53.694,
+          "end": 53.926
+        },
+        {
+          "w": "is",
+          "start": 53.996,
+          "end": 54.077
+        },
+        {
+          "w": "worth",
+          "start": 54.135,
+          "end": 54.332
+        },
+        {
+          "w": "every",
+          "start": 54.414,
+          "end": 54.704
+        },
+        {
+          "w": "penny.",
+          "start": 54.762,
+          "end": 55.865
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So tomorrow morning, fill a bottle before you walk out the door.",
+      "start": 56.44,
+      "end": 60.1,
+      "words": [
+        {
+          "w": "So",
+          "start": 56.44,
+          "end": 56.591
+        },
+        {
+          "w": "tomorrow",
+          "start": 56.661,
+          "end": 56.962
+        },
+        {
+          "w": "morning,",
+          "start": 56.997,
+          "end": 57.369
+        },
+        {
+          "w": "fill",
+          "start": 57.543,
+          "end": 57.729
+        },
+        {
+          "w": "a",
+          "start": 57.775,
+          "end": 57.798
+        },
+        {
+          "w": "bottle",
+          "start": 57.845,
+          "end": 58.089
+        },
+        {
+          "w": "before",
+          "start": 58.112,
+          "end": 58.356
+        },
+        {
+          "w": "you",
+          "start": 58.39,
+          "end": 58.472
+        },
+        {
+          "w": "walk",
+          "start": 58.53,
+          "end": 58.704
+        },
+        {
+          "w": "out",
+          "start": 58.762,
+          "end": 58.855
+        },
+        {
+          "w": "the",
+          "start": 58.89,
+          "end": 58.959
+        },
+        {
+          "w": "door.",
+          "start": 58.994,
+          "end": 60.109
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because you buy one bottle of water a day.",
+      "start": 60.7,
+      "end": 63.16,
+      "words": [
+        {
+          "w": "Because",
+          "start": 60.7,
+          "end": 61.06
+        },
+        {
+          "w": "you",
+          "start": 61.095,
+          "end": 61.188
+        },
+        {
+          "w": "buy",
+          "start": 61.269,
+          "end": 61.455
+        },
+        {
+          "w": "one",
+          "start": 61.548,
+          "end": 61.733
+        },
+        {
+          "w": "bottle",
+          "start": 61.78,
+          "end": 62.047
+        },
+        {
+          "w": "of",
+          "start": 62.082,
+          "end": 62.128
+        },
+        {
+          "w": "water",
+          "start": 62.198,
+          "end": 62.453
+        },
+        {
+          "w": "a",
+          "start": 62.511,
+          "end": 62.546
+        },
+        {
+          "w": "day.",
+          "start": 62.592,
+          "end": 63.161
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
