@@ -1,0 +1,920 @@
+{
+  "id": "tale-70-vacuum",
+  "title": "Room Five (ORIGINAL robot vacuum horror)",
+  "composition": "Tale70Vacuum",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.0
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "ORIGINAL Candlelit device-horror story (no brands): a robot vacuum's map shows a hidden room behind the bedroom wall; at 3am it opens and the vacuum cleans around a sleeping person-shaped obstacle.",
+  "style": "bright apartment noon + vacuum + map on phone at frame 0, danger in line 1; floor-plan map UI, 3:00 AM, wall seam; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "My robot vacuum mapped a room that doesn't exist. Behind my bedroom wall. And last night, it went inside.",
+      "start": 0.4,
+      "end": 7.64,
+      "words": [
+        {
+          "w": "My",
+          "start": 0.4,
+          "end": 0.574
+        },
+        {
+          "w": "robot",
+          "start": 0.655,
+          "end": 0.992
+        },
+        {
+          "w": "vacuum",
+          "start": 1.062,
+          "end": 1.457
+        },
+        {
+          "w": "mapped",
+          "start": 1.515,
+          "end": 1.758
+        },
+        {
+          "w": "a",
+          "start": 1.793,
+          "end": 1.828
+        },
+        {
+          "w": "room",
+          "start": 1.898,
+          "end": 2.118
+        },
+        {
+          "w": "that",
+          "start": 2.176,
+          "end": 2.292
+        },
+        {
+          "w": "doesn't",
+          "start": 2.327,
+          "end": 2.618
+        },
+        {
+          "w": "exist.",
+          "start": 2.676,
+          "end": 3.302
+        },
+        {
+          "w": "Behind",
+          "start": 3.546,
+          "end": 3.871
+        },
+        {
+          "w": "my",
+          "start": 3.941,
+          "end": 4.022
+        },
+        {
+          "w": "bedroom",
+          "start": 4.092,
+          "end": 4.417
+        },
+        {
+          "w": "wall.",
+          "start": 4.463,
+          "end": 4.928
+        },
+        {
+          "w": "And",
+          "start": 5.369,
+          "end": 5.52
+        },
+        {
+          "w": "last",
+          "start": 5.59,
+          "end": 5.81
+        },
+        {
+          "w": "night,",
+          "start": 5.868,
+          "end": 6.1
+        },
+        {
+          "w": "it",
+          "start": 6.135,
+          "end": 6.205
+        },
+        {
+          "w": "went",
+          "start": 6.24,
+          "end": 6.402
+        },
+        {
+          "w": "inside.",
+          "start": 6.449,
+          "end": 7.645
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "I live alone. The vacuum runs at noon, and the app draws a map of every room.",
+      "start": 8.29,
+      "end": 13.76,
+      "words": [
+        {
+          "w": "I",
+          "start": 8.29,
+          "end": 8.36
+        },
+        {
+          "w": "live",
+          "start": 8.441,
+          "end": 8.592
+        },
+        {
+          "w": "alone.",
+          "start": 8.627,
+          "end": 9.149
+        },
+        {
+          "w": "The",
+          "start": 9.66,
+          "end": 9.764
+        },
+        {
+          "w": "vacuum",
+          "start": 9.823,
+          "end": 10.229
+        },
+        {
+          "w": "runs",
+          "start": 10.287,
+          "end": 10.531
+        },
+        {
+          "w": "at",
+          "start": 10.577,
+          "end": 10.658
+        },
+        {
+          "w": "noon,",
+          "start": 10.716,
+          "end": 11.1
+        },
+        {
+          "w": "and",
+          "start": 11.134,
+          "end": 11.285
+        },
+        {
+          "w": "the",
+          "start": 11.332,
+          "end": 11.401
+        },
+        {
+          "w": "app",
+          "start": 11.46,
+          "end": 11.634
+        },
+        {
+          "w": "draws",
+          "start": 11.692,
+          "end": 11.959
+        },
+        {
+          "w": "a",
+          "start": 12.005,
+          "end": 12.028
+        },
+        {
+          "w": "map",
+          "start": 12.11,
+          "end": 12.319
+        },
+        {
+          "w": "of",
+          "start": 12.377,
+          "end": 12.446
+        },
+        {
+          "w": "every",
+          "start": 12.504,
+          "end": 12.737
+        },
+        {
+          "w": "room.",
+          "start": 12.795,
+          "end": 13.77
+        }
+      ]
+    },
+    {
+      "beat": "odd",
+      "text": "One morning, the map had a new room. A narrow square behind my bedroom wall. Room five.",
+      "start": 14.4,
+      "end": 20.53,
+      "words": [
+        {
+          "w": "One",
+          "start": 14.4,
+          "end": 14.597
+        },
+        {
+          "w": "morning,",
+          "start": 14.644,
+          "end": 14.957
+        },
+        {
+          "w": "the",
+          "start": 14.98,
+          "end": 15.05
+        },
+        {
+          "w": "map",
+          "start": 15.097,
+          "end": 15.294
+        },
+        {
+          "w": "had",
+          "start": 15.34,
+          "end": 15.468
+        },
+        {
+          "w": "a",
+          "start": 15.515,
+          "end": 15.538
+        },
+        {
+          "w": "new",
+          "start": 15.607,
+          "end": 15.747
+        },
+        {
+          "w": "room.",
+          "start": 15.816,
+          "end": 16.223
+        },
+        {
+          "w": "A",
+          "start": 16.664,
+          "end": 16.745
+        },
+        {
+          "w": "narrow",
+          "start": 16.838,
+          "end": 17.128
+        },
+        {
+          "w": "square",
+          "start": 17.198,
+          "end": 17.558
+        },
+        {
+          "w": "behind",
+          "start": 17.604,
+          "end": 17.86
+        },
+        {
+          "w": "my",
+          "start": 17.918,
+          "end": 18.011
+        },
+        {
+          "w": "bedroom",
+          "start": 18.08,
+          "end": 18.417
+        },
+        {
+          "w": "wall.",
+          "start": 18.475,
+          "end": 18.94
+        },
+        {
+          "w": "Room",
+          "start": 19.543,
+          "end": 19.764
+        },
+        {
+          "w": "five.",
+          "start": 19.857,
+          "end": 20.53
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. Your vacuum found a room that isn't there. Do you check the wall, or delete the map?",
+      "start": 21.16,
+      "end": 26.82,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.16,
+          "end": 21.729
+        },
+        {
+          "w": "Your",
+          "start": 21.88,
+          "end": 22.054
+        },
+        {
+          "w": "vacuum",
+          "start": 22.1,
+          "end": 22.449
+        },
+        {
+          "w": "found",
+          "start": 22.518,
+          "end": 22.693
+        },
+        {
+          "w": "a",
+          "start": 22.739,
+          "end": 22.774
+        },
+        {
+          "w": "room",
+          "start": 22.832,
+          "end": 23.006
+        },
+        {
+          "w": "that",
+          "start": 23.052,
+          "end": 23.169
+        },
+        {
+          "w": "isn't",
+          "start": 23.227,
+          "end": 23.459
+        },
+        {
+          "w": "there.",
+          "start": 23.494,
+          "end": 23.935
+        },
+        {
+          "w": "Do",
+          "start": 24.318,
+          "end": 24.411
+        },
+        {
+          "w": "you",
+          "start": 24.469,
+          "end": 24.539
+        },
+        {
+          "w": "check",
+          "start": 24.585,
+          "end": 24.794
+        },
+        {
+          "w": "the",
+          "start": 24.852,
+          "end": 24.922
+        },
+        {
+          "w": "wall,",
+          "start": 24.968,
+          "end": 25.282
+        },
+        {
+          "w": "or",
+          "start": 25.316,
+          "end": 25.421
+        },
+        {
+          "w": "delete",
+          "start": 25.467,
+          "end": 25.734
+        },
+        {
+          "w": "the",
+          "start": 25.758,
+          "end": 25.827
+        },
+        {
+          "w": "map?",
+          "start": 25.874,
+          "end": 26.826
+        }
+      ]
+    },
+    {
+      "beat": "wall",
+      "text": "I knocked on the wall. Solid plaster. I told myself the sensor was glitching, and I reset the map.",
+      "start": 27.46,
+      "end": 33.77,
+      "words": [
+        {
+          "w": "I",
+          "start": 27.46,
+          "end": 27.564
+        },
+        {
+          "w": "knocked",
+          "start": 27.681,
+          "end": 27.936
+        },
+        {
+          "w": "on",
+          "start": 27.971,
+          "end": 28.04
+        },
+        {
+          "w": "the",
+          "start": 28.087,
+          "end": 28.157
+        },
+        {
+          "w": "wall.",
+          "start": 28.203,
+          "end": 28.667
+        },
+        {
+          "w": "Solid",
+          "start": 28.818,
+          "end": 29.178
+        },
+        {
+          "w": "plaster.",
+          "start": 29.225,
+          "end": 29.91
+        },
+        {
+          "w": "I",
+          "start": 30.061,
+          "end": 30.107
+        },
+        {
+          "w": "told",
+          "start": 30.2,
+          "end": 30.397
+        },
+        {
+          "w": "myself",
+          "start": 30.455,
+          "end": 30.792
+        },
+        {
+          "w": "the",
+          "start": 30.839,
+          "end": 30.908
+        },
+        {
+          "w": "sensor",
+          "start": 30.966,
+          "end": 31.28
+        },
+        {
+          "w": "was",
+          "start": 31.326,
+          "end": 31.419
+        },
+        {
+          "w": "glitching,",
+          "start": 31.477,
+          "end": 31.988
+        },
+        {
+          "w": "and",
+          "start": 32.011,
+          "end": 32.15
+        },
+        {
+          "w": "I",
+          "start": 32.22,
+          "end": 32.243
+        },
+        {
+          "w": "reset",
+          "start": 32.325,
+          "end": 32.731
+        },
+        {
+          "w": "the",
+          "start": 32.766,
+          "end": 32.835
+        },
+        {
+          "w": "map.",
+          "start": 32.882,
+          "end": 33.776
+        }
+      ]
+    },
+    {
+      "beat": "night",
+      "text": "At three in the morning, I heard it start. I never scheduled that. It rolled past my bed, and stopped, facing the wall.",
+      "start": 34.41,
+      "end": 41.61,
+      "words": [
+        {
+          "w": "At",
+          "start": 34.41,
+          "end": 34.573
+        },
+        {
+          "w": "three",
+          "start": 34.619,
+          "end": 34.816
+        },
+        {
+          "w": "in",
+          "start": 34.851,
+          "end": 34.898
+        },
+        {
+          "w": "the",
+          "start": 34.932,
+          "end": 35.002
+        },
+        {
+          "w": "morning,",
+          "start": 35.037,
+          "end": 35.397
+        },
+        {
+          "w": "I",
+          "start": 35.432,
+          "end": 35.478
+        },
+        {
+          "w": "heard",
+          "start": 35.571,
+          "end": 35.757
+        },
+        {
+          "w": "it",
+          "start": 35.792,
+          "end": 35.861
+        },
+        {
+          "w": "start.",
+          "start": 35.919,
+          "end": 36.465
+        },
+        {
+          "w": "I",
+          "start": 36.906,
+          "end": 36.964
+        },
+        {
+          "w": "never",
+          "start": 37.057,
+          "end": 37.231
+        },
+        {
+          "w": "scheduled",
+          "start": 37.278,
+          "end": 37.719
+        },
+        {
+          "w": "that.",
+          "start": 37.754,
+          "end": 38.114
+        },
+        {
+          "w": "It",
+          "start": 38.439,
+          "end": 38.59
+        },
+        {
+          "w": "rolled",
+          "start": 38.648,
+          "end": 38.938
+        },
+        {
+          "w": "past",
+          "start": 38.996,
+          "end": 39.286
+        },
+        {
+          "w": "my",
+          "start": 39.356,
+          "end": 39.46
+        },
+        {
+          "w": "bed,",
+          "start": 39.53,
+          "end": 39.762
+        },
+        {
+          "w": "and",
+          "start": 39.785,
+          "end": 39.867
+        },
+        {
+          "w": "stopped,",
+          "start": 39.948,
+          "end": 40.319
+        },
+        {
+          "w": "facing",
+          "start": 40.366,
+          "end": 40.703
+        },
+        {
+          "w": "the",
+          "start": 40.761,
+          "end": 40.83
+        },
+        {
+          "w": "wall.",
+          "start": 40.865,
+          "end": 41.608
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "Then the wall clicked, like a latch. And the vacuum rolled inside.",
+      "start": 42.24,
+      "end": 46.83,
+      "words": [
+        {
+          "w": "Then",
+          "start": 42.24,
+          "end": 42.484
+        },
+        {
+          "w": "the",
+          "start": 42.542,
+          "end": 42.612
+        },
+        {
+          "w": "wall",
+          "start": 42.658,
+          "end": 42.867
+        },
+        {
+          "w": "clicked,",
+          "start": 42.948,
+          "end": 43.366
+        },
+        {
+          "w": "like",
+          "start": 43.424,
+          "end": 43.587
+        },
+        {
+          "w": "a",
+          "start": 43.622,
+          "end": 43.645
+        },
+        {
+          "w": "latch.",
+          "start": 43.703,
+          "end": 44.19
+        },
+        {
+          "w": "And",
+          "start": 44.516,
+          "end": 44.655
+        },
+        {
+          "w": "the",
+          "start": 44.701,
+          "end": 44.771
+        },
+        {
+          "w": "vacuum",
+          "start": 44.817,
+          "end": 45.201
+        },
+        {
+          "w": "rolled",
+          "start": 45.27,
+          "end": 45.56
+        },
+        {
+          "w": "inside.",
+          "start": 45.619,
+          "end": 46.838
+        }
+      ]
+    },
+    {
+      "beat": "app",
+      "text": "In the morning, the app showed one report. Room five, cleaned around one obstacle. The obstacle was shaped like a person, curled up, asleep.",
+      "start": 47.47,
+      "end": 57.08,
+      "words": [
+        {
+          "w": "In",
+          "start": 47.47,
+          "end": 47.644
+        },
+        {
+          "w": "the",
+          "start": 47.679,
+          "end": 47.749
+        },
+        {
+          "w": "morning,",
+          "start": 47.795,
+          "end": 48.178
+        },
+        {
+          "w": "the",
+          "start": 48.213,
+          "end": 48.329
+        },
+        {
+          "w": "app",
+          "start": 48.41,
+          "end": 48.585
+        },
+        {
+          "w": "showed",
+          "start": 48.643,
+          "end": 48.921
+        },
+        {
+          "w": "one",
+          "start": 48.991,
+          "end": 49.165
+        },
+        {
+          "w": "report.",
+          "start": 49.211,
+          "end": 49.838
+        },
+        {
+          "w": "Room",
+          "start": 50.442,
+          "end": 50.686
+        },
+        {
+          "w": "five,",
+          "start": 50.779,
+          "end": 51.243
+        },
+        {
+          "w": "cleaned",
+          "start": 51.325,
+          "end": 51.65
+        },
+        {
+          "w": "around",
+          "start": 51.684,
+          "end": 51.917
+        },
+        {
+          "w": "one",
+          "start": 51.998,
+          "end": 52.149
+        },
+        {
+          "w": "obstacle.",
+          "start": 52.195,
+          "end": 52.845
+        },
+        {
+          "w": "The",
+          "start": 53.229,
+          "end": 53.345
+        },
+        {
+          "w": "obstacle",
+          "start": 53.426,
+          "end": 53.879
+        },
+        {
+          "w": "was",
+          "start": 53.914,
+          "end": 54.03
+        },
+        {
+          "w": "shaped",
+          "start": 54.076,
+          "end": 54.366
+        },
+        {
+          "w": "like",
+          "start": 54.401,
+          "end": 54.552
+        },
+        {
+          "w": "a",
+          "start": 54.587,
+          "end": 54.622
+        },
+        {
+          "w": "person,",
+          "start": 54.68,
+          "end": 55.237
+        },
+        {
+          "w": "curled",
+          "start": 55.353,
+          "end": 55.69
+        },
+        {
+          "w": "up,",
+          "start": 55.748,
+          "end": 55.969
+        },
+        {
+          "w": "asleep.",
+          "start": 55.992,
+          "end": 57.083
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "I never found the door. But this morning, the map had a new room. Under my bed.",
+      "start": 57.71,
+      "end": 62.91,
+      "words": [
+        {
+          "w": "I",
+          "start": 57.71,
+          "end": 57.803
+        },
+        {
+          "w": "never",
+          "start": 57.884,
+          "end": 58.058
+        },
+        {
+          "w": "found",
+          "start": 58.116,
+          "end": 58.314
+        },
+        {
+          "w": "the",
+          "start": 58.36,
+          "end": 58.43
+        },
+        {
+          "w": "door.",
+          "start": 58.476,
+          "end": 58.883
+        },
+        {
+          "w": "But",
+          "start": 59.034,
+          "end": 59.184
+        },
+        {
+          "w": "this",
+          "start": 59.219,
+          "end": 59.359
+        },
+        {
+          "w": "morning,",
+          "start": 59.428,
+          "end": 59.73
+        },
+        {
+          "w": "the",
+          "start": 59.753,
+          "end": 59.823
+        },
+        {
+          "w": "map",
+          "start": 59.869,
+          "end": 60.078
+        },
+        {
+          "w": "had",
+          "start": 60.136,
+          "end": 60.264
+        },
+        {
+          "w": "a",
+          "start": 60.299,
+          "end": 60.322
+        },
+        {
+          "w": "new",
+          "start": 60.392,
+          "end": 60.543
+        },
+        {
+          "w": "room.",
+          "start": 60.601,
+          "end": 61.077
+        },
+        {
+          "w": "Under",
+          "start": 61.773,
+          "end": 62.006
+        },
+        {
+          "w": "my",
+          "start": 62.052,
+          "end": 62.157
+        },
+        {
+          "w": "bed.",
+          "start": 62.226,
+          "end": 62.911
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}
