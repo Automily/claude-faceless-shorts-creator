@@ -1720,6 +1720,14 @@
   "transparent": false
  },
  {
+  "id": "Tale74Fridge",
+  "durationInSeconds": 63.4,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale8Amontillado",
   "durationInSeconds": 83.8,
   "fps": 30,
