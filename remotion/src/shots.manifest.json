@@ -408,6 +408,14 @@
   "transparent": false
  },
  {
+  "id": "Short143Lunch",
+  "durationInSeconds": 63.4,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short15Loss",
   "durationInSeconds": 35,
   "fps": 30,
