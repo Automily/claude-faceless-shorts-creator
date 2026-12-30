@@ -191,6 +191,7 @@ def main():
             prev_text = vo[i - 1].get("tts", vo[i - 1]["text"]) if i > 0 else None
             next_text = vo[i + 1].get("tts", vo[i + 1]["text"]) if i + 1 < len(vo) else None
             tts_line(key, args.voice, args.model, tts_text, prev_text, next_text, raw)
+        os.utime(raw)  # mark the take in use as newest, so retime_vo.py (newest-mtime pick) reads THIS one after a text revert
 
         dur = probe_duration(raw)
         tempo = 1.0
