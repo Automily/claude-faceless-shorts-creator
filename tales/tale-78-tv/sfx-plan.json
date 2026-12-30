@@ -1,0 +1,188 @@
+{
+  "master": "remotion/out/Tale78TV-voiced.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "remotion/out/Tale78TV-voiced.mp4",
+    "out": "tales/tale-78-tv/output/tale78tv-sfx.mp4",
+    "end_s": 64.6,
+    "duck": true
+  },
+  "note": "Tale 78 Continue Watching (original): TV continue-watching dialog, hallway glow, REC thumbnail behind couch, pause, sleeper nights, hours counter, UP NEXT LIVE, live feed riser, black screen loop.",
+  "events": [
+    {
+      "at_s": 0.4,
+      "sfx_id": "glitch-zap",
+      "gain_db": -17,
+      "cue": "glitch-zap"
+    },
+    {
+      "at_s": 0.6,
+      "sfx_id": "wind-soft",
+      "gain_db": -22,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 2.65,
+      "sfx_id": "pop-reveal",
+      "gain_db": -17,
+      "cue": "pop-reveal"
+    },
+    {
+      "at_s": 5.17,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -15,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 7.6,
+      "sfx_id": "wind-soft",
+      "gain_db": -21,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 10.8,
+      "sfx_id": "knock-solid",
+      "gain_db": -21,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 14.3,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -18,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 16.0,
+      "sfx_id": "impact-soft",
+      "gain_db": -18,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 17.46,
+      "sfx_id": "trap-snap",
+      "gain_db": -16,
+      "cue": "trap-snap"
+    },
+    {
+      "at_s": 19.13,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -14,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 21.4,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -20,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 29.0,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -16,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 30.0,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -18,
+      "cue": "whoosh-reverse"
+    },
+    {
+      "at_s": 32.36,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -19,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 33.4,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -19,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 34.67,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -18,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 37.4,
+      "sfx_id": "riser-soft",
+      "gain_db": -20,
+      "cue": "riser-soft"
+    },
+    {
+      "at_s": 40.8,
+      "sfx_id": "wind-soft",
+      "gain_db": -20,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 44.3,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -18,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 45.65,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -19,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 48.28,
+      "sfx_id": "glitch-zap",
+      "gain_db": -15,
+      "cue": "glitch-zap"
+    },
+    {
+      "at_s": 49.5,
+      "sfx_id": "impact-soft",
+      "gain_db": -17,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 51.87,
+      "sfx_id": "impact-soft",
+      "gain_db": -18,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 55.9,
+      "sfx_id": "riser-soft",
+      "gain_db": -16,
+      "cue": "riser-soft"
+    },
+    {
+      "at_s": 56.6,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -13,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 58.9,
+      "sfx_id": "glitch-zap",
+      "gain_db": -16,
+      "cue": "glitch-zap"
+    },
+    {
+      "at_s": 61.31,
+      "sfx_id": "pop-reveal",
+      "gain_db": -18,
+      "cue": "pop-reveal"
+    },
+    {
+      "at_s": 62.6,
+      "sfx_id": "warm-shimmer",
+      "gain_db": -19,
+      "cue": "warm-shimmer"
+    },
+    {
+      "at_s": 63.6,
+      "sfx_id": "wind-soft",
+      "gain_db": -19,
+      "cue": "wind-soft"
+    }
+  ]
+}
