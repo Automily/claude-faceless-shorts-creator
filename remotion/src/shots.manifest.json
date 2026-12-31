@@ -472,6 +472,14 @@
   "transparent": false
  },
  {
+  "id": "Short150Generic",
+  "durationInSeconds": 64.3,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short16Bday",
   "durationInSeconds": 35,
   "fps": 30,
