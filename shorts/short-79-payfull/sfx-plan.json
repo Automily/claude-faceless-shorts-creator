@@ -1,0 +1,164 @@
+{
+ "master": "remotion/out/Short79PayFull-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Short79PayFull-voiced.mp4",
+  "out": "shorts/short-79-payfull/output/short-79-sfx.mp4",
+  "end_s": 64.2,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 1.55,
+   "sfx_id": "pop-reveal",
+   "gain_db": -8,
+   "cue": "$105"
+  },
+  {
+   "at_s": 3.45,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -9,
+   "cue": "easy"
+  },
+  {
+   "at_s": 5.75,
+   "sfx_id": "stamp-hit",
+   "gain_db": -6,
+   "cue": "hidden loan"
+  },
+  {
+   "at_s": 7.6,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -8,
+   "cue": "compare"
+  },
+  {
+   "at_s": 10.8,
+   "sfx_id": "pop-reveal",
+   "gain_db": -8,
+   "cue": "1140"
+  },
+  {
+   "at_s": 14.1,
+   "sfx_id": "pop-reveal",
+   "gain_db": -8,
+   "cue": "1260"
+  },
+  {
+   "at_s": 15.7,
+   "sfx_id": "impact-soft",
+   "gain_db": -6,
+   "cue": "+120"
+  },
+  {
+   "at_s": 19.5,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -8,
+   "cue": "why"
+  },
+  {
+   "at_s": 20.55,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -9,
+   "cue": "fees"
+  },
+  {
+   "at_s": 21.85,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -9,
+   "cue": "discount"
+  },
+  {
+   "at_s": 25.85,
+   "sfx_id": "stamp-hit",
+   "gain_db": -7,
+   "cue": "= interest"
+  },
+  {
+   "at_s": 27.4,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -10,
+   "cue": "pause"
+  },
+  {
+   "at_s": 30.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 32.5,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 34.1,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "22%"
+  },
+  {
+   "at_s": 36.25,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "credit card"
+  },
+  {
+   "at_s": 39.1,
+   "sfx_id": "pop-reveal",
+   "gain_db": -9,
+   "cue": "every year"
+  },
+  {
+   "at_s": 42.1,
+   "sfx_id": "page-flip",
+   "gain_db": -6,
+   "cue": "fine print"
+  },
+  {
+   "at_s": 43.5,
+   "sfx_id": "ui-send",
+   "gain_db": -9,
+   "cue": "call"
+  },
+  {
+   "at_s": 46.15,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -10,
+   "cue": "not every"
+  },
+  {
+   "at_s": 50.25,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -8,
+   "cue": "sinking"
+  },
+  {
+   "at_s": 53.1,
+   "sfx_id": "riser-soft",
+   "gain_db": -11,
+   "cue": "jar fills"
+  },
+  {
+   "at_s": 55.2,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -9,
+   "cue": "renewal"
+  },
+  {
+   "at_s": 57.2,
+   "sfx_id": "chime-reward",
+   "gain_db": -8,
+   "cue": "keep 120"
+  },
+  {
+   "at_s": 59.1,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -8,
+   "cue": "loop"
+  }
+ ]
+}

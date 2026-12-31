@@ -1,0 +1,991 @@
+{
+  "id": "tale-31-black-cat",
+  "title": "The Black Cat (narrator POV)",
+  "composition": "Tale31BlackCat",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 63.1
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "Edgar Allan Poe, The Black Cat (1843), public domain; retold first-person, violence off-screen.",
+  "style": "cellar brick wall, lamp, cat silhouette; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "I walled her up in the cellar. The police found nothing. Then something behind the wall began to scream.",
+      "start": 0.4,
+      "end": 6.61,
+      "words": [
+        {
+          "w": "I",
+          "start": 0.4,
+          "end": 0.489
+        },
+        {
+          "w": "walled",
+          "start": 0.599,
+          "end": 0.876
+        },
+        {
+          "w": "her",
+          "start": 0.909,
+          "end": 0.987
+        },
+        {
+          "w": "up",
+          "start": 1.042,
+          "end": 1.131
+        },
+        {
+          "w": "in",
+          "start": 1.186,
+          "end": 1.241
+        },
+        {
+          "w": "the",
+          "start": 1.275,
+          "end": 1.342
+        },
+        {
+          "w": "cellar.",
+          "start": 1.385,
+          "end": 1.862
+        },
+        {
+          "w": "The",
+          "start": 1.984,
+          "end": 2.094
+        },
+        {
+          "w": "police",
+          "start": 2.139,
+          "end": 2.449
+        },
+        {
+          "w": "found",
+          "start": 2.483,
+          "end": 2.704
+        },
+        {
+          "w": "nothing.",
+          "start": 2.771,
+          "end": 3.247
+        },
+        {
+          "w": "Then",
+          "start": 3.667,
+          "end": 3.911
+        },
+        {
+          "w": "something",
+          "start": 3.989,
+          "end": 4.276
+        },
+        {
+          "w": "behind",
+          "start": 4.332,
+          "end": 4.597
+        },
+        {
+          "w": "the",
+          "start": 4.642,
+          "end": 4.708
+        },
+        {
+          "w": "wall",
+          "start": 4.742,
+          "end": 4.941
+        },
+        {
+          "w": "began",
+          "start": 5.008,
+          "end": 5.229
+        },
+        {
+          "w": "to",
+          "start": 5.273,
+          "end": 5.318
+        },
+        {
+          "w": "scream.",
+          "start": 5.384,
+          "end": 6.603
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Drink had made me cruel. I did something unforgivable to my old black cat, Pluto.",
+      "start": 6.68,
+      "end": 12.32,
+      "words": [
+        {
+          "w": "Drink",
+          "start": 6.68,
+          "end": 7.005
+        },
+        {
+          "w": "had",
+          "start": 7.06,
+          "end": 7.172
+        },
+        {
+          "w": "made",
+          "start": 7.216,
+          "end": 7.384
+        },
+        {
+          "w": "me",
+          "start": 7.418,
+          "end": 7.507
+        },
+        {
+          "w": "cruel.",
+          "start": 7.575,
+          "end": 8.055
+        },
+        {
+          "w": "I",
+          "start": 8.368,
+          "end": 8.413
+        },
+        {
+          "w": "did",
+          "start": 8.502,
+          "end": 8.625
+        },
+        {
+          "w": "something",
+          "start": 8.681,
+          "end": 8.983
+        },
+        {
+          "w": "unforgivable",
+          "start": 9.061,
+          "end": 9.733
+        },
+        {
+          "w": "to",
+          "start": 9.765,
+          "end": 9.821
+        },
+        {
+          "w": "my",
+          "start": 9.877,
+          "end": 9.978
+        },
+        {
+          "w": "old",
+          "start": 10.046,
+          "end": 10.269
+        },
+        {
+          "w": "black",
+          "start": 10.335,
+          "end": 10.593
+        },
+        {
+          "w": "cat,",
+          "start": 10.66,
+          "end": 11.052
+        },
+        {
+          "w": "Pluto.",
+          "start": 11.118,
+          "end": 12.314
+        }
+      ]
+    },
+    {
+      "beat": "cat2",
+      "text": "Months later, a second black cat followed me home. Missing one eye, like Pluto. But with a white patch on its chest.",
+      "start": 12.39,
+      "end": 19.71,
+      "words": [
+        {
+          "w": "Months",
+          "start": 12.39,
+          "end": 12.717
+        },
+        {
+          "w": "later,",
+          "start": 12.771,
+          "end": 13.208
+        },
+        {
+          "w": "a",
+          "start": 13.251,
+          "end": 13.306
+        },
+        {
+          "w": "second",
+          "start": 13.415,
+          "end": 13.72
+        },
+        {
+          "w": "black",
+          "start": 13.774,
+          "end": 13.971
+        },
+        {
+          "w": "cat",
+          "start": 14.025,
+          "end": 14.244
+        },
+        {
+          "w": "followed",
+          "start": 14.298,
+          "end": 14.592
+        },
+        {
+          "w": "me",
+          "start": 14.636,
+          "end": 14.724
+        },
+        {
+          "w": "home.",
+          "start": 14.778,
+          "end": 15.203
+        },
+        {
+          "w": "Missing",
+          "start": 15.683,
+          "end": 15.999
+        },
+        {
+          "w": "one",
+          "start": 16.075,
+          "end": 16.239
+        },
+        {
+          "w": "eye,",
+          "start": 16.283,
+          "end": 16.489
+        },
+        {
+          "w": "like",
+          "start": 16.544,
+          "end": 16.73
+        },
+        {
+          "w": "Pluto.",
+          "start": 16.773,
+          "end": 17.329
+        },
+        {
+          "w": "But",
+          "start": 17.525,
+          "end": 17.667
+        },
+        {
+          "w": "with",
+          "start": 17.689,
+          "end": 17.799
+        },
+        {
+          "w": "a",
+          "start": 17.831,
+          "end": 17.853
+        },
+        {
+          "w": "white",
+          "start": 17.896,
+          "end": 18.125
+        },
+        {
+          "w": "patch",
+          "start": 18.169,
+          "end": 18.419
+        },
+        {
+          "w": "on",
+          "start": 18.464,
+          "end": 18.528
+        },
+        {
+          "w": "its",
+          "start": 18.573,
+          "end": 18.681
+        },
+        {
+          "w": "chest.",
+          "start": 18.725,
+          "end": 19.717
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. A cat wearing your future on its chest. Do you keep it?",
+      "start": 19.8,
+      "end": 24.75,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 19.8,
+          "end": 20.379
+        },
+        {
+          "w": "A",
+          "start": 20.696,
+          "end": 20.787
+        },
+        {
+          "w": "cat",
+          "start": 20.878,
+          "end": 21.162
+        },
+        {
+          "w": "wearing",
+          "start": 21.23,
+          "end": 21.514
+        },
+        {
+          "w": "your",
+          "start": 21.56,
+          "end": 21.673
+        },
+        {
+          "w": "future",
+          "start": 21.73,
+          "end": 22.082
+        },
+        {
+          "w": "on",
+          "start": 22.127,
+          "end": 22.195
+        },
+        {
+          "w": "its",
+          "start": 22.229,
+          "end": 22.354
+        },
+        {
+          "w": "chest.",
+          "start": 22.41,
+          "end": 22.944
+        },
+        {
+          "w": "Do",
+          "start": 23.319,
+          "end": 23.421
+        },
+        {
+          "w": "you",
+          "start": 23.466,
+          "end": 23.535
+        },
+        {
+          "w": "keep",
+          "start": 23.591,
+          "end": 23.796
+        },
+        {
+          "w": "it?",
+          "start": 23.875,
+          "end": 24.749
+        }
+      ]
+    },
+    {
+      "beat": "gallows",
+      "text": "Day by day, that patch changed shape. Into a gallows.",
+      "start": 24.83,
+      "end": 28.91,
+      "words": [
+        {
+          "w": "Day",
+          "start": 24.83,
+          "end": 25.085
+        },
+        {
+          "w": "by",
+          "start": 25.155,
+          "end": 25.306
+        },
+        {
+          "w": "day,",
+          "start": 25.399,
+          "end": 25.794
+        },
+        {
+          "w": "that",
+          "start": 25.945,
+          "end": 26.13
+        },
+        {
+          "w": "patch",
+          "start": 26.2,
+          "end": 26.513
+        },
+        {
+          "w": "changed",
+          "start": 26.583,
+          "end": 27.001
+        },
+        {
+          "w": "shape.",
+          "start": 27.071,
+          "end": 27.512
+        },
+        {
+          "w": "Into",
+          "start": 27.837,
+          "end": 28.081
+        },
+        {
+          "w": "a",
+          "start": 28.15,
+          "end": 28.174
+        },
+        {
+          "w": "gallows.",
+          "start": 28.232,
+          "end": 28.917
+        }
+      ]
+    },
+    {
+      "beat": "cellar",
+      "text": "It tripped me on the cellar stairs. I raised an axe at it. My wife stopped my hand... and I killed her instead.",
+      "start": 29.02,
+      "end": 36.8,
+      "words": [
+        {
+          "w": "It",
+          "start": 29.02,
+          "end": 29.172
+        },
+        {
+          "w": "tripped",
+          "start": 29.194,
+          "end": 29.465
+        },
+        {
+          "w": "me",
+          "start": 29.52,
+          "end": 29.585
+        },
+        {
+          "w": "on",
+          "start": 29.65,
+          "end": 29.737
+        },
+        {
+          "w": "the",
+          "start": 29.769,
+          "end": 29.835
+        },
+        {
+          "w": "cellar",
+          "start": 29.868,
+          "end": 30.106
+        },
+        {
+          "w": "stairs.",
+          "start": 30.149,
+          "end": 30.747
+        },
+        {
+          "w": "I",
+          "start": 31.225,
+          "end": 31.29
+        },
+        {
+          "w": "raised",
+          "start": 31.399,
+          "end": 31.659
+        },
+        {
+          "w": "an",
+          "start": 31.692,
+          "end": 31.757
+        },
+        {
+          "w": "axe",
+          "start": 31.833,
+          "end": 32.094
+        },
+        {
+          "w": "at",
+          "start": 32.126,
+          "end": 32.224
+        },
+        {
+          "w": "it.",
+          "start": 32.278,
+          "end": 32.528
+        },
+        {
+          "w": "My",
+          "start": 32.886,
+          "end": 33.016
+        },
+        {
+          "w": "wife",
+          "start": 33.082,
+          "end": 33.332
+        },
+        {
+          "w": "stopped",
+          "start": 33.364,
+          "end": 33.68
+        },
+        {
+          "w": "my",
+          "start": 33.734,
+          "end": 33.831
+        },
+        {
+          "w": "hand...",
+          "start": 33.907,
+          "end": 34.396
+        },
+        {
+          "w": "and",
+          "start": 34.7,
+          "end": 34.83
+        },
+        {
+          "w": "I",
+          "start": 34.907,
+          "end": 34.929
+        },
+        {
+          "w": "killed",
+          "start": 35.037,
+          "end": 35.276
+        },
+        {
+          "w": "her",
+          "start": 35.33,
+          "end": 35.417
+        },
+        {
+          "w": "instead.",
+          "start": 35.471,
+          "end": 36.797
+        }
+      ]
+    },
+    {
+      "beat": "wall",
+      "text": "I hid her behind new bricks in the cellar wall. The cat was gone. I slept soundly.",
+      "start": 36.89,
+      "end": 42.6,
+      "words": [
+        {
+          "w": "I",
+          "start": 36.89,
+          "end": 37.002
+        },
+        {
+          "w": "hid",
+          "start": 37.091,
+          "end": 37.214
+        },
+        {
+          "w": "her",
+          "start": 37.258,
+          "end": 37.325
+        },
+        {
+          "w": "behind",
+          "start": 37.37,
+          "end": 37.638
+        },
+        {
+          "w": "new",
+          "start": 37.749,
+          "end": 37.894
+        },
+        {
+          "w": "bricks",
+          "start": 37.95,
+          "end": 38.218
+        },
+        {
+          "w": "in",
+          "start": 38.251,
+          "end": 38.318
+        },
+        {
+          "w": "the",
+          "start": 38.364,
+          "end": 38.43
+        },
+        {
+          "w": "cellar",
+          "start": 38.452,
+          "end": 38.709
+        },
+        {
+          "w": "wall.",
+          "start": 38.764,
+          "end": 39.211
+        },
+        {
+          "w": "The",
+          "start": 39.524,
+          "end": 39.635
+        },
+        {
+          "w": "cat",
+          "start": 39.679,
+          "end": 39.892
+        },
+        {
+          "w": "was",
+          "start": 39.948,
+          "end": 40.049
+        },
+        {
+          "w": "gone.",
+          "start": 40.104,
+          "end": 40.55
+        },
+        {
+          "w": "I",
+          "start": 41.041,
+          "end": 41.097
+        },
+        {
+          "w": "slept",
+          "start": 41.187,
+          "end": 41.465
+        },
+        {
+          "w": "soundly.",
+          "start": 41.521,
+          "end": 42.603
+        }
+      ]
+    },
+    {
+      "beat": "police",
+      "text": "Four days later, the police searched. Nothing. As they left, I tapped the wall.",
+      "start": 42.69,
+      "end": 47.52,
+      "words": [
+        {
+          "w": "Four",
+          "start": 42.69,
+          "end": 42.952
+        },
+        {
+          "w": "days",
+          "start": 42.997,
+          "end": 43.18
+        },
+        {
+          "w": "later,",
+          "start": 43.237,
+          "end": 43.555
+        },
+        {
+          "w": "the",
+          "start": 43.59,
+          "end": 43.658
+        },
+        {
+          "w": "police",
+          "start": 43.693,
+          "end": 43.989
+        },
+        {
+          "w": "searched.",
+          "start": 44.022,
+          "end": 44.593
+        },
+        {
+          "w": "Nothing.",
+          "start": 44.741,
+          "end": 45.242
+        },
+        {
+          "w": "As",
+          "start": 45.675,
+          "end": 45.834
+        },
+        {
+          "w": "they",
+          "start": 45.891,
+          "end": 46.006
+        },
+        {
+          "w": "left,",
+          "start": 46.062,
+          "end": 46.347
+        },
+        {
+          "w": "I",
+          "start": 46.37,
+          "end": 46.404
+        },
+        {
+          "w": "tapped",
+          "start": 46.473,
+          "end": 46.735
+        },
+        {
+          "w": "the",
+          "start": 46.757,
+          "end": 46.825
+        },
+        {
+          "w": "wall.",
+          "start": 46.859,
+          "end": 47.52
+        }
+      ]
+    },
+    {
+      "beat": "cry",
+      "text": "A cry answered from inside the wall.",
+      "start": 47.61,
+      "end": 49.88,
+      "words": [
+        {
+          "w": "A",
+          "start": 47.61,
+          "end": 47.703
+        },
+        {
+          "w": "cry",
+          "start": 47.773,
+          "end": 48.109
+        },
+        {
+          "w": "answered",
+          "start": 48.19,
+          "end": 48.527
+        },
+        {
+          "w": "from",
+          "start": 48.55,
+          "end": 48.655
+        },
+        {
+          "w": "inside",
+          "start": 48.713,
+          "end": 49.073
+        },
+        {
+          "w": "the",
+          "start": 49.096,
+          "end": 49.166
+        },
+        {
+          "w": "wall.",
+          "start": 49.201,
+          "end": 49.886
+        }
+      ]
+    },
+    {
+      "beat": "outro",
+      "text": "They tore down the bricks. On her head sat the cat. I had walled it in with her.",
+      "start": 50.23,
+      "end": 55.46,
+      "words": [
+        {
+          "w": "They",
+          "start": 50.23,
+          "end": 50.421
+        },
+        {
+          "w": "tore",
+          "start": 50.478,
+          "end": 50.704
+        },
+        {
+          "w": "down",
+          "start": 50.749,
+          "end": 50.918
+        },
+        {
+          "w": "the",
+          "start": 50.964,
+          "end": 51.031
+        },
+        {
+          "w": "bricks.",
+          "start": 51.065,
+          "end": 51.573
+        },
+        {
+          "w": "On",
+          "start": 51.72,
+          "end": 51.889
+        },
+        {
+          "w": "her",
+          "start": 51.956,
+          "end": 52.058
+        },
+        {
+          "w": "head",
+          "start": 52.137,
+          "end": 52.317
+        },
+        {
+          "w": "sat",
+          "start": 52.374,
+          "end": 52.543
+        },
+        {
+          "w": "the",
+          "start": 52.587,
+          "end": 52.656
+        },
+        {
+          "w": "cat.",
+          "start": 52.701,
+          "end": 53.152
+        },
+        {
+          "w": "I",
+          "start": 53.649,
+          "end": 53.716
+        },
+        {
+          "w": "had",
+          "start": 53.806,
+          "end": 53.908
+        },
+        {
+          "w": "walled",
+          "start": 53.964,
+          "end": 54.212
+        },
+        {
+          "w": "it",
+          "start": 54.246,
+          "end": 54.325
+        },
+        {
+          "w": "in",
+          "start": 54.381,
+          "end": 54.449
+        },
+        {
+          "w": "with",
+          "start": 54.495,
+          "end": 54.642
+        },
+        {
+          "w": "her.",
+          "start": 54.686,
+          "end": 55.465
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "I walled her up in the cellar. The police found nothing. Then something behind the wall began to scream.",
+      "start": 55.56,
+      "end": 61.78,
+      "words": [
+        {
+          "w": "I",
+          "start": 55.56,
+          "end": 55.618
+        },
+        {
+          "w": "walled",
+          "start": 55.734,
+          "end": 56.001
+        },
+        {
+          "w": "her",
+          "start": 56.036,
+          "end": 56.117
+        },
+        {
+          "w": "up",
+          "start": 56.175,
+          "end": 56.268
+        },
+        {
+          "w": "in",
+          "start": 56.315,
+          "end": 56.384
+        },
+        {
+          "w": "the",
+          "start": 56.431,
+          "end": 56.5
+        },
+        {
+          "w": "cellar.",
+          "start": 56.535,
+          "end": 57.011
+        },
+        {
+          "w": "The",
+          "start": 57.394,
+          "end": 57.51
+        },
+        {
+          "w": "police",
+          "start": 57.557,
+          "end": 57.87
+        },
+        {
+          "w": "found",
+          "start": 57.917,
+          "end": 58.137
+        },
+        {
+          "w": "nothing.",
+          "start": 58.207,
+          "end": 58.753
+        },
+        {
+          "w": "Then",
+          "start": 59.264,
+          "end": 59.461
+        },
+        {
+          "w": "something",
+          "start": 59.542,
+          "end": 59.867
+        },
+        {
+          "w": "behind",
+          "start": 59.925,
+          "end": 60.216
+        },
+        {
+          "w": "the",
+          "start": 60.25,
+          "end": 60.32
+        },
+        {
+          "w": "wall",
+          "start": 60.355,
+          "end": 60.576
+        },
+        {
+          "w": "began",
+          "start": 60.634,
+          "end": 60.877
+        },
+        {
+          "w": "to",
+          "start": 60.924,
+          "end": 60.97
+        },
+        {
+          "w": "scream.",
+          "start": 61.04,
+          "end": 61.783
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

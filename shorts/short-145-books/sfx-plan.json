@@ -1,0 +1,158 @@
+{
+  "master": "remotion/out/Short145Books-voiced.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "remotion/out/Short145Books-voiced.mp4",
+    "out": "shorts/short-145-books/output/short145books-sfx.mp4",
+    "end_s": 63.2,
+    "duck": true
+  },
+  "note": "FP #126 books vs library: $40 vs $0 cards, new release buy chips, $40/mo -> $480/yr, pause, $4,800 count-up, library chips, fine print +$2,400, action.",
+  "events": [
+    {
+      "at_s": 0.4,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -19,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 1.0,
+      "sfx_id": "impact-soft",
+      "gain_db": -17,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 2.35,
+      "sfx_id": "pop-reveal",
+      "gain_db": -18,
+      "cue": "pop-reveal"
+    },
+    {
+      "at_s": 3.75,
+      "sfx_id": "pop-reveal",
+      "gain_db": -18,
+      "cue": "pop-reveal"
+    },
+    {
+      "at_s": 7.6,
+      "sfx_id": "pop-reveal",
+      "gain_db": -19,
+      "cue": "pop-reveal"
+    },
+    {
+      "at_s": 8.8,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -17,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 9.8,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 14.1,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 15.8,
+      "sfx_id": "impact-soft",
+      "gain_db": -18,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 18.0,
+      "sfx_id": "impact-soft",
+      "gain_db": -17,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 20.4,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -20,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 26.35,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -15,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 30.65,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -20,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 32.5,
+      "sfx_id": "chime-reward",
+      "gain_db": -21,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 36.9,
+      "sfx_id": "chime-reward",
+      "gain_db": -20,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 39.65,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 41.4,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 43.85,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 47.85,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 51.5,
+      "sfx_id": "chime-reward",
+      "gain_db": -18,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 54.05,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -20,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 55.2,
+      "sfx_id": "chime-reward",
+      "gain_db": -19,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 57.35,
+      "sfx_id": "pop-reveal",
+      "gain_db": -19,
+      "cue": "pop-reveal"
+    },
+    {
+      "at_s": 59.65,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -20,
+      "cue": "whoosh-reverse"
+    }
+  ]
+}

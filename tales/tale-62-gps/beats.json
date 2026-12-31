@@ -1,0 +1,858 @@
+{
+  "id": "tale-62-gps",
+  "title": "Turn Left (ORIGINAL GPS horror)",
+  "composition": "Tale62Gps",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.1
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "ORIGINAL Candlelit device-horror story (no brands): a car navigation screen insists on a left turn into woods where no road exists.",
+  "style": "bright dusk highway + glowing nav screen 'TURN LEFT 400 ft' at frame 0; dashboard, map pin 'HOME' in the trees, driveway, back seat leaves; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "My car's GPS said, in four hundred feet, turn left. There was no road there. Only trees.",
+      "start": 0.4,
+      "end": 7.26,
+      "words": [
+        {
+          "w": "My",
+          "start": 0.4,
+          "end": 0.597
+        },
+        {
+          "w": "car's",
+          "start": 0.667,
+          "end": 0.946
+        },
+        {
+          "w": "GPS",
+          "start": 1.027,
+          "end": 1.573
+        },
+        {
+          "w": "said,",
+          "start": 1.724,
+          "end": 2.014
+        },
+        {
+          "w": "in",
+          "start": 2.037,
+          "end": 2.107
+        },
+        {
+          "w": "four",
+          "start": 2.176,
+          "end": 2.374
+        },
+        {
+          "w": "hundred",
+          "start": 2.42,
+          "end": 2.687
+        },
+        {
+          "w": "feet,",
+          "start": 2.734,
+          "end": 3.047
+        },
+        {
+          "w": "turn",
+          "start": 3.094,
+          "end": 3.349
+        },
+        {
+          "w": "left.",
+          "start": 3.43,
+          "end": 3.895
+        },
+        {
+          "w": "There",
+          "start": 4.498,
+          "end": 4.672
+        },
+        {
+          "w": "was",
+          "start": 4.696,
+          "end": 4.777
+        },
+        {
+          "w": "no",
+          "start": 4.835,
+          "end": 4.928
+        },
+        {
+          "w": "road",
+          "start": 5.021,
+          "end": 5.241
+        },
+        {
+          "w": "there.",
+          "start": 5.288,
+          "end": 5.648
+        },
+        {
+          "w": "Only",
+          "start": 5.775,
+          "end": 6.019
+        },
+        {
+          "w": "trees.",
+          "start": 6.077,
+          "end": 7.273
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Late at night, on the county highway. The same road I've driven for ten years.",
+      "start": 7.92,
+      "end": 12.61,
+      "words": [
+        {
+          "w": "Late",
+          "start": 7.92,
+          "end": 8.187
+        },
+        {
+          "w": "at",
+          "start": 8.21,
+          "end": 8.28
+        },
+        {
+          "w": "night,",
+          "start": 8.326,
+          "end": 8.617
+        },
+        {
+          "w": "on",
+          "start": 8.651,
+          "end": 8.768
+        },
+        {
+          "w": "the",
+          "start": 8.802,
+          "end": 8.872
+        },
+        {
+          "w": "county",
+          "start": 8.918,
+          "end": 9.22
+        },
+        {
+          "w": "highway.",
+          "start": 9.29,
+          "end": 9.847
+        },
+        {
+          "w": "The",
+          "start": 10.126,
+          "end": 10.242
+        },
+        {
+          "w": "same",
+          "start": 10.3,
+          "end": 10.521
+        },
+        {
+          "w": "road",
+          "start": 10.567,
+          "end": 10.788
+        },
+        {
+          "w": "I've",
+          "start": 10.822,
+          "end": 10.962
+        },
+        {
+          "w": "driven",
+          "start": 10.985,
+          "end": 11.24
+        },
+        {
+          "w": "for",
+          "start": 11.287,
+          "end": 11.38
+        },
+        {
+          "w": "ten",
+          "start": 11.426,
+          "end": 11.612
+        },
+        {
+          "w": "years.",
+          "start": 11.682,
+          "end": 12.61
+        }
+      ]
+    },
+    {
+      "beat": "recalc",
+      "text": "I ignored it. Recalculating. In four hundred feet, turn left. Again. And again.",
+      "start": 13.25,
+      "end": 19.89,
+      "words": [
+        {
+          "w": "I",
+          "start": 13.25,
+          "end": 13.32
+        },
+        {
+          "w": "ignored",
+          "start": 13.413,
+          "end": 13.772
+        },
+        {
+          "w": "it.",
+          "start": 13.819,
+          "end": 14.098
+        },
+        {
+          "w": "Recalculating.",
+          "start": 14.481,
+          "end": 15.491
+        },
+        {
+          "w": "In",
+          "start": 15.607,
+          "end": 15.746
+        },
+        {
+          "w": "four",
+          "start": 15.816,
+          "end": 16.002
+        },
+        {
+          "w": "hundred",
+          "start": 16.036,
+          "end": 16.292
+        },
+        {
+          "w": "feet,",
+          "start": 16.338,
+          "end": 16.675
+        },
+        {
+          "w": "turn",
+          "start": 16.791,
+          "end": 17.058
+        },
+        {
+          "w": "left.",
+          "start": 17.128,
+          "end": 17.546
+        },
+        {
+          "w": "Again.",
+          "start": 17.72,
+          "end": 18.254
+        },
+        {
+          "w": "And",
+          "start": 18.533,
+          "end": 18.695
+        },
+        {
+          "w": "again.",
+          "start": 18.753,
+          "end": 19.891
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. Your GPS keeps sending you somewhere that isn't there. Do you turn?",
+      "start": 20.54,
+      "end": 25.92,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.54,
+          "end": 21.179
+        },
+        {
+          "w": "Your",
+          "start": 21.388,
+          "end": 21.573
+        },
+        {
+          "w": "GPS",
+          "start": 21.631,
+          "end": 22.084
+        },
+        {
+          "w": "keeps",
+          "start": 22.165,
+          "end": 22.398
+        },
+        {
+          "w": "sending",
+          "start": 22.421,
+          "end": 22.711
+        },
+        {
+          "w": "you",
+          "start": 22.758,
+          "end": 22.827
+        },
+        {
+          "w": "somewhere",
+          "start": 22.885,
+          "end": 23.187
+        },
+        {
+          "w": "that",
+          "start": 23.222,
+          "end": 23.326
+        },
+        {
+          "w": "isn't",
+          "start": 23.373,
+          "end": 23.582
+        },
+        {
+          "w": "there.",
+          "start": 23.617,
+          "end": 24.116
+        },
+        {
+          "w": "Do",
+          "start": 24.627,
+          "end": 24.731
+        },
+        {
+          "w": "you",
+          "start": 24.801,
+          "end": 24.894
+        },
+        {
+          "w": "turn?",
+          "start": 24.952,
+          "end": 25.927
+        }
+      ]
+    },
+    {
+      "beat": "map",
+      "text": "On the screen, a gray road led into the woods. At the end, a pin labeled, home.",
+      "start": 26.57,
+      "end": 32.18,
+      "words": [
+        {
+          "w": "On",
+          "start": 26.57,
+          "end": 26.733
+        },
+        {
+          "w": "the",
+          "start": 26.767,
+          "end": 26.837
+        },
+        {
+          "w": "screen,",
+          "start": 26.883,
+          "end": 27.29
+        },
+        {
+          "w": "a",
+          "start": 27.325,
+          "end": 27.359
+        },
+        {
+          "w": "gray",
+          "start": 27.429,
+          "end": 27.65
+        },
+        {
+          "w": "road",
+          "start": 27.731,
+          "end": 27.998
+        },
+        {
+          "w": "led",
+          "start": 28.068,
+          "end": 28.23
+        },
+        {
+          "w": "into",
+          "start": 28.277,
+          "end": 28.416
+        },
+        {
+          "w": "the",
+          "start": 28.474,
+          "end": 28.544
+        },
+        {
+          "w": "woods.",
+          "start": 28.579,
+          "end": 29.089
+        },
+        {
+          "w": "At",
+          "start": 29.531,
+          "end": 29.681
+        },
+        {
+          "w": "the",
+          "start": 29.716,
+          "end": 29.786
+        },
+        {
+          "w": "end,",
+          "start": 29.856,
+          "end": 30.111
+        },
+        {
+          "w": "a",
+          "start": 30.146,
+          "end": 30.192
+        },
+        {
+          "w": "pin",
+          "start": 30.274,
+          "end": 30.494
+        },
+        {
+          "w": "labeled,",
+          "start": 30.587,
+          "end": 30.993
+        },
+        {
+          "w": "home.",
+          "start": 31.04,
+          "end": 32.189
+        }
+      ]
+    },
+    {
+      "beat": "past",
+      "text": "I drove past. The voice got softer. Closer. Please, turn left.",
+      "start": 32.84,
+      "end": 38.46,
+      "words": [
+        {
+          "w": "I",
+          "start": 32.84,
+          "end": 32.91
+        },
+        {
+          "w": "drove",
+          "start": 32.979,
+          "end": 33.235
+        },
+        {
+          "w": "past.",
+          "start": 33.281,
+          "end": 33.838
+        },
+        {
+          "w": "The",
+          "start": 34.013,
+          "end": 34.129
+        },
+        {
+          "w": "voice",
+          "start": 34.175,
+          "end": 34.396
+        },
+        {
+          "w": "got",
+          "start": 34.431,
+          "end": 34.581
+        },
+        {
+          "w": "softer.",
+          "start": 34.628,
+          "end": 35.22
+        },
+        {
+          "w": "Closer.",
+          "start": 35.336,
+          "end": 36.01
+        },
+        {
+          "w": "Please,",
+          "start": 36.706,
+          "end": 37.089
+        },
+        {
+          "w": "turn",
+          "start": 37.112,
+          "end": 37.356
+        },
+        {
+          "w": "left.",
+          "start": 37.426,
+          "end": 38.459
+        }
+      ]
+    },
+    {
+      "beat": "drive",
+      "text": "I made it home and shut off the engine. The screen stayed on.",
+      "start": 39.11,
+      "end": 42.49,
+      "words": [
+        {
+          "w": "I",
+          "start": 39.11,
+          "end": 39.203
+        },
+        {
+          "w": "made",
+          "start": 39.296,
+          "end": 39.47
+        },
+        {
+          "w": "it",
+          "start": 39.505,
+          "end": 39.574
+        },
+        {
+          "w": "home",
+          "start": 39.621,
+          "end": 39.818
+        },
+        {
+          "w": "and",
+          "start": 39.853,
+          "end": 39.923
+        },
+        {
+          "w": "shut",
+          "start": 39.969,
+          "end": 40.155
+        },
+        {
+          "w": "off",
+          "start": 40.19,
+          "end": 40.294
+        },
+        {
+          "w": "the",
+          "start": 40.329,
+          "end": 40.399
+        },
+        {
+          "w": "engine.",
+          "start": 40.48,
+          "end": 40.944
+        },
+        {
+          "w": "The",
+          "start": 41.06,
+          "end": 41.177
+        },
+        {
+          "w": "screen",
+          "start": 41.223,
+          "end": 41.536
+        },
+        {
+          "w": "stayed",
+          "start": 41.618,
+          "end": 41.896
+        },
+        {
+          "w": "on.",
+          "start": 41.966,
+          "end": 42.5
+        }
+      ]
+    },
+    {
+      "beat": "arrived",
+      "text": "It said, you have arrived. Then a new route appeared. From my driveway, back to the trees.",
+      "start": 43.13,
+      "end": 49.86,
+      "words": [
+        {
+          "w": "It",
+          "start": 43.13,
+          "end": 43.304
+        },
+        {
+          "w": "said,",
+          "start": 43.351,
+          "end": 43.687
+        },
+        {
+          "w": "you",
+          "start": 43.896,
+          "end": 44.012
+        },
+        {
+          "w": "have",
+          "start": 44.07,
+          "end": 44.198
+        },
+        {
+          "w": "arrived.",
+          "start": 44.221,
+          "end": 44.86
+        },
+        {
+          "w": "Then",
+          "start": 45.301,
+          "end": 45.498
+        },
+        {
+          "w": "a",
+          "start": 45.545,
+          "end": 45.568
+        },
+        {
+          "w": "new",
+          "start": 45.649,
+          "end": 45.8
+        },
+        {
+          "w": "route",
+          "start": 45.87,
+          "end": 46.114
+        },
+        {
+          "w": "appeared.",
+          "start": 46.137,
+          "end": 46.659
+        },
+        {
+          "w": "From",
+          "start": 47.101,
+          "end": 47.298
+        },
+        {
+          "w": "my",
+          "start": 47.356,
+          "end": 47.449
+        },
+        {
+          "w": "driveway,",
+          "start": 47.519,
+          "end": 48.192
+        },
+        {
+          "w": "back",
+          "start": 48.285,
+          "end": 48.505
+        },
+        {
+          "w": "to",
+          "start": 48.552,
+          "end": 48.622
+        },
+        {
+          "w": "the",
+          "start": 48.691,
+          "end": 48.761
+        },
+        {
+          "w": "trees.",
+          "start": 48.807,
+          "end": 49.864
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "Behind me, the back door clicked shut. On the floor, wet leaves. Whatever waited at the end of that road had gotten a ride.",
+      "start": 50.5,
+      "end": 58.11,
+      "words": [
+        {
+          "w": "Behind",
+          "start": 50.5,
+          "end": 50.906
+        },
+        {
+          "w": "me,",
+          "start": 50.976,
+          "end": 51.162
+        },
+        {
+          "w": "the",
+          "start": 51.208,
+          "end": 51.301
+        },
+        {
+          "w": "back",
+          "start": 51.348,
+          "end": 51.533
+        },
+        {
+          "w": "door",
+          "start": 51.58,
+          "end": 51.789
+        },
+        {
+          "w": "clicked",
+          "start": 51.858,
+          "end": 52.16
+        },
+        {
+          "w": "shut.",
+          "start": 52.207,
+          "end": 52.671
+        },
+        {
+          "w": "On",
+          "start": 52.996,
+          "end": 53.135
+        },
+        {
+          "w": "the",
+          "start": 53.17,
+          "end": 53.24
+        },
+        {
+          "w": "floor,",
+          "start": 53.286,
+          "end": 53.646
+        },
+        {
+          "w": "wet",
+          "start": 53.693,
+          "end": 53.925
+        },
+        {
+          "w": "leaves.",
+          "start": 53.995,
+          "end": 54.529
+        },
+        {
+          "w": "Whatever",
+          "start": 54.738,
+          "end": 55.109
+        },
+        {
+          "w": "waited",
+          "start": 55.179,
+          "end": 55.504
+        },
+        {
+          "w": "at",
+          "start": 55.539,
+          "end": 55.608
+        },
+        {
+          "w": "the",
+          "start": 55.643,
+          "end": 55.713
+        },
+        {
+          "w": "end",
+          "start": 55.783,
+          "end": 55.922
+        },
+        {
+          "w": "of",
+          "start": 55.98,
+          "end": 56.026
+        },
+        {
+          "w": "that",
+          "start": 56.073,
+          "end": 56.212
+        },
+        {
+          "w": "road",
+          "start": 56.293,
+          "end": 56.549
+        },
+        {
+          "w": "had",
+          "start": 56.595,
+          "end": 56.677
+        },
+        {
+          "w": "gotten",
+          "start": 56.723,
+          "end": 56.944
+        },
+        {
+          "w": "a",
+          "start": 56.99,
+          "end": 57.013
+        },
+        {
+          "w": "ride.",
+          "start": 57.094,
+          "end": 58.116
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Now every night, my car whispers, in four hundred feet, turn left.",
+      "start": 58.75,
+      "end": 62.96,
+      "words": [
+        {
+          "w": "Now",
+          "start": 58.75,
+          "end": 59.029
+        },
+        {
+          "w": "every",
+          "start": 59.11,
+          "end": 59.33
+        },
+        {
+          "w": "night,",
+          "start": 59.389,
+          "end": 59.632
+        },
+        {
+          "w": "my",
+          "start": 59.679,
+          "end": 59.772
+        },
+        {
+          "w": "car",
+          "start": 59.841,
+          "end": 60.062
+        },
+        {
+          "w": "whispers,",
+          "start": 60.12,
+          "end": 60.608
+        },
+        {
+          "w": "in",
+          "start": 60.642,
+          "end": 60.782
+        },
+        {
+          "w": "four",
+          "start": 60.851,
+          "end": 61.037
+        },
+        {
+          "w": "hundred",
+          "start": 61.072,
+          "end": 61.327
+        },
+        {
+          "w": "feet,",
+          "start": 61.385,
+          "end": 61.769
+        },
+        {
+          "w": "turn",
+          "start": 61.943,
+          "end": 62.21
+        },
+        {
+          "w": "left.",
+          "start": 62.279,
+          "end": 62.976
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

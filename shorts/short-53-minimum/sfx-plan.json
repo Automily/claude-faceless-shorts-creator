@@ -1,0 +1,182 @@
+{
+ "master": "remotion/out/Short53Minimum-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Short53Minimum-voiced.mp4",
+  "out": "shorts/short-53-minimum/output/short-53-sfx.mp4",
+  "end_s": 65.5,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.3,
+   "sfx_id": "impact-soft",
+   "gain_db": -10,
+   "cue": "hook"
+  },
+  {
+   "at_s": 1.0,
+   "sfx_id": "page-flip",
+   "gain_db": -10,
+   "cue": "statement"
+  },
+  {
+   "at_s": 2.1,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -10,
+   "cue": "minimum"
+  },
+  {
+   "at_s": 4.7,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -8,
+   "cue": "paid"
+  },
+  {
+   "at_s": 8.2,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "19.5 years"
+  },
+  {
+   "at_s": 10.0,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -10,
+   "cue": "owe"
+  },
+  {
+   "at_s": 11.6,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -10,
+   "cue": "apr"
+  },
+  {
+   "at_s": 13.3,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -10,
+   "cue": "1%"
+  },
+  {
+   "at_s": 15.1,
+   "sfx_id": "pop-reveal",
+   "gain_db": -10,
+   "cue": "interest"
+  },
+  {
+   "at_s": 17.4,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "chart"
+  },
+  {
+   "at_s": 19.5,
+   "sfx_id": "sparkle-soft",
+   "gain_db": -16,
+   "cue": "shrinks"
+  },
+  {
+   "at_s": 21.0,
+   "sfx_id": "chime-reward",
+   "gain_db": -14,
+   "cue": "progress"
+  },
+  {
+   "at_s": 23.35,
+   "sfx_id": "stamp-hit",
+   "gain_db": -6,
+   "cue": "trap"
+  },
+  {
+   "at_s": 24.7,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 26.8,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 28.5,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 30.7,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "13887"
+  },
+  {
+   "at_s": 35.5,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -8,
+   "cue": "interest"
+  },
+  {
+   "at_s": 39.5,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -8,
+   "cue": "payments"
+  },
+  {
+   "at_s": 41.2,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -12,
+   "cue": "years"
+  },
+  {
+   "at_s": 44.0,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -10,
+   "cue": "fix"
+  },
+  {
+   "at_s": 46.0,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -12,
+   "cue": "keep paying"
+  },
+  {
+   "at_s": 49.2,
+   "sfx_id": "launch-thump",
+   "gain_db": -10,
+   "cue": "done"
+  },
+  {
+   "at_s": 52.4,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -8,
+   "cue": "3322"
+  },
+  {
+   "at_s": 53.7,
+   "sfx_id": "chime-reward",
+   "gain_db": -8,
+   "cue": "keep 5565"
+  },
+  {
+   "at_s": 56.4,
+   "sfx_id": "stamp-hit",
+   "gain_db": -10,
+   "cue": "bank's plan"
+  },
+  {
+   "at_s": 61.2,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "outro"
+  },
+  {
+   "at_s": 64.1,
+   "sfx_id": "riser-soft",
+   "gain_db": -16,
+   "cue": "loop"
+  }
+ ]
+}

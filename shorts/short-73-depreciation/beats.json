@@ -1,0 +1,865 @@
+{
+  "id": "short-73-depreciation",
+  "title": "New car depreciation",
+  "composition": "Short73Depreciation",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 61.6
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "price": "$40,000 illustrative",
+    "year1": "~20% first-year depreciation (commonly cited, e.g. Carfax/Kelley Blue Book estimates; varies by model) = $8,000 -> $32,000",
+    "daily": "8000/365 = $21.92/day",
+    "caveat": "varies widely by model; depreciation rate slows with age"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You drive your brand-new forty-thousand-dollar car off the lot. A year later, it's worth about thirty-two thousand. You didn't crash it. It just got older.",
+      "start": 0.4,
+      "end": 10.38,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.539
+        },
+        {
+          "w": "drive",
+          "start": 0.609,
+          "end": 0.864
+        },
+        {
+          "w": "your",
+          "start": 0.899,
+          "end": 1.015
+        },
+        {
+          "w": "brand-new",
+          "start": 1.062,
+          "end": 1.619
+        },
+        {
+          "w": "forty-thousand-dollar",
+          "start": 1.712,
+          "end": 2.606
+        },
+        {
+          "w": "car",
+          "start": 2.664,
+          "end": 2.919
+        },
+        {
+          "w": "off",
+          "start": 2.977,
+          "end": 3.128
+        },
+        {
+          "w": "the",
+          "start": 3.175,
+          "end": 3.244
+        },
+        {
+          "w": "lot.",
+          "start": 3.314,
+          "end": 3.755
+        },
+        {
+          "w": "A",
+          "start": 4.452,
+          "end": 4.568
+        },
+        {
+          "w": "year",
+          "start": 4.684,
+          "end": 4.835
+        },
+        {
+          "w": "later,",
+          "start": 4.893,
+          "end": 5.172
+        },
+        {
+          "w": "it's",
+          "start": 5.323,
+          "end": 5.497
+        },
+        {
+          "w": "worth",
+          "start": 5.52,
+          "end": 5.683
+        },
+        {
+          "w": "about",
+          "start": 5.717,
+          "end": 5.88
+        },
+        {
+          "w": "thirty-two",
+          "start": 5.915,
+          "end": 6.333
+        },
+        {
+          "w": "thousand.",
+          "start": 6.402,
+          "end": 6.936
+        },
+        {
+          "w": "You",
+          "start": 7.54,
+          "end": 7.645
+        },
+        {
+          "w": "didn't",
+          "start": 7.691,
+          "end": 7.888
+        },
+        {
+          "w": "crash",
+          "start": 7.923,
+          "end": 8.225
+        },
+        {
+          "w": "it.",
+          "start": 8.272,
+          "end": 8.469
+        },
+        {
+          "w": "It",
+          "start": 8.794,
+          "end": 8.91
+        },
+        {
+          "w": "just",
+          "start": 8.957,
+          "end": 9.096
+        },
+        {
+          "w": "got",
+          "start": 9.131,
+          "end": 9.27
+        },
+        {
+          "w": "older.",
+          "start": 9.316,
+          "end": 10.385
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "New cars often lose around twenty percent of their value in the first year. That's eight thousand dollars. About twenty-two dollars a day, parked in your driveway.",
+      "start": 10.98,
+      "end": 18.96,
+      "words": [
+        {
+          "w": "New",
+          "start": 10.98,
+          "end": 11.212
+        },
+        {
+          "w": "cars",
+          "start": 11.27,
+          "end": 11.572
+        },
+        {
+          "w": "often",
+          "start": 11.642,
+          "end": 11.874
+        },
+        {
+          "w": "lose",
+          "start": 11.92,
+          "end": 12.095
+        },
+        {
+          "w": "around",
+          "start": 12.118,
+          "end": 12.35
+        },
+        {
+          "w": "twenty",
+          "start": 12.408,
+          "end": 12.663
+        },
+        {
+          "w": "percent",
+          "start": 12.698,
+          "end": 12.942
+        },
+        {
+          "w": "of",
+          "start": 12.965,
+          "end": 13.012
+        },
+        {
+          "w": "their",
+          "start": 13.035,
+          "end": 13.163
+        },
+        {
+          "w": "value",
+          "start": 13.209,
+          "end": 13.441
+        },
+        {
+          "w": "in",
+          "start": 13.476,
+          "end": 13.523
+        },
+        {
+          "w": "the",
+          "start": 13.546,
+          "end": 13.615
+        },
+        {
+          "w": "first",
+          "start": 13.65,
+          "end": 13.871
+        },
+        {
+          "w": "year.",
+          "start": 13.917,
+          "end": 14.219
+        },
+        {
+          "w": "That's",
+          "start": 14.393,
+          "end": 14.602
+        },
+        {
+          "w": "eight",
+          "start": 14.649,
+          "end": 14.823
+        },
+        {
+          "w": "thousand",
+          "start": 14.846,
+          "end": 15.136
+        },
+        {
+          "w": "dollars.",
+          "start": 15.183,
+          "end": 15.67
+        },
+        {
+          "w": "About",
+          "start": 15.798,
+          "end": 16.088
+        },
+        {
+          "w": "twenty-two",
+          "start": 16.135,
+          "end": 16.588
+        },
+        {
+          "w": "dollars",
+          "start": 16.646,
+          "end": 16.936
+        },
+        {
+          "w": "a",
+          "start": 16.971,
+          "end": 16.994
+        },
+        {
+          "w": "day,",
+          "start": 17.04,
+          "end": 17.226
+        },
+        {
+          "w": "parked",
+          "start": 17.273,
+          "end": 17.528
+        },
+        {
+          "w": "in",
+          "start": 17.551,
+          "end": 17.598
+        },
+        {
+          "w": "your",
+          "start": 17.633,
+          "end": 17.737
+        },
+        {
+          "w": "driveway.",
+          "start": 17.772,
+          "end": 18.968
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "But that new car smell felt worth it.",
+      "start": 19.5,
+      "end": 21.77,
+      "words": [
+        {
+          "w": "But",
+          "start": 19.5,
+          "end": 19.663
+        },
+        {
+          "w": "that",
+          "start": 19.697,
+          "end": 19.837
+        },
+        {
+          "w": "new",
+          "start": 19.906,
+          "end": 20.034
+        },
+        {
+          "w": "car",
+          "start": 20.104,
+          "end": 20.301
+        },
+        {
+          "w": "smell",
+          "start": 20.359,
+          "end": 20.58
+        },
+        {
+          "w": "felt",
+          "start": 20.649,
+          "end": 20.835
+        },
+        {
+          "w": "worth",
+          "start": 20.882,
+          "end": 21.114
+        },
+        {
+          "w": "it.",
+          "start": 21.172,
+          "end": 21.776
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. What if someone else took that first hit?",
+      "start": 22.38,
+      "end": 26.65,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 22.38,
+          "end": 23.053
+        },
+        {
+          "w": "What",
+          "start": 23.866,
+          "end": 24.052
+        },
+        {
+          "w": "if",
+          "start": 24.098,
+          "end": 24.168
+        },
+        {
+          "w": "someone",
+          "start": 24.226,
+          "end": 24.528
+        },
+        {
+          "w": "else",
+          "start": 24.563,
+          "end": 24.725
+        },
+        {
+          "w": "took",
+          "start": 24.76,
+          "end": 24.911
+        },
+        {
+          "w": "that",
+          "start": 24.957,
+          "end": 25.085
+        },
+        {
+          "w": "first",
+          "start": 25.143,
+          "end": 25.399
+        },
+        {
+          "w": "hit?",
+          "start": 25.445,
+          "end": 26.652
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Buy the same model at two or three years old, and a big chunk of that drop has already happened. The first owner paid for it.",
+      "start": 27.24,
+      "end": 34.66,
+      "words": [
+        {
+          "w": "Buy",
+          "start": 27.24,
+          "end": 27.472
+        },
+        {
+          "w": "the",
+          "start": 27.53,
+          "end": 27.6
+        },
+        {
+          "w": "same",
+          "start": 27.658,
+          "end": 27.89
+        },
+        {
+          "w": "model",
+          "start": 27.925,
+          "end": 28.227
+        },
+        {
+          "w": "at",
+          "start": 28.273,
+          "end": 28.355
+        },
+        {
+          "w": "two",
+          "start": 28.401,
+          "end": 28.564
+        },
+        {
+          "w": "or",
+          "start": 28.622,
+          "end": 28.68
+        },
+        {
+          "w": "three",
+          "start": 28.726,
+          "end": 28.947
+        },
+        {
+          "w": "years",
+          "start": 28.981,
+          "end": 29.179
+        },
+        {
+          "w": "old,",
+          "start": 29.237,
+          "end": 29.55
+        },
+        {
+          "w": "and",
+          "start": 29.875,
+          "end": 30.003
+        },
+        {
+          "w": "a",
+          "start": 30.05,
+          "end": 30.073
+        },
+        {
+          "w": "big",
+          "start": 30.119,
+          "end": 30.259
+        },
+        {
+          "w": "chunk",
+          "start": 30.317,
+          "end": 30.526
+        },
+        {
+          "w": "of",
+          "start": 30.56,
+          "end": 30.607
+        },
+        {
+          "w": "that",
+          "start": 30.653,
+          "end": 30.781
+        },
+        {
+          "w": "drop",
+          "start": 30.839,
+          "end": 31.095
+        },
+        {
+          "w": "has",
+          "start": 31.129,
+          "end": 31.222
+        },
+        {
+          "w": "already",
+          "start": 31.28,
+          "end": 31.524
+        },
+        {
+          "w": "happened.",
+          "start": 31.559,
+          "end": 32.058
+        },
+        {
+          "w": "The",
+          "start": 32.441,
+          "end": 32.569
+        },
+        {
+          "w": "first",
+          "start": 32.615,
+          "end": 32.871
+        },
+        {
+          "w": "owner",
+          "start": 32.929,
+          "end": 33.149
+        },
+        {
+          "w": "paid",
+          "start": 33.208,
+          "end": 33.428
+        },
+        {
+          "w": "for",
+          "start": 33.475,
+          "end": 33.614
+        },
+        {
+          "w": "it.",
+          "start": 33.672,
+          "end": 34.67
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "It may even have some factory warranty left, or a certified pre-owned warranty.",
+      "start": 35.21,
+      "end": 40.22,
+      "words": [
+        {
+          "w": "It",
+          "start": 35.21,
+          "end": 35.396
+        },
+        {
+          "w": "may",
+          "start": 35.454,
+          "end": 35.593
+        },
+        {
+          "w": "even",
+          "start": 35.64,
+          "end": 35.825
+        },
+        {
+          "w": "have",
+          "start": 35.883,
+          "end": 36.023
+        },
+        {
+          "w": "some",
+          "start": 36.046,
+          "end": 36.208
+        },
+        {
+          "w": "factory",
+          "start": 36.29,
+          "end": 36.673
+        },
+        {
+          "w": "warranty",
+          "start": 36.731,
+          "end": 37.126
+        },
+        {
+          "w": "left,",
+          "start": 37.207,
+          "end": 37.602
+        },
+        {
+          "w": "or",
+          "start": 37.811,
+          "end": 37.985
+        },
+        {
+          "w": "a",
+          "start": 38.043,
+          "end": 38.078
+        },
+        {
+          "w": "certified",
+          "start": 38.147,
+          "end": 38.67
+        },
+        {
+          "w": "pre-owned",
+          "start": 38.716,
+          "end": 39.088
+        },
+        {
+          "w": "warranty.",
+          "start": 39.123,
+          "end": 40.226
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Here's the fine print. Depreciation varies a lot by model. Some trucks and popular models hold their value much better. Look it up before you buy.",
+      "start": 40.8,
+      "end": 49.25,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 40.8,
+          "end": 41.125
+        },
+        {
+          "w": "the",
+          "start": 41.16,
+          "end": 41.23
+        },
+        {
+          "w": "fine",
+          "start": 41.264,
+          "end": 41.497
+        },
+        {
+          "w": "print.",
+          "start": 41.531,
+          "end": 41.915
+        },
+        {
+          "w": "Depreciation",
+          "start": 42.298,
+          "end": 43.076
+        },
+        {
+          "w": "varies",
+          "start": 43.134,
+          "end": 43.401
+        },
+        {
+          "w": "a",
+          "start": 43.435,
+          "end": 43.459
+        },
+        {
+          "w": "lot",
+          "start": 43.517,
+          "end": 43.668
+        },
+        {
+          "w": "by",
+          "start": 43.714,
+          "end": 43.807
+        },
+        {
+          "w": "model.",
+          "start": 43.877,
+          "end": 44.318
+        },
+        {
+          "w": "Some",
+          "start": 44.596,
+          "end": 44.84
+        },
+        {
+          "w": "trucks",
+          "start": 44.875,
+          "end": 45.131
+        },
+        {
+          "w": "and",
+          "start": 45.165,
+          "end": 45.235
+        },
+        {
+          "w": "popular",
+          "start": 45.281,
+          "end": 45.653
+        },
+        {
+          "w": "models",
+          "start": 45.711,
+          "end": 46.001
+        },
+        {
+          "w": "hold",
+          "start": 46.059,
+          "end": 46.245
+        },
+        {
+          "w": "their",
+          "start": 46.28,
+          "end": 46.408
+        },
+        {
+          "w": "value",
+          "start": 46.466,
+          "end": 46.802
+        },
+        {
+          "w": "much",
+          "start": 46.837,
+          "end": 47.035
+        },
+        {
+          "w": "better.",
+          "start": 47.093,
+          "end": 47.511
+        },
+        {
+          "w": "Look",
+          "start": 47.836,
+          "end": 48.01
+        },
+        {
+          "w": "it",
+          "start": 48.056,
+          "end": 48.103
+        },
+        {
+          "w": "up",
+          "start": 48.149,
+          "end": 48.219
+        },
+        {
+          "w": "before",
+          "start": 48.254,
+          "end": 48.486
+        },
+        {
+          "w": "you",
+          "start": 48.521,
+          "end": 48.59
+        },
+        {
+          "w": "buy.",
+          "start": 48.66,
+          "end": 49.252
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "And whatever you buy, keep it longer. The drop slows down every year.",
+      "start": 49.79,
+      "end": 55.62,
+      "words": [
+        {
+          "w": "And",
+          "start": 49.79,
+          "end": 49.953
+        },
+        {
+          "w": "whatever",
+          "start": 50.011,
+          "end": 50.312
+        },
+        {
+          "w": "you",
+          "start": 50.359,
+          "end": 50.44
+        },
+        {
+          "w": "buy,",
+          "start": 50.51,
+          "end": 50.928
+        },
+        {
+          "w": "keep",
+          "start": 51.102,
+          "end": 51.323
+        },
+        {
+          "w": "it",
+          "start": 51.369,
+          "end": 51.427
+        },
+        {
+          "w": "longer.",
+          "start": 51.473,
+          "end": 51.938
+        },
+        {
+          "w": "The",
+          "start": 52.634,
+          "end": 52.774
+        },
+        {
+          "w": "drop",
+          "start": 52.82,
+          "end": 53.087
+        },
+        {
+          "w": "slows",
+          "start": 53.169,
+          "end": 53.517
+        },
+        {
+          "w": "down",
+          "start": 53.575,
+          "end": 53.83
+        },
+        {
+          "w": "every",
+          "start": 54.004,
+          "end": 54.364
+        },
+        {
+          "w": "year.",
+          "start": 54.422,
+          "end": 55.641
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Forty thousand dollars. One year later, thirty-two.",
+      "start": 56.22,
+      "end": 60.07,
+      "words": [
+        {
+          "w": "Forty",
+          "start": 56.22,
+          "end": 56.545
+        },
+        {
+          "w": "thousand",
+          "start": 56.603,
+          "end": 56.951
+        },
+        {
+          "w": "dollars.",
+          "start": 56.998,
+          "end": 57.497
+        },
+        {
+          "w": "One",
+          "start": 58.194,
+          "end": 58.391
+        },
+        {
+          "w": "year",
+          "start": 58.426,
+          "end": 58.554
+        },
+        {
+          "w": "later,",
+          "start": 58.612,
+          "end": 59.053
+        },
+        {
+          "w": "thirty-two.",
+          "start": 59.378,
+          "end": 60.075
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

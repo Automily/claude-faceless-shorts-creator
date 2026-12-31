@@ -1,0 +1,898 @@
+{
+  "id": "tale-66-krampus",
+  "title": "Krampus (Alpine folklore)",
+  "composition": "Tale66Krampus",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.2
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "Krampus, Alpine (Austrian/Bavarian) folklore, public domain tradition: the horned companion of Saint Nicholas who punishes naughty children with birch switches and carries them off in a basket; bells and chains announce him on Krampusnacht.",
+  "style": "bright snowy Alpine village with warm windows at frame 0, danger in line 1; St. Nicholas silhouette, horned shadow, window frost, birch switch tap, lantern, hoof prints + basket; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "The night before Saint Nicholas came, my grandfather locked every door, and said, if you hear bells and chains outside, do not look.",
+      "start": 0.4,
+      "end": 8.61,
+      "words": [
+        {
+          "w": "The",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "night",
+          "start": 0.621,
+          "end": 0.806
+        },
+        {
+          "w": "before",
+          "start": 0.841,
+          "end": 1.143
+        },
+        {
+          "w": "Saint",
+          "start": 1.189,
+          "end": 1.41
+        },
+        {
+          "w": "Nicholas",
+          "start": 1.457,
+          "end": 1.793
+        },
+        {
+          "w": "came,",
+          "start": 1.851,
+          "end": 2.258
+        },
+        {
+          "w": "my",
+          "start": 2.467,
+          "end": 2.571
+        },
+        {
+          "w": "grandfather",
+          "start": 2.629,
+          "end": 3.152
+        },
+        {
+          "w": "locked",
+          "start": 3.21,
+          "end": 3.442
+        },
+        {
+          "w": "every",
+          "start": 3.5,
+          "end": 3.813
+        },
+        {
+          "w": "door,",
+          "start": 3.86,
+          "end": 4.22
+        },
+        {
+          "w": "and",
+          "start": 4.243,
+          "end": 4.371
+        },
+        {
+          "w": "said,",
+          "start": 4.44,
+          "end": 4.777
+        },
+        {
+          "w": "if",
+          "start": 5.16,
+          "end": 5.288
+        },
+        {
+          "w": "you",
+          "start": 5.334,
+          "end": 5.416
+        },
+        {
+          "w": "hear",
+          "start": 5.497,
+          "end": 5.671
+        },
+        {
+          "w": "bells",
+          "start": 5.729,
+          "end": 6.054
+        },
+        {
+          "w": "and",
+          "start": 6.089,
+          "end": 6.182
+        },
+        {
+          "w": "chains",
+          "start": 6.251,
+          "end": 6.6
+        },
+        {
+          "w": "outside,",
+          "start": 6.646,
+          "end": 7.261
+        },
+        {
+          "w": "do",
+          "start": 7.412,
+          "end": 7.529
+        },
+        {
+          "w": "not",
+          "start": 7.598,
+          "end": 7.726
+        },
+        {
+          "w": "look.",
+          "start": 7.772,
+          "end": 8.62
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Saint Nicholas brings the good children gifts. But not alone.",
+      "start": 9.25,
+      "end": 13.05,
+      "words": [
+        {
+          "w": "Saint",
+          "start": 9.25,
+          "end": 9.54
+        },
+        {
+          "w": "Nicholas",
+          "start": 9.587,
+          "end": 9.958
+        },
+        {
+          "w": "brings",
+          "start": 10.016,
+          "end": 10.33
+        },
+        {
+          "w": "the",
+          "start": 10.376,
+          "end": 10.446
+        },
+        {
+          "w": "good",
+          "start": 10.504,
+          "end": 10.666
+        },
+        {
+          "w": "children",
+          "start": 10.713,
+          "end": 11.096
+        },
+        {
+          "w": "gifts.",
+          "start": 11.154,
+          "end": 11.746
+        },
+        {
+          "w": "But",
+          "start": 12.025,
+          "end": 12.176
+        },
+        {
+          "w": "not",
+          "start": 12.222,
+          "end": 12.361
+        },
+        {
+          "w": "alone.",
+          "start": 12.408,
+          "end": 13.058
+        }
+      ]
+    },
+    {
+      "beat": "krampus",
+      "text": "He brings Krampus. Horns, a long red tongue, birch switches, and a basket on his back for the naughty ones.",
+      "start": 13.69,
+      "end": 21.07,
+      "words": [
+        {
+          "w": "He",
+          "start": 13.69,
+          "end": 13.818
+        },
+        {
+          "w": "brings",
+          "start": 13.864,
+          "end": 14.12
+        },
+        {
+          "w": "Krampus.",
+          "start": 14.178,
+          "end": 14.839
+        },
+        {
+          "w": "Horns,",
+          "start": 15.118,
+          "end": 15.71
+        },
+        {
+          "w": "a",
+          "start": 15.826,
+          "end": 15.896
+        },
+        {
+          "w": "long",
+          "start": 15.966,
+          "end": 16.163
+        },
+        {
+          "w": "red",
+          "start": 16.244,
+          "end": 16.418
+        },
+        {
+          "w": "tongue,",
+          "start": 16.476,
+          "end": 16.952
+        },
+        {
+          "w": "birch",
+          "start": 17.103,
+          "end": 17.428
+        },
+        {
+          "w": "switches,",
+          "start": 17.475,
+          "end": 18.021
+        },
+        {
+          "w": "and",
+          "start": 18.079,
+          "end": 18.218
+        },
+        {
+          "w": "a",
+          "start": 18.276,
+          "end": 18.299
+        },
+        {
+          "w": "basket",
+          "start": 18.357,
+          "end": 18.752
+        },
+        {
+          "w": "on",
+          "start": 18.787,
+          "end": 18.856
+        },
+        {
+          "w": "his",
+          "start": 18.891,
+          "end": 18.984
+        },
+        {
+          "w": "back",
+          "start": 19.042,
+          "end": 19.274
+        },
+        {
+          "w": "for",
+          "start": 19.344,
+          "end": 19.437
+        },
+        {
+          "w": "the",
+          "start": 19.483,
+          "end": 19.553
+        },
+        {
+          "w": "naughty",
+          "start": 19.599,
+          "end": 19.901
+        },
+        {
+          "w": "ones.",
+          "start": 19.971,
+          "end": 21.074
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. You hear bells and chains outside your window. Do you look?",
+      "start": 21.71,
+      "end": 26.77,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.71,
+          "end": 22.337
+        },
+        {
+          "w": "You",
+          "start": 22.72,
+          "end": 22.859
+        },
+        {
+          "w": "hear",
+          "start": 22.929,
+          "end": 23.068
+        },
+        {
+          "w": "bells",
+          "start": 23.138,
+          "end": 23.451
+        },
+        {
+          "w": "and",
+          "start": 23.486,
+          "end": 23.579
+        },
+        {
+          "w": "chains",
+          "start": 23.637,
+          "end": 24.032
+        },
+        {
+          "w": "outside",
+          "start": 24.078,
+          "end": 24.485
+        },
+        {
+          "w": "your",
+          "start": 24.52,
+          "end": 24.636
+        },
+        {
+          "w": "window.",
+          "start": 24.694,
+          "end": 25.193
+        },
+        {
+          "w": "Do",
+          "start": 25.367,
+          "end": 25.472
+        },
+        {
+          "w": "you",
+          "start": 25.53,
+          "end": 25.599
+        },
+        {
+          "w": "look?",
+          "start": 25.657,
+          "end": 26.772
+        }
+      ]
+    },
+    {
+      "beat": "look",
+      "text": "I looked. In the snow below stood a shape taller than the door, with horns that curled like a ram's.",
+      "start": 27.41,
+      "end": 33.86,
+      "words": [
+        {
+          "w": "I",
+          "start": 27.41,
+          "end": 27.514
+        },
+        {
+          "w": "looked.",
+          "start": 27.596,
+          "end": 28.025
+        },
+        {
+          "w": "In",
+          "start": 28.467,
+          "end": 28.617
+        },
+        {
+          "w": "the",
+          "start": 28.652,
+          "end": 28.722
+        },
+        {
+          "w": "snow",
+          "start": 28.78,
+          "end": 29.012
+        },
+        {
+          "w": "below",
+          "start": 29.082,
+          "end": 29.372
+        },
+        {
+          "w": "stood",
+          "start": 29.581,
+          "end": 29.825
+        },
+        {
+          "w": "a",
+          "start": 29.86,
+          "end": 29.883
+        },
+        {
+          "w": "shape",
+          "start": 29.941,
+          "end": 30.208
+        },
+        {
+          "w": "taller",
+          "start": 30.254,
+          "end": 30.58
+        },
+        {
+          "w": "than",
+          "start": 30.614,
+          "end": 30.73
+        },
+        {
+          "w": "the",
+          "start": 30.777,
+          "end": 30.847
+        },
+        {
+          "w": "door,",
+          "start": 30.893,
+          "end": 31.381
+        },
+        {
+          "w": "with",
+          "start": 31.59,
+          "end": 31.764
+        },
+        {
+          "w": "horns",
+          "start": 31.833,
+          "end": 32.205
+        },
+        {
+          "w": "that",
+          "start": 32.251,
+          "end": 32.379
+        },
+        {
+          "w": "curled",
+          "start": 32.437,
+          "end": 32.797
+        },
+        {
+          "w": "like",
+          "start": 32.82,
+          "end": 32.971
+        },
+        {
+          "w": "a",
+          "start": 33.006,
+          "end": 33.029
+        },
+        {
+          "w": "ram's.",
+          "start": 33.11,
+          "end": 33.865
+        }
+      ]
+    },
+    {
+      "beat": "knock",
+      "text": "It raised its switch, and tapped three times on the glass. Then it said my name.",
+      "start": 34.51,
+      "end": 39.7,
+      "words": [
+        {
+          "w": "It",
+          "start": 34.51,
+          "end": 34.661
+        },
+        {
+          "w": "raised",
+          "start": 34.719,
+          "end": 34.998
+        },
+        {
+          "w": "its",
+          "start": 35.032,
+          "end": 35.149
+        },
+        {
+          "w": "switch,",
+          "start": 35.183,
+          "end": 35.555
+        },
+        {
+          "w": "and",
+          "start": 35.578,
+          "end": 35.694
+        },
+        {
+          "w": "tapped",
+          "start": 35.752,
+          "end": 36.066
+        },
+        {
+          "w": "three",
+          "start": 36.112,
+          "end": 36.356
+        },
+        {
+          "w": "times",
+          "start": 36.391,
+          "end": 36.693
+        },
+        {
+          "w": "on",
+          "start": 36.728,
+          "end": 36.797
+        },
+        {
+          "w": "the",
+          "start": 36.832,
+          "end": 36.902
+        },
+        {
+          "w": "glass.",
+          "start": 36.936,
+          "end": 37.54
+        },
+        {
+          "w": "Then",
+          "start": 38.237,
+          "end": 38.423
+        },
+        {
+          "w": "it",
+          "start": 38.469,
+          "end": 38.539
+        },
+        {
+          "w": "said",
+          "start": 38.585,
+          "end": 38.759
+        },
+        {
+          "w": "my",
+          "start": 38.806,
+          "end": 38.91
+        },
+        {
+          "w": "name.",
+          "start": 38.991,
+          "end": 39.711
+        }
+      ]
+    },
+    {
+      "beat": "list",
+      "text": "It knew everything. The lie to my mother. The coins I took from the church plate.",
+      "start": 40.36,
+      "end": 45.09,
+      "words": [
+        {
+          "w": "It",
+          "start": 40.36,
+          "end": 40.534
+        },
+        {
+          "w": "knew",
+          "start": 40.581,
+          "end": 40.732
+        },
+        {
+          "w": "everything.",
+          "start": 40.79,
+          "end": 41.382
+        },
+        {
+          "w": "The",
+          "start": 41.591,
+          "end": 41.707
+        },
+        {
+          "w": "lie",
+          "start": 41.776,
+          "end": 42.009
+        },
+        {
+          "w": "to",
+          "start": 42.043,
+          "end": 42.101
+        },
+        {
+          "w": "my",
+          "start": 42.171,
+          "end": 42.252
+        },
+        {
+          "w": "mother.",
+          "start": 42.322,
+          "end": 42.728
+        },
+        {
+          "w": "The",
+          "start": 42.879,
+          "end": 42.995
+        },
+        {
+          "w": "coins",
+          "start": 43.065,
+          "end": 43.402
+        },
+        {
+          "w": "I",
+          "start": 43.448,
+          "end": 43.471
+        },
+        {
+          "w": "took",
+          "start": 43.553,
+          "end": 43.739
+        },
+        {
+          "w": "from",
+          "start": 43.785,
+          "end": 43.913
+        },
+        {
+          "w": "the",
+          "start": 43.959,
+          "end": 44.029
+        },
+        {
+          "w": "church",
+          "start": 44.064,
+          "end": 44.365
+        },
+        {
+          "w": "plate.",
+          "start": 44.412,
+          "end": 45.097
+        }
+      ]
+    },
+    {
+      "beat": "grandpa",
+      "text": "My grandfather pulled me back, and threw open the shutters with a lantern held high. The bells went quiet.",
+      "start": 45.74,
+      "end": 52.61,
+      "words": [
+        {
+          "w": "My",
+          "start": 45.74,
+          "end": 45.868
+        },
+        {
+          "w": "grandfather",
+          "start": 45.926,
+          "end": 46.448
+        },
+        {
+          "w": "pulled",
+          "start": 46.495,
+          "end": 46.727
+        },
+        {
+          "w": "me",
+          "start": 46.773,
+          "end": 46.855
+        },
+        {
+          "w": "back,",
+          "start": 46.913,
+          "end": 47.296
+        },
+        {
+          "w": "and",
+          "start": 47.354,
+          "end": 47.481
+        },
+        {
+          "w": "threw",
+          "start": 47.54,
+          "end": 47.749
+        },
+        {
+          "w": "open",
+          "start": 47.807,
+          "end": 48.004
+        },
+        {
+          "w": "the",
+          "start": 48.05,
+          "end": 48.12
+        },
+        {
+          "w": "shutters",
+          "start": 48.166,
+          "end": 48.526
+        },
+        {
+          "w": "with",
+          "start": 48.561,
+          "end": 48.689
+        },
+        {
+          "w": "a",
+          "start": 48.735,
+          "end": 48.759
+        },
+        {
+          "w": "lantern",
+          "start": 48.828,
+          "end": 49.2
+        },
+        {
+          "w": "held",
+          "start": 49.258,
+          "end": 49.467
+        },
+        {
+          "w": "high.",
+          "start": 49.536,
+          "end": 50.036
+        },
+        {
+          "w": "The",
+          "start": 50.477,
+          "end": 50.581
+        },
+        {
+          "w": "bells",
+          "start": 50.639,
+          "end": 50.953
+        },
+        {
+          "w": "went",
+          "start": 51.011,
+          "end": 51.173
+        },
+        {
+          "w": "quiet.",
+          "start": 51.243,
+          "end": 52.613
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "In the morning, hoof prints circled the house. And an empty basket sat at our door, waiting.",
+      "start": 53.27,
+      "end": 59.02,
+      "words": [
+        {
+          "w": "In",
+          "start": 53.27,
+          "end": 53.421
+        },
+        {
+          "w": "the",
+          "start": 53.456,
+          "end": 53.525
+        },
+        {
+          "w": "morning,",
+          "start": 53.572,
+          "end": 53.978
+        },
+        {
+          "w": "hoof",
+          "start": 54.048,
+          "end": 54.245
+        },
+        {
+          "w": "prints",
+          "start": 54.303,
+          "end": 54.559
+        },
+        {
+          "w": "circled",
+          "start": 54.605,
+          "end": 55.0
+        },
+        {
+          "w": "the",
+          "start": 55.035,
+          "end": 55.104
+        },
+        {
+          "w": "house.",
+          "start": 55.162,
+          "end": 55.592
+        },
+        {
+          "w": "And",
+          "start": 55.72,
+          "end": 55.871
+        },
+        {
+          "w": "an",
+          "start": 55.929,
+          "end": 55.987
+        },
+        {
+          "w": "empty",
+          "start": 56.033,
+          "end": 56.265
+        },
+        {
+          "w": "basket",
+          "start": 56.323,
+          "end": 56.741
+        },
+        {
+          "w": "sat",
+          "start": 56.799,
+          "end": 57.02
+        },
+        {
+          "w": "at",
+          "start": 57.066,
+          "end": 57.136
+        },
+        {
+          "w": "our",
+          "start": 57.183,
+          "end": 57.299
+        },
+        {
+          "w": "door,",
+          "start": 57.357,
+          "end": 57.74
+        },
+        {
+          "w": "waiting.",
+          "start": 57.798,
+          "end": 59.029
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Now every December, I lock every door.",
+      "start": 59.66,
+      "end": 62.11,
+      "words": [
+        {
+          "w": "Now",
+          "start": 59.66,
+          "end": 59.927
+        },
+        {
+          "w": "every",
+          "start": 60.008,
+          "end": 60.217
+        },
+        {
+          "w": "December,",
+          "start": 60.275,
+          "end": 60.763
+        },
+        {
+          "w": "I",
+          "start": 60.809,
+          "end": 60.856
+        },
+        {
+          "w": "lock",
+          "start": 60.949,
+          "end": 61.123
+        },
+        {
+          "w": "every",
+          "start": 61.181,
+          "end": 61.401
+        },
+        {
+          "w": "door.",
+          "start": 61.448,
+          "end": 62.121
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

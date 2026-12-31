@@ -1,0 +1,928 @@
+{
+  "id": "tale-17-bedroom-cam",
+  "title": "Bedroom Cam (original)",
+  "composition": "Tale17BedroomCam",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.6
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "ORIGINAL story (Candlelit Tales phone-horror format).",
+  "style": "smart-camera app UI horror; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Three twelve AM. My doorbell camera buzzes: motion at front door. I open the live view. Nobody's there.",
+      "start": 0.4,
+      "end": 8.51,
+      "words": [
+        {
+          "w": "Three",
+          "start": 0.4,
+          "end": 0.709
+        },
+        {
+          "w": "twelve",
+          "start": 0.755,
+          "end": 1.098
+        },
+        {
+          "w": "AM.",
+          "start": 1.155,
+          "end": 1.763
+        },
+        {
+          "w": "My",
+          "start": 2.14,
+          "end": 2.278
+        },
+        {
+          "w": "doorbell",
+          "start": 2.335,
+          "end": 2.712
+        },
+        {
+          "w": "camera",
+          "start": 2.77,
+          "end": 3.102
+        },
+        {
+          "w": "buzzes:",
+          "start": 3.147,
+          "end": 3.698
+        },
+        {
+          "w": "motion",
+          "start": 3.869,
+          "end": 4.212
+        },
+        {
+          "w": "at",
+          "start": 4.259,
+          "end": 4.327
+        },
+        {
+          "w": "front",
+          "start": 4.373,
+          "end": 4.59
+        },
+        {
+          "w": "door.",
+          "start": 4.636,
+          "end": 5.082
+        },
+        {
+          "w": "I",
+          "start": 5.288,
+          "end": 5.357
+        },
+        {
+          "w": "open",
+          "start": 5.472,
+          "end": 5.735
+        },
+        {
+          "w": "the",
+          "start": 5.792,
+          "end": 5.861
+        },
+        {
+          "w": "live",
+          "start": 5.906,
+          "end": 6.17
+        },
+        {
+          "w": "view.",
+          "start": 6.204,
+          "end": 6.674
+        },
+        {
+          "w": "Nobody's",
+          "start": 7.178,
+          "end": 7.567
+        },
+        {
+          "w": "there.",
+          "start": 7.602,
+          "end": 8.506
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Then: motion at back door. I check. Empty again. The yard is perfectly still.",
+      "start": 8.59,
+      "end": 13.49,
+      "words": [
+        {
+          "w": "Then:",
+          "start": 8.59,
+          "end": 8.964
+        },
+        {
+          "w": "motion",
+          "start": 9.055,
+          "end": 9.372
+        },
+        {
+          "w": "at",
+          "start": 9.418,
+          "end": 9.485
+        },
+        {
+          "w": "back",
+          "start": 9.541,
+          "end": 9.723
+        },
+        {
+          "w": "door.",
+          "start": 9.78,
+          "end": 10.153
+        },
+        {
+          "w": "I",
+          "start": 10.21,
+          "end": 10.278
+        },
+        {
+          "w": "check.",
+          "start": 10.369,
+          "end": 10.72
+        },
+        {
+          "w": "Empty",
+          "start": 10.743,
+          "end": 11.048
+        },
+        {
+          "w": "again.",
+          "start": 11.105,
+          "end": 11.513
+        },
+        {
+          "w": "The",
+          "start": 11.717,
+          "end": 11.819
+        },
+        {
+          "w": "yard",
+          "start": 11.876,
+          "end": 12.102
+        },
+        {
+          "w": "is",
+          "start": 12.159,
+          "end": 12.227
+        },
+        {
+          "w": "perfectly",
+          "start": 12.284,
+          "end": 12.714
+        },
+        {
+          "w": "still.",
+          "start": 12.759,
+          "end": 13.485
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Then a notification I've never seen before. Motion detected: Bedroom Cam. I don't own a bedroom camera.",
+      "start": 13.56,
+      "end": 20.42,
+      "words": [
+        {
+          "w": "Then",
+          "start": 13.56,
+          "end": 13.769
+        },
+        {
+          "w": "a",
+          "start": 13.815,
+          "end": 13.838
+        },
+        {
+          "w": "notification",
+          "start": 13.896,
+          "end": 14.522
+        },
+        {
+          "w": "I've",
+          "start": 14.568,
+          "end": 14.684
+        },
+        {
+          "w": "never",
+          "start": 14.707,
+          "end": 14.882
+        },
+        {
+          "w": "seen",
+          "start": 14.94,
+          "end": 15.136
+        },
+        {
+          "w": "before.",
+          "start": 15.194,
+          "end": 15.704
+        },
+        {
+          "w": "Motion",
+          "start": 16.086,
+          "end": 16.411
+        },
+        {
+          "w": "detected:",
+          "start": 16.481,
+          "end": 17.06
+        },
+        {
+          "w": "Bedroom",
+          "start": 17.175,
+          "end": 17.582
+        },
+        {
+          "w": "Cam.",
+          "start": 17.64,
+          "end": 18.068
+        },
+        {
+          "w": "I",
+          "start": 18.242,
+          "end": 18.299
+        },
+        {
+          "w": "don't",
+          "start": 18.369,
+          "end": 18.555
+        },
+        {
+          "w": "own",
+          "start": 18.613,
+          "end": 18.775
+        },
+        {
+          "w": "a",
+          "start": 18.81,
+          "end": 18.833
+        },
+        {
+          "w": "bedroom",
+          "start": 18.879,
+          "end": 19.204
+        },
+        {
+          "w": "camera.",
+          "start": 19.274,
+          "end": 20.421
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. Your app says there's a camera in your bedroom. Do you open the feed?",
+      "start": 20.52,
+      "end": 25.72,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.52,
+          "end": 21.1
+        },
+        {
+          "w": "Your",
+          "start": 21.309,
+          "end": 21.484
+        },
+        {
+          "w": "app",
+          "start": 21.53,
+          "end": 21.681
+        },
+        {
+          "w": "says",
+          "start": 21.739,
+          "end": 21.913
+        },
+        {
+          "w": "there's",
+          "start": 21.96,
+          "end": 22.145
+        },
+        {
+          "w": "a",
+          "start": 22.169,
+          "end": 22.192
+        },
+        {
+          "w": "camera",
+          "start": 22.238,
+          "end": 22.54
+        },
+        {
+          "w": "in",
+          "start": 22.587,
+          "end": 22.656
+        },
+        {
+          "w": "your",
+          "start": 22.703,
+          "end": 22.807
+        },
+        {
+          "w": "bedroom.",
+          "start": 22.865,
+          "end": 23.388
+        },
+        {
+          "w": "Do",
+          "start": 23.829,
+          "end": 23.933
+        },
+        {
+          "w": "you",
+          "start": 23.991,
+          "end": 24.073
+        },
+        {
+          "w": "open",
+          "start": 24.131,
+          "end": 24.328
+        },
+        {
+          "w": "the",
+          "start": 24.363,
+          "end": 24.433
+        },
+        {
+          "w": "feed?",
+          "start": 24.479,
+          "end": 25.721
+        }
+      ]
+    },
+    {
+      "beat": "turn",
+      "text": "I open it. It's my room, from the top corner. Me, in bed, my face lit up by my phone.",
+      "start": 26.73,
+      "end": 32.95,
+      "pad_before": 0.8,
+      "words": [
+        {
+          "w": "I",
+          "start": 26.73,
+          "end": 26.834
+        },
+        {
+          "w": "open",
+          "start": 26.951,
+          "end": 27.194
+        },
+        {
+          "w": "it.",
+          "start": 27.252,
+          "end": 27.473
+        },
+        {
+          "w": "It's",
+          "start": 27.566,
+          "end": 27.763
+        },
+        {
+          "w": "my",
+          "start": 27.81,
+          "end": 27.937
+        },
+        {
+          "w": "room,",
+          "start": 28.03,
+          "end": 28.379
+        },
+        {
+          "w": "from",
+          "start": 28.425,
+          "end": 28.588
+        },
+        {
+          "w": "the",
+          "start": 28.634,
+          "end": 28.704
+        },
+        {
+          "w": "top",
+          "start": 28.739,
+          "end": 28.924
+        },
+        {
+          "w": "corner.",
+          "start": 28.994,
+          "end": 29.47
+        },
+        {
+          "w": "Me,",
+          "start": 29.795,
+          "end": 30.12
+        },
+        {
+          "w": "in",
+          "start": 30.167,
+          "end": 30.317
+        },
+        {
+          "w": "bed,",
+          "start": 30.387,
+          "end": 30.77
+        },
+        {
+          "w": "my",
+          "start": 30.898,
+          "end": 31.002
+        },
+        {
+          "w": "face",
+          "start": 31.072,
+          "end": 31.328
+        },
+        {
+          "w": "lit",
+          "start": 31.362,
+          "end": 31.502
+        },
+        {
+          "w": "up",
+          "start": 31.56,
+          "end": 31.653
+        },
+        {
+          "w": "by",
+          "start": 31.699,
+          "end": 31.792
+        },
+        {
+          "w": "my",
+          "start": 31.862,
+          "end": 31.966
+        },
+        {
+          "w": "phone.",
+          "start": 32.036,
+          "end": 32.953
+        }
+      ]
+    },
+    {
+      "beat": "turn",
+      "text": "Under the video, it says: Bedroom Cam. Added at two fifty-eight AM. Added by: me.",
+      "start": 33.14,
+      "end": 39.45,
+      "pad_before": 0.3,
+      "words": [
+        {
+          "w": "Under",
+          "start": 33.14,
+          "end": 33.395
+        },
+        {
+          "w": "the",
+          "start": 33.43,
+          "end": 33.5
+        },
+        {
+          "w": "video,",
+          "start": 33.546,
+          "end": 33.953
+        },
+        {
+          "w": "it",
+          "start": 33.976,
+          "end": 34.046
+        },
+        {
+          "w": "says:",
+          "start": 34.104,
+          "end": 34.487
+        },
+        {
+          "w": "Bedroom",
+          "start": 34.603,
+          "end": 34.986
+        },
+        {
+          "w": "Cam.",
+          "start": 35.056,
+          "end": 35.497
+        },
+        {
+          "w": "Added",
+          "start": 35.706,
+          "end": 36.042
+        },
+        {
+          "w": "at",
+          "start": 36.089,
+          "end": 36.159
+        },
+        {
+          "w": "two",
+          "start": 36.182,
+          "end": 36.356
+        },
+        {
+          "w": "fifty-eight",
+          "start": 36.426,
+          "end": 36.925
+        },
+        {
+          "w": "AM.",
+          "start": 36.983,
+          "end": 37.54
+        },
+        {
+          "w": "Added",
+          "start": 37.749,
+          "end": 38.051
+        },
+        {
+          "w": "by:",
+          "start": 38.097,
+          "end": 38.376
+        },
+        {
+          "w": "me.",
+          "start": 38.457,
+          "end": 39.456
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "I look up at the corner. Nothing. I turn on the light. The room is empty. I'm alone.",
+      "start": 39.97,
+      "end": 45.77,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "I",
+          "start": 39.97,
+          "end": 40.051
+        },
+        {
+          "w": "look",
+          "start": 40.133,
+          "end": 40.295
+        },
+        {
+          "w": "up",
+          "start": 40.342,
+          "end": 40.434
+        },
+        {
+          "w": "at",
+          "start": 40.481,
+          "end": 40.539
+        },
+        {
+          "w": "the",
+          "start": 40.562,
+          "end": 40.632
+        },
+        {
+          "w": "corner.",
+          "start": 40.678,
+          "end": 41.201
+        },
+        {
+          "w": "Nothing.",
+          "start": 41.328,
+          "end": 41.886
+        },
+        {
+          "w": "I",
+          "start": 42.095,
+          "end": 42.141
+        },
+        {
+          "w": "turn",
+          "start": 42.257,
+          "end": 42.455
+        },
+        {
+          "w": "on",
+          "start": 42.501,
+          "end": 42.571
+        },
+        {
+          "w": "the",
+          "start": 42.605,
+          "end": 42.675
+        },
+        {
+          "w": "light.",
+          "start": 42.733,
+          "end": 43.174
+        },
+        {
+          "w": "The",
+          "start": 43.453,
+          "end": 43.569
+        },
+        {
+          "w": "room",
+          "start": 43.627,
+          "end": 43.79
+        },
+        {
+          "w": "is",
+          "start": 43.848,
+          "end": 43.929
+        },
+        {
+          "w": "empty.",
+          "start": 43.999,
+          "end": 44.602
+        },
+        {
+          "w": "I'm",
+          "start": 44.718,
+          "end": 44.881
+        },
+        {
+          "w": "alone.",
+          "start": 44.927,
+          "end": 45.775
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "I turn the light off. I look back at the screen.",
+      "start": 46.18,
+      "end": 49.14,
+      "pad_before": 0.5,
+      "words": [
+        {
+          "w": "I",
+          "start": 46.18,
+          "end": 46.284
+        },
+        {
+          "w": "turn",
+          "start": 46.366,
+          "end": 46.575
+        },
+        {
+          "w": "the",
+          "start": 46.621,
+          "end": 46.691
+        },
+        {
+          "w": "light",
+          "start": 46.726,
+          "end": 46.923
+        },
+        {
+          "w": "off.",
+          "start": 46.981,
+          "end": 47.283
+        },
+        {
+          "w": "I",
+          "start": 47.399,
+          "end": 47.445
+        },
+        {
+          "w": "look",
+          "start": 47.515,
+          "end": 47.666
+        },
+        {
+          "w": "back",
+          "start": 47.713,
+          "end": 47.875
+        },
+        {
+          "w": "at",
+          "start": 47.921,
+          "end": 47.98
+        },
+        {
+          "w": "the",
+          "start": 48.014,
+          "end": 48.084
+        },
+        {
+          "w": "screen.",
+          "start": 48.13,
+          "end": 49.152
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "In the feed, someone is standing beside my bed. Right next to me. Close enough to touch.",
+      "start": 50.11,
+      "end": 56.05,
+      "pad_before": 0.6,
+      "words": [
+        {
+          "w": "In",
+          "start": 50.11,
+          "end": 50.307
+        },
+        {
+          "w": "the",
+          "start": 50.354,
+          "end": 50.423
+        },
+        {
+          "w": "feed,",
+          "start": 50.482,
+          "end": 50.841
+        },
+        {
+          "w": "someone",
+          "start": 50.899,
+          "end": 51.225
+        },
+        {
+          "w": "is",
+          "start": 51.259,
+          "end": 51.317
+        },
+        {
+          "w": "standing",
+          "start": 51.352,
+          "end": 51.689
+        },
+        {
+          "w": "beside",
+          "start": 51.735,
+          "end": 52.06
+        },
+        {
+          "w": "my",
+          "start": 52.107,
+          "end": 52.188
+        },
+        {
+          "w": "bed.",
+          "start": 52.258,
+          "end": 52.699
+        },
+        {
+          "w": "Right",
+          "start": 53.14,
+          "end": 53.361
+        },
+        {
+          "w": "next",
+          "start": 53.407,
+          "end": 53.616
+        },
+        {
+          "w": "to",
+          "start": 53.639,
+          "end": 53.686
+        },
+        {
+          "w": "me.",
+          "start": 53.744,
+          "end": 54.011
+        },
+        {
+          "w": "Close",
+          "start": 54.139,
+          "end": 54.417
+        },
+        {
+          "w": "enough",
+          "start": 54.441,
+          "end": 54.626
+        },
+        {
+          "w": "to",
+          "start": 54.661,
+          "end": 54.719
+        },
+        {
+          "w": "touch.",
+          "start": 54.777,
+          "end": 56.054
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "And while I watch, he slowly lifts one hand, and waves.",
+      "start": 56.35,
+      "end": 60.42,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "And",
+          "start": 56.35,
+          "end": 56.501
+        },
+        {
+          "w": "while",
+          "start": 56.571,
+          "end": 56.791
+        },
+        {
+          "w": "I",
+          "start": 56.838,
+          "end": 56.872
+        },
+        {
+          "w": "watch,",
+          "start": 56.965,
+          "end": 57.383
+        },
+        {
+          "w": "he",
+          "start": 57.499,
+          "end": 57.581
+        },
+        {
+          "w": "slowly",
+          "start": 57.65,
+          "end": 58.01
+        },
+        {
+          "w": "lifts",
+          "start": 58.068,
+          "end": 58.324
+        },
+        {
+          "w": "one",
+          "start": 58.393,
+          "end": 58.591
+        },
+        {
+          "w": "hand,",
+          "start": 58.649,
+          "end": 59.067
+        },
+        {
+          "w": "and",
+          "start": 59.102,
+          "end": 59.241
+        },
+        {
+          "w": "waves.",
+          "start": 59.322,
+          "end": 60.437
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Three twelve AM. Motion at front door.",
+      "start": 61.53,
+      "end": 64.4,
+      "pad_before": 0.8,
+      "words": [
+        {
+          "w": "Three",
+          "start": 61.53,
+          "end": 61.832
+        },
+        {
+          "w": "twelve",
+          "start": 61.867,
+          "end": 62.203
+        },
+        {
+          "w": "AM.",
+          "start": 62.261,
+          "end": 62.749
+        },
+        {
+          "w": "Motion",
+          "start": 62.958,
+          "end": 63.295
+        },
+        {
+          "w": "at",
+          "start": 63.341,
+          "end": 63.411
+        },
+        {
+          "w": "front",
+          "start": 63.457,
+          "end": 63.678
+        },
+        {
+          "w": "door.",
+          "start": 63.736,
+          "end": 64.409
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

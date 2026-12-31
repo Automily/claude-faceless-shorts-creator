@@ -1,0 +1,981 @@
+{
+  "id": "tale-30-judges-house",
+  "title": "The Judge's House (Malcolmson POV)",
+  "composition": "Tale30JudgesHouse",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 62.2
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "Bram Stoker, The Judge's House (1891), public domain; retold first-person.",
+  "style": "firelit study, oak chair, bell rope, portrait; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Every night, a rat sits in the hanging judge's chair and watches me. Tonight, the judge's portrait is empty.",
+      "start": 0.4,
+      "end": 7.28,
+      "words": [
+        {
+          "w": "Every",
+          "start": 0.4,
+          "end": 0.698
+        },
+        {
+          "w": "night,",
+          "start": 0.767,
+          "end": 1.133
+        },
+        {
+          "w": "a",
+          "start": 1.179,
+          "end": 1.248
+        },
+        {
+          "w": "rat",
+          "start": 1.34,
+          "end": 1.546
+        },
+        {
+          "w": "sits",
+          "start": 1.626,
+          "end": 1.855
+        },
+        {
+          "w": "in",
+          "start": 1.889,
+          "end": 1.947
+        },
+        {
+          "w": "the",
+          "start": 1.981,
+          "end": 2.05
+        },
+        {
+          "w": "hanging",
+          "start": 2.096,
+          "end": 2.371
+        },
+        {
+          "w": "judge's",
+          "start": 2.44,
+          "end": 2.737
+        },
+        {
+          "w": "chair",
+          "start": 2.795,
+          "end": 3.127
+        },
+        {
+          "w": "and",
+          "start": 3.196,
+          "end": 3.299
+        },
+        {
+          "w": "watches",
+          "start": 3.368,
+          "end": 3.677
+        },
+        {
+          "w": "me.",
+          "start": 3.746,
+          "end": 4.067
+        },
+        {
+          "w": "Tonight,",
+          "start": 4.571,
+          "end": 5.029
+        },
+        {
+          "w": "the",
+          "start": 5.086,
+          "end": 5.19
+        },
+        {
+          "w": "judge's",
+          "start": 5.247,
+          "end": 5.556
+        },
+        {
+          "w": "portrait",
+          "start": 5.614,
+          "end": 6.003
+        },
+        {
+          "w": "is",
+          "start": 6.061,
+          "end": 6.13
+        },
+        {
+          "w": "empty.",
+          "start": 6.187,
+          "end": 7.276
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "I rented this old house to study in peace. The townsfolk call it the Judge's House. The man who lived here sent people to the gallows.",
+      "start": 7.36,
+      "end": 15.69,
+      "words": [
+        {
+          "w": "I",
+          "start": 7.36,
+          "end": 7.428
+        },
+        {
+          "w": "rented",
+          "start": 7.541,
+          "end": 7.846
+        },
+        {
+          "w": "this",
+          "start": 7.88,
+          "end": 8.027
+        },
+        {
+          "w": "old",
+          "start": 8.084,
+          "end": 8.31
+        },
+        {
+          "w": "house",
+          "start": 8.378,
+          "end": 8.649
+        },
+        {
+          "w": "to",
+          "start": 8.683,
+          "end": 8.751
+        },
+        {
+          "w": "study",
+          "start": 8.819,
+          "end": 9.124
+        },
+        {
+          "w": "in",
+          "start": 9.17,
+          "end": 9.237
+        },
+        {
+          "w": "peace.",
+          "start": 9.317,
+          "end": 9.859
+        },
+        {
+          "w": "The",
+          "start": 10.232,
+          "end": 10.345
+        },
+        {
+          "w": "townsfolk",
+          "start": 10.401,
+          "end": 10.944
+        },
+        {
+          "w": "call",
+          "start": 11.012,
+          "end": 11.216
+        },
+        {
+          "w": "it",
+          "start": 11.272,
+          "end": 11.34
+        },
+        {
+          "w": "the",
+          "start": 11.374,
+          "end": 11.442
+        },
+        {
+          "w": "Judge's",
+          "start": 11.51,
+          "end": 11.849
+        },
+        {
+          "w": "House.",
+          "start": 11.894,
+          "end": 12.324
+        },
+        {
+          "w": "The",
+          "start": 12.641,
+          "end": 12.753
+        },
+        {
+          "w": "man",
+          "start": 12.81,
+          "end": 12.979
+        },
+        {
+          "w": "who",
+          "start": 13.025,
+          "end": 13.115
+        },
+        {
+          "w": "lived",
+          "start": 13.172,
+          "end": 13.364
+        },
+        {
+          "w": "here",
+          "start": 13.409,
+          "end": 13.568
+        },
+        {
+          "w": "sent",
+          "start": 13.624,
+          "end": 13.828
+        },
+        {
+          "w": "people",
+          "start": 13.884,
+          "end": 14.178
+        },
+        {
+          "w": "to",
+          "start": 14.212,
+          "end": 14.28
+        },
+        {
+          "w": "the",
+          "start": 14.336,
+          "end": 14.404
+        },
+        {
+          "w": "gallows.",
+          "start": 14.438,
+          "end": 15.682
+        }
+      ]
+    },
+    {
+      "beat": "rat",
+      "text": "The first night, a huge rat sat in the oak chair by the fire, staring at me with hateful eyes.",
+      "start": 15.78,
+      "end": 21.94,
+      "words": [
+        {
+          "w": "The",
+          "start": 15.78,
+          "end": 15.919
+        },
+        {
+          "w": "first",
+          "start": 15.976,
+          "end": 16.232
+        },
+        {
+          "w": "night,",
+          "start": 16.301,
+          "end": 16.567
+        },
+        {
+          "w": "a",
+          "start": 16.591,
+          "end": 16.626
+        },
+        {
+          "w": "huge",
+          "start": 16.741,
+          "end": 17.042
+        },
+        {
+          "w": "rat",
+          "start": 17.1,
+          "end": 17.309
+        },
+        {
+          "w": "sat",
+          "start": 17.378,
+          "end": 17.586
+        },
+        {
+          "w": "in",
+          "start": 17.644,
+          "end": 17.691
+        },
+        {
+          "w": "the",
+          "start": 17.725,
+          "end": 17.794
+        },
+        {
+          "w": "oak",
+          "start": 17.875,
+          "end": 18.05
+        },
+        {
+          "w": "chair",
+          "start": 18.119,
+          "end": 18.362
+        },
+        {
+          "w": "by",
+          "start": 18.408,
+          "end": 18.512
+        },
+        {
+          "w": "the",
+          "start": 18.558,
+          "end": 18.628
+        },
+        {
+          "w": "fire,",
+          "start": 18.686,
+          "end": 19.196
+        },
+        {
+          "w": "staring",
+          "start": 19.369,
+          "end": 19.786
+        },
+        {
+          "w": "at",
+          "start": 19.844,
+          "end": 19.902
+        },
+        {
+          "w": "me",
+          "start": 19.948,
+          "end": 20.04
+        },
+        {
+          "w": "with",
+          "start": 20.099,
+          "end": 20.238
+        },
+        {
+          "w": "hateful",
+          "start": 20.296,
+          "end": 20.655
+        },
+        {
+          "w": "eyes.",
+          "start": 20.735,
+          "end": 21.94
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. A rat in a hanging judge's chair. Do you stay the night?",
+      "start": 22.03,
+      "end": 27.17,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 22.03,
+          "end": 22.622
+        },
+        {
+          "w": "A",
+          "start": 22.947,
+          "end": 23.028
+        },
+        {
+          "w": "rat",
+          "start": 23.121,
+          "end": 23.342
+        },
+        {
+          "w": "in",
+          "start": 23.4,
+          "end": 23.47
+        },
+        {
+          "w": "a",
+          "start": 23.516,
+          "end": 23.539
+        },
+        {
+          "w": "hanging",
+          "start": 23.609,
+          "end": 23.899
+        },
+        {
+          "w": "judge's",
+          "start": 23.969,
+          "end": 24.317
+        },
+        {
+          "w": "chair.",
+          "start": 24.375,
+          "end": 24.874
+        },
+        {
+          "w": "Do",
+          "start": 25.385,
+          "end": 25.49
+        },
+        {
+          "w": "you",
+          "start": 25.559,
+          "end": 25.641
+        },
+        {
+          "w": "stay",
+          "start": 25.699,
+          "end": 25.885
+        },
+        {
+          "w": "the",
+          "start": 25.931,
+          "end": 26.001
+        },
+        {
+          "w": "night?",
+          "start": 26.059,
+          "end": 27.185
+        }
+      ]
+    },
+    {
+      "beat": "books",
+      "text": "I stayed. I threw my books at it. It only fled when I threw the Bible.",
+      "start": 27.36,
+      "end": 33.07,
+      "words": [
+        {
+          "w": "I",
+          "start": 27.36,
+          "end": 27.43
+        },
+        {
+          "w": "stayed.",
+          "start": 27.546,
+          "end": 28.08
+        },
+        {
+          "w": "I",
+          "start": 29.194,
+          "end": 29.252
+        },
+        {
+          "w": "threw",
+          "start": 29.334,
+          "end": 29.531
+        },
+        {
+          "w": "my",
+          "start": 29.601,
+          "end": 29.682
+        },
+        {
+          "w": "books",
+          "start": 29.74,
+          "end": 29.961
+        },
+        {
+          "w": "at",
+          "start": 30.007,
+          "end": 30.112
+        },
+        {
+          "w": "it.",
+          "start": 30.17,
+          "end": 30.471
+        },
+        {
+          "w": "It",
+          "start": 30.68,
+          "end": 30.82
+        },
+        {
+          "w": "only",
+          "start": 30.878,
+          "end": 31.052
+        },
+        {
+          "w": "fled",
+          "start": 31.122,
+          "end": 31.412
+        },
+        {
+          "w": "when",
+          "start": 31.458,
+          "end": 31.574
+        },
+        {
+          "w": "I",
+          "start": 31.621,
+          "end": 31.644
+        },
+        {
+          "w": "threw",
+          "start": 31.702,
+          "end": 31.876
+        },
+        {
+          "w": "the",
+          "start": 31.923,
+          "end": 31.992
+        },
+        {
+          "w": "Bible.",
+          "start": 32.039,
+          "end": 33.072
+        }
+      ]
+    },
+    {
+      "beat": "rope",
+      "text": "Every night after, it climbed the great rope of the alarm bell, up into the dark.",
+      "start": 33.18,
+      "end": 38.1,
+      "words": [
+        {
+          "w": "Every",
+          "start": 33.18,
+          "end": 33.447
+        },
+        {
+          "w": "night",
+          "start": 33.505,
+          "end": 33.714
+        },
+        {
+          "w": "after,",
+          "start": 33.76,
+          "end": 34.167
+        },
+        {
+          "w": "it",
+          "start": 34.213,
+          "end": 34.341
+        },
+        {
+          "w": "climbed",
+          "start": 34.399,
+          "end": 34.689
+        },
+        {
+          "w": "the",
+          "start": 34.713,
+          "end": 34.782
+        },
+        {
+          "w": "great",
+          "start": 34.829,
+          "end": 35.061
+        },
+        {
+          "w": "rope",
+          "start": 35.142,
+          "end": 35.386
+        },
+        {
+          "w": "of",
+          "start": 35.432,
+          "end": 35.49
+        },
+        {
+          "w": "the",
+          "start": 35.537,
+          "end": 35.606
+        },
+        {
+          "w": "alarm",
+          "start": 35.665,
+          "end": 35.955
+        },
+        {
+          "w": "bell,",
+          "start": 36.001,
+          "end": 36.419
+        },
+        {
+          "w": "up",
+          "start": 36.535,
+          "end": 36.675
+        },
+        {
+          "w": "into",
+          "start": 36.733,
+          "end": 36.895
+        },
+        {
+          "w": "the",
+          "start": 36.953,
+          "end": 37.023
+        },
+        {
+          "w": "dark.",
+          "start": 37.069,
+          "end": 38.103
+        }
+      ]
+    },
+    {
+      "beat": "portrait",
+      "text": "Tonight I held my lamp up to the judge's portrait. The frame was empty.",
+      "start": 38.29,
+      "end": 42.93,
+      "words": [
+        {
+          "w": "Tonight",
+          "start": 38.29,
+          "end": 38.731
+        },
+        {
+          "w": "I",
+          "start": 38.789,
+          "end": 38.812
+        },
+        {
+          "w": "held",
+          "start": 38.894,
+          "end": 39.079
+        },
+        {
+          "w": "my",
+          "start": 39.138,
+          "end": 39.23
+        },
+        {
+          "w": "lamp",
+          "start": 39.312,
+          "end": 39.532
+        },
+        {
+          "w": "up",
+          "start": 39.59,
+          "end": 39.706
+        },
+        {
+          "w": "to",
+          "start": 39.753,
+          "end": 39.799
+        },
+        {
+          "w": "the",
+          "start": 39.869,
+          "end": 39.939
+        },
+        {
+          "w": "judge's",
+          "start": 39.985,
+          "end": 40.299
+        },
+        {
+          "w": "portrait.",
+          "start": 40.345,
+          "end": 40.96
+        },
+        {
+          "w": "The",
+          "start": 41.401,
+          "end": 41.518
+        },
+        {
+          "w": "frame",
+          "start": 41.587,
+          "end": 41.866
+        },
+        {
+          "w": "was",
+          "start": 41.901,
+          "end": 42.005
+        },
+        {
+          "w": "empty.",
+          "start": 42.075,
+          "end": 42.934
+        }
+      ]
+    },
+    {
+      "beat": "chair",
+      "text": "The judge was sitting in the oak chair. With the rat's eyes.",
+      "start": 43.14,
+      "end": 46.94,
+      "words": [
+        {
+          "w": "The",
+          "start": 43.14,
+          "end": 43.303
+        },
+        {
+          "w": "judge",
+          "start": 43.361,
+          "end": 43.604
+        },
+        {
+          "w": "was",
+          "start": 43.628,
+          "end": 43.732
+        },
+        {
+          "w": "sitting",
+          "start": 43.767,
+          "end": 44.034
+        },
+        {
+          "w": "in",
+          "start": 44.08,
+          "end": 44.127
+        },
+        {
+          "w": "the",
+          "start": 44.162,
+          "end": 44.231
+        },
+        {
+          "w": "oak",
+          "start": 44.289,
+          "end": 44.464
+        },
+        {
+          "w": "chair.",
+          "start": 44.533,
+          "end": 45.044
+        },
+        {
+          "w": "With",
+          "start": 45.369,
+          "end": 45.543
+        },
+        {
+          "w": "the",
+          "start": 45.578,
+          "end": 45.648
+        },
+        {
+          "w": "rat's",
+          "start": 45.706,
+          "end": 45.984
+        },
+        {
+          "w": "eyes.",
+          "start": 46.054,
+          "end": 46.948
+        }
+      ]
+    },
+    {
+      "beat": "noose",
+      "text": "He took the bell rope... and slowly tied a noose.",
+      "start": 47.23,
+      "end": 50.48,
+      "words": [
+        {
+          "w": "He",
+          "start": 47.23,
+          "end": 47.358
+        },
+        {
+          "w": "took",
+          "start": 47.416,
+          "end": 47.602
+        },
+        {
+          "w": "the",
+          "start": 47.648,
+          "end": 47.718
+        },
+        {
+          "w": "bell",
+          "start": 47.764,
+          "end": 47.938
+        },
+        {
+          "w": "rope...",
+          "start": 48.008,
+          "end": 48.414
+        },
+        {
+          "w": "and",
+          "start": 48.495,
+          "end": 48.658
+        },
+        {
+          "w": "slowly",
+          "start": 48.728,
+          "end": 49.111
+        },
+        {
+          "w": "tied",
+          "start": 49.18,
+          "end": 49.413
+        },
+        {
+          "w": "a",
+          "start": 49.448,
+          "end": 49.471
+        },
+        {
+          "w": "noose.",
+          "start": 49.529,
+          "end": 50.481
+        }
+      ]
+    },
+    {
+      "beat": "outro",
+      "text": "Somewhere above me, the alarm bell has started to ring.",
+      "start": 50.83,
+      "end": 54.17,
+      "words": [
+        {
+          "w": "Somewhere",
+          "start": 50.83,
+          "end": 51.248
+        },
+        {
+          "w": "above",
+          "start": 51.283,
+          "end": 51.55
+        },
+        {
+          "w": "me,",
+          "start": 51.585,
+          "end": 51.805
+        },
+        {
+          "w": "the",
+          "start": 51.852,
+          "end": 51.956
+        },
+        {
+          "w": "alarm",
+          "start": 52.003,
+          "end": 52.304
+        },
+        {
+          "w": "bell",
+          "start": 52.363,
+          "end": 52.537
+        },
+        {
+          "w": "has",
+          "start": 52.595,
+          "end": 52.688
+        },
+        {
+          "w": "started",
+          "start": 52.722,
+          "end": 53.048
+        },
+        {
+          "w": "to",
+          "start": 53.082,
+          "end": 53.14
+        },
+        {
+          "w": "ring.",
+          "start": 53.21,
+          "end": 54.174
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Every night, a rat sits in the hanging judge's chair and watches me. Tonight, the judge's portrait is empty.",
+      "start": 54.49,
+      "end": 60.71,
+      "words": [
+        {
+          "w": "Every",
+          "start": 54.49,
+          "end": 54.792
+        },
+        {
+          "w": "night,",
+          "start": 54.85,
+          "end": 55.117
+        },
+        {
+          "w": "a",
+          "start": 55.152,
+          "end": 55.21
+        },
+        {
+          "w": "rat",
+          "start": 55.291,
+          "end": 55.5
+        },
+        {
+          "w": "sits",
+          "start": 55.57,
+          "end": 55.802
+        },
+        {
+          "w": "in",
+          "start": 55.848,
+          "end": 55.918
+        },
+        {
+          "w": "the",
+          "start": 55.964,
+          "end": 56.034
+        },
+        {
+          "w": "hanging",
+          "start": 56.081,
+          "end": 56.348
+        },
+        {
+          "w": "judge's",
+          "start": 56.406,
+          "end": 56.731
+        },
+        {
+          "w": "chair",
+          "start": 56.789,
+          "end": 57.067
+        },
+        {
+          "w": "and",
+          "start": 57.137,
+          "end": 57.253
+        },
+        {
+          "w": "watches",
+          "start": 57.311,
+          "end": 57.648
+        },
+        {
+          "w": "me.",
+          "start": 57.706,
+          "end": 57.996
+        },
+        {
+          "w": "Tonight,",
+          "start": 58.507,
+          "end": 58.948
+        },
+        {
+          "w": "the",
+          "start": 58.971,
+          "end": 59.041
+        },
+        {
+          "w": "judge's",
+          "start": 59.099,
+          "end": 59.401
+        },
+        {
+          "w": "portrait",
+          "start": 59.459,
+          "end": 59.865
+        },
+        {
+          "w": "is",
+          "start": 59.923,
+          "end": 59.993
+        },
+        {
+          "w": "empty.",
+          "start": 60.051,
+          "end": 60.713
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

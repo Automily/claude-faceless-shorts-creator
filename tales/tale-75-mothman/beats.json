@@ -1,0 +1,850 @@
+{
+  "id": "tale-75-mothman",
+  "title": "Candlelit Tales #75: The Mothman",
+  "composition": "Tale75Mothman",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 63.5
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb",
+  "style": "first person (one of the four witnesses, 15 Nov 1966), American legend",
+  "source": "Point Pleasant WV, 15 Nov 1966: two couples near the WWII 'TNT area' reported a ~6-7ft grey winged figure with glowing red eyes that followed their car at ~100 mph; reported to sheriff's deputy; many sightings over the next 13 months; Silver Bridge collapsed 15 Dec 1967, 46 dead; legend links the two.",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "West Virginia, 1966. Something with red eyes and ten foot wings chased our car at a hundred miles an hour.",
+      "start": 0.4,
+      "end": 8.01,
+      "words": [
+        {
+          "w": "West",
+          "start": 0.4,
+          "end": 0.702
+        },
+        {
+          "w": "Virginia,",
+          "start": 0.76,
+          "end": 1.329
+        },
+        {
+          "w": "1966.",
+          "start": 1.422,
+          "end": 2.652
+        },
+        {
+          "w": "Something",
+          "start": 2.931,
+          "end": 3.279
+        },
+        {
+          "w": "with",
+          "start": 3.326,
+          "end": 3.453
+        },
+        {
+          "w": "red",
+          "start": 3.523,
+          "end": 3.697
+        },
+        {
+          "w": "eyes",
+          "start": 3.755,
+          "end": 4.022
+        },
+        {
+          "w": "and",
+          "start": 4.069,
+          "end": 4.173
+        },
+        {
+          "w": "ten",
+          "start": 4.231,
+          "end": 4.429
+        },
+        {
+          "w": "foot",
+          "start": 4.498,
+          "end": 4.696
+        },
+        {
+          "w": "wings",
+          "start": 4.754,
+          "end": 5.125
+        },
+        {
+          "w": "chased",
+          "start": 5.369,
+          "end": 5.683
+        },
+        {
+          "w": "our",
+          "start": 5.717,
+          "end": 5.822
+        },
+        {
+          "w": "car",
+          "start": 5.892,
+          "end": 6.112
+        },
+        {
+          "w": "at",
+          "start": 6.17,
+          "end": 6.24
+        },
+        {
+          "w": "a",
+          "start": 6.275,
+          "end": 6.298
+        },
+        {
+          "w": "hundred",
+          "start": 6.368,
+          "end": 6.635
+        },
+        {
+          "w": "miles",
+          "start": 6.681,
+          "end": 6.948
+        },
+        {
+          "w": "an",
+          "start": 6.983,
+          "end": 7.053
+        },
+        {
+          "w": "hour.",
+          "start": 7.087,
+          "end": 8.016
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Two couples, driving past the old TNT plant near Point Pleasant, after midnight.",
+      "start": 8.65,
+      "end": 14.03,
+      "words": [
+        {
+          "w": "Two",
+          "start": 8.65,
+          "end": 8.871
+        },
+        {
+          "w": "couples,",
+          "start": 8.952,
+          "end": 9.37
+        },
+        {
+          "w": "driving",
+          "start": 9.405,
+          "end": 9.73
+        },
+        {
+          "w": "past",
+          "start": 9.799,
+          "end": 10.055
+        },
+        {
+          "w": "the",
+          "start": 10.101,
+          "end": 10.171
+        },
+        {
+          "w": "old",
+          "start": 10.252,
+          "end": 10.45
+        },
+        {
+          "w": "TNT",
+          "start": 10.508,
+          "end": 10.891
+        },
+        {
+          "w": "plant",
+          "start": 11.042,
+          "end": 11.332
+        },
+        {
+          "w": "near",
+          "start": 11.402,
+          "end": 11.552
+        },
+        {
+          "w": "Point",
+          "start": 11.622,
+          "end": 11.843
+        },
+        {
+          "w": "Pleasant,",
+          "start": 11.901,
+          "end": 12.4
+        },
+        {
+          "w": "after",
+          "start": 12.551,
+          "end": 12.841
+        },
+        {
+          "w": "midnight.",
+          "start": 12.899,
+          "end": 14.037
+        }
+      ]
+    },
+    {
+      "beat": "odd",
+      "text": "Our headlights caught something standing. Tall as a man. Grey. Its eyes glowed red.",
+      "start": 14.69,
+      "end": 21.19,
+      "words": [
+        {
+          "w": "Our",
+          "start": 14.69,
+          "end": 14.922
+        },
+        {
+          "w": "headlights",
+          "start": 14.969,
+          "end": 15.34
+        },
+        {
+          "w": "caught",
+          "start": 15.398,
+          "end": 15.642
+        },
+        {
+          "w": "something",
+          "start": 15.688,
+          "end": 15.99
+        },
+        {
+          "w": "standing.",
+          "start": 16.06,
+          "end": 16.733
+        },
+        {
+          "w": "Tall",
+          "start": 17.058,
+          "end": 17.337
+        },
+        {
+          "w": "as",
+          "start": 17.384,
+          "end": 17.453
+        },
+        {
+          "w": "a",
+          "start": 17.5,
+          "end": 17.523
+        },
+        {
+          "w": "man.",
+          "start": 17.581,
+          "end": 18.045
+        },
+        {
+          "w": "Grey.",
+          "start": 18.486,
+          "end": 19.137
+        },
+        {
+          "w": "Its",
+          "start": 19.206,
+          "end": 19.404
+        },
+        {
+          "w": "eyes",
+          "start": 19.473,
+          "end": 19.775
+        },
+        {
+          "w": "glowed",
+          "start": 19.822,
+          "end": 20.158
+        },
+        {
+          "w": "red.",
+          "start": 20.228,
+          "end": 21.192
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. Something stands in your headlights at midnight, staring back. Do you stop, or floor it?",
+      "start": 21.82,
+      "end": 28.69,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.82,
+          "end": 22.435
+        },
+        {
+          "w": "Something",
+          "start": 22.818,
+          "end": 23.178
+        },
+        {
+          "w": "stands",
+          "start": 23.248,
+          "end": 23.62
+        },
+        {
+          "w": "in",
+          "start": 23.654,
+          "end": 23.712
+        },
+        {
+          "w": "your",
+          "start": 23.759,
+          "end": 23.887
+        },
+        {
+          "w": "headlights",
+          "start": 23.956,
+          "end": 24.386
+        },
+        {
+          "w": "at",
+          "start": 24.432,
+          "end": 24.514
+        },
+        {
+          "w": "midnight,",
+          "start": 24.572,
+          "end": 25.082
+        },
+        {
+          "w": "staring",
+          "start": 25.257,
+          "end": 25.709
+        },
+        {
+          "w": "back.",
+          "start": 25.779,
+          "end": 26.278
+        },
+        {
+          "w": "Do",
+          "start": 26.719,
+          "end": 26.824
+        },
+        {
+          "w": "you",
+          "start": 26.882,
+          "end": 26.963
+        },
+        {
+          "w": "stop,",
+          "start": 27.021,
+          "end": 27.404
+        },
+        {
+          "w": "or",
+          "start": 27.439,
+          "end": 27.602
+        },
+        {
+          "w": "floor",
+          "start": 27.66,
+          "end": 27.904
+        },
+        {
+          "w": "it?",
+          "start": 27.973,
+          "end": 28.693
+        }
+      ]
+    },
+    {
+      "beat": "chase",
+      "text": "My friend floored it. In the mirror, it spread its wings and rose straight up. Then it followed us, right over the car.",
+      "start": 29.34,
+      "end": 36.07,
+      "words": [
+        {
+          "w": "My",
+          "start": 29.34,
+          "end": 29.514
+        },
+        {
+          "w": "friend",
+          "start": 29.572,
+          "end": 29.804
+        },
+        {
+          "w": "floored",
+          "start": 29.874,
+          "end": 30.164
+        },
+        {
+          "w": "it.",
+          "start": 30.211,
+          "end": 30.478
+        },
+        {
+          "w": "In",
+          "start": 30.629,
+          "end": 30.756
+        },
+        {
+          "w": "the",
+          "start": 30.803,
+          "end": 30.873
+        },
+        {
+          "w": "mirror,",
+          "start": 30.907,
+          "end": 31.186
+        },
+        {
+          "w": "it",
+          "start": 31.209,
+          "end": 31.302
+        },
+        {
+          "w": "spread",
+          "start": 31.349,
+          "end": 31.604
+        },
+        {
+          "w": "its",
+          "start": 31.65,
+          "end": 31.766
+        },
+        {
+          "w": "wings",
+          "start": 31.825,
+          "end": 32.126
+        },
+        {
+          "w": "and",
+          "start": 32.173,
+          "end": 32.266
+        },
+        {
+          "w": "rose",
+          "start": 32.335,
+          "end": 32.556
+        },
+        {
+          "w": "straight",
+          "start": 32.591,
+          "end": 32.893
+        },
+        {
+          "w": "up.",
+          "start": 32.951,
+          "end": 33.311
+        },
+        {
+          "w": "Then",
+          "start": 33.821,
+          "end": 34.007
+        },
+        {
+          "w": "it",
+          "start": 34.054,
+          "end": 34.123
+        },
+        {
+          "w": "followed",
+          "start": 34.181,
+          "end": 34.483
+        },
+        {
+          "w": "us,",
+          "start": 34.541,
+          "end": 34.785
+        },
+        {
+          "w": "right",
+          "start": 34.866,
+          "end": 35.075
+        },
+        {
+          "w": "over",
+          "start": 35.122,
+          "end": 35.273
+        },
+        {
+          "w": "the",
+          "start": 35.319,
+          "end": 35.389
+        },
+        {
+          "w": "car.",
+          "start": 35.435,
+          "end": 36.074
+        }
+      ]
+    },
+    {
+      "beat": "speed",
+      "text": "We hit a hundred miles an hour. It kept pace without flapping. We heard something scrape across the roof.",
+      "start": 36.71,
+      "end": 43.21,
+      "words": [
+        {
+          "w": "We",
+          "start": 36.71,
+          "end": 36.849
+        },
+        {
+          "w": "hit",
+          "start": 36.907,
+          "end": 37.035
+        },
+        {
+          "w": "a",
+          "start": 37.082,
+          "end": 37.105
+        },
+        {
+          "w": "hundred",
+          "start": 37.163,
+          "end": 37.441
+        },
+        {
+          "w": "miles",
+          "start": 37.488,
+          "end": 37.755
+        },
+        {
+          "w": "an",
+          "start": 37.801,
+          "end": 37.859
+        },
+        {
+          "w": "hour.",
+          "start": 37.906,
+          "end": 38.312
+        },
+        {
+          "w": "It",
+          "start": 38.591,
+          "end": 38.73
+        },
+        {
+          "w": "kept",
+          "start": 38.777,
+          "end": 38.974
+        },
+        {
+          "w": "pace",
+          "start": 39.055,
+          "end": 39.357
+        },
+        {
+          "w": "without",
+          "start": 39.38,
+          "end": 39.647
+        },
+        {
+          "w": "flapping.",
+          "start": 39.694,
+          "end": 40.239
+        },
+        {
+          "w": "We",
+          "start": 40.565,
+          "end": 40.692
+        },
+        {
+          "w": "heard",
+          "start": 40.739,
+          "end": 40.913
+        },
+        {
+          "w": "something",
+          "start": 40.959,
+          "end": 41.25
+        },
+        {
+          "w": "scrape",
+          "start": 41.331,
+          "end": 41.691
+        },
+        {
+          "w": "across",
+          "start": 41.714,
+          "end": 41.981
+        },
+        {
+          "w": "the",
+          "start": 42.027,
+          "end": 42.097
+        },
+        {
+          "w": "roof.",
+          "start": 42.155,
+          "end": 43.212
+        }
+      ]
+    },
+    {
+      "beat": "police",
+      "text": "We drove straight to the sheriff. The calls had already started. They kept coming for a year.",
+      "start": 43.84,
+      "end": 49.36,
+      "words": [
+        {
+          "w": "We",
+          "start": 43.84,
+          "end": 44.014
+        },
+        {
+          "w": "drove",
+          "start": 44.061,
+          "end": 44.316
+        },
+        {
+          "w": "straight",
+          "start": 44.351,
+          "end": 44.629
+        },
+        {
+          "w": "to",
+          "start": 44.653,
+          "end": 44.711
+        },
+        {
+          "w": "the",
+          "start": 44.769,
+          "end": 44.838
+        },
+        {
+          "w": "sheriff.",
+          "start": 44.873,
+          "end": 45.431
+        },
+        {
+          "w": "The",
+          "start": 45.756,
+          "end": 45.872
+        },
+        {
+          "w": "calls",
+          "start": 45.93,
+          "end": 46.232
+        },
+        {
+          "w": "had",
+          "start": 46.266,
+          "end": 46.348
+        },
+        {
+          "w": "already",
+          "start": 46.394,
+          "end": 46.661
+        },
+        {
+          "w": "started.",
+          "start": 46.719,
+          "end": 47.346
+        },
+        {
+          "w": "They",
+          "start": 47.59,
+          "end": 47.753
+        },
+        {
+          "w": "kept",
+          "start": 47.799,
+          "end": 47.996
+        },
+        {
+          "w": "coming",
+          "start": 48.054,
+          "end": 48.333
+        },
+        {
+          "w": "for",
+          "start": 48.391,
+          "end": 48.496
+        },
+        {
+          "w": "a",
+          "start": 48.542,
+          "end": 48.577
+        },
+        {
+          "w": "year.",
+          "start": 48.647,
+          "end": 49.366
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "Then the Silver Bridge fell into the river. Forty six people died. Some say it came to warn us.",
+      "start": 50.0,
+      "end": 56.22,
+      "words": [
+        {
+          "w": "Then",
+          "start": 50.0,
+          "end": 50.29
+        },
+        {
+          "w": "the",
+          "start": 50.348,
+          "end": 50.418
+        },
+        {
+          "w": "Silver",
+          "start": 50.464,
+          "end": 50.755
+        },
+        {
+          "w": "Bridge",
+          "start": 50.813,
+          "end": 51.068
+        },
+        {
+          "w": "fell",
+          "start": 51.115,
+          "end": 51.335
+        },
+        {
+          "w": "into",
+          "start": 51.393,
+          "end": 51.544
+        },
+        {
+          "w": "the",
+          "start": 51.602,
+          "end": 51.672
+        },
+        {
+          "w": "river.",
+          "start": 51.73,
+          "end": 52.136
+        },
+        {
+          "w": "Forty",
+          "start": 52.38,
+          "end": 52.694
+        },
+        {
+          "w": "six",
+          "start": 52.752,
+          "end": 52.961
+        },
+        {
+          "w": "people",
+          "start": 53.019,
+          "end": 53.32
+        },
+        {
+          "w": "died.",
+          "start": 53.367,
+          "end": 53.878
+        },
+        {
+          "w": "Some",
+          "start": 54.481,
+          "end": 54.725
+        },
+        {
+          "w": "say",
+          "start": 54.772,
+          "end": 54.934
+        },
+        {
+          "w": "it",
+          "start": 54.981,
+          "end": 55.05
+        },
+        {
+          "w": "came",
+          "start": 55.097,
+          "end": 55.306
+        },
+        {
+          "w": "to",
+          "start": 55.341,
+          "end": 55.41
+        },
+        {
+          "w": "warn",
+          "start": 55.468,
+          "end": 55.7
+        },
+        {
+          "w": "us.",
+          "start": 55.747,
+          "end": 56.223
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "I still don't drive at night. Not since West Virginia, 1966.",
+      "start": 56.87,
+      "end": 61.37,
+      "words": [
+        {
+          "w": "I",
+          "start": 56.87,
+          "end": 56.963
+        },
+        {
+          "w": "still",
+          "start": 57.056,
+          "end": 57.265
+        },
+        {
+          "w": "don't",
+          "start": 57.311,
+          "end": 57.474
+        },
+        {
+          "w": "drive",
+          "start": 57.52,
+          "end": 57.822
+        },
+        {
+          "w": "at",
+          "start": 57.857,
+          "end": 57.927
+        },
+        {
+          "w": "night.",
+          "start": 57.985,
+          "end": 58.379
+        },
+        {
+          "w": "Not",
+          "start": 58.588,
+          "end": 58.762
+        },
+        {
+          "w": "since",
+          "start": 58.809,
+          "end": 59.029
+        },
+        {
+          "w": "West",
+          "start": 59.064,
+          "end": 59.285
+        },
+        {
+          "w": "Virginia,",
+          "start": 59.343,
+          "end": 59.912
+        },
+        {
+          "w": "1966.",
+          "start": 59.958,
+          "end": 61.375
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

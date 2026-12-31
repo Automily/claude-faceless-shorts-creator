@@ -1,0 +1,206 @@
+{
+ "master": "remotion/out/Tale13Usher-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Tale13Usher-voiced.mp4",
+  "out": "tales/tale-13-usher/output/tale-13-sfx.mp4",
+  "end_s": 67.1,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.2,
+   "sfx_id": "wind-soft",
+   "gain_db": -18,
+   "cue": "storm room tone"
+  },
+  {
+   "at_s": 0.5,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -8,
+   "cue": "hook"
+  },
+  {
+   "at_s": 4.8,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -16,
+   "cue": "sickroom"
+  },
+  {
+   "at_s": 8.9,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "crack"
+  },
+  {
+   "at_s": 11.3,
+   "sfx_id": "whoosh-wind",
+   "gain_db": -14,
+   "cue": "black lake"
+  },
+  {
+   "at_s": 12.8,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -12,
+   "cue": "vault"
+  },
+  {
+   "at_s": 15.0,
+   "sfx_id": "wind-soft",
+   "gain_db": -20,
+   "cue": "vault air"
+  },
+  {
+   "at_s": 17.0,
+   "sfx_id": "sparkle-soft",
+   "gain_db": -14,
+   "cue": "still pink"
+  },
+  {
+   "at_s": 20.8,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 23.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -16,
+   "cue": "pause tick"
+  },
+  {
+   "at_s": 26.5,
+   "sfx_id": "knock-solid",
+   "gain_db": -8,
+   "cue": "lid screwed"
+  },
+  {
+   "at_s": 28.0,
+   "sfx_id": "stamp-hit",
+   "gain_db": -6,
+   "cue": "bolt iron door"
+  },
+  {
+   "at_s": 29.8,
+   "sfx_id": "wind-soft",
+   "gain_db": -14,
+   "cue": "storm"
+  },
+  {
+   "at_s": 32.0,
+   "sfx_id": "page-flip",
+   "gain_db": -14,
+   "cue": "friend reads"
+  },
+  {
+   "at_s": 35.0,
+   "sfx_id": "knock-solid",
+   "gain_db": -10,
+   "cue": "cracking wood"
+  },
+  {
+   "at_s": 36.0,
+   "sfx_id": "trap-snap",
+   "gain_db": -10,
+   "cue": "grinding metal"
+  },
+  {
+   "at_s": 37.9,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -10,
+   "cue": "confession"
+  },
+  {
+   "at_s": 39.3,
+   "sfx_id": "pencil-scribble",
+   "gain_db": -14,
+   "cue": "scratches"
+  },
+  {
+   "at_s": 42.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -16,
+   "cue": "dread"
+  },
+  {
+   "at_s": 44.7,
+   "sfx_id": "knock-solid",
+   "gain_db": -12,
+   "cue": "footstep 1"
+  },
+  {
+   "at_s": 45.3,
+   "sfx_id": "knock-solid",
+   "gain_db": -12,
+   "cue": "footstep 2"
+  },
+  {
+   "at_s": 45.9,
+   "sfx_id": "knock-solid",
+   "gain_db": -11,
+   "cue": "footstep 3"
+  },
+  {
+   "at_s": 47.9,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -8,
+   "cue": "door swings"
+  },
+  {
+   "at_s": 49.5,
+   "sfx_id": "impact-soft",
+   "gain_db": -8,
+   "cue": "shroud"
+  },
+  {
+   "at_s": 51.6,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "falls on me"
+  },
+  {
+   "at_s": 54.6,
+   "sfx_id": "whoosh-wind",
+   "gain_db": -12,
+   "cue": "friend runs"
+  },
+  {
+   "at_s": 57.2,
+   "sfx_id": "glitch-zap",
+   "gain_db": -8,
+   "cue": "crack splits"
+  },
+  {
+   "at_s": 57.4,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "split"
+  },
+  {
+   "at_s": 59.7,
+   "sfx_id": "whoosh-wind",
+   "gain_db": -8,
+   "cue": "sinks"
+  },
+  {
+   "at_s": 61.2,
+   "sfx_id": "stream-soft",
+   "gain_db": -14,
+   "cue": "lake closes"
+  },
+  {
+   "at_s": 62.5,
+   "sfx_id": "wind-soft",
+   "gain_db": -18,
+   "cue": "loop tone"
+  },
+  {
+   "at_s": 65.5,
+   "sfx_id": "riser-soft",
+   "gain_db": -16,
+   "cue": "loop"
+  }
+ ]
+}

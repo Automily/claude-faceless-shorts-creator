@@ -1,0 +1,795 @@
+{
+  "id": "short-60-delivery",
+  "title": "Delivery app markup",
+  "composition": "Short60Delivery",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.7
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You order a fifteen dollar burrito from your couch. The app says thirty. You tap pay anyway. Twice a week, that tap costs you almost fourteen hundred dollars a year.",
+      "start": 0.4,
+      "end": 10.37,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "order",
+          "start": 0.621,
+          "end": 0.806
+        },
+        {
+          "w": "a",
+          "start": 0.853,
+          "end": 0.888
+        },
+        {
+          "w": "fifteen",
+          "start": 0.957,
+          "end": 1.329
+        },
+        {
+          "w": "dollar",
+          "start": 1.375,
+          "end": 1.607
+        },
+        {
+          "w": "burrito",
+          "start": 1.665,
+          "end": 1.979
+        },
+        {
+          "w": "from",
+          "start": 2.025,
+          "end": 2.141
+        },
+        {
+          "w": "your",
+          "start": 2.188,
+          "end": 2.292
+        },
+        {
+          "w": "couch.",
+          "start": 2.35,
+          "end": 2.792
+        },
+        {
+          "w": "The",
+          "start": 3.175,
+          "end": 3.291
+        },
+        {
+          "w": "app",
+          "start": 3.349,
+          "end": 3.477
+        },
+        {
+          "w": "says",
+          "start": 3.535,
+          "end": 3.744
+        },
+        {
+          "w": "thirty.",
+          "start": 3.813,
+          "end": 4.266
+        },
+        {
+          "w": "You",
+          "start": 4.591,
+          "end": 4.719
+        },
+        {
+          "w": "tap",
+          "start": 4.777,
+          "end": 4.963
+        },
+        {
+          "w": "pay",
+          "start": 5.009,
+          "end": 5.148
+        },
+        {
+          "w": "anyway.",
+          "start": 5.207,
+          "end": 5.694
+        },
+        {
+          "w": "Twice",
+          "start": 6.077,
+          "end": 6.391
+        },
+        {
+          "w": "a",
+          "start": 6.426,
+          "end": 6.449
+        },
+        {
+          "w": "week,",
+          "start": 6.507,
+          "end": 6.844
+        },
+        {
+          "w": "that",
+          "start": 7.018,
+          "end": 7.227
+        },
+        {
+          "w": "tap",
+          "start": 7.273,
+          "end": 7.47
+        },
+        {
+          "w": "costs",
+          "start": 7.54,
+          "end": 7.784
+        },
+        {
+          "w": "you",
+          "start": 7.807,
+          "end": 7.888
+        },
+        {
+          "w": "almost",
+          "start": 7.946,
+          "end": 8.214
+        },
+        {
+          "w": "fourteen",
+          "start": 8.283,
+          "end": 8.655
+        },
+        {
+          "w": "hundred",
+          "start": 8.69,
+          "end": 8.899
+        },
+        {
+          "w": "dollars",
+          "start": 8.922,
+          "end": 9.212
+        },
+        {
+          "w": "a",
+          "start": 9.247,
+          "end": 9.282
+        },
+        {
+          "w": "year.",
+          "start": 9.328,
+          "end": 10.385
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "First, the menu price in the app is higher. Fifteen in the store, seventeen fifty on your phone.",
+      "start": 10.98,
+      "end": 17.66,
+      "words": [
+        {
+          "w": "First,",
+          "start": 10.98,
+          "end": 11.421
+        },
+        {
+          "w": "the",
+          "start": 11.456,
+          "end": 11.56
+        },
+        {
+          "w": "menu",
+          "start": 11.63,
+          "end": 11.862
+        },
+        {
+          "w": "price",
+          "start": 11.92,
+          "end": 12.187
+        },
+        {
+          "w": "in",
+          "start": 12.222,
+          "end": 12.28
+        },
+        {
+          "w": "the",
+          "start": 12.315,
+          "end": 12.385
+        },
+        {
+          "w": "app",
+          "start": 12.443,
+          "end": 12.617
+        },
+        {
+          "w": "is",
+          "start": 12.675,
+          "end": 12.756
+        },
+        {
+          "w": "higher.",
+          "start": 12.826,
+          "end": 13.314
+        },
+        {
+          "w": "Fifteen",
+          "start": 13.917,
+          "end": 14.347
+        },
+        {
+          "w": "in",
+          "start": 14.382,
+          "end": 14.44
+        },
+        {
+          "w": "the",
+          "start": 14.475,
+          "end": 14.544
+        },
+        {
+          "w": "store,",
+          "start": 14.591,
+          "end": 15.113
+        },
+        {
+          "w": "seventeen",
+          "start": 15.438,
+          "end": 15.903
+        },
+        {
+          "w": "fifty",
+          "start": 15.972,
+          "end": 16.251
+        },
+        {
+          "w": "on",
+          "start": 16.297,
+          "end": 16.367
+        },
+        {
+          "w": "your",
+          "start": 16.402,
+          "end": 16.506
+        },
+        {
+          "w": "phone.",
+          "start": 16.53,
+          "end": 17.667
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Then a service fee. A delivery fee. Tax. And a four dollar tip, because your driver earned it.",
+      "start": 17.96,
+      "end": 25.39,
+      "words": [
+        {
+          "w": "Then",
+          "start": 17.96,
+          "end": 18.146
+        },
+        {
+          "w": "a",
+          "start": 18.181,
+          "end": 18.204
+        },
+        {
+          "w": "service",
+          "start": 18.273,
+          "end": 18.61
+        },
+        {
+          "w": "fee.",
+          "start": 18.645,
+          "end": 18.97
+        },
+        {
+          "w": "A",
+          "start": 19.411,
+          "end": 19.481
+        },
+        {
+          "w": "delivery",
+          "start": 19.551,
+          "end": 19.945
+        },
+        {
+          "w": "fee.",
+          "start": 20.003,
+          "end": 20.363
+        },
+        {
+          "w": "Tax.",
+          "start": 20.746,
+          "end": 21.339
+        },
+        {
+          "w": "And",
+          "start": 21.78,
+          "end": 21.919
+        },
+        {
+          "w": "a",
+          "start": 21.965,
+          "end": 21.989
+        },
+        {
+          "w": "four",
+          "start": 22.058,
+          "end": 22.256
+        },
+        {
+          "w": "dollar",
+          "start": 22.302,
+          "end": 22.558
+        },
+        {
+          "w": "tip,",
+          "start": 22.616,
+          "end": 23.022
+        },
+        {
+          "w": "because",
+          "start": 23.231,
+          "end": 23.544
+        },
+        {
+          "w": "your",
+          "start": 23.579,
+          "end": 23.684
+        },
+        {
+          "w": "driver",
+          "start": 23.719,
+          "end": 24.02
+        },
+        {
+          "w": "earned",
+          "start": 24.078,
+          "end": 24.287
+        },
+        {
+          "w": "it.",
+          "start": 24.322,
+          "end": 25.39
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. How much more is that burrito than just picking it up?",
+      "start": 25.99,
+      "end": 31.0,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 25.99,
+          "end": 26.57
+        },
+        {
+          "w": "How",
+          "start": 27.383,
+          "end": 27.534
+        },
+        {
+          "w": "much",
+          "start": 27.569,
+          "end": 27.731
+        },
+        {
+          "w": "more",
+          "start": 27.801,
+          "end": 28.01
+        },
+        {
+          "w": "is",
+          "start": 28.045,
+          "end": 28.115
+        },
+        {
+          "w": "that",
+          "start": 28.161,
+          "end": 28.277
+        },
+        {
+          "w": "burrito",
+          "start": 28.335,
+          "end": 28.672
+        },
+        {
+          "w": "than",
+          "start": 28.73,
+          "end": 28.846
+        },
+        {
+          "w": "just",
+          "start": 28.904,
+          "end": 29.101
+        },
+        {
+          "w": "picking",
+          "start": 29.252,
+          "end": 29.554
+        },
+        {
+          "w": "it",
+          "start": 29.601,
+          "end": 29.659
+        },
+        {
+          "w": "up?",
+          "start": 29.717,
+          "end": 31.006
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Delivered: twenty-nine fifty-one. Picked up: sixteen twenty.",
+      "start": 32.58,
+      "end": 37.13,
+      "pad_before": 1.0,
+      "words": [
+        {
+          "w": "Delivered:",
+          "start": 32.58,
+          "end": 33.219
+        },
+        {
+          "w": "twenty-nine",
+          "start": 33.602,
+          "end": 34.089
+        },
+        {
+          "w": "fifty-one.",
+          "start": 34.136,
+          "end": 34.798
+        },
+        {
+          "w": "Picked",
+          "start": 35.123,
+          "end": 35.39
+        },
+        {
+          "w": "up:",
+          "start": 35.436,
+          "end": 35.703
+        },
+        {
+          "w": "sixteen",
+          "start": 35.912,
+          "end": 36.33
+        },
+        {
+          "w": "twenty.",
+          "start": 36.376,
+          "end": 37.131
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "That's thirteen dollars and thirty-one cents extra. Almost double, for the same burrito.",
+      "start": 37.84,
+      "end": 43.08,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "That's",
+          "start": 37.84,
+          "end": 38.13
+        },
+        {
+          "w": "thirteen",
+          "start": 38.188,
+          "end": 38.606
+        },
+        {
+          "w": "dollars",
+          "start": 38.653,
+          "end": 38.955
+        },
+        {
+          "w": "and",
+          "start": 38.989,
+          "end": 39.059
+        },
+        {
+          "w": "thirty-one",
+          "start": 39.094,
+          "end": 39.512
+        },
+        {
+          "w": "cents",
+          "start": 39.547,
+          "end": 39.779
+        },
+        {
+          "w": "extra.",
+          "start": 39.837,
+          "end": 40.313
+        },
+        {
+          "w": "Almost",
+          "start": 40.824,
+          "end": 41.126
+        },
+        {
+          "w": "double,",
+          "start": 41.172,
+          "end": 41.567
+        },
+        {
+          "w": "for",
+          "start": 41.695,
+          "end": 41.799
+        },
+        {
+          "w": "the",
+          "start": 41.834,
+          "end": 41.903
+        },
+        {
+          "w": "same",
+          "start": 41.938,
+          "end": 42.112
+        },
+        {
+          "w": "burrito.",
+          "start": 42.136,
+          "end": 43.088
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Twice a week, for a year: thirteen hundred eighty-four dollars. For the drive you didn't make.",
+      "start": 43.79,
+      "end": 51.35,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "Twice",
+          "start": 43.79,
+          "end": 44.162
+        },
+        {
+          "w": "a",
+          "start": 44.185,
+          "end": 44.208
+        },
+        {
+          "w": "week,",
+          "start": 44.266,
+          "end": 44.626
+        },
+        {
+          "w": "for",
+          "start": 44.742,
+          "end": 44.905
+        },
+        {
+          "w": "a",
+          "start": 44.963,
+          "end": 44.986
+        },
+        {
+          "w": "year:",
+          "start": 45.055,
+          "end": 45.473
+        },
+        {
+          "w": "thirteen",
+          "start": 46.17,
+          "end": 46.634
+        },
+        {
+          "w": "hundred",
+          "start": 46.704,
+          "end": 46.983
+        },
+        {
+          "w": "eighty-four",
+          "start": 47.064,
+          "end": 47.482
+        },
+        {
+          "w": "dollars.",
+          "start": 47.528,
+          "end": 48.086
+        },
+        {
+          "w": "For",
+          "start": 48.898,
+          "end": 49.038
+        },
+        {
+          "w": "the",
+          "start": 49.084,
+          "end": 49.154
+        },
+        {
+          "w": "drive",
+          "start": 49.2,
+          "end": 49.549
+        },
+        {
+          "w": "you",
+          "start": 49.63,
+          "end": 49.746
+        },
+        {
+          "w": "didn't",
+          "start": 49.839,
+          "end": 50.094
+        },
+        {
+          "w": "make.",
+          "start": 50.141,
+          "end": 51.36
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "You don't have to quit. Pick up once a week instead of twice. That's almost seven hundred dollars back.",
+      "start": 52.64,
+      "end": 58.35,
+      "pad_before": 0.7,
+      "words": [
+        {
+          "w": "You",
+          "start": 52.64,
+          "end": 52.814
+        },
+        {
+          "w": "don't",
+          "start": 52.849,
+          "end": 52.965
+        },
+        {
+          "w": "have",
+          "start": 52.988,
+          "end": 53.093
+        },
+        {
+          "w": "to",
+          "start": 53.116,
+          "end": 53.162
+        },
+        {
+          "w": "quit.",
+          "start": 53.22,
+          "end": 53.615
+        },
+        {
+          "w": "Pick",
+          "start": 54.219,
+          "end": 54.416
+        },
+        {
+          "w": "up",
+          "start": 54.463,
+          "end": 54.567
+        },
+        {
+          "w": "once",
+          "start": 54.66,
+          "end": 54.881
+        },
+        {
+          "w": "a",
+          "start": 54.916,
+          "end": 54.939
+        },
+        {
+          "w": "week",
+          "start": 54.985,
+          "end": 55.159
+        },
+        {
+          "w": "instead",
+          "start": 55.206,
+          "end": 55.438
+        },
+        {
+          "w": "of",
+          "start": 55.473,
+          "end": 55.519
+        },
+        {
+          "w": "twice.",
+          "start": 55.566,
+          "end": 56.053
+        },
+        {
+          "w": "That's",
+          "start": 56.332,
+          "end": 56.564
+        },
+        {
+          "w": "almost",
+          "start": 56.599,
+          "end": 56.831
+        },
+        {
+          "w": "seven",
+          "start": 56.866,
+          "end": 57.075
+        },
+        {
+          "w": "hundred",
+          "start": 57.11,
+          "end": 57.307
+        },
+        {
+          "w": "dollars",
+          "start": 57.33,
+          "end": 57.597
+        },
+        {
+          "w": "back.",
+          "start": 57.644,
+          "end": 58.352
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "A fifteen dollar burrito. Twenty-nine fifty-one.",
+      "start": 59.74,
+      "end": 63.36,
+      "pad_before": 0.8,
+      "words": [
+        {
+          "w": "A",
+          "start": 59.74,
+          "end": 59.868
+        },
+        {
+          "w": "fifteen",
+          "start": 59.961,
+          "end": 60.355
+        },
+        {
+          "w": "dollar",
+          "start": 60.39,
+          "end": 60.622
+        },
+        {
+          "w": "burrito.",
+          "start": 60.669,
+          "end": 61.214
+        },
+        {
+          "w": "Twenty-nine",
+          "start": 61.818,
+          "end": 62.387
+        },
+        {
+          "w": "fifty-one.",
+          "start": 62.434,
+          "end": 63.362
+        }
+      ]
+    }
+  ],
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "store": "$15 + 8% tax = $16.20 pickup",
+    "app": "menu $17.50 (+~17% markup), service 15% $2.62, delivery $3.99, tax $1.40, tip $4 = $29.51",
+    "extra": "$13.31/order; x104 orders = $1,384/yr; once a week saves ~$692",
+    "caveat": "fees/markups vary by app, restaurant, membership; illustrative; tip your driver"
+  },
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

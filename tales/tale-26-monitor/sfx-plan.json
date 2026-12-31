@@ -1,0 +1,236 @@
+{
+ "master": "remotion/out/Tale26Monitor-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Tale26Monitor-voiced.mp4",
+  "out": "tales/tale-26-monitor/output/tale-26-sfx.mp4",
+  "end_s": 65.9,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.3,
+   "sfx_id": "scan-hum",
+   "gain_db": -12,
+   "cue": "monitor on"
+  },
+  {
+   "at_s": 0.6,
+   "sfx_id": "wind-soft",
+   "gain_db": -22,
+   "cue": "night"
+  },
+  {
+   "at_s": 4.2,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -8,
+   "cue": "turned on"
+  },
+  {
+   "at_s": 6.4,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -8,
+   "cue": "no baby"
+  },
+  {
+   "at_s": 8.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "2am"
+  },
+  {
+   "at_s": 11.3,
+   "sfx_id": "scan-hum",
+   "gain_db": -16,
+   "cue": "night vision"
+  },
+  {
+   "at_s": 12.4,
+   "sfx_id": "impact-soft",
+   "gain_db": -12,
+   "cue": "crib"
+  },
+  {
+   "at_s": 15.5,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "crackle"
+  },
+  {
+   "at_s": 16.7,
+   "sfx_id": "chime-magic",
+   "gain_db": -10,
+   "cue": "lullaby"
+  },
+  {
+   "at_s": 18.2,
+   "sfx_id": "chime-magic",
+   "gain_db": -12,
+   "cue": "lullaby"
+  },
+  {
+   "at_s": 19.48,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 21.4,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 23.3,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 26.4,
+   "sfx_id": "knock-solid",
+   "gain_db": -14,
+   "cue": "step"
+  },
+  {
+   "at_s": 26.9,
+   "sfx_id": "knock-solid",
+   "gain_db": -14,
+   "cue": "step"
+  },
+  {
+   "at_s": 27.4,
+   "sfx_id": "knock-solid",
+   "gain_db": -14,
+   "cue": "step"
+  },
+  {
+   "at_s": 28.9,
+   "sfx_id": "impact-soft",
+   "gain_db": -12,
+   "cue": "door shut"
+  },
+  {
+   "at_s": 30.5,
+   "sfx_id": "wind-soft",
+   "gain_db": -16,
+   "cue": "silent"
+  },
+  {
+   "at_s": 31.9,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "open"
+  },
+  {
+   "at_s": 33.6,
+   "sfx_id": "impact-soft",
+   "gain_db": -12,
+   "cue": "boxes"
+  },
+  {
+   "at_s": 35.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "nothing"
+  },
+  {
+   "at_s": 36.6,
+   "sfx_id": "scan-hum",
+   "gain_db": -12,
+   "cue": "monitor"
+  },
+  {
+   "at_s": 38.5,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "crib there"
+  },
+  {
+   "at_s": 40.5,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "someone"
+  },
+  {
+   "at_s": 43.6,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -12,
+   "cue": "turns"
+  },
+  {
+   "at_s": 44.3,
+   "sfx_id": "glitch-zap",
+   "gain_db": -10,
+   "cue": "eyes"
+  },
+  {
+   "at_s": 46.5,
+   "sfx_id": "knock-solid",
+   "gain_db": -10,
+   "cue": "walk"
+  },
+  {
+   "at_s": 47.1,
+   "sfx_id": "knock-solid",
+   "gain_db": -9,
+   "cue": "walk"
+  },
+  {
+   "at_s": 47.7,
+   "sfx_id": "knock-solid",
+   "gain_db": -8,
+   "cue": "walk"
+  },
+  {
+   "at_s": 48.6,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -12,
+   "cue": "look up"
+  },
+  {
+   "at_s": 51.5,
+   "sfx_id": "wind-soft",
+   "gain_db": -14,
+   "cue": "empty"
+  },
+  {
+   "at_s": 52.9,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -12,
+   "cue": "look down"
+  },
+  {
+   "at_s": 54.5,
+   "sfx_id": "glitch-zap",
+   "gain_db": -8,
+   "cue": "camera changes"
+  },
+  {
+   "at_s": 56.7,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -10,
+   "cue": "bedroom"
+  },
+  {
+   "at_s": 58.7,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -4,
+   "cue": "in my bed"
+  },
+  {
+   "at_s": 58.8,
+   "sfx_id": "glitch-zap",
+   "gain_db": -8,
+   "cue": "flicker"
+  },
+  {
+   "at_s": 61.4,
+   "sfx_id": "scan-hum",
+   "gain_db": -14,
+   "cue": "loop monitor"
+  }
+ ]
+}

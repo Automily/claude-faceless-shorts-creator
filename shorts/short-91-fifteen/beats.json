@@ -1,0 +1,842 @@
+{
+  "id": "short-91-fifteen",
+  "title": "The Fine Print #72: 15 vs 30 year mortgage",
+  "composition": "Short91Fifteen",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 66.0
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "30yr": "$300k @6.5%/360 = $1,896.20, interest $382,633",
+    "15yr": "$300k @5.9%/180 = $2,515.39, interest $152,770",
+    "diff": "$619/mo more; $229,863 less interest"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You're buying a house. Three hundred thousand borrowed. The lender asks: thirty years, or fifteen?",
+      "start": 0.4,
+      "end": 7.16,
+      "words": [
+        {
+          "w": "You're",
+          "start": 0.4,
+          "end": 0.644
+        },
+        {
+          "w": "buying",
+          "start": 0.677,
+          "end": 0.954
+        },
+        {
+          "w": "a",
+          "start": 0.999,
+          "end": 1.021
+        },
+        {
+          "w": "house.",
+          "start": 1.088,
+          "end": 1.521
+        },
+        {
+          "w": "Three",
+          "start": 1.832,
+          "end": 2.075
+        },
+        {
+          "w": "hundred",
+          "start": 2.12,
+          "end": 2.33
+        },
+        {
+          "w": "thousand",
+          "start": 2.364,
+          "end": 2.686
+        },
+        {
+          "w": "borrowed.",
+          "start": 2.741,
+          "end": 3.207
+        },
+        {
+          "w": "The",
+          "start": 3.695,
+          "end": 3.806
+        },
+        {
+          "w": "lender",
+          "start": 3.861,
+          "end": 4.106
+        },
+        {
+          "w": "asks:",
+          "start": 4.172,
+          "end": 4.65
+        },
+        {
+          "w": "thirty",
+          "start": 4.96,
+          "end": 5.237
+        },
+        {
+          "w": "years,",
+          "start": 5.281,
+          "end": 5.637
+        },
+        {
+          "w": "or",
+          "start": 5.704,
+          "end": 5.825
+        },
+        {
+          "w": "fifteen?",
+          "start": 5.881,
+          "end": 7.146
+        }
+      ]
+    },
+    {
+      "beat": "thirty",
+      "text": "Thirty years at six and a half percent. Payment: eighteen ninety-six. Lowest number. Easy choice.",
+      "start": 7.24,
+      "end": 15.97,
+      "words": [
+        {
+          "w": "Thirty",
+          "start": 7.24,
+          "end": 7.578
+        },
+        {
+          "w": "years",
+          "start": 7.621,
+          "end": 7.828
+        },
+        {
+          "w": "at",
+          "start": 7.883,
+          "end": 7.959
+        },
+        {
+          "w": "six",
+          "start": 8.036,
+          "end": 8.22
+        },
+        {
+          "w": "and",
+          "start": 8.264,
+          "end": 8.329
+        },
+        {
+          "w": "a",
+          "start": 8.362,
+          "end": 8.384
+        },
+        {
+          "w": "half",
+          "start": 8.427,
+          "end": 8.569
+        },
+        {
+          "w": "percent.",
+          "start": 8.623,
+          "end": 9.19
+        },
+        {
+          "w": "Payment:",
+          "start": 9.953,
+          "end": 10.497
+        },
+        {
+          "w": "eighteen",
+          "start": 10.802,
+          "end": 11.162
+        },
+        {
+          "w": "ninety-six.",
+          "start": 11.205,
+          "end": 11.946
+        },
+        {
+          "w": "Lowest",
+          "start": 12.84,
+          "end": 13.155
+        },
+        {
+          "w": "number.",
+          "start": 13.199,
+          "end": 13.634
+        },
+        {
+          "w": "Easy",
+          "start": 14.201,
+          "end": 14.495
+        },
+        {
+          "w": "choice.",
+          "start": 14.56,
+          "end": 15.955
+        }
+      ]
+    },
+    {
+      "beat": "fifteen",
+      "text": "Fifteen-year loans usually get a lower rate. Say five point nine. Payment: twenty-five fifteen. Six hundred more a month.",
+      "start": 16.04,
+      "end": 24.93,
+      "words": [
+        {
+          "w": "Fifteen-year",
+          "start": 16.04,
+          "end": 16.661
+        },
+        {
+          "w": "loans",
+          "start": 16.726,
+          "end": 17.009
+        },
+        {
+          "w": "usually",
+          "start": 17.075,
+          "end": 17.336
+        },
+        {
+          "w": "get",
+          "start": 17.38,
+          "end": 17.488
+        },
+        {
+          "w": "a",
+          "start": 17.521,
+          "end": 17.543
+        },
+        {
+          "w": "lower",
+          "start": 17.597,
+          "end": 17.805
+        },
+        {
+          "w": "rate.",
+          "start": 17.859,
+          "end": 18.207
+        },
+        {
+          "w": "Say",
+          "start": 18.774,
+          "end": 18.937
+        },
+        {
+          "w": "five",
+          "start": 19.003,
+          "end": 19.199
+        },
+        {
+          "w": "point",
+          "start": 19.242,
+          "end": 19.427
+        },
+        {
+          "w": "nine.",
+          "start": 19.482,
+          "end": 19.852
+        },
+        {
+          "w": "Payment:",
+          "start": 20.505,
+          "end": 21.072
+        },
+        {
+          "w": "twenty-five",
+          "start": 21.268,
+          "end": 21.791
+        },
+        {
+          "w": "fifteen.",
+          "start": 21.823,
+          "end": 22.412
+        },
+        {
+          "w": "Six",
+          "start": 23.065,
+          "end": 23.293
+        },
+        {
+          "w": "hundred",
+          "start": 23.348,
+          "end": 23.565
+        },
+        {
+          "w": "more",
+          "start": 23.621,
+          "end": 23.784
+        },
+        {
+          "w": "a",
+          "start": 23.806,
+          "end": 23.827
+        },
+        {
+          "w": "month.",
+          "start": 23.86,
+          "end": 24.928
+        }
+      ]
+    },
+    {
+      "beat": "look",
+      "text": "Sounds like a lot. Now compare the total interest.",
+      "start": 25.01,
+      "end": 29.13,
+      "words": [
+        {
+          "w": "Sounds",
+          "start": 25.01,
+          "end": 25.335
+        },
+        {
+          "w": "like",
+          "start": 25.358,
+          "end": 25.486
+        },
+        {
+          "w": "a",
+          "start": 25.509,
+          "end": 25.532
+        },
+        {
+          "w": "lot.",
+          "start": 25.579,
+          "end": 25.985
+        },
+        {
+          "w": "Now",
+          "start": 26.798,
+          "end": 26.949
+        },
+        {
+          "w": "compare",
+          "start": 27.007,
+          "end": 27.32
+        },
+        {
+          "w": "the",
+          "start": 27.355,
+          "end": 27.425
+        },
+        {
+          "w": "total",
+          "start": 27.471,
+          "end": 27.738
+        },
+        {
+          "w": "interest.",
+          "start": 27.796,
+          "end": 29.143
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. Thirty years versus fifteen. How much more interest does the thirty-year loan cost you?",
+      "start": 29.25,
+      "end": 36.29,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 29.25,
+          "end": 29.792
+        },
+        {
+          "w": "Thirty",
+          "start": 30.456,
+          "end": 30.777
+        },
+        {
+          "w": "years",
+          "start": 30.832,
+          "end": 31.131
+        },
+        {
+          "w": "versus",
+          "start": 31.275,
+          "end": 31.607
+        },
+        {
+          "w": "fifteen.",
+          "start": 31.662,
+          "end": 32.248
+        },
+        {
+          "w": "How",
+          "start": 32.912,
+          "end": 33.09
+        },
+        {
+          "w": "much",
+          "start": 33.145,
+          "end": 33.311
+        },
+        {
+          "w": "more",
+          "start": 33.377,
+          "end": 33.587
+        },
+        {
+          "w": "interest",
+          "start": 33.632,
+          "end": 33.93
+        },
+        {
+          "w": "does",
+          "start": 33.963,
+          "end": 34.118
+        },
+        {
+          "w": "the",
+          "start": 34.151,
+          "end": 34.218
+        },
+        {
+          "w": "thirty-year",
+          "start": 34.285,
+          "end": 34.727
+        },
+        {
+          "w": "loan",
+          "start": 34.804,
+          "end": 34.981
+        },
+        {
+          "w": "cost",
+          "start": 35.058,
+          "end": 35.358
+        },
+        {
+          "w": "you?",
+          "start": 35.402,
+          "end": 36.287
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "About two hundred thirty thousand dollars. Three eighty-three in interest, versus one fifty-three.",
+      "start": 36.37,
+      "end": 42.21,
+      "words": [
+        {
+          "w": "About",
+          "start": 36.37,
+          "end": 36.662
+        },
+        {
+          "w": "two",
+          "start": 36.696,
+          "end": 36.808
+        },
+        {
+          "w": "hundred",
+          "start": 36.842,
+          "end": 37.033
+        },
+        {
+          "w": "thirty",
+          "start": 37.067,
+          "end": 37.28
+        },
+        {
+          "w": "thousand",
+          "start": 37.325,
+          "end": 37.628
+        },
+        {
+          "w": "dollars.",
+          "start": 37.674,
+          "end": 38.246
+        },
+        {
+          "w": "Three",
+          "start": 38.561,
+          "end": 38.831
+        },
+        {
+          "w": "eighty-three",
+          "start": 38.864,
+          "end": 39.28
+        },
+        {
+          "w": "in",
+          "start": 39.302,
+          "end": 39.348
+        },
+        {
+          "w": "interest,",
+          "start": 39.392,
+          "end": 39.898
+        },
+        {
+          "w": "versus",
+          "start": 40.101,
+          "end": 40.426
+        },
+        {
+          "w": "one",
+          "start": 40.504,
+          "end": 40.673
+        },
+        {
+          "w": "fifty-three.",
+          "start": 40.718,
+          "end": 42.212
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "text": "Same house. Half the time. And you own it outright fifteen years sooner.",
+      "start": 42.31,
+      "end": 46.83,
+      "words": [
+        {
+          "w": "Same",
+          "start": 42.31,
+          "end": 42.62
+        },
+        {
+          "w": "house.",
+          "start": 42.655,
+          "end": 43.093
+        },
+        {
+          "w": "Half",
+          "start": 43.242,
+          "end": 43.462
+        },
+        {
+          "w": "the",
+          "start": 43.507,
+          "end": 43.577
+        },
+        {
+          "w": "time.",
+          "start": 43.611,
+          "end": 43.946
+        },
+        {
+          "w": "And",
+          "start": 44.268,
+          "end": 44.406
+        },
+        {
+          "w": "you",
+          "start": 44.451,
+          "end": 44.533
+        },
+        {
+          "w": "own",
+          "start": 44.601,
+          "end": 44.751
+        },
+        {
+          "w": "it",
+          "start": 44.786,
+          "end": 44.843
+        },
+        {
+          "w": "outright",
+          "start": 44.89,
+          "end": 45.212
+        },
+        {
+          "w": "fifteen",
+          "start": 45.258,
+          "end": 45.627
+        },
+        {
+          "w": "years",
+          "start": 45.661,
+          "end": 45.834
+        },
+        {
+          "w": "sooner.",
+          "start": 45.857,
+          "end": 46.824
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. Only take the fifteen if the payment fits with room to spare.",
+      "start": 46.92,
+      "end": 51.95,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 46.92,
+          "end": 47.194
+        },
+        {
+          "w": "the",
+          "start": 47.228,
+          "end": 47.297
+        },
+        {
+          "w": "fine",
+          "start": 47.331,
+          "end": 47.548
+        },
+        {
+          "w": "print.",
+          "start": 47.582,
+          "end": 47.948
+        },
+        {
+          "w": "Only",
+          "start": 48.541,
+          "end": 48.78
+        },
+        {
+          "w": "take",
+          "start": 48.837,
+          "end": 49.009
+        },
+        {
+          "w": "the",
+          "start": 49.032,
+          "end": 49.101
+        },
+        {
+          "w": "fifteen",
+          "start": 49.146,
+          "end": 49.523
+        },
+        {
+          "w": "if",
+          "start": 49.569,
+          "end": 49.626
+        },
+        {
+          "w": "the",
+          "start": 49.659,
+          "end": 49.728
+        },
+        {
+          "w": "payment",
+          "start": 49.763,
+          "end": 50.037
+        },
+        {
+          "w": "fits",
+          "start": 50.082,
+          "end": 50.276
+        },
+        {
+          "w": "with",
+          "start": 50.299,
+          "end": 50.414
+        },
+        {
+          "w": "room",
+          "start": 50.481,
+          "end": 50.642
+        },
+        {
+          "w": "to",
+          "start": 50.687,
+          "end": 50.733
+        },
+        {
+          "w": "spare.",
+          "start": 50.778,
+          "end": 51.943
+        }
+      ]
+    },
+    {
+      "beat": "extra",
+      "text": "Can't swing it? Take the thirty and pay extra when you can. Most mortgages allow it, no penalty.",
+      "start": 52.03,
+      "end": 58.08,
+      "words": [
+        {
+          "w": "Can't",
+          "start": 52.03,
+          "end": 52.343
+        },
+        {
+          "w": "swing",
+          "start": 52.399,
+          "end": 52.635
+        },
+        {
+          "w": "it?",
+          "start": 52.679,
+          "end": 52.914
+        },
+        {
+          "w": "Take",
+          "start": 53.407,
+          "end": 53.642
+        },
+        {
+          "w": "the",
+          "start": 53.676,
+          "end": 53.742
+        },
+        {
+          "w": "thirty",
+          "start": 53.788,
+          "end": 54.079
+        },
+        {
+          "w": "and",
+          "start": 54.123,
+          "end": 54.191
+        },
+        {
+          "w": "pay",
+          "start": 54.247,
+          "end": 54.392
+        },
+        {
+          "w": "extra",
+          "start": 54.459,
+          "end": 54.739
+        },
+        {
+          "w": "when",
+          "start": 54.772,
+          "end": 54.873
+        },
+        {
+          "w": "you",
+          "start": 54.907,
+          "end": 54.974
+        },
+        {
+          "w": "can.",
+          "start": 55.019,
+          "end": 55.4
+        },
+        {
+          "w": "Most",
+          "start": 55.825,
+          "end": 56.071
+        },
+        {
+          "w": "mortgages",
+          "start": 56.127,
+          "end": 56.53
+        },
+        {
+          "w": "allow",
+          "start": 56.586,
+          "end": 56.833
+        },
+        {
+          "w": "it,",
+          "start": 56.899,
+          "end": 57.023
+        },
+        {
+          "w": "no",
+          "start": 57.056,
+          "end": 57.168
+        },
+        {
+          "w": "penalty.",
+          "start": 57.236,
+          "end": 58.074
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "You're buying a house. Three hundred thousand borrowed. The lender asks: thirty years, or fifteen?",
+      "start": 58.15,
+      "end": 65.34,
+      "words": [
+        {
+          "w": "You're",
+          "start": 58.15,
+          "end": 58.347
+        },
+        {
+          "w": "buying",
+          "start": 58.371,
+          "end": 58.591
+        },
+        {
+          "w": "a",
+          "start": 58.649,
+          "end": 58.672
+        },
+        {
+          "w": "house.",
+          "start": 58.73,
+          "end": 59.195
+        },
+        {
+          "w": "Three",
+          "start": 59.891,
+          "end": 60.124
+        },
+        {
+          "w": "hundred",
+          "start": 60.17,
+          "end": 60.391
+        },
+        {
+          "w": "thousand",
+          "start": 60.414,
+          "end": 60.716
+        },
+        {
+          "w": "borrowed.",
+          "start": 60.762,
+          "end": 61.25
+        },
+        {
+          "w": "The",
+          "start": 62.202,
+          "end": 62.33
+        },
+        {
+          "w": "lender",
+          "start": 62.388,
+          "end": 62.643
+        },
+        {
+          "w": "asks:",
+          "start": 62.713,
+          "end": 63.2
+        },
+        {
+          "w": "thirty",
+          "start": 63.444,
+          "end": 63.734
+        },
+        {
+          "w": "years,",
+          "start": 63.781,
+          "end": 64.222
+        },
+        {
+          "w": "or",
+          "start": 64.373,
+          "end": 64.501
+        },
+        {
+          "w": "fifteen?",
+          "start": 64.559,
+          "end": 65.348
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

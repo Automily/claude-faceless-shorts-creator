@@ -1,0 +1,928 @@
+{
+  "id": "short-120-negequity",
+  "title": "The Fine Print #101: rolling negative equity into a car loan",
+  "composition": "Short120NegEquity",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 61.9
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "equity": "illustrative: owe $22,000, trade-in value $17,000 -> $5,000 negative equity",
+    "loan": "new car $30,000 + $5,000 rolled = $35,000 at 8% APR, 72 months: $613.66/mo vs $526.00/mo without -> +$87.67/mo",
+    "cost": "$87.67 x 72 = $6,312 paid for the old car's gap",
+    "print": "CFPB warns negative equity can be folded into a new loan or price; check the buyer's order / retail installment contract"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You traded in a car you still owed five thousand on. That gap is about to cost you sixty three hundred.",
+      "start": 0.4,
+      "end": 6.2,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.574
+        },
+        {
+          "w": "traded",
+          "start": 0.644,
+          "end": 0.899
+        },
+        {
+          "w": "in",
+          "start": 0.946,
+          "end": 1.004
+        },
+        {
+          "w": "a",
+          "start": 1.05,
+          "end": 1.073
+        },
+        {
+          "w": "car",
+          "start": 1.131,
+          "end": 1.352
+        },
+        {
+          "w": "you",
+          "start": 1.422,
+          "end": 1.503
+        },
+        {
+          "w": "still",
+          "start": 1.573,
+          "end": 1.793
+        },
+        {
+          "w": "owed",
+          "start": 1.874,
+          "end": 2.06
+        },
+        {
+          "w": "five",
+          "start": 2.118,
+          "end": 2.385
+        },
+        {
+          "w": "thousand",
+          "start": 2.42,
+          "end": 2.803
+        },
+        {
+          "w": "on.",
+          "start": 2.885,
+          "end": 3.268
+        },
+        {
+          "w": "That",
+          "start": 3.593,
+          "end": 3.779
+        },
+        {
+          "w": "gap",
+          "start": 3.825,
+          "end": 3.999
+        },
+        {
+          "w": "is",
+          "start": 4.046,
+          "end": 4.104
+        },
+        {
+          "w": "about",
+          "start": 4.138,
+          "end": 4.313
+        },
+        {
+          "w": "to",
+          "start": 4.336,
+          "end": 4.382
+        },
+        {
+          "w": "cost",
+          "start": 4.429,
+          "end": 4.649
+        },
+        {
+          "w": "you",
+          "start": 4.684,
+          "end": 4.765
+        },
+        {
+          "w": "sixty",
+          "start": 4.835,
+          "end": 5.125
+        },
+        {
+          "w": "three",
+          "start": 5.172,
+          "end": 5.357
+        },
+        {
+          "w": "hundred.",
+          "start": 5.404,
+          "end": 6.205
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "You owed twenty two thousand. It was worth seventeen. That's called negative equity.",
+      "start": 6.8,
+      "end": 13.58,
+      "words": [
+        {
+          "w": "You",
+          "start": 6.8,
+          "end": 6.974
+        },
+        {
+          "w": "owed",
+          "start": 7.044,
+          "end": 7.195
+        },
+        {
+          "w": "twenty",
+          "start": 7.218,
+          "end": 7.497
+        },
+        {
+          "w": "two",
+          "start": 7.543,
+          "end": 7.659
+        },
+        {
+          "w": "thousand.",
+          "start": 7.729,
+          "end": 8.344
+        },
+        {
+          "w": "It",
+          "start": 9.157,
+          "end": 9.261
+        },
+        {
+          "w": "was",
+          "start": 9.296,
+          "end": 9.401
+        },
+        {
+          "w": "worth",
+          "start": 9.459,
+          "end": 9.668
+        },
+        {
+          "w": "seventeen.",
+          "start": 9.726,
+          "end": 10.492
+        },
+        {
+          "w": "That's",
+          "start": 11.096,
+          "end": 11.328
+        },
+        {
+          "w": "called",
+          "start": 11.363,
+          "end": 11.583
+        },
+        {
+          "w": "negative",
+          "start": 11.653,
+          "end": 12.001
+        },
+        {
+          "w": "equity.",
+          "start": 12.036,
+          "end": 13.58
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "The dealer rolled it into your new thirty thousand dollar loan. Now you're borrowing thirty five.",
+      "start": 14.17,
+      "end": 19.64,
+      "words": [
+        {
+          "w": "The",
+          "start": 14.17,
+          "end": 14.298
+        },
+        {
+          "w": "dealer",
+          "start": 14.356,
+          "end": 14.6
+        },
+        {
+          "w": "rolled",
+          "start": 14.658,
+          "end": 14.89
+        },
+        {
+          "w": "it",
+          "start": 14.925,
+          "end": 14.983
+        },
+        {
+          "w": "into",
+          "start": 15.018,
+          "end": 15.18
+        },
+        {
+          "w": "your",
+          "start": 15.261,
+          "end": 15.412
+        },
+        {
+          "w": "new",
+          "start": 15.494,
+          "end": 15.633
+        },
+        {
+          "w": "thirty",
+          "start": 15.703,
+          "end": 15.935
+        },
+        {
+          "w": "thousand",
+          "start": 15.981,
+          "end": 16.271
+        },
+        {
+          "w": "dollar",
+          "start": 16.318,
+          "end": 16.562
+        },
+        {
+          "w": "loan.",
+          "start": 16.62,
+          "end": 17.014
+        },
+        {
+          "w": "Now",
+          "start": 17.456,
+          "end": 17.618
+        },
+        {
+          "w": "you're",
+          "start": 17.676,
+          "end": 17.827
+        },
+        {
+          "w": "borrowing",
+          "start": 17.85,
+          "end": 18.187
+        },
+        {
+          "w": "thirty",
+          "start": 18.245,
+          "end": 18.477
+        },
+        {
+          "w": "five.",
+          "start": 18.547,
+          "end": 19.65
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "At eight percent for six years, how much will you pay for a car you don't even own anymore?",
+      "start": 20.23,
+      "end": 25.24,
+      "words": [
+        {
+          "w": "At",
+          "start": 20.23,
+          "end": 20.404
+        },
+        {
+          "w": "eight",
+          "start": 20.439,
+          "end": 20.578
+        },
+        {
+          "w": "percent",
+          "start": 20.613,
+          "end": 20.903
+        },
+        {
+          "w": "for",
+          "start": 20.95,
+          "end": 21.054
+        },
+        {
+          "w": "six",
+          "start": 21.112,
+          "end": 21.321
+        },
+        {
+          "w": "years,",
+          "start": 21.391,
+          "end": 21.89
+        },
+        {
+          "w": "how",
+          "start": 22.099,
+          "end": 22.25
+        },
+        {
+          "w": "much",
+          "start": 22.297,
+          "end": 22.448
+        },
+        {
+          "w": "will",
+          "start": 22.482,
+          "end": 22.598
+        },
+        {
+          "w": "you",
+          "start": 22.645,
+          "end": 22.715
+        },
+        {
+          "w": "pay",
+          "start": 22.773,
+          "end": 22.924
+        },
+        {
+          "w": "for",
+          "start": 22.982,
+          "end": 23.086
+        },
+        {
+          "w": "a",
+          "start": 23.132,
+          "end": 23.156
+        },
+        {
+          "w": "car",
+          "start": 23.202,
+          "end": 23.341
+        },
+        {
+          "w": "you",
+          "start": 23.4,
+          "end": 23.469
+        },
+        {
+          "w": "don't",
+          "start": 23.516,
+          "end": 23.655
+        },
+        {
+          "w": "even",
+          "start": 23.69,
+          "end": 23.841
+        },
+        {
+          "w": "own",
+          "start": 23.876,
+          "end": 24.003
+        },
+        {
+          "w": "anymore?",
+          "start": 24.038,
+          "end": 25.246
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Sixty three hundred dollars. About eighty eight dollars more, every single month.",
+      "start": 25.82,
+      "end": 31.2,
+      "words": [
+        {
+          "w": "Sixty",
+          "start": 25.82,
+          "end": 26.226
+        },
+        {
+          "w": "three",
+          "start": 26.284,
+          "end": 26.517
+        },
+        {
+          "w": "hundred",
+          "start": 26.563,
+          "end": 26.807
+        },
+        {
+          "w": "dollars.",
+          "start": 26.842,
+          "end": 27.387
+        },
+        {
+          "w": "About",
+          "start": 27.77,
+          "end": 28.049
+        },
+        {
+          "w": "eighty",
+          "start": 28.165,
+          "end": 28.444
+        },
+        {
+          "w": "eight",
+          "start": 28.49,
+          "end": 28.641
+        },
+        {
+          "w": "dollars",
+          "start": 28.676,
+          "end": 28.966
+        },
+        {
+          "w": "more,",
+          "start": 29.036,
+          "end": 29.349
+        },
+        {
+          "w": "every",
+          "start": 29.466,
+          "end": 29.686
+        },
+        {
+          "w": "single",
+          "start": 29.721,
+          "end": 29.976
+        },
+        {
+          "w": "month.",
+          "start": 30.0,
+          "end": 31.207
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "And your new car starts out five thousand underwater, before it loses a single dollar of value.",
+      "start": 31.81,
+      "end": 37.29,
+      "words": [
+        {
+          "w": "And",
+          "start": 31.81,
+          "end": 31.973
+        },
+        {
+          "w": "your",
+          "start": 32.019,
+          "end": 32.123
+        },
+        {
+          "w": "new",
+          "start": 32.17,
+          "end": 32.274
+        },
+        {
+          "w": "car",
+          "start": 32.332,
+          "end": 32.53
+        },
+        {
+          "w": "starts",
+          "start": 32.588,
+          "end": 32.855
+        },
+        {
+          "w": "out",
+          "start": 32.89,
+          "end": 33.029
+        },
+        {
+          "w": "five",
+          "start": 33.087,
+          "end": 33.343
+        },
+        {
+          "w": "thousand",
+          "start": 33.377,
+          "end": 33.714
+        },
+        {
+          "w": "underwater,",
+          "start": 33.772,
+          "end": 34.457
+        },
+        {
+          "w": "before",
+          "start": 34.782,
+          "end": 35.084
+        },
+        {
+          "w": "it",
+          "start": 35.119,
+          "end": 35.177
+        },
+        {
+          "w": "loses",
+          "start": 35.212,
+          "end": 35.514
+        },
+        {
+          "w": "a",
+          "start": 35.56,
+          "end": 35.595
+        },
+        {
+          "w": "single",
+          "start": 35.688,
+          "end": 36.036
+        },
+        {
+          "w": "dollar",
+          "start": 36.071,
+          "end": 36.35
+        },
+        {
+          "w": "of",
+          "start": 36.396,
+          "end": 36.442
+        },
+        {
+          "w": "value.",
+          "start": 36.489,
+          "end": 37.29
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "text": "So you're paying for two cars, and only driving one of them.",
+      "start": 37.87,
+      "end": 42.19,
+      "words": [
+        {
+          "w": "So",
+          "start": 37.87,
+          "end": 38.056
+        },
+        {
+          "w": "you're",
+          "start": 38.114,
+          "end": 38.288
+        },
+        {
+          "w": "paying",
+          "start": 38.323,
+          "end": 38.59
+        },
+        {
+          "w": "for",
+          "start": 38.648,
+          "end": 38.752
+        },
+        {
+          "w": "two",
+          "start": 38.81,
+          "end": 38.973
+        },
+        {
+          "w": "cars,",
+          "start": 39.043,
+          "end": 39.658
+        },
+        {
+          "w": "and",
+          "start": 39.937,
+          "end": 40.099
+        },
+        {
+          "w": "only",
+          "start": 40.18,
+          "end": 40.471
+        },
+        {
+          "w": "driving",
+          "start": 40.517,
+          "end": 40.854
+        },
+        {
+          "w": "one",
+          "start": 40.923,
+          "end": 41.04
+        },
+        {
+          "w": "of",
+          "start": 41.063,
+          "end": 41.109
+        },
+        {
+          "w": "them.",
+          "start": 41.156,
+          "end": 42.189
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. Rates and terms vary. And some deals bury the old balance inside a bigger price, so read the buyer's order line by line.",
+      "start": 42.78,
+      "end": 51.49,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 42.78,
+          "end": 43.035
+        },
+        {
+          "w": "the",
+          "start": 43.07,
+          "end": 43.14
+        },
+        {
+          "w": "fine",
+          "start": 43.175,
+          "end": 43.395
+        },
+        {
+          "w": "print.",
+          "start": 43.43,
+          "end": 43.813
+        },
+        {
+          "w": "Rates",
+          "start": 44.51,
+          "end": 44.777
+        },
+        {
+          "w": "and",
+          "start": 44.812,
+          "end": 44.905
+        },
+        {
+          "w": "terms",
+          "start": 44.963,
+          "end": 45.323
+        },
+        {
+          "w": "vary.",
+          "start": 45.381,
+          "end": 45.845
+        },
+        {
+          "w": "And",
+          "start": 46.054,
+          "end": 46.193
+        },
+        {
+          "w": "some",
+          "start": 46.263,
+          "end": 46.472
+        },
+        {
+          "w": "deals",
+          "start": 46.518,
+          "end": 46.797
+        },
+        {
+          "w": "bury",
+          "start": 46.867,
+          "end": 47.111
+        },
+        {
+          "w": "the",
+          "start": 47.169,
+          "end": 47.238
+        },
+        {
+          "w": "old",
+          "start": 47.285,
+          "end": 47.412
+        },
+        {
+          "w": "balance",
+          "start": 47.459,
+          "end": 47.807
+        },
+        {
+          "w": "inside",
+          "start": 47.842,
+          "end": 48.179
+        },
+        {
+          "w": "a",
+          "start": 48.202,
+          "end": 48.237
+        },
+        {
+          "w": "bigger",
+          "start": 48.306,
+          "end": 48.539
+        },
+        {
+          "w": "price,",
+          "start": 48.608,
+          "end": 49.107
+        },
+        {
+          "w": "so",
+          "start": 49.316,
+          "end": 49.456
+        },
+        {
+          "w": "read",
+          "start": 49.525,
+          "end": 49.676
+        },
+        {
+          "w": "the",
+          "start": 49.7,
+          "end": 49.769
+        },
+        {
+          "w": "buyer's",
+          "start": 49.804,
+          "end": 50.106
+        },
+        {
+          "w": "order",
+          "start": 50.176,
+          "end": 50.373
+        },
+        {
+          "w": "line",
+          "start": 50.419,
+          "end": 50.594
+        },
+        {
+          "w": "by",
+          "start": 50.617,
+          "end": 50.698
+        },
+        {
+          "w": "line.",
+          "start": 50.768,
+          "end": 51.511
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So pay down the old loan first, or keep the car longer. Don't roll the debt.",
+      "start": 52.11,
+      "end": 56.65,
+      "words": [
+        {
+          "w": "So",
+          "start": 52.11,
+          "end": 52.284
+        },
+        {
+          "w": "pay",
+          "start": 52.354,
+          "end": 52.516
+        },
+        {
+          "w": "down",
+          "start": 52.563,
+          "end": 52.714
+        },
+        {
+          "w": "the",
+          "start": 52.749,
+          "end": 52.818
+        },
+        {
+          "w": "old",
+          "start": 52.876,
+          "end": 53.027
+        },
+        {
+          "w": "loan",
+          "start": 53.074,
+          "end": 53.236
+        },
+        {
+          "w": "first,",
+          "start": 53.306,
+          "end": 53.747
+        },
+        {
+          "w": "or",
+          "start": 53.84,
+          "end": 53.968
+        },
+        {
+          "w": "keep",
+          "start": 54.026,
+          "end": 54.177
+        },
+        {
+          "w": "the",
+          "start": 54.223,
+          "end": 54.293
+        },
+        {
+          "w": "car",
+          "start": 54.328,
+          "end": 54.478
+        },
+        {
+          "w": "longer.",
+          "start": 54.536,
+          "end": 54.989
+        },
+        {
+          "w": "Don't",
+          "start": 55.314,
+          "end": 55.547
+        },
+        {
+          "w": "roll",
+          "start": 55.581,
+          "end": 55.732
+        },
+        {
+          "w": "the",
+          "start": 55.779,
+          "end": 55.848
+        },
+        {
+          "w": "debt.",
+          "start": 55.883,
+          "end": 56.661
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because you traded in a car you still owed five thousand on.",
+      "start": 57.26,
+      "end": 60.46,
+      "words": [
+        {
+          "w": "Because",
+          "start": 57.26,
+          "end": 57.573
+        },
+        {
+          "w": "you",
+          "start": 57.608,
+          "end": 57.69
+        },
+        {
+          "w": "traded",
+          "start": 57.759,
+          "end": 58.061
+        },
+        {
+          "w": "in",
+          "start": 58.108,
+          "end": 58.166
+        },
+        {
+          "w": "a",
+          "start": 58.212,
+          "end": 58.235
+        },
+        {
+          "w": "car",
+          "start": 58.305,
+          "end": 58.491
+        },
+        {
+          "w": "you",
+          "start": 58.56,
+          "end": 58.642
+        },
+        {
+          "w": "still",
+          "start": 58.711,
+          "end": 58.92
+        },
+        {
+          "w": "owed",
+          "start": 58.99,
+          "end": 59.164
+        },
+        {
+          "w": "five",
+          "start": 59.21,
+          "end": 59.466
+        },
+        {
+          "w": "thousand",
+          "start": 59.501,
+          "end": 59.884
+        },
+        {
+          "w": "on.",
+          "start": 59.965,
+          "end": 60.464
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

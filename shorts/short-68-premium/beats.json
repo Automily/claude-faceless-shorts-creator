@@ -1,0 +1,791 @@
+{
+  "id": "short-68-premium",
+  "title": "Premium gas in a regular car",
+  "composition": "Short68Premium",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 61.2
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You pump premium gas because it feels like a treat for your car. Your manual says regular. That treat costs you over six hundred dollars a year.",
+      "start": 0.4,
+      "end": 8.71,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "pump",
+          "start": 0.655,
+          "end": 0.864
+        },
+        {
+          "w": "premium",
+          "start": 0.946,
+          "end": 1.317
+        },
+        {
+          "w": "gas",
+          "start": 1.375,
+          "end": 1.665
+        },
+        {
+          "w": "because",
+          "start": 1.724,
+          "end": 1.967
+        },
+        {
+          "w": "it",
+          "start": 2.002,
+          "end": 2.049
+        },
+        {
+          "w": "feels",
+          "start": 2.095,
+          "end": 2.339
+        },
+        {
+          "w": "like",
+          "start": 2.385,
+          "end": 2.525
+        },
+        {
+          "w": "a",
+          "start": 2.559,
+          "end": 2.583
+        },
+        {
+          "w": "treat",
+          "start": 2.629,
+          "end": 2.85
+        },
+        {
+          "w": "for",
+          "start": 2.896,
+          "end": 2.977
+        },
+        {
+          "w": "your",
+          "start": 3.035,
+          "end": 3.152
+        },
+        {
+          "w": "car.",
+          "start": 3.21,
+          "end": 3.697
+        },
+        {
+          "w": "Your",
+          "start": 4.08,
+          "end": 4.243
+        },
+        {
+          "w": "manual",
+          "start": 4.301,
+          "end": 4.638
+        },
+        {
+          "w": "says",
+          "start": 4.707,
+          "end": 4.881
+        },
+        {
+          "w": "regular.",
+          "start": 4.974,
+          "end": 5.497
+        },
+        {
+          "w": "That",
+          "start": 5.775,
+          "end": 5.973
+        },
+        {
+          "w": "treat",
+          "start": 6.019,
+          "end": 6.251
+        },
+        {
+          "w": "costs",
+          "start": 6.309,
+          "end": 6.577
+        },
+        {
+          "w": "you",
+          "start": 6.611,
+          "end": 6.693
+        },
+        {
+          "w": "over",
+          "start": 6.751,
+          "end": 6.925
+        },
+        {
+          "w": "six",
+          "start": 6.994,
+          "end": 7.192
+        },
+        {
+          "w": "hundred",
+          "start": 7.25,
+          "end": 7.47
+        },
+        {
+          "w": "dollars",
+          "start": 7.494,
+          "end": 7.772
+        },
+        {
+          "w": "a",
+          "start": 7.807,
+          "end": 7.842
+        },
+        {
+          "w": "year.",
+          "start": 7.912,
+          "end": 8.713
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Premium usually runs about eighty cents a gallon more than regular. Fifteen gallons a week.",
+      "start": 9.36,
+      "end": 14.83,
+      "words": [
+        {
+          "w": "Premium",
+          "start": 9.36,
+          "end": 9.836
+        },
+        {
+          "w": "usually",
+          "start": 9.906,
+          "end": 10.196
+        },
+        {
+          "w": "runs",
+          "start": 10.254,
+          "end": 10.463
+        },
+        {
+          "w": "about",
+          "start": 10.509,
+          "end": 10.753
+        },
+        {
+          "w": "eighty",
+          "start": 10.846,
+          "end": 11.09
+        },
+        {
+          "w": "cents",
+          "start": 11.136,
+          "end": 11.345
+        },
+        {
+          "w": "a",
+          "start": 11.369,
+          "end": 11.403
+        },
+        {
+          "w": "gallon",
+          "start": 11.45,
+          "end": 11.752
+        },
+        {
+          "w": "more",
+          "start": 11.81,
+          "end": 11.961
+        },
+        {
+          "w": "than",
+          "start": 11.984,
+          "end": 12.1
+        },
+        {
+          "w": "regular.",
+          "start": 12.158,
+          "end": 12.669
+        },
+        {
+          "w": "Fifteen",
+          "start": 13.18,
+          "end": 13.621
+        },
+        {
+          "w": "gallons",
+          "start": 13.667,
+          "end": 13.992
+        },
+        {
+          "w": "a",
+          "start": 14.027,
+          "end": 14.062
+        },
+        {
+          "w": "week.",
+          "start": 14.108,
+          "end": 14.84
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "It feels like you're protecting the engine. Cleaner. Smoother. Better.",
+      "start": 15.17,
+      "end": 19.94,
+      "words": [
+        {
+          "w": "It",
+          "start": 15.17,
+          "end": 15.298
+        },
+        {
+          "w": "feels",
+          "start": 15.344,
+          "end": 15.518
+        },
+        {
+          "w": "like",
+          "start": 15.542,
+          "end": 15.634
+        },
+        {
+          "w": "you're",
+          "start": 15.658,
+          "end": 15.797
+        },
+        {
+          "w": "protecting",
+          "start": 15.82,
+          "end": 16.215
+        },
+        {
+          "w": "the",
+          "start": 16.261,
+          "end": 16.331
+        },
+        {
+          "w": "engine.",
+          "start": 16.401,
+          "end": 16.819
+        },
+        {
+          "w": "Cleaner.",
+          "start": 16.993,
+          "end": 17.492
+        },
+        {
+          "w": "Smoother.",
+          "start": 17.643,
+          "end": 18.223
+        },
+        {
+          "w": "Better.",
+          "start": 18.549,
+          "end": 19.953
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. If your car only needs regular, what does premium actually do for it?",
+      "start": 20.6,
+      "end": 26.12,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.6,
+          "end": 21.25
+        },
+        {
+          "w": "If",
+          "start": 21.854,
+          "end": 21.982
+        },
+        {
+          "w": "your",
+          "start": 22.028,
+          "end": 22.133
+        },
+        {
+          "w": "car",
+          "start": 22.179,
+          "end": 22.376
+        },
+        {
+          "w": "only",
+          "start": 22.446,
+          "end": 22.643
+        },
+        {
+          "w": "needs",
+          "start": 22.69,
+          "end": 22.91
+        },
+        {
+          "w": "regular,",
+          "start": 22.992,
+          "end": 23.526
+        },
+        {
+          "w": "what",
+          "start": 23.7,
+          "end": 23.874
+        },
+        {
+          "w": "does",
+          "start": 23.909,
+          "end": 24.025
+        },
+        {
+          "w": "premium",
+          "start": 24.083,
+          "end": 24.489
+        },
+        {
+          "w": "actually",
+          "start": 24.559,
+          "end": 24.919
+        },
+        {
+          "w": "do",
+          "start": 24.989,
+          "end": 25.105
+        },
+        {
+          "w": "for",
+          "start": 25.174,
+          "end": 25.325
+        },
+        {
+          "w": "it?",
+          "start": 25.383,
+          "end": 26.126
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Nothing. Studies by AAA found no real benefit in cars designed for regular. No more power. No better mileage.",
+      "start": 27.77,
+      "end": 36.26,
+      "pad_before": 1.0,
+      "words": [
+        {
+          "w": "Nothing.",
+          "start": 27.77,
+          "end": 28.304
+        },
+        {
+          "w": "Studies",
+          "start": 28.815,
+          "end": 29.163
+        },
+        {
+          "w": "by",
+          "start": 29.21,
+          "end": 29.326
+        },
+        {
+          "w": "AAA",
+          "start": 29.407,
+          "end": 29.953
+        },
+        {
+          "w": "found",
+          "start": 30.034,
+          "end": 30.266
+        },
+        {
+          "w": "no",
+          "start": 30.382,
+          "end": 30.556
+        },
+        {
+          "w": "real",
+          "start": 30.638,
+          "end": 30.789
+        },
+        {
+          "w": "benefit",
+          "start": 30.847,
+          "end": 31.172
+        },
+        {
+          "w": "in",
+          "start": 31.207,
+          "end": 31.253
+        },
+        {
+          "w": "cars",
+          "start": 31.334,
+          "end": 31.625
+        },
+        {
+          "w": "designed",
+          "start": 31.683,
+          "end": 31.996
+        },
+        {
+          "w": "for",
+          "start": 32.019,
+          "end": 32.124
+        },
+        {
+          "w": "regular.",
+          "start": 32.17,
+          "end": 32.658
+        },
+        {
+          "w": "No",
+          "start": 32.983,
+          "end": 33.099
+        },
+        {
+          "w": "more",
+          "start": 33.169,
+          "end": 33.308
+        },
+        {
+          "w": "power.",
+          "start": 33.343,
+          "end": 33.819
+        },
+        {
+          "w": "No",
+          "start": 34.202,
+          "end": 34.318
+        },
+        {
+          "w": "better",
+          "start": 34.376,
+          "end": 34.562
+        },
+        {
+          "w": "mileage.",
+          "start": 34.597,
+          "end": 36.269
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Eighty cents times fifteen gallons is twelve dollars a week. Fifty-two weeks: six hundred twenty-four dollars.",
+      "start": 37.01,
+      "end": 43.6,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "Eighty",
+          "start": 37.01,
+          "end": 37.3
+        },
+        {
+          "w": "cents",
+          "start": 37.347,
+          "end": 37.614
+        },
+        {
+          "w": "times",
+          "start": 37.66,
+          "end": 37.985
+        },
+        {
+          "w": "fifteen",
+          "start": 38.043,
+          "end": 38.45
+        },
+        {
+          "w": "gallons",
+          "start": 38.508,
+          "end": 38.856
+        },
+        {
+          "w": "is",
+          "start": 38.902,
+          "end": 38.984
+        },
+        {
+          "w": "twelve",
+          "start": 39.03,
+          "end": 39.297
+        },
+        {
+          "w": "dollars",
+          "start": 39.332,
+          "end": 39.611
+        },
+        {
+          "w": "a",
+          "start": 39.645,
+          "end": 39.669
+        },
+        {
+          "w": "week.",
+          "start": 39.715,
+          "end": 40.063
+        },
+        {
+          "w": "Fifty-two",
+          "start": 40.447,
+          "end": 40.853
+        },
+        {
+          "w": "weeks:",
+          "start": 40.911,
+          "end": 41.341
+        },
+        {
+          "w": "six",
+          "start": 41.619,
+          "end": 41.84
+        },
+        {
+          "w": "hundred",
+          "start": 41.886,
+          "end": 42.107
+        },
+        {
+          "w": "twenty-four",
+          "start": 42.153,
+          "end": 42.571
+        },
+        {
+          "w": "dollars.",
+          "start": 42.606,
+          "end": 43.604
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "If your manual says premium required, use it. If it says regular, you're paying for a feeling.",
+      "start": 44.94,
+      "end": 50.97,
+      "pad_before": 0.7,
+      "words": [
+        {
+          "w": "If",
+          "start": 44.94,
+          "end": 45.091
+        },
+        {
+          "w": "your",
+          "start": 45.137,
+          "end": 45.277
+        },
+        {
+          "w": "manual",
+          "start": 45.335,
+          "end": 45.683
+        },
+        {
+          "w": "says",
+          "start": 45.753,
+          "end": 45.927
+        },
+        {
+          "w": "premium",
+          "start": 45.997,
+          "end": 46.449
+        },
+        {
+          "w": "required,",
+          "start": 46.519,
+          "end": 47.181
+        },
+        {
+          "w": "use",
+          "start": 47.459,
+          "end": 47.68
+        },
+        {
+          "w": "it.",
+          "start": 47.715,
+          "end": 47.935
+        },
+        {
+          "w": "If",
+          "start": 48.26,
+          "end": 48.377
+        },
+        {
+          "w": "it",
+          "start": 48.423,
+          "end": 48.493
+        },
+        {
+          "w": "says",
+          "start": 48.539,
+          "end": 48.748
+        },
+        {
+          "w": "regular,",
+          "start": 48.864,
+          "end": 49.34
+        },
+        {
+          "w": "you're",
+          "start": 49.375,
+          "end": 49.549
+        },
+        {
+          "w": "paying",
+          "start": 49.572,
+          "end": 49.828
+        },
+        {
+          "w": "for",
+          "start": 49.886,
+          "end": 49.99
+        },
+        {
+          "w": "a",
+          "start": 50.037,
+          "end": 50.06
+        },
+        {
+          "w": "feeling.",
+          "start": 50.118,
+          "end": 50.977
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Check the inside of your fuel door. It usually tells you.",
+      "start": 51.63,
+      "end": 55.24,
+      "pad_before": 0.3,
+      "words": [
+        {
+          "w": "Check",
+          "start": 51.63,
+          "end": 51.897
+        },
+        {
+          "w": "the",
+          "start": 51.955,
+          "end": 52.025
+        },
+        {
+          "w": "inside",
+          "start": 52.094,
+          "end": 52.501
+        },
+        {
+          "w": "of",
+          "start": 52.524,
+          "end": 52.57
+        },
+        {
+          "w": "your",
+          "start": 52.605,
+          "end": 52.71
+        },
+        {
+          "w": "fuel",
+          "start": 52.756,
+          "end": 52.988
+        },
+        {
+          "w": "door.",
+          "start": 53.035,
+          "end": 53.371
+        },
+        {
+          "w": "It",
+          "start": 53.65,
+          "end": 53.778
+        },
+        {
+          "w": "usually",
+          "start": 53.836,
+          "end": 54.126
+        },
+        {
+          "w": "tells",
+          "start": 54.173,
+          "end": 54.405
+        },
+        {
+          "w": "you.",
+          "start": 54.463,
+          "end": 55.252
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "A treat for your car. Six hundred twenty-four dollars.",
+      "start": 56.69,
+      "end": 59.66,
+      "pad_before": 0.8,
+      "words": [
+        {
+          "w": "A",
+          "start": 56.69,
+          "end": 56.829
+        },
+        {
+          "w": "treat",
+          "start": 56.887,
+          "end": 57.096
+        },
+        {
+          "w": "for",
+          "start": 57.143,
+          "end": 57.224
+        },
+        {
+          "w": "your",
+          "start": 57.27,
+          "end": 57.375
+        },
+        {
+          "w": "car.",
+          "start": 57.421,
+          "end": 57.781
+        },
+        {
+          "w": "Six",
+          "start": 57.99,
+          "end": 58.223
+        },
+        {
+          "w": "hundred",
+          "start": 58.269,
+          "end": 58.501
+        },
+        {
+          "w": "twenty-four",
+          "start": 58.536,
+          "end": 58.977
+        },
+        {
+          "w": "dollars.",
+          "start": 59.024,
+          "end": 59.662
+        }
+      ]
+    }
+  ],
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "spread": "~$0.80/gal premium over regular (AAA has reported spreads around 70-90c)",
+    "usage": "15 gal/week",
+    "yearly": "0.80 x 15 x 52 = $624",
+    "source": "AAA 2016 study: no benefit of premium in vehicles designed for regular",
+    "caveat": "spread varies; follow your manual if premium is required"
+  },
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

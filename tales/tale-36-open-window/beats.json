@@ -1,0 +1,965 @@
+{
+  "id": "tale-36-open-window",
+  "title": "The Open Window (Saki, 1914)",
+  "composition": "Tale36OpenWindow",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.6
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "Saki (H. H. Munro), The Open Window, 1914 — public domain. Framton Nuttel POV; last line quotes the original.",
+  "style": "drawing room, French window onto dusk lawn, three silhouettes + spaniel; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "The girl told me the window stays open for her aunt's husband and brothers. They walked into the bog three years ago. They never came back.",
+      "start": 0.4,
+      "end": 8.75,
+      "words": [
+        {
+          "w": "The",
+          "start": 0.4,
+          "end": 0.551
+        },
+        {
+          "w": "girl",
+          "start": 0.597,
+          "end": 0.795
+        },
+        {
+          "w": "told",
+          "start": 0.853,
+          "end": 1.039
+        },
+        {
+          "w": "me",
+          "start": 1.073,
+          "end": 1.143
+        },
+        {
+          "w": "the",
+          "start": 1.189,
+          "end": 1.259
+        },
+        {
+          "w": "window",
+          "start": 1.294,
+          "end": 1.584
+        },
+        {
+          "w": "stays",
+          "start": 1.654,
+          "end": 1.933
+        },
+        {
+          "w": "open",
+          "start": 1.991,
+          "end": 2.234
+        },
+        {
+          "w": "for",
+          "start": 2.292,
+          "end": 2.385
+        },
+        {
+          "w": "her",
+          "start": 2.443,
+          "end": 2.525
+        },
+        {
+          "w": "aunt's",
+          "start": 2.594,
+          "end": 2.838
+        },
+        {
+          "w": "husband",
+          "start": 2.885,
+          "end": 3.244
+        },
+        {
+          "w": "and",
+          "start": 3.291,
+          "end": 3.361
+        },
+        {
+          "w": "brothers.",
+          "start": 3.419,
+          "end": 4.011
+        },
+        {
+          "w": "They",
+          "start": 4.452,
+          "end": 4.603
+        },
+        {
+          "w": "walked",
+          "start": 4.661,
+          "end": 4.916
+        },
+        {
+          "w": "into",
+          "start": 4.951,
+          "end": 5.102
+        },
+        {
+          "w": "the",
+          "start": 5.16,
+          "end": 5.23
+        },
+        {
+          "w": "bog",
+          "start": 5.276,
+          "end": 5.52
+        },
+        {
+          "w": "three",
+          "start": 5.59,
+          "end": 5.833
+        },
+        {
+          "w": "years",
+          "start": 5.88,
+          "end": 6.089
+        },
+        {
+          "w": "ago.",
+          "start": 6.124,
+          "end": 6.542
+        },
+        {
+          "w": "They",
+          "start": 7.145,
+          "end": 7.296
+        },
+        {
+          "w": "never",
+          "start": 7.343,
+          "end": 7.517
+        },
+        {
+          "w": "came",
+          "start": 7.552,
+          "end": 7.738
+        },
+        {
+          "w": "back.",
+          "start": 7.772,
+          "end": 8.759
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "I'd come to the country to rest my nerves. While I waited for her aunt, the girl kept me company.",
+      "start": 8.84,
+      "end": 15.25,
+      "words": [
+        {
+          "w": "I'd",
+          "start": 8.84,
+          "end": 9.061
+        },
+        {
+          "w": "come",
+          "start": 9.107,
+          "end": 9.27
+        },
+        {
+          "w": "to",
+          "start": 9.293,
+          "end": 9.339
+        },
+        {
+          "w": "the",
+          "start": 9.397,
+          "end": 9.467
+        },
+        {
+          "w": "country",
+          "start": 9.513,
+          "end": 9.804
+        },
+        {
+          "w": "to",
+          "start": 9.85,
+          "end": 9.908
+        },
+        {
+          "w": "rest",
+          "start": 9.978,
+          "end": 10.175
+        },
+        {
+          "w": "my",
+          "start": 10.233,
+          "end": 10.326
+        },
+        {
+          "w": "nerves.",
+          "start": 10.407,
+          "end": 10.976
+        },
+        {
+          "w": "While",
+          "start": 11.673,
+          "end": 11.893
+        },
+        {
+          "w": "I",
+          "start": 11.928,
+          "end": 11.951
+        },
+        {
+          "w": "waited",
+          "start": 12.033,
+          "end": 12.311
+        },
+        {
+          "w": "for",
+          "start": 12.358,
+          "end": 12.462
+        },
+        {
+          "w": "her",
+          "start": 12.52,
+          "end": 12.613
+        },
+        {
+          "w": "aunt,",
+          "start": 12.683,
+          "end": 13.124
+        },
+        {
+          "w": "the",
+          "start": 13.275,
+          "end": 13.391
+        },
+        {
+          "w": "girl",
+          "start": 13.449,
+          "end": 13.635
+        },
+        {
+          "w": "kept",
+          "start": 13.705,
+          "end": 13.89
+        },
+        {
+          "w": "me",
+          "start": 13.937,
+          "end": 14.018
+        },
+        {
+          "w": "company.",
+          "start": 14.076,
+          "end": 15.249
+        }
+      ]
+    },
+    {
+      "beat": "story",
+      "text": "Her aunt still waits for them, she said. Them, and their little brown spaniel. Every evening.",
+      "start": 15.47,
+      "end": 21.74,
+      "words": [
+        {
+          "w": "Her",
+          "start": 15.47,
+          "end": 15.656
+        },
+        {
+          "w": "aunt",
+          "start": 15.725,
+          "end": 15.958
+        },
+        {
+          "w": "still",
+          "start": 16.016,
+          "end": 16.236
+        },
+        {
+          "w": "waits",
+          "start": 16.294,
+          "end": 16.515
+        },
+        {
+          "w": "for",
+          "start": 16.561,
+          "end": 16.654
+        },
+        {
+          "w": "them,",
+          "start": 16.701,
+          "end": 16.886
+        },
+        {
+          "w": "she",
+          "start": 16.91,
+          "end": 17.037
+        },
+        {
+          "w": "said.",
+          "start": 17.095,
+          "end": 17.513
+        },
+        {
+          "w": "Them,",
+          "start": 17.688,
+          "end": 18.198
+        },
+        {
+          "w": "and",
+          "start": 18.372,
+          "end": 18.535
+        },
+        {
+          "w": "their",
+          "start": 18.581,
+          "end": 18.732
+        },
+        {
+          "w": "little",
+          "start": 18.767,
+          "end": 18.988
+        },
+        {
+          "w": "brown",
+          "start": 19.023,
+          "end": 19.255
+        },
+        {
+          "w": "spaniel.",
+          "start": 19.313,
+          "end": 19.963
+        },
+        {
+          "w": "Every",
+          "start": 20.288,
+          "end": 20.602
+        },
+        {
+          "w": "evening.",
+          "start": 20.671,
+          "end": 21.739
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. A widow at an open window, waiting for men the bog swallowed. Do you stay for tea?",
+      "start": 21.95,
+      "end": 29.29,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.95,
+          "end": 22.577
+        },
+        {
+          "w": "A",
+          "start": 23.181,
+          "end": 23.274
+        },
+        {
+          "w": "widow",
+          "start": 23.355,
+          "end": 23.645
+        },
+        {
+          "w": "at",
+          "start": 23.726,
+          "end": 23.831
+        },
+        {
+          "w": "an",
+          "start": 23.877,
+          "end": 23.935
+        },
+        {
+          "w": "open",
+          "start": 23.993,
+          "end": 24.237
+        },
+        {
+          "w": "window,",
+          "start": 24.295,
+          "end": 24.783
+        },
+        {
+          "w": "waiting",
+          "start": 24.899,
+          "end": 25.247
+        },
+        {
+          "w": "for",
+          "start": 25.294,
+          "end": 25.387
+        },
+        {
+          "w": "men",
+          "start": 25.433,
+          "end": 25.654
+        },
+        {
+          "w": "the",
+          "start": 25.723,
+          "end": 25.793
+        },
+        {
+          "w": "bog",
+          "start": 25.851,
+          "end": 26.095
+        },
+        {
+          "w": "swallowed.",
+          "start": 26.164,
+          "end": 26.757
+        },
+        {
+          "w": "Do",
+          "start": 27.569,
+          "end": 27.674
+        },
+        {
+          "w": "you",
+          "start": 27.743,
+          "end": 27.848
+        },
+        {
+          "w": "stay",
+          "start": 27.918,
+          "end": 28.127
+        },
+        {
+          "w": "for",
+          "start": 28.185,
+          "end": 28.289
+        },
+        {
+          "w": "tea?",
+          "start": 28.335,
+          "end": 29.288
+        }
+      ]
+    },
+    {
+      "beat": "aunt",
+      "text": "Then the aunt swept in, cheerful. Her husband and brothers would be home from shooting any minute, she said.",
+      "start": 29.44,
+      "end": 36.03,
+      "words": [
+        {
+          "w": "Then",
+          "start": 29.44,
+          "end": 29.672
+        },
+        {
+          "w": "the",
+          "start": 29.719,
+          "end": 29.8
+        },
+        {
+          "w": "aunt",
+          "start": 29.87,
+          "end": 30.079
+        },
+        {
+          "w": "swept",
+          "start": 30.125,
+          "end": 30.404
+        },
+        {
+          "w": "in,",
+          "start": 30.462,
+          "end": 30.764
+        },
+        {
+          "w": "cheerful.",
+          "start": 30.88,
+          "end": 31.553
+        },
+        {
+          "w": "Her",
+          "start": 31.832,
+          "end": 31.971
+        },
+        {
+          "w": "husband",
+          "start": 32.029,
+          "end": 32.331
+        },
+        {
+          "w": "and",
+          "start": 32.377,
+          "end": 32.459
+        },
+        {
+          "w": "brothers",
+          "start": 32.505,
+          "end": 32.842
+        },
+        {
+          "w": "would",
+          "start": 32.877,
+          "end": 33.016
+        },
+        {
+          "w": "be",
+          "start": 33.039,
+          "end": 33.12
+        },
+        {
+          "w": "home",
+          "start": 33.167,
+          "end": 33.387
+        },
+        {
+          "w": "from",
+          "start": 33.422,
+          "end": 33.55
+        },
+        {
+          "w": "shooting",
+          "start": 33.608,
+          "end": 33.945
+        },
+        {
+          "w": "any",
+          "start": 34.026,
+          "end": 34.188
+        },
+        {
+          "w": "minute,",
+          "start": 34.235,
+          "end": 34.664
+        },
+        {
+          "w": "she",
+          "start": 34.781,
+          "end": 34.908
+        },
+        {
+          "w": "said.",
+          "start": 34.966,
+          "end": 36.034
+        }
+      ]
+    },
+    {
+      "beat": "figures",
+      "text": "The girl stared past me, out the window, in horror. Three figures were crossing the lawn in the dusk. Guns under their arms. A little brown spaniel at their heels.",
+      "start": 36.24,
+      "end": 47.25,
+      "words": [
+        {
+          "w": "The",
+          "start": 36.24,
+          "end": 36.388
+        },
+        {
+          "w": "girl",
+          "start": 36.457,
+          "end": 36.685
+        },
+        {
+          "w": "stared",
+          "start": 36.777,
+          "end": 37.096
+        },
+        {
+          "w": "past",
+          "start": 37.153,
+          "end": 37.45
+        },
+        {
+          "w": "me,",
+          "start": 37.507,
+          "end": 37.792
+        },
+        {
+          "w": "out",
+          "start": 37.918,
+          "end": 38.111
+        },
+        {
+          "w": "the",
+          "start": 38.146,
+          "end": 38.215
+        },
+        {
+          "w": "window,",
+          "start": 38.272,
+          "end": 38.648
+        },
+        {
+          "w": "in",
+          "start": 38.693,
+          "end": 38.796
+        },
+        {
+          "w": "horror.",
+          "start": 38.888,
+          "end": 39.423
+        },
+        {
+          "w": "Three",
+          "start": 40.108,
+          "end": 40.416
+        },
+        {
+          "w": "figures",
+          "start": 40.485,
+          "end": 40.782
+        },
+        {
+          "w": "were",
+          "start": 40.827,
+          "end": 40.941
+        },
+        {
+          "w": "crossing",
+          "start": 40.975,
+          "end": 41.307
+        },
+        {
+          "w": "the",
+          "start": 41.364,
+          "end": 41.432
+        },
+        {
+          "w": "lawn",
+          "start": 41.489,
+          "end": 41.774
+        },
+        {
+          "w": "in",
+          "start": 41.82,
+          "end": 41.877
+        },
+        {
+          "w": "the",
+          "start": 41.911,
+          "end": 41.98
+        },
+        {
+          "w": "dusk.",
+          "start": 42.025,
+          "end": 42.55
+        },
+        {
+          "w": "Guns",
+          "start": 42.869,
+          "end": 43.223
+        },
+        {
+          "w": "under",
+          "start": 43.28,
+          "end": 43.44
+        },
+        {
+          "w": "their",
+          "start": 43.475,
+          "end": 43.623
+        },
+        {
+          "w": "arms.",
+          "start": 43.668,
+          "end": 44.182
+        },
+        {
+          "w": "A",
+          "start": 44.456,
+          "end": 44.524
+        },
+        {
+          "w": "little",
+          "start": 44.593,
+          "end": 44.798
+        },
+        {
+          "w": "brown",
+          "start": 44.832,
+          "end": 45.118
+        },
+        {
+          "w": "spaniel",
+          "start": 45.198,
+          "end": 45.643
+        },
+        {
+          "w": "at",
+          "start": 45.688,
+          "end": 45.757
+        },
+        {
+          "w": "their",
+          "start": 45.791,
+          "end": 45.951
+        },
+        {
+          "w": "heels.",
+          "start": 46.008,
+          "end": 47.24
+        }
+      ]
+    },
+    {
+      "beat": "flee",
+      "text": "I grabbed my stick and ran. Down the drive. Through the gate.",
+      "start": 47.33,
+      "end": 51.18,
+      "words": [
+        {
+          "w": "I",
+          "start": 47.33,
+          "end": 47.434
+        },
+        {
+          "w": "grabbed",
+          "start": 47.527,
+          "end": 47.794
+        },
+        {
+          "w": "my",
+          "start": 47.852,
+          "end": 47.945
+        },
+        {
+          "w": "stick",
+          "start": 48.015,
+          "end": 48.282
+        },
+        {
+          "w": "and",
+          "start": 48.34,
+          "end": 48.421
+        },
+        {
+          "w": "ran.",
+          "start": 48.491,
+          "end": 48.979
+        },
+        {
+          "w": "Down",
+          "start": 49.304,
+          "end": 49.548
+        },
+        {
+          "w": "the",
+          "start": 49.582,
+          "end": 49.652
+        },
+        {
+          "w": "drive.",
+          "start": 49.687,
+          "end": 50.163
+        },
+        {
+          "w": "Through",
+          "start": 50.256,
+          "end": 50.534
+        },
+        {
+          "w": "the",
+          "start": 50.569,
+          "end": 50.639
+        },
+        {
+          "w": "gate.",
+          "start": 50.674,
+          "end": 51.185
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Behind me, the girl was calmly explaining that I was terrified of dogs. Romance at short notice was her speciality.",
+      "start": 51.57,
+      "end": 58.86,
+      "words": [
+        {
+          "w": "Behind",
+          "start": 51.57,
+          "end": 51.965
+        },
+        {
+          "w": "me,",
+          "start": 52.034,
+          "end": 52.232
+        },
+        {
+          "w": "the",
+          "start": 52.278,
+          "end": 52.371
+        },
+        {
+          "w": "girl",
+          "start": 52.429,
+          "end": 52.603
+        },
+        {
+          "w": "was",
+          "start": 52.661,
+          "end": 52.766
+        },
+        {
+          "w": "calmly",
+          "start": 52.835,
+          "end": 53.23
+        },
+        {
+          "w": "explaining",
+          "start": 53.288,
+          "end": 53.799
+        },
+        {
+          "w": "that",
+          "start": 53.846,
+          "end": 53.962
+        },
+        {
+          "w": "I",
+          "start": 54.008,
+          "end": 54.031
+        },
+        {
+          "w": "was",
+          "start": 54.078,
+          "end": 54.182
+        },
+        {
+          "w": "terrified",
+          "start": 54.24,
+          "end": 54.728
+        },
+        {
+          "w": "of",
+          "start": 54.751,
+          "end": 54.798
+        },
+        {
+          "w": "dogs.",
+          "start": 54.867,
+          "end": 55.401
+        },
+        {
+          "w": "Romance",
+          "start": 55.726,
+          "end": 56.202
+        },
+        {
+          "w": "at",
+          "start": 56.249,
+          "end": 56.318
+        },
+        {
+          "w": "short",
+          "start": 56.353,
+          "end": 56.574
+        },
+        {
+          "w": "notice",
+          "start": 56.632,
+          "end": 56.957
+        },
+        {
+          "w": "was",
+          "start": 56.992,
+          "end": 57.096
+        },
+        {
+          "w": "her",
+          "start": 57.143,
+          "end": 57.224
+        },
+        {
+          "w": "speciality.",
+          "start": 57.27,
+          "end": 58.861
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "The girl told me the window stays open for her aunt's husband and brothers.",
+      "start": 59.03,
+      "end": 62.79,
+      "words": [
+        {
+          "w": "The",
+          "start": 59.03,
+          "end": 59.158
+        },
+        {
+          "w": "girl",
+          "start": 59.216,
+          "end": 59.402
+        },
+        {
+          "w": "told",
+          "start": 59.46,
+          "end": 59.657
+        },
+        {
+          "w": "me",
+          "start": 59.703,
+          "end": 59.785
+        },
+        {
+          "w": "the",
+          "start": 59.831,
+          "end": 59.901
+        },
+        {
+          "w": "window",
+          "start": 59.947,
+          "end": 60.226
+        },
+        {
+          "w": "stays",
+          "start": 60.295,
+          "end": 60.574
+        },
+        {
+          "w": "open",
+          "start": 60.644,
+          "end": 60.946
+        },
+        {
+          "w": "for",
+          "start": 61.004,
+          "end": 61.108
+        },
+        {
+          "w": "her",
+          "start": 61.166,
+          "end": 61.259
+        },
+        {
+          "w": "aunt's",
+          "start": 61.317,
+          "end": 61.596
+        },
+        {
+          "w": "husband",
+          "start": 61.642,
+          "end": 61.967
+        },
+        {
+          "w": "and",
+          "start": 62.014,
+          "end": 62.083
+        },
+        {
+          "w": "brothers.",
+          "start": 62.118,
+          "end": 62.792
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

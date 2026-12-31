@@ -1,0 +1,212 @@
+{
+ "master": "remotion/out/Short72Cashout-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Short72Cashout-voiced.mp4",
+  "out": "shorts/short-72-cashout/output/short-72-sfx.mp4",
+  "end_s": 67.0,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.3,
+   "sfx_id": "impact-soft",
+   "gain_db": -10,
+   "cue": "hook"
+  },
+  {
+   "at_s": 1.62,
+   "sfx_id": "pop-reveal",
+   "gain_db": -12,
+   "cue": "balance"
+  },
+  {
+   "at_s": 4.7,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -6,
+   "cue": "cash out"
+  },
+  {
+   "at_s": 6.19,
+   "sfx_id": "stamp-hit",
+   "gain_db": -6,
+   "cue": "check"
+  },
+  {
+   "at_s": 8.65,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "breakdown"
+  },
+  {
+   "at_s": 10.13,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "tax"
+  },
+  {
+   "at_s": 11.96,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "penalty"
+  },
+  {
+   "at_s": 15.21,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -5,
+   "cue": "gone"
+  },
+  {
+   "at_s": 18.38,
+   "sfx_id": "sparkle-soft",
+   "gain_db": -12,
+   "cue": "bonus"
+  },
+  {
+   "at_s": 19.6,
+   "sfx_id": "chime-magic",
+   "gain_db": -18,
+   "cue": "bonus"
+  },
+  {
+   "at_s": 21.4,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 23.3,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 25.2,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 27.6,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -10,
+   "cue": "grow"
+  },
+  {
+   "at_s": 28.0,
+   "sfx_id": "keys-typing-soft",
+   "gain_db": -16,
+   "cue": "counting"
+  },
+  {
+   "at_s": 29.05,
+   "sfx_id": "chime-reward",
+   "gain_db": -10,
+   "cue": "152k"
+  },
+  {
+   "at_s": 30.61,
+   "sfx_id": "pop-reveal",
+   "gain_db": -10,
+   "cue": "13.6k"
+  },
+  {
+   "at_s": 33.62,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "138k"
+  },
+  {
+   "at_s": 36.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -16,
+   "cue": "tick"
+  },
+  {
+   "at_s": 39.42,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "tax"
+  },
+  {
+   "at_s": 41.64,
+   "sfx_id": "stamp-hit",
+   "gain_db": -4,
+   "cue": "30 years"
+  },
+  {
+   "at_s": 43.49,
+   "sfx_id": "page-flip",
+   "gain_db": -10,
+   "cue": "fine print"
+  },
+  {
+   "at_s": 46.68,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -10,
+   "cue": "rollover"
+  },
+  {
+   "at_s": 49.86,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -8,
+   "cue": "no tax"
+  },
+  {
+   "at_s": 50.8,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -8,
+   "cue": "no penalty"
+  },
+  {
+   "at_s": 51.94,
+   "sfx_id": "chime-reward",
+   "gain_db": -12,
+   "cue": "growing"
+  },
+  {
+   "at_s": 53.61,
+   "sfx_id": "page-flip",
+   "gain_db": -12,
+   "cue": "check"
+  },
+  {
+   "at_s": 55.25,
+   "sfx_id": "glitch-zap",
+   "gain_db": -14,
+   "cue": "you"
+  },
+  {
+   "at_s": 58.41,
+   "sfx_id": "stamp-hit",
+   "gain_db": -8,
+   "cue": "20%"
+  },
+  {
+   "at_s": 59.85,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -12,
+   "cue": "60 days"
+  },
+  {
+   "at_s": 61.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 62.88,
+   "sfx_id": "impact-soft",
+   "gain_db": -8,
+   "cue": "outro"
+  },
+  {
+   "at_s": 65.4,
+   "sfx_id": "riser-soft",
+   "gain_db": -16,
+   "cue": "loop"
+  }
+ ]
+}

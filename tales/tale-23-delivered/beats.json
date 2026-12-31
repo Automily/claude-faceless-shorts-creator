@@ -1,0 +1,858 @@
+{
+  "id": "tale-23-delivered",
+  "title": "Delivered (original)",
+  "composition": "Tale23Delivered",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.9
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "ORIGINAL story (Candlelit Tales phone-horror format).",
+  "style": "delivery-app UI horror; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "My delivery app says my package was dropped off. And the proof photo was taken from inside my house.",
+      "start": 0.4,
+      "end": 6.43,
+      "words": [
+        {
+          "w": "My",
+          "start": 0.4,
+          "end": 0.621
+        },
+        {
+          "w": "delivery",
+          "start": 0.69,
+          "end": 1.085
+        },
+        {
+          "w": "app",
+          "start": 1.143,
+          "end": 1.317
+        },
+        {
+          "w": "says",
+          "start": 1.375,
+          "end": 1.573
+        },
+        {
+          "w": "my",
+          "start": 1.642,
+          "end": 1.735
+        },
+        {
+          "w": "package",
+          "start": 1.805,
+          "end": 2.176
+        },
+        {
+          "w": "was",
+          "start": 2.211,
+          "end": 2.316
+        },
+        {
+          "w": "dropped",
+          "start": 2.362,
+          "end": 2.629
+        },
+        {
+          "w": "off.",
+          "start": 2.676,
+          "end": 3.012
+        },
+        {
+          "w": "And",
+          "start": 3.337,
+          "end": 3.488
+        },
+        {
+          "w": "the",
+          "start": 3.535,
+          "end": 3.604
+        },
+        {
+          "w": "proof",
+          "start": 3.651,
+          "end": 3.883
+        },
+        {
+          "w": "photo",
+          "start": 3.929,
+          "end": 4.278
+        },
+        {
+          "w": "was",
+          "start": 4.347,
+          "end": 4.463
+        },
+        {
+          "w": "taken",
+          "start": 4.51,
+          "end": 4.8
+        },
+        {
+          "w": "from",
+          "start": 4.847,
+          "end": 4.963
+        },
+        {
+          "w": "inside",
+          "start": 5.021,
+          "end": 5.404
+        },
+        {
+          "w": "my",
+          "start": 5.45,
+          "end": 5.543
+        },
+        {
+          "w": "house.",
+          "start": 5.613,
+          "end": 6.437
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Eleven forty PM. I didn't order anything tonight. But there's the notification: Delivered. Left at front door.",
+      "start": 6.86,
+      "end": 14.29,
+      "words": [
+        {
+          "w": "Eleven",
+          "start": 6.86,
+          "end": 7.255
+        },
+        {
+          "w": "forty",
+          "start": 7.324,
+          "end": 7.661
+        },
+        {
+          "w": "PM.",
+          "start": 7.742,
+          "end": 8.346
+        },
+        {
+          "w": "I",
+          "start": 8.555,
+          "end": 8.601
+        },
+        {
+          "w": "didn't",
+          "start": 8.671,
+          "end": 8.892
+        },
+        {
+          "w": "order",
+          "start": 8.95,
+          "end": 9.182
+        },
+        {
+          "w": "anything",
+          "start": 9.24,
+          "end": 9.554
+        },
+        {
+          "w": "tonight.",
+          "start": 9.612,
+          "end": 10.088
+        },
+        {
+          "w": "But",
+          "start": 10.691,
+          "end": 10.842
+        },
+        {
+          "w": "there's",
+          "start": 10.865,
+          "end": 11.086
+        },
+        {
+          "w": "the",
+          "start": 11.121,
+          "end": 11.191
+        },
+        {
+          "w": "notification:",
+          "start": 11.237,
+          "end": 12.061
+        },
+        {
+          "w": "Delivered.",
+          "start": 12.177,
+          "end": 12.746
+        },
+        {
+          "w": "Left",
+          "start": 12.955,
+          "end": 13.187
+        },
+        {
+          "w": "at",
+          "start": 13.234,
+          "end": 13.304
+        },
+        {
+          "w": "front",
+          "start": 13.362,
+          "end": 13.582
+        },
+        {
+          "w": "door.",
+          "start": 13.64,
+          "end": 14.29
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "The photo shows my front door. But it's taken from my hallway. Looking out.",
+      "start": 14.44,
+      "end": 19.5,
+      "words": [
+        {
+          "w": "The",
+          "start": 14.44,
+          "end": 14.568
+        },
+        {
+          "w": "photo",
+          "start": 14.614,
+          "end": 14.951
+        },
+        {
+          "w": "shows",
+          "start": 15.02,
+          "end": 15.241
+        },
+        {
+          "w": "my",
+          "start": 15.288,
+          "end": 15.38
+        },
+        {
+          "w": "front",
+          "start": 15.45,
+          "end": 15.647
+        },
+        {
+          "w": "door.",
+          "start": 15.694,
+          "end": 16.123
+        },
+        {
+          "w": "But",
+          "start": 16.298,
+          "end": 16.449
+        },
+        {
+          "w": "it's",
+          "start": 16.483,
+          "end": 16.611
+        },
+        {
+          "w": "taken",
+          "start": 16.646,
+          "end": 16.913
+        },
+        {
+          "w": "from",
+          "start": 16.959,
+          "end": 17.087
+        },
+        {
+          "w": "my",
+          "start": 17.145,
+          "end": 17.238
+        },
+        {
+          "w": "hallway.",
+          "start": 17.308,
+          "end": 17.877
+        },
+        {
+          "w": "Looking",
+          "start": 18.12,
+          "end": 18.411
+        },
+        {
+          "w": "out.",
+          "start": 18.48,
+          "end": 19.502
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. A delivery photo was taken inside your home. Do you open the front door?",
+      "start": 19.94,
+      "end": 25.5,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 19.94,
+          "end": 20.544
+        },
+        {
+          "w": "A",
+          "start": 20.695,
+          "end": 20.776
+        },
+        {
+          "w": "delivery",
+          "start": 20.834,
+          "end": 21.182
+        },
+        {
+          "w": "photo",
+          "start": 21.24,
+          "end": 21.531
+        },
+        {
+          "w": "was",
+          "start": 21.589,
+          "end": 21.693
+        },
+        {
+          "w": "taken",
+          "start": 21.74,
+          "end": 22.018
+        },
+        {
+          "w": "inside",
+          "start": 22.065,
+          "end": 22.436
+        },
+        {
+          "w": "your",
+          "start": 22.471,
+          "end": 22.61
+        },
+        {
+          "w": "home.",
+          "start": 22.668,
+          "end": 23.133
+        },
+        {
+          "w": "Do",
+          "start": 23.736,
+          "end": 23.841
+        },
+        {
+          "w": "you",
+          "start": 23.876,
+          "end": 23.945
+        },
+        {
+          "w": "open",
+          "start": 24.003,
+          "end": 24.212
+        },
+        {
+          "w": "the",
+          "start": 24.247,
+          "end": 24.317
+        },
+        {
+          "w": "front",
+          "start": 24.34,
+          "end": 24.538
+        },
+        {
+          "w": "door?",
+          "start": 24.572,
+          "end": 25.513
+        }
+      ]
+    },
+    {
+      "beat": "turn",
+      "text": "I open it. A small box sits on the mat. No label. No name.",
+      "start": 26.74,
+      "end": 31.99,
+      "pad_before": 0.8,
+      "words": [
+        {
+          "w": "I",
+          "start": 26.74,
+          "end": 26.833
+        },
+        {
+          "w": "open",
+          "start": 26.949,
+          "end": 27.204
+        },
+        {
+          "w": "it.",
+          "start": 27.274,
+          "end": 27.541
+        },
+        {
+          "w": "A",
+          "start": 27.924,
+          "end": 27.994
+        },
+        {
+          "w": "small",
+          "start": 28.075,
+          "end": 28.342
+        },
+        {
+          "w": "box",
+          "start": 28.412,
+          "end": 28.69
+        },
+        {
+          "w": "sits",
+          "start": 28.737,
+          "end": 28.969
+        },
+        {
+          "w": "on",
+          "start": 29.016,
+          "end": 29.085
+        },
+        {
+          "w": "the",
+          "start": 29.132,
+          "end": 29.201
+        },
+        {
+          "w": "mat.",
+          "start": 29.236,
+          "end": 29.666
+        },
+        {
+          "w": "No",
+          "start": 29.817,
+          "end": 29.968
+        },
+        {
+          "w": "label.",
+          "start": 30.049,
+          "end": 30.513
+        },
+        {
+          "w": "No",
+          "start": 30.687,
+          "end": 30.85
+        },
+        {
+          "w": "name.",
+          "start": 30.931,
+          "end": 31.988
+        }
+      ]
+    },
+    {
+      "beat": "turn",
+      "text": "Inside is my spare key. The one I hid under the planter, two years ago.",
+      "start": 32.59,
+      "end": 37.36,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "Inside",
+          "start": 32.59,
+          "end": 33.159
+        },
+        {
+          "w": "is",
+          "start": 33.194,
+          "end": 33.252
+        },
+        {
+          "w": "my",
+          "start": 33.31,
+          "end": 33.379
+        },
+        {
+          "w": "spare",
+          "start": 33.438,
+          "end": 33.716
+        },
+        {
+          "w": "key.",
+          "start": 33.763,
+          "end": 34.204
+        },
+        {
+          "w": "The",
+          "start": 34.482,
+          "end": 34.599
+        },
+        {
+          "w": "one",
+          "start": 34.68,
+          "end": 34.808
+        },
+        {
+          "w": "I",
+          "start": 34.854,
+          "end": 34.877
+        },
+        {
+          "w": "hid",
+          "start": 34.97,
+          "end": 35.121
+        },
+        {
+          "w": "under",
+          "start": 35.167,
+          "end": 35.33
+        },
+        {
+          "w": "the",
+          "start": 35.365,
+          "end": 35.434
+        },
+        {
+          "w": "planter,",
+          "start": 35.469,
+          "end": 35.922
+        },
+        {
+          "w": "two",
+          "start": 35.957,
+          "end": 36.143
+        },
+        {
+          "w": "years",
+          "start": 36.212,
+          "end": 36.421
+        },
+        {
+          "w": "ago.",
+          "start": 36.456,
+          "end": 37.373
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "My phone buzzes. Another photo. Delivered. Left in bedroom.",
+      "start": 38.34,
+      "end": 43.45,
+      "pad_before": 0.5,
+      "words": [
+        {
+          "w": "My",
+          "start": 38.34,
+          "end": 38.526
+        },
+        {
+          "w": "phone",
+          "start": 38.595,
+          "end": 38.851
+        },
+        {
+          "w": "buzzes.",
+          "start": 38.886,
+          "end": 39.466
+        },
+        {
+          "w": "Another",
+          "start": 39.617,
+          "end": 39.989
+        },
+        {
+          "w": "photo.",
+          "start": 40.023,
+          "end": 40.639
+        },
+        {
+          "w": "Delivered.",
+          "start": 40.917,
+          "end": 41.533
+        },
+        {
+          "w": "Left",
+          "start": 41.916,
+          "end": 42.16
+        },
+        {
+          "w": "in",
+          "start": 42.218,
+          "end": 42.287
+        },
+        {
+          "w": "bedroom.",
+          "start": 42.357,
+          "end": 43.448
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "It's my bed. Taken from the doorway. And the timestamp says: now.",
+      "start": 44.06,
+      "end": 48.93,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "It's",
+          "start": 44.06,
+          "end": 44.281
+        },
+        {
+          "w": "my",
+          "start": 44.339,
+          "end": 44.455
+        },
+        {
+          "w": "bed.",
+          "start": 44.524,
+          "end": 44.954
+        },
+        {
+          "w": "Taken",
+          "start": 45.198,
+          "end": 45.511
+        },
+        {
+          "w": "from",
+          "start": 45.558,
+          "end": 45.674
+        },
+        {
+          "w": "the",
+          "start": 45.709,
+          "end": 45.778
+        },
+        {
+          "w": "doorway.",
+          "start": 45.813,
+          "end": 46.394
+        },
+        {
+          "w": "And",
+          "start": 46.835,
+          "end": 46.974
+        },
+        {
+          "w": "the",
+          "start": 47.021,
+          "end": 47.09
+        },
+        {
+          "w": "timestamp",
+          "start": 47.125,
+          "end": 47.613
+        },
+        {
+          "w": "says:",
+          "start": 47.671,
+          "end": 48.019
+        },
+        {
+          "w": "now.",
+          "start": 48.147,
+          "end": 48.936
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "I'm standing in my hallway. My bedroom door is right behind me. And it's open.",
+      "start": 49.56,
+      "end": 54.43,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "I'm",
+          "start": 49.56,
+          "end": 49.734
+        },
+        {
+          "w": "standing",
+          "start": 49.781,
+          "end": 50.152
+        },
+        {
+          "w": "in",
+          "start": 50.187,
+          "end": 50.233
+        },
+        {
+          "w": "my",
+          "start": 50.28,
+          "end": 50.361
+        },
+        {
+          "w": "hallway.",
+          "start": 50.431,
+          "end": 50.965
+        },
+        {
+          "w": "My",
+          "start": 51.081,
+          "end": 51.197
+        },
+        {
+          "w": "bedroom",
+          "start": 51.255,
+          "end": 51.58
+        },
+        {
+          "w": "door",
+          "start": 51.627,
+          "end": 51.824
+        },
+        {
+          "w": "is",
+          "start": 51.894,
+          "end": 51.986
+        },
+        {
+          "w": "right",
+          "start": 52.056,
+          "end": 52.254
+        },
+        {
+          "w": "behind",
+          "start": 52.3,
+          "end": 52.613
+        },
+        {
+          "w": "me.",
+          "start": 52.671,
+          "end": 52.939
+        },
+        {
+          "w": "And",
+          "start": 53.089,
+          "end": 53.24
+        },
+        {
+          "w": "it's",
+          "start": 53.31,
+          "end": 53.438
+        },
+        {
+          "w": "open.",
+          "start": 53.496,
+          "end": 54.436
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Then one last notification. Your driver is still on site.",
+      "start": 55.58,
+      "end": 59.52,
+      "pad_before": 0.7,
+      "words": [
+        {
+          "w": "Then",
+          "start": 55.58,
+          "end": 55.801
+        },
+        {
+          "w": "one",
+          "start": 55.882,
+          "end": 56.091
+        },
+        {
+          "w": "last",
+          "start": 56.137,
+          "end": 56.358
+        },
+        {
+          "w": "notification.",
+          "start": 56.416,
+          "end": 57.345
+        },
+        {
+          "w": "Your",
+          "start": 57.786,
+          "end": 57.948
+        },
+        {
+          "w": "driver",
+          "start": 57.995,
+          "end": 58.297
+        },
+        {
+          "w": "is",
+          "start": 58.355,
+          "end": 58.424
+        },
+        {
+          "w": "still",
+          "start": 58.448,
+          "end": 58.633
+        },
+        {
+          "w": "on",
+          "start": 58.691,
+          "end": 58.761
+        },
+        {
+          "w": "site.",
+          "start": 58.842,
+          "end": 59.527
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "My delivery app says my package was dropped off.",
+      "start": 60.81,
+      "end": 63.46,
+      "pad_before": 0.8,
+      "words": [
+        {
+          "w": "My",
+          "start": 60.81,
+          "end": 60.973
+        },
+        {
+          "w": "delivery",
+          "start": 61.042,
+          "end": 61.402
+        },
+        {
+          "w": "app",
+          "start": 61.46,
+          "end": 61.599
+        },
+        {
+          "w": "says",
+          "start": 61.658,
+          "end": 61.843
+        },
+        {
+          "w": "my",
+          "start": 61.913,
+          "end": 62.006
+        },
+        {
+          "w": "package",
+          "start": 62.075,
+          "end": 62.401
+        },
+        {
+          "w": "was",
+          "start": 62.435,
+          "end": 62.54
+        },
+        {
+          "w": "dropped",
+          "start": 62.575,
+          "end": 62.842
+        },
+        {
+          "w": "off.",
+          "start": 62.888,
+          "end": 63.457
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

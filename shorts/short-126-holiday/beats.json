@@ -1,0 +1,911 @@
+{
+  "id": "short-126-holiday",
+  "title": "The Fine Print #107: holiday gifts on a 24% card",
+  "composition": "Short126Holiday",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 62.4
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s; seasonal",
+  "money": {
+    "apr": "24% APR -> 2%/month on balance (monthly-compounding approximation)",
+    "fifty": "$1,000, $50/mo -> 26 months, total paid $1,289.87, interest $289.87",
+    "first_month": "$1,000 x 2% = $20 interest of the first $50",
+    "three_months": "$346.75/mo x 3 -> interest $40.26",
+    "print": "0% promos end; deferred-interest store deals charge back interest from purchase date if not paid in full"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You put a thousand dollars of holiday gifts on your credit card. Paying fifty a month, those gifts really cost you twelve ninety.",
+      "start": 0.4,
+      "end": 8.52,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.551
+        },
+        {
+          "w": "put",
+          "start": 0.609,
+          "end": 0.713
+        },
+        {
+          "w": "a",
+          "start": 0.748,
+          "end": 0.772
+        },
+        {
+          "w": "thousand",
+          "start": 0.841,
+          "end": 1.178
+        },
+        {
+          "w": "dollars",
+          "start": 1.224,
+          "end": 1.491
+        },
+        {
+          "w": "of",
+          "start": 1.526,
+          "end": 1.584
+        },
+        {
+          "w": "holiday",
+          "start": 1.654,
+          "end": 2.014
+        },
+        {
+          "w": "gifts",
+          "start": 2.083,
+          "end": 2.339
+        },
+        {
+          "w": "on",
+          "start": 2.385,
+          "end": 2.455
+        },
+        {
+          "w": "your",
+          "start": 2.49,
+          "end": 2.583
+        },
+        {
+          "w": "credit",
+          "start": 2.629,
+          "end": 2.85
+        },
+        {
+          "w": "card.",
+          "start": 2.885,
+          "end": 3.291
+        },
+        {
+          "w": "Paying",
+          "start": 4.104,
+          "end": 4.394
+        },
+        {
+          "w": "fifty",
+          "start": 4.463,
+          "end": 4.765
+        },
+        {
+          "w": "a",
+          "start": 4.812,
+          "end": 4.835
+        },
+        {
+          "w": "month,",
+          "start": 4.893,
+          "end": 5.265
+        },
+        {
+          "w": "those",
+          "start": 5.508,
+          "end": 5.752
+        },
+        {
+          "w": "gifts",
+          "start": 5.799,
+          "end": 6.042
+        },
+        {
+          "w": "really",
+          "start": 6.135,
+          "end": 6.379
+        },
+        {
+          "w": "cost",
+          "start": 6.437,
+          "end": 6.681
+        },
+        {
+          "w": "you",
+          "start": 6.727,
+          "end": 6.809
+        },
+        {
+          "w": "twelve",
+          "start": 6.867,
+          "end": 7.145
+        },
+        {
+          "w": "ninety.",
+          "start": 7.192,
+          "end": 8.527
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "Your card charges twenty four percent a year. Two percent of the balance, every month.",
+      "start": 9.13,
+      "end": 14.14,
+      "words": [
+        {
+          "w": "Your",
+          "start": 9.13,
+          "end": 9.316
+        },
+        {
+          "w": "card",
+          "start": 9.374,
+          "end": 9.583
+        },
+        {
+          "w": "charges",
+          "start": 9.629,
+          "end": 9.978
+        },
+        {
+          "w": "twenty",
+          "start": 10.047,
+          "end": 10.349
+        },
+        {
+          "w": "four",
+          "start": 10.419,
+          "end": 10.581
+        },
+        {
+          "w": "percent",
+          "start": 10.639,
+          "end": 10.918
+        },
+        {
+          "w": "a",
+          "start": 10.953,
+          "end": 10.976
+        },
+        {
+          "w": "year.",
+          "start": 11.034,
+          "end": 11.394
+        },
+        {
+          "w": "Two",
+          "start": 11.835,
+          "end": 12.009
+        },
+        {
+          "w": "percent",
+          "start": 12.067,
+          "end": 12.311
+        },
+        {
+          "w": "of",
+          "start": 12.346,
+          "end": 12.392
+        },
+        {
+          "w": "the",
+          "start": 12.416,
+          "end": 12.485
+        },
+        {
+          "w": "balance,",
+          "start": 12.532,
+          "end": 12.95
+        },
+        {
+          "w": "every",
+          "start": 13.008,
+          "end": 13.252
+        },
+        {
+          "w": "month.",
+          "start": 13.31,
+          "end": 14.146
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "Fifty a month feels manageable. But the first month, twenty of it is just interest.",
+      "start": 14.72,
+      "end": 20.43,
+      "words": [
+        {
+          "w": "Fifty",
+          "start": 14.72,
+          "end": 15.092
+        },
+        {
+          "w": "a",
+          "start": 15.138,
+          "end": 15.161
+        },
+        {
+          "w": "month",
+          "start": 15.219,
+          "end": 15.44
+        },
+        {
+          "w": "feels",
+          "start": 15.486,
+          "end": 15.742
+        },
+        {
+          "w": "manageable.",
+          "start": 15.823,
+          "end": 16.508
+        },
+        {
+          "w": "But",
+          "start": 16.891,
+          "end": 17.042
+        },
+        {
+          "w": "the",
+          "start": 17.065,
+          "end": 17.135
+        },
+        {
+          "w": "first",
+          "start": 17.193,
+          "end": 17.437
+        },
+        {
+          "w": "month,",
+          "start": 17.506,
+          "end": 17.866
+        },
+        {
+          "w": "twenty",
+          "start": 18.075,
+          "end": 18.4
+        },
+        {
+          "w": "of",
+          "start": 18.447,
+          "end": 18.505
+        },
+        {
+          "w": "it",
+          "start": 18.551,
+          "end": 18.633
+        },
+        {
+          "w": "is",
+          "start": 18.691,
+          "end": 18.772
+        },
+        {
+          "w": "just",
+          "start": 18.853,
+          "end": 19.097
+        },
+        {
+          "w": "interest.",
+          "start": 19.167,
+          "end": 20.432
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Fifty a month on a thousand dollars. How long until it's paid off?",
+      "start": 21.01,
+      "end": 25.69,
+      "words": [
+        {
+          "w": "Fifty",
+          "start": 21.01,
+          "end": 21.405
+        },
+        {
+          "w": "a",
+          "start": 21.44,
+          "end": 21.463
+        },
+        {
+          "w": "month",
+          "start": 21.509,
+          "end": 21.718
+        },
+        {
+          "w": "on",
+          "start": 21.788,
+          "end": 21.881
+        },
+        {
+          "w": "a",
+          "start": 21.916,
+          "end": 21.95
+        },
+        {
+          "w": "thousand",
+          "start": 22.02,
+          "end": 22.392
+        },
+        {
+          "w": "dollars.",
+          "start": 22.45,
+          "end": 22.972
+        },
+        {
+          "w": "How",
+          "start": 23.483,
+          "end": 23.669
+        },
+        {
+          "w": "long",
+          "start": 23.727,
+          "end": 23.912
+        },
+        {
+          "w": "until",
+          "start": 23.959,
+          "end": 24.156
+        },
+        {
+          "w": "it's",
+          "start": 24.203,
+          "end": 24.319
+        },
+        {
+          "w": "paid",
+          "start": 24.342,
+          "end": 24.528
+        },
+        {
+          "w": "off?",
+          "start": 24.586,
+          "end": 25.7
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Twenty six months. Two more Christmases. And about two hundred ninety dollars in interest.",
+      "start": 26.29,
+      "end": 32.0,
+      "words": [
+        {
+          "w": "Twenty",
+          "start": 26.29,
+          "end": 26.638
+        },
+        {
+          "w": "six",
+          "start": 26.685,
+          "end": 26.882
+        },
+        {
+          "w": "months.",
+          "start": 26.952,
+          "end": 27.37
+        },
+        {
+          "w": "Two",
+          "start": 27.614,
+          "end": 27.811
+        },
+        {
+          "w": "more",
+          "start": 27.881,
+          "end": 28.043
+        },
+        {
+          "w": "Christmases.",
+          "start": 28.09,
+          "end": 28.844
+        },
+        {
+          "w": "And",
+          "start": 29.169,
+          "end": 29.285
+        },
+        {
+          "w": "about",
+          "start": 29.343,
+          "end": 29.61
+        },
+        {
+          "w": "two",
+          "start": 29.727,
+          "end": 29.901
+        },
+        {
+          "w": "hundred",
+          "start": 29.97,
+          "end": 30.203
+        },
+        {
+          "w": "ninety",
+          "start": 30.261,
+          "end": 30.47
+        },
+        {
+          "w": "dollars",
+          "start": 30.516,
+          "end": 30.818
+        },
+        {
+          "w": "in",
+          "start": 30.864,
+          "end": 30.922
+        },
+        {
+          "w": "interest.",
+          "start": 30.969,
+          "end": 32.002
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "Clear it in three months instead, about three forty seven a month, and the interest drops to about forty dollars.",
+      "start": 32.59,
+      "end": 39.41,
+      "words": [
+        {
+          "w": "Clear",
+          "start": 32.59,
+          "end": 32.845
+        },
+        {
+          "w": "it",
+          "start": 32.88,
+          "end": 32.938
+        },
+        {
+          "w": "in",
+          "start": 32.985,
+          "end": 33.054
+        },
+        {
+          "w": "three",
+          "start": 33.136,
+          "end": 33.368
+        },
+        {
+          "w": "months",
+          "start": 33.414,
+          "end": 33.635
+        },
+        {
+          "w": "instead,",
+          "start": 33.693,
+          "end": 34.297
+        },
+        {
+          "w": "about",
+          "start": 34.622,
+          "end": 34.912
+        },
+        {
+          "w": "three",
+          "start": 34.947,
+          "end": 35.167
+        },
+        {
+          "w": "forty",
+          "start": 35.214,
+          "end": 35.458
+        },
+        {
+          "w": "seven",
+          "start": 35.516,
+          "end": 35.76
+        },
+        {
+          "w": "a",
+          "start": 35.794,
+          "end": 35.818
+        },
+        {
+          "w": "month,",
+          "start": 35.876,
+          "end": 36.247
+        },
+        {
+          "w": "and",
+          "start": 36.491,
+          "end": 36.63
+        },
+        {
+          "w": "the",
+          "start": 36.677,
+          "end": 36.746
+        },
+        {
+          "w": "interest",
+          "start": 36.828,
+          "end": 37.164
+        },
+        {
+          "w": "drops",
+          "start": 37.199,
+          "end": 37.455
+        },
+        {
+          "w": "to",
+          "start": 37.489,
+          "end": 37.536
+        },
+        {
+          "w": "about",
+          "start": 37.606,
+          "end": 37.814
+        },
+        {
+          "w": "forty",
+          "start": 37.884,
+          "end": 38.163
+        },
+        {
+          "w": "dollars.",
+          "start": 38.209,
+          "end": 39.417
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. If your card has a zero percent promo, write down the day it ends. And a store's deferred interest deal can charge every penny back to day one.",
+      "start": 40.01,
+      "end": 50.5,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 40.01,
+          "end": 40.289
+        },
+        {
+          "w": "the",
+          "start": 40.323,
+          "end": 40.393
+        },
+        {
+          "w": "fine",
+          "start": 40.428,
+          "end": 40.66
+        },
+        {
+          "w": "print.",
+          "start": 40.695,
+          "end": 41.067
+        },
+        {
+          "w": "If",
+          "start": 41.577,
+          "end": 41.705
+        },
+        {
+          "w": "your",
+          "start": 41.74,
+          "end": 41.844
+        },
+        {
+          "w": "card",
+          "start": 41.902,
+          "end": 42.135
+        },
+        {
+          "w": "has",
+          "start": 42.169,
+          "end": 42.297
+        },
+        {
+          "w": "a",
+          "start": 42.344,
+          "end": 42.367
+        },
+        {
+          "w": "zero",
+          "start": 42.436,
+          "end": 42.68
+        },
+        {
+          "w": "percent",
+          "start": 42.75,
+          "end": 43.063
+        },
+        {
+          "w": "promo,",
+          "start": 43.11,
+          "end": 43.679
+        },
+        {
+          "w": "write",
+          "start": 43.853,
+          "end": 44.132
+        },
+        {
+          "w": "down",
+          "start": 44.166,
+          "end": 44.341
+        },
+        {
+          "w": "the",
+          "start": 44.387,
+          "end": 44.457
+        },
+        {
+          "w": "day",
+          "start": 44.515,
+          "end": 44.666
+        },
+        {
+          "w": "it",
+          "start": 44.712,
+          "end": 44.782
+        },
+        {
+          "w": "ends.",
+          "start": 44.84,
+          "end": 45.293
+        },
+        {
+          "w": "And",
+          "start": 45.803,
+          "end": 45.943
+        },
+        {
+          "w": "a",
+          "start": 46.001,
+          "end": 46.024
+        },
+        {
+          "w": "store's",
+          "start": 46.082,
+          "end": 46.442
+        },
+        {
+          "w": "deferred",
+          "start": 46.5,
+          "end": 46.837
+        },
+        {
+          "w": "interest",
+          "start": 46.906,
+          "end": 47.231
+        },
+        {
+          "w": "deal",
+          "start": 47.278,
+          "end": 47.522
+        },
+        {
+          "w": "can",
+          "start": 47.765,
+          "end": 47.905
+        },
+        {
+          "w": "charge",
+          "start": 47.963,
+          "end": 48.218
+        },
+        {
+          "w": "every",
+          "start": 48.276,
+          "end": 48.555
+        },
+        {
+          "w": "penny",
+          "start": 48.613,
+          "end": 48.834
+        },
+        {
+          "w": "back",
+          "start": 48.892,
+          "end": 49.066
+        },
+        {
+          "w": "to",
+          "start": 49.112,
+          "end": 49.159
+        },
+        {
+          "w": "day",
+          "start": 49.205,
+          "end": 49.333
+        },
+        {
+          "w": "one.",
+          "start": 49.414,
+          "end": 50.505
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So before you swipe this season, pick a number you can actually clear by March. Then stop there.",
+      "start": 51.09,
+      "end": 57.03,
+      "words": [
+        {
+          "w": "So",
+          "start": 51.09,
+          "end": 51.287
+        },
+        {
+          "w": "before",
+          "start": 51.357,
+          "end": 51.67
+        },
+        {
+          "w": "you",
+          "start": 51.717,
+          "end": 51.798
+        },
+        {
+          "w": "swipe",
+          "start": 51.868,
+          "end": 52.158
+        },
+        {
+          "w": "this",
+          "start": 52.181,
+          "end": 52.309
+        },
+        {
+          "w": "season,",
+          "start": 52.344,
+          "end": 52.773
+        },
+        {
+          "w": "pick",
+          "start": 52.924,
+          "end": 53.11
+        },
+        {
+          "w": "a",
+          "start": 53.157,
+          "end": 53.18
+        },
+        {
+          "w": "number",
+          "start": 53.249,
+          "end": 53.47
+        },
+        {
+          "w": "you",
+          "start": 53.528,
+          "end": 53.598
+        },
+        {
+          "w": "can",
+          "start": 53.667,
+          "end": 53.865
+        },
+        {
+          "w": "actually",
+          "start": 53.934,
+          "end": 54.248
+        },
+        {
+          "w": "clear",
+          "start": 54.294,
+          "end": 54.469
+        },
+        {
+          "w": "by",
+          "start": 54.515,
+          "end": 54.596
+        },
+        {
+          "w": "March.",
+          "start": 54.677,
+          "end": 55.095
+        },
+        {
+          "w": "Then",
+          "start": 55.421,
+          "end": 55.676
+        },
+        {
+          "w": "stop",
+          "start": 55.746,
+          "end": 56.024
+        },
+        {
+          "w": "there.",
+          "start": 56.082,
+          "end": 57.034
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because you put a thousand dollars of holiday gifts on your credit card.",
+      "start": 57.62,
+      "end": 60.91,
+      "words": [
+        {
+          "w": "Because",
+          "start": 57.62,
+          "end": 57.957
+        },
+        {
+          "w": "you",
+          "start": 57.992,
+          "end": 58.061
+        },
+        {
+          "w": "put",
+          "start": 58.119,
+          "end": 58.224
+        },
+        {
+          "w": "a",
+          "start": 58.259,
+          "end": 58.282
+        },
+        {
+          "w": "thousand",
+          "start": 58.351,
+          "end": 58.7
+        },
+        {
+          "w": "dollars",
+          "start": 58.746,
+          "end": 59.025
+        },
+        {
+          "w": "of",
+          "start": 59.071,
+          "end": 59.129
+        },
+        {
+          "w": "holiday",
+          "start": 59.187,
+          "end": 59.512
+        },
+        {
+          "w": "gifts",
+          "start": 59.559,
+          "end": 59.791
+        },
+        {
+          "w": "on",
+          "start": 59.826,
+          "end": 59.896
+        },
+        {
+          "w": "your",
+          "start": 59.93,
+          "end": 60.023
+        },
+        {
+          "w": "credit",
+          "start": 60.07,
+          "end": 60.302
+        },
+        {
+          "w": "card.",
+          "start": 60.348,
+          "end": 60.917
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

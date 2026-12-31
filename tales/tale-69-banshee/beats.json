@@ -1,0 +1,915 @@
+{
+  "id": "tale-69-banshee",
+  "title": "The Banshee (Irish folklore, grandchild POV)",
+  "composition": "Tale69Banshee",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.5
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "Irish folklore: the bean sí (banshee) keens before a death in old families; often seen combing her hair; folklore warns never to pick up a comb found on the ground (the banshee's comb). Public-domain folk tradition retold.",
+  "style": "bright green hills + white cottage at frame 0, danger in line 1; moonlit bog, stone wall, silver hair, red eyes, comb; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "The night before my grandfather died, a woman screamed outside our cottage. Grandmother whispered, don't look. It's the banshee.",
+      "start": 0.4,
+      "end": 8.1,
+      "words": [
+        {
+          "w": "The",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "night",
+          "start": 0.609,
+          "end": 0.783
+        },
+        {
+          "w": "before",
+          "start": 0.818,
+          "end": 1.143
+        },
+        {
+          "w": "my",
+          "start": 1.189,
+          "end": 1.271
+        },
+        {
+          "w": "grandfather",
+          "start": 1.329,
+          "end": 1.84
+        },
+        {
+          "w": "died,",
+          "start": 1.898,
+          "end": 2.327
+        },
+        {
+          "w": "a",
+          "start": 2.478,
+          "end": 2.548
+        },
+        {
+          "w": "woman",
+          "start": 2.618,
+          "end": 2.861
+        },
+        {
+          "w": "screamed",
+          "start": 2.919,
+          "end": 3.302
+        },
+        {
+          "w": "outside",
+          "start": 3.337,
+          "end": 3.709
+        },
+        {
+          "w": "our",
+          "start": 3.744,
+          "end": 3.837
+        },
+        {
+          "w": "cottage.",
+          "start": 3.895,
+          "end": 4.452
+        },
+        {
+          "w": "Grandmother",
+          "start": 4.893,
+          "end": 5.369
+        },
+        {
+          "w": "whispered,",
+          "start": 5.416,
+          "end": 5.857
+        },
+        {
+          "w": "don't",
+          "start": 5.973,
+          "end": 6.193
+        },
+        {
+          "w": "look.",
+          "start": 6.251,
+          "end": 6.635
+        },
+        {
+          "w": "It's",
+          "start": 6.809,
+          "end": 6.994
+        },
+        {
+          "w": "the",
+          "start": 7.041,
+          "end": 7.111
+        },
+        {
+          "w": "banshee.",
+          "start": 7.157,
+          "end": 8.109
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "We lived by a bog in the west of Ireland. The old families, she said, have a woman who weeps for them.",
+      "start": 8.76,
+      "end": 15.11,
+      "words": [
+        {
+          "w": "We",
+          "start": 8.76,
+          "end": 8.899
+        },
+        {
+          "w": "lived",
+          "start": 8.969,
+          "end": 9.166
+        },
+        {
+          "w": "by",
+          "start": 9.213,
+          "end": 9.34
+        },
+        {
+          "w": "a",
+          "start": 9.41,
+          "end": 9.433
+        },
+        {
+          "w": "bog",
+          "start": 9.503,
+          "end": 9.735
+        },
+        {
+          "w": "in",
+          "start": 9.782,
+          "end": 9.851
+        },
+        {
+          "w": "the",
+          "start": 9.886,
+          "end": 9.956
+        },
+        {
+          "w": "west",
+          "start": 9.991,
+          "end": 10.211
+        },
+        {
+          "w": "of",
+          "start": 10.258,
+          "end": 10.304
+        },
+        {
+          "w": "Ireland.",
+          "start": 10.374,
+          "end": 10.943
+        },
+        {
+          "w": "The",
+          "start": 11.384,
+          "end": 11.5
+        },
+        {
+          "w": "old",
+          "start": 11.57,
+          "end": 11.721
+        },
+        {
+          "w": "families,",
+          "start": 11.79,
+          "end": 12.22
+        },
+        {
+          "w": "she",
+          "start": 12.243,
+          "end": 12.347
+        },
+        {
+          "w": "said,",
+          "start": 12.406,
+          "end": 12.777
+        },
+        {
+          "w": "have",
+          "start": 12.986,
+          "end": 13.137
+        },
+        {
+          "w": "a",
+          "start": 13.16,
+          "end": 13.183
+        },
+        {
+          "w": "woman",
+          "start": 13.241,
+          "end": 13.45
+        },
+        {
+          "w": "who",
+          "start": 13.485,
+          "end": 13.578
+        },
+        {
+          "w": "weeps",
+          "start": 13.636,
+          "end": 13.88
+        },
+        {
+          "w": "for",
+          "start": 13.926,
+          "end": 14.043
+        },
+        {
+          "w": "them.",
+          "start": 14.089,
+          "end": 15.122
+        }
+      ]
+    },
+    {
+      "beat": "odd",
+      "text": "At midnight it came again, long and high. Then something tapped on the glass.",
+      "start": 15.76,
+      "end": 20.59,
+      "words": [
+        {
+          "w": "At",
+          "start": 15.76,
+          "end": 15.969
+        },
+        {
+          "w": "midnight",
+          "start": 16.027,
+          "end": 16.375
+        },
+        {
+          "w": "it",
+          "start": 16.41,
+          "end": 16.48
+        },
+        {
+          "w": "came",
+          "start": 16.526,
+          "end": 16.735
+        },
+        {
+          "w": "again,",
+          "start": 16.77,
+          "end": 17.211
+        },
+        {
+          "w": "long",
+          "start": 17.362,
+          "end": 17.594
+        },
+        {
+          "w": "and",
+          "start": 17.652,
+          "end": 17.734
+        },
+        {
+          "w": "high.",
+          "start": 17.803,
+          "end": 18.233
+        },
+        {
+          "w": "Then",
+          "start": 18.407,
+          "end": 18.604
+        },
+        {
+          "w": "something",
+          "start": 18.662,
+          "end": 18.988
+        },
+        {
+          "w": "tapped",
+          "start": 19.046,
+          "end": 19.336
+        },
+        {
+          "w": "on",
+          "start": 19.371,
+          "end": 19.429
+        },
+        {
+          "w": "the",
+          "start": 19.475,
+          "end": 19.545
+        },
+        {
+          "w": "glass.",
+          "start": 19.58,
+          "end": 20.59
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. A woman is wailing outside your window. Do you look, or do you hide?",
+      "start": 21.22,
+      "end": 26.77,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.22,
+          "end": 21.789
+        },
+        {
+          "w": "A",
+          "start": 22.033,
+          "end": 22.114
+        },
+        {
+          "w": "woman",
+          "start": 22.184,
+          "end": 22.404
+        },
+        {
+          "w": "is",
+          "start": 22.451,
+          "end": 22.52
+        },
+        {
+          "w": "wailing",
+          "start": 22.578,
+          "end": 22.88
+        },
+        {
+          "w": "outside",
+          "start": 22.927,
+          "end": 23.298
+        },
+        {
+          "w": "your",
+          "start": 23.333,
+          "end": 23.449
+        },
+        {
+          "w": "window.",
+          "start": 23.507,
+          "end": 24.076
+        },
+        {
+          "w": "Do",
+          "start": 24.517,
+          "end": 24.633
+        },
+        {
+          "w": "you",
+          "start": 24.668,
+          "end": 24.749
+        },
+        {
+          "w": "look,",
+          "start": 24.796,
+          "end": 25.144
+        },
+        {
+          "w": "or",
+          "start": 25.214,
+          "end": 25.318
+        },
+        {
+          "w": "do",
+          "start": 25.353,
+          "end": 25.423
+        },
+        {
+          "w": "you",
+          "start": 25.481,
+          "end": 25.562
+        },
+        {
+          "w": "hide?",
+          "start": 25.632,
+          "end": 26.793
+        }
+      ]
+    },
+    {
+      "beat": "look",
+      "text": "I looked. She sat on the stone wall, combing long silver hair. Her eyes were red, as if she'd been crying for a thousand years.",
+      "start": 27.43,
+      "end": 35.6,
+      "words": [
+        {
+          "w": "I",
+          "start": 27.43,
+          "end": 27.523
+        },
+        {
+          "w": "looked.",
+          "start": 27.616,
+          "end": 28.01
+        },
+        {
+          "w": "She",
+          "start": 28.127,
+          "end": 28.266
+        },
+        {
+          "w": "sat",
+          "start": 28.336,
+          "end": 28.556
+        },
+        {
+          "w": "on",
+          "start": 28.614,
+          "end": 28.684
+        },
+        {
+          "w": "the",
+          "start": 28.719,
+          "end": 28.788
+        },
+        {
+          "w": "stone",
+          "start": 28.835,
+          "end": 29.137
+        },
+        {
+          "w": "wall,",
+          "start": 29.171,
+          "end": 29.462
+        },
+        {
+          "w": "combing",
+          "start": 29.508,
+          "end": 29.88
+        },
+        {
+          "w": "long",
+          "start": 29.949,
+          "end": 30.193
+        },
+        {
+          "w": "silver",
+          "start": 30.274,
+          "end": 30.588
+        },
+        {
+          "w": "hair.",
+          "start": 30.658,
+          "end": 31.157
+        },
+        {
+          "w": "Her",
+          "start": 31.668,
+          "end": 31.819
+        },
+        {
+          "w": "eyes",
+          "start": 31.888,
+          "end": 32.132
+        },
+        {
+          "w": "were",
+          "start": 32.178,
+          "end": 32.318
+        },
+        {
+          "w": "red,",
+          "start": 32.364,
+          "end": 32.736
+        },
+        {
+          "w": "as",
+          "start": 32.829,
+          "end": 32.98
+        },
+        {
+          "w": "if",
+          "start": 33.038,
+          "end": 33.107
+        },
+        {
+          "w": "she'd",
+          "start": 33.142,
+          "end": 33.293
+        },
+        {
+          "w": "been",
+          "start": 33.316,
+          "end": 33.456
+        },
+        {
+          "w": "crying",
+          "start": 33.514,
+          "end": 33.85
+        },
+        {
+          "w": "for",
+          "start": 33.897,
+          "end": 34.001
+        },
+        {
+          "w": "a",
+          "start": 34.036,
+          "end": 34.071
+        },
+        {
+          "w": "thousand",
+          "start": 34.129,
+          "end": 34.512
+        },
+        {
+          "w": "years.",
+          "start": 34.582,
+          "end": 35.603
+        }
+      ]
+    },
+    {
+      "beat": "grand",
+      "text": "In the morning, Grandfather was gone, peacefully, in his sleep. Grandmother had laid out his good suit the night before.",
+      "start": 36.24,
+      "end": 43.71,
+      "words": [
+        {
+          "w": "In",
+          "start": 36.24,
+          "end": 36.414
+        },
+        {
+          "w": "the",
+          "start": 36.449,
+          "end": 36.519
+        },
+        {
+          "w": "morning,",
+          "start": 36.565,
+          "end": 36.971
+        },
+        {
+          "w": "Grandfather",
+          "start": 37.029,
+          "end": 37.587
+        },
+        {
+          "w": "was",
+          "start": 37.633,
+          "end": 37.738
+        },
+        {
+          "w": "gone,",
+          "start": 37.796,
+          "end": 38.202
+        },
+        {
+          "w": "peacefully,",
+          "start": 38.283,
+          "end": 38.91
+        },
+        {
+          "w": "in",
+          "start": 38.945,
+          "end": 39.073
+        },
+        {
+          "w": "his",
+          "start": 39.131,
+          "end": 39.224
+        },
+        {
+          "w": "sleep.",
+          "start": 39.27,
+          "end": 39.793
+        },
+        {
+          "w": "Grandmother",
+          "start": 40.303,
+          "end": 40.838
+        },
+        {
+          "w": "had",
+          "start": 40.884,
+          "end": 40.988
+        },
+        {
+          "w": "laid",
+          "start": 41.047,
+          "end": 41.256
+        },
+        {
+          "w": "out",
+          "start": 41.302,
+          "end": 41.441
+        },
+        {
+          "w": "his",
+          "start": 41.499,
+          "end": 41.604
+        },
+        {
+          "w": "good",
+          "start": 41.662,
+          "end": 41.848
+        },
+        {
+          "w": "suit",
+          "start": 41.917,
+          "end": 42.173
+        },
+        {
+          "w": "the",
+          "start": 42.231,
+          "end": 42.3
+        },
+        {
+          "w": "night",
+          "start": 42.347,
+          "end": 42.521
+        },
+        {
+          "w": "before.",
+          "start": 42.556,
+          "end": 43.717
+        }
+      ]
+    },
+    {
+      "beat": "comb",
+      "text": "By the wall, I found a silver comb. Grandmother slapped it from my hand. Never touch it, she said. She'll come back for it.",
+      "start": 44.36,
+      "end": 53.04,
+      "words": [
+        {
+          "w": "By",
+          "start": 44.36,
+          "end": 44.592
+        },
+        {
+          "w": "the",
+          "start": 44.65,
+          "end": 44.72
+        },
+        {
+          "w": "wall,",
+          "start": 44.778,
+          "end": 45.208
+        },
+        {
+          "w": "I",
+          "start": 45.324,
+          "end": 45.37
+        },
+        {
+          "w": "found",
+          "start": 45.486,
+          "end": 45.684
+        },
+        {
+          "w": "a",
+          "start": 45.73,
+          "end": 45.753
+        },
+        {
+          "w": "silver",
+          "start": 45.811,
+          "end": 46.113
+        },
+        {
+          "w": "comb.",
+          "start": 46.171,
+          "end": 46.67
+        },
+        {
+          "w": "Grandmother",
+          "start": 47.181,
+          "end": 47.68
+        },
+        {
+          "w": "slapped",
+          "start": 47.739,
+          "end": 48.064
+        },
+        {
+          "w": "it",
+          "start": 48.098,
+          "end": 48.168
+        },
+        {
+          "w": "from",
+          "start": 48.203,
+          "end": 48.342
+        },
+        {
+          "w": "my",
+          "start": 48.389,
+          "end": 48.493
+        },
+        {
+          "w": "hand.",
+          "start": 48.574,
+          "end": 49.074
+        },
+        {
+          "w": "Never",
+          "start": 49.77,
+          "end": 50.014
+        },
+        {
+          "w": "touch",
+          "start": 50.072,
+          "end": 50.316
+        },
+        {
+          "w": "it,",
+          "start": 50.386,
+          "end": 50.548
+        },
+        {
+          "w": "she",
+          "start": 50.606,
+          "end": 50.734
+        },
+        {
+          "w": "said.",
+          "start": 50.792,
+          "end": 51.105
+        },
+        {
+          "w": "She'll",
+          "start": 51.198,
+          "end": 51.43
+        },
+        {
+          "w": "come",
+          "start": 51.465,
+          "end": 51.616
+        },
+        {
+          "w": "back",
+          "start": 51.651,
+          "end": 51.814
+        },
+        {
+          "w": "for",
+          "start": 51.883,
+          "end": 52.034
+        },
+        {
+          "w": "it.",
+          "start": 52.104,
+          "end": 53.044
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "That was forty years ago. Last night, I heard a woman crying outside my house.",
+      "start": 53.68,
+      "end": 58.51,
+      "words": [
+        {
+          "w": "That",
+          "start": 53.68,
+          "end": 53.877
+        },
+        {
+          "w": "was",
+          "start": 53.924,
+          "end": 54.017
+        },
+        {
+          "w": "forty",
+          "start": 54.086,
+          "end": 54.365
+        },
+        {
+          "w": "years",
+          "start": 54.423,
+          "end": 54.644
+        },
+        {
+          "w": "ago.",
+          "start": 54.667,
+          "end": 55.073
+        },
+        {
+          "w": "Last",
+          "start": 55.282,
+          "end": 55.538
+        },
+        {
+          "w": "night,",
+          "start": 55.607,
+          "end": 55.839
+        },
+        {
+          "w": "I",
+          "start": 55.874,
+          "end": 55.898
+        },
+        {
+          "w": "heard",
+          "start": 55.99,
+          "end": 56.141
+        },
+        {
+          "w": "a",
+          "start": 56.176,
+          "end": 56.199
+        },
+        {
+          "w": "woman",
+          "start": 56.246,
+          "end": 56.478
+        },
+        {
+          "w": "crying",
+          "start": 56.548,
+          "end": 56.896
+        },
+        {
+          "w": "outside",
+          "start": 56.942,
+          "end": 57.314
+        },
+        {
+          "w": "my",
+          "start": 57.36,
+          "end": 57.465
+        },
+        {
+          "w": "house.",
+          "start": 57.535,
+          "end": 58.51
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "And this morning, on my doorstep, there was a silver comb.",
+      "start": 59.14,
+      "end": 62.38,
+      "words": [
+        {
+          "w": "And",
+          "start": 59.14,
+          "end": 59.326
+        },
+        {
+          "w": "this",
+          "start": 59.372,
+          "end": 59.512
+        },
+        {
+          "w": "morning,",
+          "start": 59.581,
+          "end": 59.941
+        },
+        {
+          "w": "on",
+          "start": 59.976,
+          "end": 60.092
+        },
+        {
+          "w": "my",
+          "start": 60.138,
+          "end": 60.22
+        },
+        {
+          "w": "doorstep,",
+          "start": 60.278,
+          "end": 60.858
+        },
+        {
+          "w": "there",
+          "start": 61.032,
+          "end": 61.183
+        },
+        {
+          "w": "was",
+          "start": 61.207,
+          "end": 61.288
+        },
+        {
+          "w": "a",
+          "start": 61.334,
+          "end": 61.358
+        },
+        {
+          "w": "silver",
+          "start": 61.404,
+          "end": 61.694
+        },
+        {
+          "w": "comb.",
+          "start": 61.752,
+          "end": 62.391
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

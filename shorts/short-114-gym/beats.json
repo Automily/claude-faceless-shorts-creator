@@ -1,0 +1,898 @@
+{
+  "id": "short-114-gym",
+  "title": "The Fine Print #95: gym cost per visit",
+  "composition": "Short114Gym",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 62.0
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "plan": "$40/mo x 12 = $480 + $49 annual fee = $529/yr (typical mid-tier chain pricing; illustrative)",
+    "visits": "4 visits -> $132.25/visit",
+    "alt": "day pass ~$15 x 4 = $60 -> $469 less",
+    "note": "some gyms require in-person or mailed cancellation; annual fee may bill after quitting"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Your gym costs a hundred thirty dollars a visit. You just don't know it yet.",
+      "start": 0.4,
+      "end": 4.95,
+      "words": [
+        {
+          "w": "Your",
+          "start": 0.4,
+          "end": 0.609
+        },
+        {
+          "w": "gym",
+          "start": 0.667,
+          "end": 0.864
+        },
+        {
+          "w": "costs",
+          "start": 0.946,
+          "end": 1.248
+        },
+        {
+          "w": "a",
+          "start": 1.282,
+          "end": 1.317
+        },
+        {
+          "w": "hundred",
+          "start": 1.41,
+          "end": 1.677
+        },
+        {
+          "w": "thirty",
+          "start": 1.712,
+          "end": 1.921
+        },
+        {
+          "w": "dollars",
+          "start": 1.967,
+          "end": 2.246
+        },
+        {
+          "w": "a",
+          "start": 2.292,
+          "end": 2.327
+        },
+        {
+          "w": "visit.",
+          "start": 2.374,
+          "end": 2.768
+        },
+        {
+          "w": "You",
+          "start": 3.465,
+          "end": 3.581
+        },
+        {
+          "w": "just",
+          "start": 3.651,
+          "end": 3.779
+        },
+        {
+          "w": "don't",
+          "start": 3.813,
+          "end": 3.976
+        },
+        {
+          "w": "know",
+          "start": 4.011,
+          "end": 4.115
+        },
+        {
+          "w": "it",
+          "start": 4.173,
+          "end": 4.231
+        },
+        {
+          "w": "yet.",
+          "start": 4.266,
+          "end": 4.951
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "Forty dollars a month. Plus a forty nine dollar annual fee, charged in a month you forgot about.",
+      "start": 5.55,
+      "end": 11.81,
+      "words": [
+        {
+          "w": "Forty",
+          "start": 5.55,
+          "end": 5.84
+        },
+        {
+          "w": "dollars",
+          "start": 5.887,
+          "end": 6.142
+        },
+        {
+          "w": "a",
+          "start": 6.177,
+          "end": 6.2
+        },
+        {
+          "w": "month.",
+          "start": 6.247,
+          "end": 6.618
+        },
+        {
+          "w": "Plus",
+          "start": 7.315,
+          "end": 7.57
+        },
+        {
+          "w": "a",
+          "start": 7.617,
+          "end": 7.64
+        },
+        {
+          "w": "forty",
+          "start": 7.709,
+          "end": 7.953
+        },
+        {
+          "w": "nine",
+          "start": 8.023,
+          "end": 8.22
+        },
+        {
+          "w": "dollar",
+          "start": 8.255,
+          "end": 8.499
+        },
+        {
+          "w": "annual",
+          "start": 8.557,
+          "end": 8.905
+        },
+        {
+          "w": "fee,",
+          "start": 8.987,
+          "end": 9.37
+        },
+        {
+          "w": "charged",
+          "start": 9.544,
+          "end": 9.892
+        },
+        {
+          "w": "in",
+          "start": 9.927,
+          "end": 9.985
+        },
+        {
+          "w": "a",
+          "start": 10.02,
+          "end": 10.043
+        },
+        {
+          "w": "month",
+          "start": 10.101,
+          "end": 10.298
+        },
+        {
+          "w": "you",
+          "start": 10.333,
+          "end": 10.403
+        },
+        {
+          "w": "forgot",
+          "start": 10.473,
+          "end": 10.728
+        },
+        {
+          "w": "about.",
+          "start": 10.763,
+          "end": 11.819
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "That's five twenty nine a year. You signed up in January, full of plans. So how many times did you actually go?",
+      "start": 12.39,
+      "end": 19.07,
+      "words": [
+        {
+          "w": "That's",
+          "start": 12.39,
+          "end": 12.622
+        },
+        {
+          "w": "five",
+          "start": 12.692,
+          "end": 12.97
+        },
+        {
+          "w": "twenty",
+          "start": 13.005,
+          "end": 13.214
+        },
+        {
+          "w": "nine",
+          "start": 13.272,
+          "end": 13.435
+        },
+        {
+          "w": "a",
+          "start": 13.47,
+          "end": 13.493
+        },
+        {
+          "w": "year.",
+          "start": 13.563,
+          "end": 13.923
+        },
+        {
+          "w": "You",
+          "start": 14.306,
+          "end": 14.433
+        },
+        {
+          "w": "signed",
+          "start": 14.491,
+          "end": 14.7
+        },
+        {
+          "w": "up",
+          "start": 14.724,
+          "end": 14.793
+        },
+        {
+          "w": "in",
+          "start": 14.851,
+          "end": 14.898
+        },
+        {
+          "w": "January,",
+          "start": 14.967,
+          "end": 15.513
+        },
+        {
+          "w": "full",
+          "start": 15.56,
+          "end": 15.745
+        },
+        {
+          "w": "of",
+          "start": 15.78,
+          "end": 15.827
+        },
+        {
+          "w": "plans.",
+          "start": 15.885,
+          "end": 16.349
+        },
+        {
+          "w": "So",
+          "start": 17.046,
+          "end": 17.197
+        },
+        {
+          "w": "how",
+          "start": 17.266,
+          "end": 17.359
+        },
+        {
+          "w": "many",
+          "start": 17.382,
+          "end": 17.51
+        },
+        {
+          "w": "times",
+          "start": 17.556,
+          "end": 17.777
+        },
+        {
+          "w": "did",
+          "start": 17.8,
+          "end": 17.905
+        },
+        {
+          "w": "you",
+          "start": 17.928,
+          "end": 17.998
+        },
+        {
+          "w": "actually",
+          "start": 18.032,
+          "end": 18.334
+        },
+        {
+          "w": "go?",
+          "start": 18.381,
+          "end": 19.077
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Be honest. Four times. What did each of those workouts cost you?",
+      "start": 19.66,
+      "end": 24.58,
+      "words": [
+        {
+          "w": "Be",
+          "start": 19.66,
+          "end": 19.857
+        },
+        {
+          "w": "honest.",
+          "start": 19.904,
+          "end": 20.426
+        },
+        {
+          "w": "Four",
+          "start": 21.123,
+          "end": 21.378
+        },
+        {
+          "w": "times.",
+          "start": 21.436,
+          "end": 21.912
+        },
+        {
+          "w": "What",
+          "start": 22.295,
+          "end": 22.47
+        },
+        {
+          "w": "did",
+          "start": 22.504,
+          "end": 22.621
+        },
+        {
+          "w": "each",
+          "start": 22.69,
+          "end": 22.864
+        },
+        {
+          "w": "of",
+          "start": 22.899,
+          "end": 22.946
+        },
+        {
+          "w": "those",
+          "start": 22.98,
+          "end": 23.155
+        },
+        {
+          "w": "workouts",
+          "start": 23.189,
+          "end": 23.584
+        },
+        {
+          "w": "cost",
+          "start": 23.631,
+          "end": 23.944
+        },
+        {
+          "w": "you?",
+          "start": 23.991,
+          "end": 24.583
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "About a hundred thirty two dollars. Per visit. That's a very expensive treadmill walk.",
+      "start": 25.17,
+      "end": 31.06,
+      "words": [
+        {
+          "w": "About",
+          "start": 25.17,
+          "end": 25.449
+        },
+        {
+          "w": "a",
+          "start": 25.472,
+          "end": 25.495
+        },
+        {
+          "w": "hundred",
+          "start": 25.542,
+          "end": 25.762
+        },
+        {
+          "w": "thirty",
+          "start": 25.797,
+          "end": 26.006
+        },
+        {
+          "w": "two",
+          "start": 26.041,
+          "end": 26.145
+        },
+        {
+          "w": "dollars.",
+          "start": 26.192,
+          "end": 26.703
+        },
+        {
+          "w": "Per",
+          "start": 27.399,
+          "end": 27.643
+        },
+        {
+          "w": "visit.",
+          "start": 27.724,
+          "end": 28.2
+        },
+        {
+          "w": "That's",
+          "start": 28.711,
+          "end": 28.943
+        },
+        {
+          "w": "a",
+          "start": 28.966,
+          "end": 29.001
+        },
+        {
+          "w": "very",
+          "start": 29.083,
+          "end": 29.326
+        },
+        {
+          "w": "expensive",
+          "start": 29.373,
+          "end": 29.837
+        },
+        {
+          "w": "treadmill",
+          "start": 29.86,
+          "end": 30.232
+        },
+        {
+          "w": "walk.",
+          "start": 30.278,
+          "end": 31.068
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "A day pass at a lot of gyms runs about fifteen dollars. Four visits, sixty bucks.",
+      "start": 31.65,
+      "end": 36.65,
+      "words": [
+        {
+          "w": "A",
+          "start": 31.65,
+          "end": 31.743
+        },
+        {
+          "w": "day",
+          "start": 31.801,
+          "end": 31.94
+        },
+        {
+          "w": "pass",
+          "start": 31.998,
+          "end": 32.242
+        },
+        {
+          "w": "at",
+          "start": 32.277,
+          "end": 32.335
+        },
+        {
+          "w": "a",
+          "start": 32.37,
+          "end": 32.393
+        },
+        {
+          "w": "lot",
+          "start": 32.439,
+          "end": 32.556
+        },
+        {
+          "w": "of",
+          "start": 32.59,
+          "end": 32.637
+        },
+        {
+          "w": "gyms",
+          "start": 32.683,
+          "end": 32.915
+        },
+        {
+          "w": "runs",
+          "start": 32.974,
+          "end": 33.136
+        },
+        {
+          "w": "about",
+          "start": 33.171,
+          "end": 33.345
+        },
+        {
+          "w": "fifteen",
+          "start": 33.391,
+          "end": 33.763
+        },
+        {
+          "w": "dollars.",
+          "start": 33.821,
+          "end": 34.355
+        },
+        {
+          "w": "Four",
+          "start": 34.564,
+          "end": 34.796
+        },
+        {
+          "w": "visits,",
+          "start": 34.854,
+          "end": 35.342
+        },
+        {
+          "w": "sixty",
+          "start": 35.516,
+          "end": 35.818
+        },
+        {
+          "w": "bucks.",
+          "start": 35.876,
+          "end": 36.666
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "text": "Same four workouts. Four hundred sixty nine dollars less.",
+      "start": 37.24,
+      "end": 41.18,
+      "words": [
+        {
+          "w": "Same",
+          "start": 37.24,
+          "end": 37.53
+        },
+        {
+          "w": "four",
+          "start": 37.577,
+          "end": 37.762
+        },
+        {
+          "w": "workouts.",
+          "start": 37.809,
+          "end": 38.447
+        },
+        {
+          "w": "Four",
+          "start": 38.656,
+          "end": 38.877
+        },
+        {
+          "w": "hundred",
+          "start": 38.923,
+          "end": 39.132
+        },
+        {
+          "w": "sixty",
+          "start": 39.179,
+          "end": 39.469
+        },
+        {
+          "w": "nine",
+          "start": 39.527,
+          "end": 39.69
+        },
+        {
+          "w": "dollars",
+          "start": 39.713,
+          "end": 39.98
+        },
+        {
+          "w": "less.",
+          "start": 40.038,
+          "end": 41.187
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. Some gyms make you cancel in person or by mail, and the annual fee can hit right after you quit.",
+      "start": 41.79,
+      "end": 49.57,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 41.79,
+          "end": 42.092
+        },
+        {
+          "w": "the",
+          "start": 42.115,
+          "end": 42.185
+        },
+        {
+          "w": "fine",
+          "start": 42.231,
+          "end": 42.452
+        },
+        {
+          "w": "print.",
+          "start": 42.487,
+          "end": 42.881
+        },
+        {
+          "w": "Some",
+          "start": 43.392,
+          "end": 43.636
+        },
+        {
+          "w": "gyms",
+          "start": 43.682,
+          "end": 43.984
+        },
+        {
+          "w": "make",
+          "start": 44.042,
+          "end": 44.193
+        },
+        {
+          "w": "you",
+          "start": 44.228,
+          "end": 44.298
+        },
+        {
+          "w": "cancel",
+          "start": 44.367,
+          "end": 44.739
+        },
+        {
+          "w": "in",
+          "start": 44.797,
+          "end": 44.855
+        },
+        {
+          "w": "person",
+          "start": 44.936,
+          "end": 45.331
+        },
+        {
+          "w": "or",
+          "start": 45.401,
+          "end": 45.494
+        },
+        {
+          "w": "by",
+          "start": 45.552,
+          "end": 45.656
+        },
+        {
+          "w": "mail,",
+          "start": 45.737,
+          "end": 46.213
+        },
+        {
+          "w": "and",
+          "start": 46.492,
+          "end": 46.631
+        },
+        {
+          "w": "the",
+          "start": 46.678,
+          "end": 46.747
+        },
+        {
+          "w": "annual",
+          "start": 46.806,
+          "end": 47.142
+        },
+        {
+          "w": "fee",
+          "start": 47.212,
+          "end": 47.398
+        },
+        {
+          "w": "can",
+          "start": 47.432,
+          "end": 47.537
+        },
+        {
+          "w": "hit",
+          "start": 47.583,
+          "end": 47.711
+        },
+        {
+          "w": "right",
+          "start": 47.792,
+          "end": 48.001
+        },
+        {
+          "w": "after",
+          "start": 48.048,
+          "end": 48.257
+        },
+        {
+          "w": "you",
+          "start": 48.303,
+          "end": 48.384
+        },
+        {
+          "w": "quit.",
+          "start": 48.454,
+          "end": 49.592
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So divide last year's total by your check ins. If it's over twenty dollars a visit, cancel or downgrade.",
+      "start": 50.17,
+      "end": 57.04,
+      "words": [
+        {
+          "w": "So",
+          "start": 50.17,
+          "end": 50.367
+        },
+        {
+          "w": "divide",
+          "start": 50.425,
+          "end": 50.75
+        },
+        {
+          "w": "last",
+          "start": 50.785,
+          "end": 51.006
+        },
+        {
+          "w": "year's",
+          "start": 51.041,
+          "end": 51.238
+        },
+        {
+          "w": "total",
+          "start": 51.285,
+          "end": 51.552
+        },
+        {
+          "w": "by",
+          "start": 51.598,
+          "end": 51.703
+        },
+        {
+          "w": "your",
+          "start": 51.749,
+          "end": 51.842
+        },
+        {
+          "w": "check",
+          "start": 51.877,
+          "end": 52.086
+        },
+        {
+          "w": "ins.",
+          "start": 52.144,
+          "end": 52.504
+        },
+        {
+          "w": "If",
+          "start": 53.107,
+          "end": 53.247
+        },
+        {
+          "w": "it's",
+          "start": 53.305,
+          "end": 53.432
+        },
+        {
+          "w": "over",
+          "start": 53.467,
+          "end": 53.665
+        },
+        {
+          "w": "twenty",
+          "start": 53.723,
+          "end": 53.99
+        },
+        {
+          "w": "dollars",
+          "start": 54.036,
+          "end": 54.35
+        },
+        {
+          "w": "a",
+          "start": 54.396,
+          "end": 54.419
+        },
+        {
+          "w": "visit,",
+          "start": 54.477,
+          "end": 54.872
+        },
+        {
+          "w": "cancel",
+          "start": 55.023,
+          "end": 55.441
+        },
+        {
+          "w": "or",
+          "start": 55.534,
+          "end": 55.685
+        },
+        {
+          "w": "downgrade.",
+          "start": 55.766,
+          "end": 57.043
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because your gym costs a hundred thirty dollars a visit.",
+      "start": 57.65,
+      "end": 60.57,
+      "words": [
+        {
+          "w": "Because",
+          "start": 57.65,
+          "end": 57.952
+        },
+        {
+          "w": "your",
+          "start": 57.987,
+          "end": 58.103
+        },
+        {
+          "w": "gym",
+          "start": 58.149,
+          "end": 58.312
+        },
+        {
+          "w": "costs",
+          "start": 58.381,
+          "end": 58.66
+        },
+        {
+          "w": "a",
+          "start": 58.695,
+          "end": 58.73
+        },
+        {
+          "w": "hundred",
+          "start": 58.846,
+          "end": 59.171
+        },
+        {
+          "w": "thirty",
+          "start": 59.229,
+          "end": 59.45
+        },
+        {
+          "w": "dollars",
+          "start": 59.496,
+          "end": 59.763
+        },
+        {
+          "w": "a",
+          "start": 59.798,
+          "end": 59.833
+        },
+        {
+          "w": "visit.",
+          "start": 59.879,
+          "end": 60.576
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

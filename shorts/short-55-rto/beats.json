@@ -1,0 +1,921 @@
+{
+  "id": "short-55-rto",
+  "title": "Rent-to-own TV",
+  "composition": "Short55RTO",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 66.2
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Twenty-five dollars a week for a brand new TV. No credit check. You walk out with it tonight. You just agreed to pay almost four times the price.",
+      "start": 0.4,
+      "end": 8.48,
+      "words": [
+        {
+          "w": "Twenty-five",
+          "start": 0.4,
+          "end": 0.957
+        },
+        {
+          "w": "dollars",
+          "start": 0.98,
+          "end": 1.259
+        },
+        {
+          "w": "a",
+          "start": 1.306,
+          "end": 1.329
+        },
+        {
+          "w": "week",
+          "start": 1.387,
+          "end": 1.549
+        },
+        {
+          "w": "for",
+          "start": 1.596,
+          "end": 1.689
+        },
+        {
+          "w": "a",
+          "start": 1.735,
+          "end": 1.77
+        },
+        {
+          "w": "brand",
+          "start": 1.828,
+          "end": 2.095
+        },
+        {
+          "w": "new",
+          "start": 2.141,
+          "end": 2.246
+        },
+        {
+          "w": "TV.",
+          "start": 2.304,
+          "end": 2.873
+        },
+        {
+          "w": "No",
+          "start": 3.117,
+          "end": 3.268
+        },
+        {
+          "w": "credit",
+          "start": 3.337,
+          "end": 3.616
+        },
+        {
+          "w": "check.",
+          "start": 3.651,
+          "end": 3.999
+        },
+        {
+          "w": "You",
+          "start": 4.324,
+          "end": 4.452
+        },
+        {
+          "w": "walk",
+          "start": 4.51,
+          "end": 4.684
+        },
+        {
+          "w": "out",
+          "start": 4.742,
+          "end": 4.835
+        },
+        {
+          "w": "with",
+          "start": 4.87,
+          "end": 4.974
+        },
+        {
+          "w": "it",
+          "start": 5.021,
+          "end": 5.09
+        },
+        {
+          "w": "tonight.",
+          "start": 5.125,
+          "end": 5.59
+        },
+        {
+          "w": "You",
+          "start": 5.833,
+          "end": 5.95
+        },
+        {
+          "w": "just",
+          "start": 6.031,
+          "end": 6.17
+        },
+        {
+          "w": "agreed",
+          "start": 6.205,
+          "end": 6.437
+        },
+        {
+          "w": "to",
+          "start": 6.46,
+          "end": 6.507
+        },
+        {
+          "w": "pay",
+          "start": 6.553,
+          "end": 6.693
+        },
+        {
+          "w": "almost",
+          "start": 6.751,
+          "end": 7.006
+        },
+        {
+          "w": "four",
+          "start": 7.076,
+          "end": 7.296
+        },
+        {
+          "w": "times",
+          "start": 7.354,
+          "end": 7.598
+        },
+        {
+          "w": "the",
+          "start": 7.633,
+          "end": 7.703
+        },
+        {
+          "w": "price.",
+          "start": 7.738,
+          "end": 8.481
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "The same TV sells for five hundred dollars at the store down the street. But you don't have five hundred dollars right now.",
+      "start": 9.02,
+      "end": 15.1,
+      "words": [
+        {
+          "w": "The",
+          "start": 9.02,
+          "end": 9.183
+        },
+        {
+          "w": "same",
+          "start": 9.229,
+          "end": 9.426
+        },
+        {
+          "w": "TV",
+          "start": 9.461,
+          "end": 9.705
+        },
+        {
+          "w": "sells",
+          "start": 9.833,
+          "end": 10.088
+        },
+        {
+          "w": "for",
+          "start": 10.135,
+          "end": 10.251
+        },
+        {
+          "w": "five",
+          "start": 10.332,
+          "end": 10.599
+        },
+        {
+          "w": "hundred",
+          "start": 10.622,
+          "end": 10.831
+        },
+        {
+          "w": "dollars",
+          "start": 10.854,
+          "end": 11.121
+        },
+        {
+          "w": "at",
+          "start": 11.156,
+          "end": 11.214
+        },
+        {
+          "w": "the",
+          "start": 11.249,
+          "end": 11.319
+        },
+        {
+          "w": "store",
+          "start": 11.342,
+          "end": 11.563
+        },
+        {
+          "w": "down",
+          "start": 11.597,
+          "end": 11.737
+        },
+        {
+          "w": "the",
+          "start": 11.772,
+          "end": 11.841
+        },
+        {
+          "w": "street.",
+          "start": 11.876,
+          "end": 12.294
+        },
+        {
+          "w": "But",
+          "start": 12.735,
+          "end": 12.875
+        },
+        {
+          "w": "you",
+          "start": 12.898,
+          "end": 12.967
+        },
+        {
+          "w": "don't",
+          "start": 12.991,
+          "end": 13.107
+        },
+        {
+          "w": "have",
+          "start": 13.13,
+          "end": 13.234
+        },
+        {
+          "w": "five",
+          "start": 13.258,
+          "end": 13.455
+        },
+        {
+          "w": "hundred",
+          "start": 13.478,
+          "end": 13.664
+        },
+        {
+          "w": "dollars",
+          "start": 13.687,
+          "end": 13.943
+        },
+        {
+          "w": "right",
+          "start": 13.989,
+          "end": 14.128
+        },
+        {
+          "w": "now.",
+          "start": 14.152,
+          "end": 15.104
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "The rent-to-own sign says: twenty-five a week. Own it in seventy-eight weeks. That sounds doable.",
+      "start": 15.39,
+      "end": 22.16,
+      "words": [
+        {
+          "w": "The",
+          "start": 15.39,
+          "end": 15.553
+        },
+        {
+          "w": "rent-to-own",
+          "start": 15.611,
+          "end": 16.11
+        },
+        {
+          "w": "sign",
+          "start": 16.179,
+          "end": 16.47
+        },
+        {
+          "w": "says:",
+          "start": 16.539,
+          "end": 16.946
+        },
+        {
+          "w": "twenty-five",
+          "start": 17.155,
+          "end": 17.7
+        },
+        {
+          "w": "a",
+          "start": 17.735,
+          "end": 17.758
+        },
+        {
+          "w": "week.",
+          "start": 17.805,
+          "end": 18.142
+        },
+        {
+          "w": "Own",
+          "start": 18.467,
+          "end": 18.652
+        },
+        {
+          "w": "it",
+          "start": 18.699,
+          "end": 18.757
+        },
+        {
+          "w": "in",
+          "start": 18.803,
+          "end": 18.861
+        },
+        {
+          "w": "seventy-eight",
+          "start": 18.954,
+          "end": 19.523
+        },
+        {
+          "w": "weeks.",
+          "start": 19.558,
+          "end": 20.046
+        },
+        {
+          "w": "That",
+          "start": 20.487,
+          "end": 20.673
+        },
+        {
+          "w": "sounds",
+          "start": 20.731,
+          "end": 20.963
+        },
+        {
+          "w": "doable.",
+          "start": 21.009,
+          "end": 22.17
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. Seventy-eight weeks at twenty-five dollars. What does that TV really cost?",
+      "start": 22.7,
+      "end": 28.67,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 22.7,
+          "end": 23.199
+        },
+        {
+          "w": "Seventy-eight",
+          "start": 23.896,
+          "end": 24.43
+        },
+        {
+          "w": "weeks",
+          "start": 24.476,
+          "end": 24.72
+        },
+        {
+          "w": "at",
+          "start": 24.755,
+          "end": 24.825
+        },
+        {
+          "w": "twenty-five",
+          "start": 24.848,
+          "end": 25.254
+        },
+        {
+          "w": "dollars.",
+          "start": 25.289,
+          "end": 25.8
+        },
+        {
+          "w": "What",
+          "start": 26.496,
+          "end": 26.636
+        },
+        {
+          "w": "does",
+          "start": 26.659,
+          "end": 26.763
+        },
+        {
+          "w": "that",
+          "start": 26.787,
+          "end": 26.891
+        },
+        {
+          "w": "TV",
+          "start": 26.926,
+          "end": 27.123
+        },
+        {
+          "w": "really",
+          "start": 27.24,
+          "end": 27.425
+        },
+        {
+          "w": "cost?",
+          "start": 27.483,
+          "end": 28.691
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Nineteen hundred and fifty dollars.",
+      "start": 30.24,
+      "end": 32.05,
+      "pad_before": 1.0,
+      "words": [
+        {
+          "w": "Nineteen",
+          "start": 30.24,
+          "end": 30.67
+        },
+        {
+          "w": "hundred",
+          "start": 30.716,
+          "end": 30.948
+        },
+        {
+          "w": "and",
+          "start": 30.971,
+          "end": 31.041
+        },
+        {
+          "w": "fifty",
+          "start": 31.099,
+          "end": 31.331
+        },
+        {
+          "w": "dollars.",
+          "start": 31.378,
+          "end": 32.051
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "That's a five hundred dollar TV, plus fourteen hundred and fifty dollars extra.",
+      "start": 32.74,
+      "end": 37.01,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "That's",
+          "start": 32.74,
+          "end": 32.972
+        },
+        {
+          "w": "a",
+          "start": 33.007,
+          "end": 33.03
+        },
+        {
+          "w": "five",
+          "start": 33.1,
+          "end": 33.344
+        },
+        {
+          "w": "hundred",
+          "start": 33.367,
+          "end": 33.576
+        },
+        {
+          "w": "dollar",
+          "start": 33.599,
+          "end": 33.808
+        },
+        {
+          "w": "TV,",
+          "start": 33.866,
+          "end": 34.214
+        },
+        {
+          "w": "plus",
+          "start": 34.261,
+          "end": 34.47
+        },
+        {
+          "w": "fourteen",
+          "start": 34.528,
+          "end": 34.923
+        },
+        {
+          "w": "hundred",
+          "start": 34.958,
+          "end": 35.166
+        },
+        {
+          "w": "and",
+          "start": 35.19,
+          "end": 35.259
+        },
+        {
+          "w": "fifty",
+          "start": 35.317,
+          "end": 35.55
+        },
+        {
+          "w": "dollars",
+          "start": 35.596,
+          "end": 35.863
+        },
+        {
+          "w": "extra.",
+          "start": 35.921,
+          "end": 37.012
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "As a loan, that works out to an annual rate of around two hundred and fifty percent.",
+      "start": 37.7,
+      "end": 43.21,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "As",
+          "start": 37.7,
+          "end": 37.932
+        },
+        {
+          "w": "a",
+          "start": 37.99,
+          "end": 38.025
+        },
+        {
+          "w": "loan,",
+          "start": 38.095,
+          "end": 38.536
+        },
+        {
+          "w": "that",
+          "start": 38.745,
+          "end": 38.977
+        },
+        {
+          "w": "works",
+          "start": 39.035,
+          "end": 39.291
+        },
+        {
+          "w": "out",
+          "start": 39.337,
+          "end": 39.5
+        },
+        {
+          "w": "to",
+          "start": 39.534,
+          "end": 39.592
+        },
+        {
+          "w": "an",
+          "start": 39.662,
+          "end": 39.72
+        },
+        {
+          "w": "annual",
+          "start": 39.778,
+          "end": 40.15
+        },
+        {
+          "w": "rate",
+          "start": 40.208,
+          "end": 40.359
+        },
+        {
+          "w": "of",
+          "start": 40.382,
+          "end": 40.428
+        },
+        {
+          "w": "around",
+          "start": 40.475,
+          "end": 40.707
+        },
+        {
+          "w": "two",
+          "start": 40.753,
+          "end": 40.904
+        },
+        {
+          "w": "hundred",
+          "start": 40.974,
+          "end": 41.195
+        },
+        {
+          "w": "and",
+          "start": 41.218,
+          "end": 41.287
+        },
+        {
+          "w": "fifty",
+          "start": 41.346,
+          "end": 41.601
+        },
+        {
+          "w": "percent.",
+          "start": 41.659,
+          "end": 43.226
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Now save that same twenty-five a week instead. In twenty weeks, you have five hundred dollars. You buy the TV outright.",
+      "start": 44.47,
+      "end": 53.66,
+      "pad_before": 0.7,
+      "words": [
+        {
+          "w": "Now",
+          "start": 44.47,
+          "end": 44.714
+        },
+        {
+          "w": "save",
+          "start": 44.795,
+          "end": 45.016
+        },
+        {
+          "w": "that",
+          "start": 45.05,
+          "end": 45.178
+        },
+        {
+          "w": "same",
+          "start": 45.248,
+          "end": 45.561
+        },
+        {
+          "w": "twenty-five",
+          "start": 45.596,
+          "end": 46.13
+        },
+        {
+          "w": "a",
+          "start": 46.165,
+          "end": 46.188
+        },
+        {
+          "w": "week",
+          "start": 46.235,
+          "end": 46.409
+        },
+        {
+          "w": "instead.",
+          "start": 46.467,
+          "end": 47.059
+        },
+        {
+          "w": "In",
+          "start": 47.756,
+          "end": 47.907
+        },
+        {
+          "w": "twenty",
+          "start": 47.965,
+          "end": 48.232
+        },
+        {
+          "w": "weeks,",
+          "start": 48.278,
+          "end": 48.661
+        },
+        {
+          "w": "you",
+          "start": 48.835,
+          "end": 48.928
+        },
+        {
+          "w": "have",
+          "start": 48.998,
+          "end": 49.137
+        },
+        {
+          "w": "five",
+          "start": 49.184,
+          "end": 49.427
+        },
+        {
+          "w": "hundred",
+          "start": 49.451,
+          "end": 49.671
+        },
+        {
+          "w": "dollars.",
+          "start": 49.694,
+          "end": 50.252
+        },
+        {
+          "w": "You",
+          "start": 51.204,
+          "end": 51.343
+        },
+        {
+          "w": "buy",
+          "start": 51.424,
+          "end": 51.587
+        },
+        {
+          "w": "the",
+          "start": 51.645,
+          "end": 51.715
+        },
+        {
+          "w": "TV",
+          "start": 51.749,
+          "end": 51.982
+        },
+        {
+          "w": "outright.",
+          "start": 52.098,
+          "end": 53.665
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Keep it up for the other fifty-eight weeks, and that's fourteen hundred and fifty dollars in your pocket. Not theirs.",
+      "start": 54.34,
+      "end": 60.09,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "Keep",
+          "start": 54.34,
+          "end": 54.561
+        },
+        {
+          "w": "it",
+          "start": 54.607,
+          "end": 54.665
+        },
+        {
+          "w": "up",
+          "start": 54.7,
+          "end": 54.781
+        },
+        {
+          "w": "for",
+          "start": 54.828,
+          "end": 54.909
+        },
+        {
+          "w": "the",
+          "start": 54.944,
+          "end": 55.013
+        },
+        {
+          "w": "other",
+          "start": 55.071,
+          "end": 55.246
+        },
+        {
+          "w": "fifty-eight",
+          "start": 55.304,
+          "end": 55.78
+        },
+        {
+          "w": "weeks,",
+          "start": 55.826,
+          "end": 56.244
+        },
+        {
+          "w": "and",
+          "start": 56.395,
+          "end": 56.511
+        },
+        {
+          "w": "that's",
+          "start": 56.558,
+          "end": 56.732
+        },
+        {
+          "w": "fourteen",
+          "start": 56.801,
+          "end": 57.242
+        },
+        {
+          "w": "hundred",
+          "start": 57.301,
+          "end": 57.544
+        },
+        {
+          "w": "and",
+          "start": 57.568,
+          "end": 57.637
+        },
+        {
+          "w": "fifty",
+          "start": 57.695,
+          "end": 57.951
+        },
+        {
+          "w": "dollars",
+          "start": 58.009,
+          "end": 58.299
+        },
+        {
+          "w": "in",
+          "start": 58.334,
+          "end": 58.392
+        },
+        {
+          "w": "your",
+          "start": 58.427,
+          "end": 58.52
+        },
+        {
+          "w": "pocket.",
+          "start": 58.566,
+          "end": 58.972
+        },
+        {
+          "w": "Not",
+          "start": 59.088,
+          "end": 59.286
+        },
+        {
+          "w": "theirs.",
+          "start": 59.321,
+          "end": 60.099
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Twenty-five a week. Nineteen hundred and fifty dollars.",
+      "start": 61.44,
+      "end": 64.87,
+      "pad_before": 0.8,
+      "words": [
+        {
+          "w": "Twenty-five",
+          "start": 61.44,
+          "end": 61.951
+        },
+        {
+          "w": "a",
+          "start": 61.986,
+          "end": 62.009
+        },
+        {
+          "w": "week.",
+          "start": 62.055,
+          "end": 62.404
+        },
+        {
+          "w": "Nineteen",
+          "start": 63.007,
+          "end": 63.414
+        },
+        {
+          "w": "hundred",
+          "start": 63.46,
+          "end": 63.669
+        },
+        {
+          "w": "and",
+          "start": 63.692,
+          "end": 63.762
+        },
+        {
+          "w": "fifty",
+          "start": 63.808,
+          "end": 64.052
+        },
+        {
+          "w": "dollars.",
+          "start": 64.11,
+          "end": 64.877
+        }
+      ]
+    }
+  ],
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "retail": "$500",
+    "rto": "$25/wk x 78 wk = $1,950 (3.9x)",
+    "extra": "$1,450",
+    "apr": "weekly IRR 4.88% -> ~254% nominal APR",
+    "save": "$25/wk x 20 wk = $500; remaining 58 wk x $25 = $1,450",
+    "caveat": "illustrative; rent-to-own terms vary; some offer early-purchase discounts"
+  },
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

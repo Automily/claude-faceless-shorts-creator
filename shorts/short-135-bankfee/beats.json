@@ -1,0 +1,915 @@
+{
+  "id": "short-135-bankfee",
+  "title": "The Fine Print #116: checking monthly maintenance fees",
+  "composition": "Short135BankFee",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.7
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "fee": "many large-bank checking accounts charge ~$5-$15/mo maintenance unless waived (min daily balance, often ~$1,500, or direct deposit); illustrative $12/mo",
+    "math": "$12 x 12 = $144/yr x 10 = $1,440",
+    "alt": "waivers via direct deposit/min balance; many online banks and credit unions offer no-monthly-fee checking",
+    "print": "rules vary by bank; student/linked-account waivers common; some fees assessed on minimum daily balance (one dip can trigger)"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Your checking account charged you twelve dollars this month. You didn't buy anything. You just had too little money in it.",
+      "start": 0.4,
+      "end": 6.8,
+      "words": [
+        {
+          "w": "Your",
+          "start": 0.4,
+          "end": 0.609
+        },
+        {
+          "w": "checking",
+          "start": 0.667,
+          "end": 0.969
+        },
+        {
+          "w": "account",
+          "start": 1.015,
+          "end": 1.294
+        },
+        {
+          "w": "charged",
+          "start": 1.34,
+          "end": 1.619
+        },
+        {
+          "w": "you",
+          "start": 1.654,
+          "end": 1.735
+        },
+        {
+          "w": "twelve",
+          "start": 1.793,
+          "end": 2.083
+        },
+        {
+          "w": "dollars",
+          "start": 2.118,
+          "end": 2.42
+        },
+        {
+          "w": "this",
+          "start": 2.455,
+          "end": 2.583
+        },
+        {
+          "w": "month.",
+          "start": 2.641,
+          "end": 2.989
+        },
+        {
+          "w": "You",
+          "start": 3.372,
+          "end": 3.477
+        },
+        {
+          "w": "didn't",
+          "start": 3.523,
+          "end": 3.686
+        },
+        {
+          "w": "buy",
+          "start": 3.72,
+          "end": 3.883
+        },
+        {
+          "w": "anything.",
+          "start": 3.941,
+          "end": 4.405
+        },
+        {
+          "w": "You",
+          "start": 4.649,
+          "end": 4.765
+        },
+        {
+          "w": "just",
+          "start": 4.823,
+          "end": 4.94
+        },
+        {
+          "w": "had",
+          "start": 4.974,
+          "end": 5.079
+        },
+        {
+          "w": "too",
+          "start": 5.137,
+          "end": 5.288
+        },
+        {
+          "w": "little",
+          "start": 5.346,
+          "end": 5.532
+        },
+        {
+          "w": "money",
+          "start": 5.566,
+          "end": 5.764
+        },
+        {
+          "w": "in",
+          "start": 5.81,
+          "end": 5.88
+        },
+        {
+          "w": "it.",
+          "start": 5.926,
+          "end": 6.809
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "It's called a monthly maintenance fee. Many big bank accounts charge it whenever your balance dips under a minimum, like fifteen hundred dollars.",
+      "start": 7.4,
+      "end": 15.01,
+      "words": [
+        {
+          "w": "It's",
+          "start": 7.4,
+          "end": 7.574
+        },
+        {
+          "w": "called",
+          "start": 7.597,
+          "end": 7.795
+        },
+        {
+          "w": "a",
+          "start": 7.818,
+          "end": 7.841
+        },
+        {
+          "w": "monthly",
+          "start": 7.888,
+          "end": 8.201
+        },
+        {
+          "w": "maintenance",
+          "start": 8.271,
+          "end": 8.665
+        },
+        {
+          "w": "fee.",
+          "start": 8.712,
+          "end": 9.107
+        },
+        {
+          "w": "Many",
+          "start": 9.49,
+          "end": 9.699
+        },
+        {
+          "w": "big",
+          "start": 9.757,
+          "end": 9.908
+        },
+        {
+          "w": "bank",
+          "start": 9.966,
+          "end": 10.14
+        },
+        {
+          "w": "accounts",
+          "start": 10.175,
+          "end": 10.511
+        },
+        {
+          "w": "charge",
+          "start": 10.581,
+          "end": 10.86
+        },
+        {
+          "w": "it",
+          "start": 10.883,
+          "end": 10.941
+        },
+        {
+          "w": "whenever",
+          "start": 10.964,
+          "end": 11.243
+        },
+        {
+          "w": "your",
+          "start": 11.278,
+          "end": 11.394
+        },
+        {
+          "w": "balance",
+          "start": 11.44,
+          "end": 11.789
+        },
+        {
+          "w": "dips",
+          "start": 11.835,
+          "end": 12.079
+        },
+        {
+          "w": "under",
+          "start": 12.137,
+          "end": 12.323
+        },
+        {
+          "w": "a",
+          "start": 12.369,
+          "end": 12.392
+        },
+        {
+          "w": "minimum,",
+          "start": 12.439,
+          "end": 12.926
+        },
+        {
+          "w": "like",
+          "start": 12.984,
+          "end": 13.17
+        },
+        {
+          "w": "fifteen",
+          "start": 13.205,
+          "end": 13.553
+        },
+        {
+          "w": "hundred",
+          "start": 13.588,
+          "end": 13.82
+        },
+        {
+          "w": "dollars.",
+          "start": 13.844,
+          "end": 15.016
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "Dip under for one day, and the whole month's fee can hit.",
+      "start": 15.61,
+      "end": 19.69,
+      "words": [
+        {
+          "w": "Dip",
+          "start": 15.61,
+          "end": 15.889
+        },
+        {
+          "w": "under",
+          "start": 15.947,
+          "end": 16.132
+        },
+        {
+          "w": "for",
+          "start": 16.19,
+          "end": 16.307
+        },
+        {
+          "w": "one",
+          "start": 16.388,
+          "end": 16.562
+        },
+        {
+          "w": "day,",
+          "start": 16.597,
+          "end": 16.957
+        },
+        {
+          "w": "and",
+          "start": 17.282,
+          "end": 17.421
+        },
+        {
+          "w": "the",
+          "start": 17.468,
+          "end": 17.537
+        },
+        {
+          "w": "whole",
+          "start": 17.584,
+          "end": 17.793
+        },
+        {
+          "w": "month's",
+          "start": 17.828,
+          "end": 18.071
+        },
+        {
+          "w": "fee",
+          "start": 18.129,
+          "end": 18.292
+        },
+        {
+          "w": "can",
+          "start": 18.338,
+          "end": 18.454
+        },
+        {
+          "w": "hit.",
+          "start": 18.501,
+          "end": 19.697
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Twelve dollars a month, every month, for ten years. What did that checking account cost you?",
+      "start": 20.28,
+      "end": 27.15,
+      "words": [
+        {
+          "w": "Twelve",
+          "start": 20.28,
+          "end": 20.744
+        },
+        {
+          "w": "dollars",
+          "start": 20.779,
+          "end": 21.093
+        },
+        {
+          "w": "a",
+          "start": 21.139,
+          "end": 21.174
+        },
+        {
+          "w": "month,",
+          "start": 21.232,
+          "end": 21.604
+        },
+        {
+          "w": "every",
+          "start": 21.754,
+          "end": 22.033
+        },
+        {
+          "w": "month,",
+          "start": 22.08,
+          "end": 22.439
+        },
+        {
+          "w": "for",
+          "start": 22.648,
+          "end": 22.799
+        },
+        {
+          "w": "ten",
+          "start": 22.857,
+          "end": 23.043
+        },
+        {
+          "w": "years.",
+          "start": 23.113,
+          "end": 23.577
+        },
+        {
+          "w": "What",
+          "start": 24.529,
+          "end": 24.738
+        },
+        {
+          "w": "did",
+          "start": 24.773,
+          "end": 24.878
+        },
+        {
+          "w": "that",
+          "start": 24.912,
+          "end": 25.04
+        },
+        {
+          "w": "checking",
+          "start": 25.098,
+          "end": 25.423
+        },
+        {
+          "w": "account",
+          "start": 25.47,
+          "end": 25.737
+        },
+        {
+          "w": "cost",
+          "start": 25.783,
+          "end": 26.085
+        },
+        {
+          "w": "you?",
+          "start": 26.131,
+          "end": 27.153
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Fourteen hundred and forty dollars. To hold your own money.",
+      "start": 27.76,
+      "end": 32.07,
+      "words": [
+        {
+          "w": "Fourteen",
+          "start": 27.76,
+          "end": 28.306
+        },
+        {
+          "w": "hundred",
+          "start": 28.375,
+          "end": 28.666
+        },
+        {
+          "w": "and",
+          "start": 28.724,
+          "end": 28.84
+        },
+        {
+          "w": "forty",
+          "start": 28.933,
+          "end": 29.211
+        },
+        {
+          "w": "dollars.",
+          "start": 29.258,
+          "end": 29.803
+        },
+        {
+          "w": "To",
+          "start": 30.5,
+          "end": 30.616
+        },
+        {
+          "w": "hold",
+          "start": 30.697,
+          "end": 30.906
+        },
+        {
+          "w": "your",
+          "start": 30.953,
+          "end": 31.08
+        },
+        {
+          "w": "own",
+          "start": 31.127,
+          "end": 31.278
+        },
+        {
+          "w": "money.",
+          "start": 31.336,
+          "end": 32.079
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "Ask your bank how to waive it. Often a direct deposit does it. Or move to an account with no monthly fee. Plenty of online banks and credit unions charge zero.",
+      "start": 32.67,
+      "end": 44.27,
+      "words": [
+        {
+          "w": "Ask",
+          "start": 32.67,
+          "end": 32.96
+        },
+        {
+          "w": "your",
+          "start": 33.007,
+          "end": 33.111
+        },
+        {
+          "w": "bank",
+          "start": 33.146,
+          "end": 33.309
+        },
+        {
+          "w": "how",
+          "start": 33.355,
+          "end": 33.459
+        },
+        {
+          "w": "to",
+          "start": 33.494,
+          "end": 33.541
+        },
+        {
+          "w": "waive",
+          "start": 33.599,
+          "end": 33.819
+        },
+        {
+          "w": "it.",
+          "start": 33.854,
+          "end": 34.098
+        },
+        {
+          "w": "Often",
+          "start": 34.795,
+          "end": 35.12
+        },
+        {
+          "w": "a",
+          "start": 35.155,
+          "end": 35.178
+        },
+        {
+          "w": "direct",
+          "start": 35.224,
+          "end": 35.503
+        },
+        {
+          "w": "deposit",
+          "start": 35.526,
+          "end": 35.967
+        },
+        {
+          "w": "does",
+          "start": 36.002,
+          "end": 36.165
+        },
+        {
+          "w": "it.",
+          "start": 36.211,
+          "end": 36.455
+        },
+        {
+          "w": "Or",
+          "start": 37.268,
+          "end": 37.488
+        },
+        {
+          "w": "move",
+          "start": 37.558,
+          "end": 37.755
+        },
+        {
+          "w": "to",
+          "start": 37.79,
+          "end": 37.836
+        },
+        {
+          "w": "an",
+          "start": 37.894,
+          "end": 37.941
+        },
+        {
+          "w": "account",
+          "start": 37.964,
+          "end": 38.243
+        },
+        {
+          "w": "with",
+          "start": 38.278,
+          "end": 38.405
+        },
+        {
+          "w": "no",
+          "start": 38.475,
+          "end": 38.591
+        },
+        {
+          "w": "monthly",
+          "start": 38.661,
+          "end": 38.963
+        },
+        {
+          "w": "fee.",
+          "start": 39.032,
+          "end": 39.415
+        },
+        {
+          "w": "Plenty",
+          "start": 40.53,
+          "end": 40.832
+        },
+        {
+          "w": "of",
+          "start": 40.89,
+          "end": 40.936
+        },
+        {
+          "w": "online",
+          "start": 40.994,
+          "end": 41.343
+        },
+        {
+          "w": "banks",
+          "start": 41.377,
+          "end": 41.656
+        },
+        {
+          "w": "and",
+          "start": 41.691,
+          "end": 41.761
+        },
+        {
+          "w": "credit",
+          "start": 41.819,
+          "end": 42.062
+        },
+        {
+          "w": "unions",
+          "start": 42.132,
+          "end": 42.434
+        },
+        {
+          "w": "charge",
+          "start": 42.492,
+          "end": 42.864
+        },
+        {
+          "w": "zero.",
+          "start": 42.933,
+          "end": 44.28
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. Every bank sets its own rules. Some waive the fee for students, or if you keep a savings account there too. Read the fee schedule, not the ad.",
+      "start": 44.87,
+      "end": 56.66,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 44.87,
+          "end": 45.183
+        },
+        {
+          "w": "the",
+          "start": 45.23,
+          "end": 45.3
+        },
+        {
+          "w": "fine",
+          "start": 45.358,
+          "end": 45.601
+        },
+        {
+          "w": "print.",
+          "start": 45.648,
+          "end": 46.066
+        },
+        {
+          "w": "Every",
+          "start": 46.577,
+          "end": 46.879
+        },
+        {
+          "w": "bank",
+          "start": 46.925,
+          "end": 47.157
+        },
+        {
+          "w": "sets",
+          "start": 47.227,
+          "end": 47.447
+        },
+        {
+          "w": "its",
+          "start": 47.482,
+          "end": 47.598
+        },
+        {
+          "w": "own",
+          "start": 47.656,
+          "end": 47.842
+        },
+        {
+          "w": "rules.",
+          "start": 47.912,
+          "end": 48.469
+        },
+        {
+          "w": "Some",
+          "start": 48.98,
+          "end": 49.224
+        },
+        {
+          "w": "waive",
+          "start": 49.27,
+          "end": 49.526
+        },
+        {
+          "w": "the",
+          "start": 49.56,
+          "end": 49.63
+        },
+        {
+          "w": "fee",
+          "start": 49.688,
+          "end": 49.874
+        },
+        {
+          "w": "for",
+          "start": 49.92,
+          "end": 50.025
+        },
+        {
+          "w": "students,",
+          "start": 50.083,
+          "end": 50.675
+        },
+        {
+          "w": "or",
+          "start": 50.849,
+          "end": 51.0
+        },
+        {
+          "w": "if",
+          "start": 51.058,
+          "end": 51.116
+        },
+        {
+          "w": "you",
+          "start": 51.163,
+          "end": 51.244
+        },
+        {
+          "w": "keep",
+          "start": 51.302,
+          "end": 51.476
+        },
+        {
+          "w": "a",
+          "start": 51.523,
+          "end": 51.546
+        },
+        {
+          "w": "savings",
+          "start": 51.615,
+          "end": 51.987
+        },
+        {
+          "w": "account",
+          "start": 52.022,
+          "end": 52.3
+        },
+        {
+          "w": "there",
+          "start": 52.335,
+          "end": 52.509
+        },
+        {
+          "w": "too.",
+          "start": 52.544,
+          "end": 52.962
+        },
+        {
+          "w": "Read",
+          "start": 53.659,
+          "end": 53.868
+        },
+        {
+          "w": "the",
+          "start": 53.903,
+          "end": 53.972
+        },
+        {
+          "w": "fee",
+          "start": 54.042,
+          "end": 54.216
+        },
+        {
+          "w": "schedule,",
+          "start": 54.251,
+          "end": 54.773
+        },
+        {
+          "w": "not",
+          "start": 54.889,
+          "end": 55.075
+        },
+        {
+          "w": "the",
+          "start": 55.11,
+          "end": 55.18
+        },
+        {
+          "w": "ad.",
+          "start": 55.249,
+          "end": 56.666
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So tonight, search your statement for the word fee.",
+      "start": 57.25,
+      "end": 60.45,
+      "words": [
+        {
+          "w": "So",
+          "start": 57.25,
+          "end": 57.436
+        },
+        {
+          "w": "tonight,",
+          "start": 57.505,
+          "end": 58.016
+        },
+        {
+          "w": "search",
+          "start": 58.26,
+          "end": 58.527
+        },
+        {
+          "w": "your",
+          "start": 58.562,
+          "end": 58.678
+        },
+        {
+          "w": "statement",
+          "start": 58.724,
+          "end": 59.061
+        },
+        {
+          "w": "for",
+          "start": 59.096,
+          "end": 59.166
+        },
+        {
+          "w": "the",
+          "start": 59.2,
+          "end": 59.27
+        },
+        {
+          "w": "word",
+          "start": 59.305,
+          "end": 59.502
+        },
+        {
+          "w": "fee.",
+          "start": 59.56,
+          "end": 60.454
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because your checking account charged you twelve dollars this month.",
+      "start": 61.04,
+      "end": 64.24,
+      "words": [
+        {
+          "w": "Because",
+          "start": 61.04,
+          "end": 61.388
+        },
+        {
+          "w": "your",
+          "start": 61.423,
+          "end": 61.528
+        },
+        {
+          "w": "checking",
+          "start": 61.574,
+          "end": 61.864
+        },
+        {
+          "w": "account",
+          "start": 61.899,
+          "end": 62.178
+        },
+        {
+          "w": "charged",
+          "start": 62.224,
+          "end": 62.549
+        },
+        {
+          "w": "you",
+          "start": 62.596,
+          "end": 62.677
+        },
+        {
+          "w": "twelve",
+          "start": 62.747,
+          "end": 63.037
+        },
+        {
+          "w": "dollars",
+          "start": 63.072,
+          "end": 63.397
+        },
+        {
+          "w": "this",
+          "start": 63.432,
+          "end": 63.571
+        },
+        {
+          "w": "month.",
+          "start": 63.629,
+          "end": 64.244
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

@@ -1,0 +1,146 @@
+{
+  "master": "remotion/out/Tale45Tapestried-voiced.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "remotion/out/Tale45Tapestried-voiced.mp4",
+    "out": "tales/tale-45-tapestried/output/tale45tapestried-sfx.mp4",
+    "end_s": 65.1,
+    "duck": true
+  },
+  "note": "100% library.",
+  "events": [
+    {
+      "at_s": 0.0,
+      "sfx_id": "wind-soft",
+      "gain_db": -22,
+      "cue": "room tone"
+    },
+    {
+      "at_s": 2.9,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -16,
+      "cue": "midnight"
+    },
+    {
+      "at_s": 5.8,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -14,
+      "cue": "turned"
+    },
+    {
+      "at_s": 7.7,
+      "sfx_id": "whoosh-wind",
+      "gain_db": -17,
+      "cue": "castle"
+    },
+    {
+      "at_s": 11.8,
+      "sfx_id": "page-flip",
+      "gain_db": -16,
+      "cue": "chamber"
+    },
+    {
+      "at_s": 15.3,
+      "sfx_id": "wind-soft",
+      "gain_db": -20,
+      "cue": "night"
+    },
+    {
+      "at_s": 16.2,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -18,
+      "cue": "silk"
+    },
+    {
+      "at_s": 18.8,
+      "sfx_id": "impact-soft",
+      "gain_db": -17,
+      "cue": "her back"
+    },
+    {
+      "at_s": 21.6,
+      "sfx_id": "wind-soft",
+      "gain_db": -20,
+      "cue": "pause"
+    },
+    {
+      "at_s": 28.3,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -15,
+      "cue": "turns"
+    },
+    {
+      "at_s": 29.3,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -12,
+      "cue": "corpse"
+    },
+    {
+      "at_s": 33.4,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -14,
+      "cue": "lunge"
+    },
+    {
+      "at_s": 37.3,
+      "sfx_id": "glitch-zap",
+      "gain_db": -15,
+      "cue": "grin"
+    },
+    {
+      "at_s": 38.6,
+      "sfx_id": "launch-thump",
+      "gain_db": -18,
+      "cue": "cannon"
+    },
+    {
+      "at_s": 41.6,
+      "sfx_id": "riser-soft",
+      "gain_db": -18,
+      "cue": "dawn"
+    },
+    {
+      "at_s": 44.0,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -16,
+      "cue": "gallery"
+    },
+    {
+      "at_s": 47.9,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -12,
+      "cue": "same face"
+    },
+    {
+      "at_s": 50.3,
+      "sfx_id": "owl-hoot",
+      "gain_db": -20,
+      "cue": "ancestor"
+    },
+    {
+      "at_s": 52.3,
+      "sfx_id": "wind-soft",
+      "gain_db": -19,
+      "cue": "terrible"
+    },
+    {
+      "at_s": 55.6,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -14,
+      "cue": "still in it"
+    },
+    {
+      "at_s": 57.4,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -16,
+      "cue": "loop"
+    },
+    {
+      "at_s": 62.3,
+      "sfx_id": "wind-soft",
+      "gain_db": -20,
+      "cue": "tail"
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "id": "short-47-threshold",
+  "title": "Free shipping over $35 cost you $10",
+  "composition": "Short47Threshold",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 62.1
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Cyber Monday. Your cart is twenty-nine dollars. The banner says: free shipping over thirty-five.",
+      "start": 0.4,
+      "end": 6.61,
+      "words": [
+        {
+          "w": "Cyber",
+          "start": 0.4,
+          "end": 0.76
+        },
+        {
+          "w": "Monday.",
+          "start": 0.806,
+          "end": 1.236
+        },
+        {
+          "w": "Your",
+          "start": 1.619,
+          "end": 1.793
+        },
+        {
+          "w": "cart",
+          "start": 1.851,
+          "end": 2.037
+        },
+        {
+          "w": "is",
+          "start": 2.083,
+          "end": 2.153
+        },
+        {
+          "w": "twenty-nine",
+          "start": 2.2,
+          "end": 2.699
+        },
+        {
+          "w": "dollars.",
+          "start": 2.734,
+          "end": 3.279
+        },
+        {
+          "w": "The",
+          "start": 3.453,
+          "end": 3.558
+        },
+        {
+          "w": "banner",
+          "start": 3.616,
+          "end": 3.871
+        },
+        {
+          "w": "says:",
+          "start": 3.929,
+          "end": 4.347
+        },
+        {
+          "w": "free",
+          "start": 4.556,
+          "end": 4.812
+        },
+        {
+          "w": "shipping",
+          "start": 4.847,
+          "end": 5.172
+        },
+        {
+          "w": "over",
+          "start": 5.253,
+          "end": 5.439
+        },
+        {
+          "w": "thirty-five.",
+          "start": 5.508,
+          "end": 6.623
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Shipping would be six dollars. So you add a twelve dollar phone case you didn't really need.",
+      "start": 7.17,
+      "end": 12.83,
+      "words": [
+        {
+          "w": "Shipping",
+          "start": 7.17,
+          "end": 7.518
+        },
+        {
+          "w": "would",
+          "start": 7.553,
+          "end": 7.681
+        },
+        {
+          "w": "be",
+          "start": 7.704,
+          "end": 7.797
+        },
+        {
+          "w": "six",
+          "start": 7.855,
+          "end": 8.076
+        },
+        {
+          "w": "dollars.",
+          "start": 8.134,
+          "end": 8.737
+        },
+        {
+          "w": "So",
+          "start": 9.434,
+          "end": 9.562
+        },
+        {
+          "w": "you",
+          "start": 9.62,
+          "end": 9.701
+        },
+        {
+          "w": "add",
+          "start": 9.771,
+          "end": 9.91
+        },
+        {
+          "w": "a",
+          "start": 9.945,
+          "end": 9.98
+        },
+        {
+          "w": "twelve",
+          "start": 10.026,
+          "end": 10.305
+        },
+        {
+          "w": "dollar",
+          "start": 10.34,
+          "end": 10.56
+        },
+        {
+          "w": "phone",
+          "start": 10.607,
+          "end": 10.85
+        },
+        {
+          "w": "case",
+          "start": 10.885,
+          "end": 11.106
+        },
+        {
+          "w": "you",
+          "start": 11.141,
+          "end": 11.21
+        },
+        {
+          "w": "didn't",
+          "start": 11.268,
+          "end": 11.466
+        },
+        {
+          "w": "really",
+          "start": 11.501,
+          "end": 11.698
+        },
+        {
+          "w": "need.",
+          "start": 11.744,
+          "end": 12.836
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Free shipping! You saved six dollars.",
+      "start": 13.21,
+      "end": 16.36,
+      "words": [
+        {
+          "w": "Free",
+          "start": 13.21,
+          "end": 13.523
+        },
+        {
+          "w": "shipping!",
+          "start": 13.57,
+          "end": 14.104
+        },
+        {
+          "w": "You",
+          "start": 14.278,
+          "end": 14.406
+        },
+        {
+          "w": "saved",
+          "start": 14.487,
+          "end": 14.754
+        },
+        {
+          "w": "six",
+          "start": 14.812,
+          "end": 15.021
+        },
+        {
+          "w": "dollars.",
+          "start": 15.079,
+          "end": 16.368
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. Did you?",
+      "start": 16.9,
+      "end": 19.26,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 16.9,
+          "end": 17.399
+        },
+        {
+          "w": "Did",
+          "start": 18.003,
+          "end": 18.189
+        },
+        {
+          "w": "you?",
+          "start": 18.235,
+          "end": 19.268
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "You spent twelve dollars to avoid paying six.",
+      "start": 20.8,
+      "end": 23.86,
+      "words": [
+        {
+          "w": "You",
+          "start": 20.8,
+          "end": 20.951
+        },
+        {
+          "w": "spent",
+          "start": 21.009,
+          "end": 21.241
+        },
+        {
+          "w": "twelve",
+          "start": 21.276,
+          "end": 21.578
+        },
+        {
+          "w": "dollars",
+          "start": 21.601,
+          "end": 21.938
+        },
+        {
+          "w": "to",
+          "start": 21.984,
+          "end": 22.042
+        },
+        {
+          "w": "avoid",
+          "start": 22.112,
+          "end": 22.367
+        },
+        {
+          "w": "paying",
+          "start": 22.402,
+          "end": 22.634
+        },
+        {
+          "w": "six.",
+          "start": 22.704,
+          "end": 23.865
+        }
+      ],
+      "pad_before": 1.0
+    },
+    {
+      "beat": "turn",
+      "text": "Then the next banner pops up: spend fifty, get ten off. Your cart is forty-one. So you add fourteen more dollars of stuff.",
+      "start": 24.41,
+      "end": 33.7,
+      "words": [
+        {
+          "w": "Then",
+          "start": 24.41,
+          "end": 24.631
+        },
+        {
+          "w": "the",
+          "start": 24.677,
+          "end": 24.747
+        },
+        {
+          "w": "next",
+          "start": 24.793,
+          "end": 24.99
+        },
+        {
+          "w": "banner",
+          "start": 25.06,
+          "end": 25.304
+        },
+        {
+          "w": "pops",
+          "start": 25.35,
+          "end": 25.617
+        },
+        {
+          "w": "up:",
+          "start": 25.675,
+          "end": 25.989
+        },
+        {
+          "w": "spend",
+          "start": 26.43,
+          "end": 26.732
+        },
+        {
+          "w": "fifty,",
+          "start": 26.802,
+          "end": 27.254
+        },
+        {
+          "w": "get",
+          "start": 27.324,
+          "end": 27.487
+        },
+        {
+          "w": "ten",
+          "start": 27.533,
+          "end": 27.719
+        },
+        {
+          "w": "off.",
+          "start": 27.789,
+          "end": 28.137
+        },
+        {
+          "w": "Your",
+          "start": 28.833,
+          "end": 29.008
+        },
+        {
+          "w": "cart",
+          "start": 29.054,
+          "end": 29.251
+        },
+        {
+          "w": "is",
+          "start": 29.298,
+          "end": 29.379
+        },
+        {
+          "w": "forty-one.",
+          "start": 29.472,
+          "end": 30.261
+        },
+        {
+          "w": "So",
+          "start": 30.958,
+          "end": 31.086
+        },
+        {
+          "w": "you",
+          "start": 31.132,
+          "end": 31.202
+        },
+        {
+          "w": "add",
+          "start": 31.26,
+          "end": 31.376
+        },
+        {
+          "w": "fourteen",
+          "start": 31.434,
+          "end": 31.829
+        },
+        {
+          "w": "more",
+          "start": 31.875,
+          "end": 32.026
+        },
+        {
+          "w": "dollars",
+          "start": 32.061,
+          "end": 32.351
+        },
+        {
+          "w": "of",
+          "start": 32.398,
+          "end": 32.444
+        },
+        {
+          "w": "stuff.",
+          "start": 32.502,
+          "end": 33.698
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Fifty-five, minus ten. You pay forty-five dollars.",
+      "start": 34.74,
+      "end": 39.28,
+      "words": [
+        {
+          "w": "Fifty-five,",
+          "start": 34.74,
+          "end": 35.553
+        },
+        {
+          "w": "minus",
+          "start": 35.762,
+          "end": 36.064
+        },
+        {
+          "w": "ten.",
+          "start": 36.11,
+          "end": 36.481
+        },
+        {
+          "w": "You",
+          "start": 36.923,
+          "end": 37.05
+        },
+        {
+          "w": "pay",
+          "start": 37.108,
+          "end": 37.248
+        },
+        {
+          "w": "forty-five",
+          "start": 37.329,
+          "end": 37.863
+        },
+        {
+          "w": "dollars.",
+          "start": 37.898,
+          "end": 39.291
+        }
+      ],
+      "pad_before": 0.5
+    },
+    {
+      "beat": "reveal",
+      "text": "Without the banners, you'd have paid twenty-nine plus six shipping. Thirty-five. The deals cost you ten dollars more.",
+      "start": 40.19,
+      "end": 47.14,
+      "words": [
+        {
+          "w": "Without",
+          "start": 40.19,
+          "end": 40.515
+        },
+        {
+          "w": "the",
+          "start": 40.55,
+          "end": 40.62
+        },
+        {
+          "w": "banners,",
+          "start": 40.678,
+          "end": 41.049
+        },
+        {
+          "w": "you'd",
+          "start": 41.084,
+          "end": 41.235
+        },
+        {
+          "w": "have",
+          "start": 41.258,
+          "end": 41.363
+        },
+        {
+          "w": "paid",
+          "start": 41.386,
+          "end": 41.595
+        },
+        {
+          "w": "twenty-nine",
+          "start": 41.641,
+          "end": 42.152
+        },
+        {
+          "w": "plus",
+          "start": 42.187,
+          "end": 42.419
+        },
+        {
+          "w": "six",
+          "start": 42.477,
+          "end": 42.675
+        },
+        {
+          "w": "shipping.",
+          "start": 42.709,
+          "end": 43.185
+        },
+        {
+          "w": "Thirty-five.",
+          "start": 43.51,
+          "end": 44.265
+        },
+        {
+          "w": "The",
+          "start": 44.869,
+          "end": 44.985
+        },
+        {
+          "w": "deals",
+          "start": 45.043,
+          "end": 45.275
+        },
+        {
+          "w": "cost",
+          "start": 45.333,
+          "end": 45.577
+        },
+        {
+          "w": "you",
+          "start": 45.612,
+          "end": 45.693
+        },
+        {
+          "w": "ten",
+          "start": 45.763,
+          "end": 45.925
+        },
+        {
+          "w": "dollars",
+          "start": 45.983,
+          "end": 46.285
+        },
+        {
+          "w": "more.",
+          "start": 46.332,
+          "end": 47.156
+        }
+      ],
+      "pad_before": 0.5
+    },
+    {
+      "beat": "twist",
+      "text": "Stores use thresholds because they work. The deal isn't the discount. It's the extra stuff you add to reach it.",
+      "start": 48.29,
+      "end": 55.1,
+      "words": [
+        {
+          "w": "Stores",
+          "start": 48.29,
+          "end": 48.731
+        },
+        {
+          "w": "use",
+          "start": 48.801,
+          "end": 48.998
+        },
+        {
+          "w": "thresholds",
+          "start": 49.033,
+          "end": 49.59
+        },
+        {
+          "w": "because",
+          "start": 49.637,
+          "end": 49.904
+        },
+        {
+          "w": "they",
+          "start": 49.927,
+          "end": 50.043
+        },
+        {
+          "w": "work.",
+          "start": 50.113,
+          "end": 50.542
+        },
+        {
+          "w": "The",
+          "start": 50.867,
+          "end": 50.995
+        },
+        {
+          "w": "deal",
+          "start": 51.053,
+          "end": 51.251
+        },
+        {
+          "w": "isn't",
+          "start": 51.309,
+          "end": 51.494
+        },
+        {
+          "w": "the",
+          "start": 51.529,
+          "end": 51.599
+        },
+        {
+          "w": "discount.",
+          "start": 51.634,
+          "end": 52.237
+        },
+        {
+          "w": "It's",
+          "start": 52.446,
+          "end": 52.644
+        },
+        {
+          "w": "the",
+          "start": 52.679,
+          "end": 52.748
+        },
+        {
+          "w": "extra",
+          "start": 52.83,
+          "end": 53.12
+        },
+        {
+          "w": "stuff",
+          "start": 53.155,
+          "end": 53.398
+        },
+        {
+          "w": "you",
+          "start": 53.433,
+          "end": 53.514
+        },
+        {
+          "w": "add",
+          "start": 53.584,
+          "end": 53.747
+        },
+        {
+          "w": "to",
+          "start": 53.782,
+          "end": 53.84
+        },
+        {
+          "w": "reach",
+          "start": 53.921,
+          "end": 54.118
+        },
+        {
+          "w": "it.",
+          "start": 54.165,
+          "end": 55.117
+        }
+      ],
+      "pad_before": 0.6
+    },
+    {
+      "beat": "loop",
+      "text": "So before you add one more thing, ask: would I buy this without the banner?",
+      "start": 56.36,
+      "end": 60.44,
+      "words": [
+        {
+          "w": "So",
+          "start": 56.36,
+          "end": 56.546
+        },
+        {
+          "w": "before",
+          "start": 56.615,
+          "end": 56.882
+        },
+        {
+          "w": "you",
+          "start": 56.917,
+          "end": 56.999
+        },
+        {
+          "w": "add",
+          "start": 57.057,
+          "end": 57.208
+        },
+        {
+          "w": "one",
+          "start": 57.266,
+          "end": 57.393
+        },
+        {
+          "w": "more",
+          "start": 57.428,
+          "end": 57.579
+        },
+        {
+          "w": "thing,",
+          "start": 57.625,
+          "end": 57.881
+        },
+        {
+          "w": "ask:",
+          "start": 57.904,
+          "end": 58.31
+        },
+        {
+          "w": "would",
+          "start": 58.694,
+          "end": 58.879
+        },
+        {
+          "w": "I",
+          "start": 58.914,
+          "end": 58.937
+        },
+        {
+          "w": "buy",
+          "start": 59.03,
+          "end": 59.181
+        },
+        {
+          "w": "this",
+          "start": 59.239,
+          "end": 59.367
+        },
+        {
+          "w": "without",
+          "start": 59.413,
+          "end": 59.692
+        },
+        {
+          "w": "the",
+          "start": 59.727,
+          "end": 59.797
+        },
+        {
+          "w": "banner?",
+          "start": 59.831,
+          "end": 60.447
+        }
+      ],
+      "pad_before": 0.7
+    }
+  ],
+  "style": "immersive second person; ~61s; Cyber Monday",
+  "money": {
+    "no_tricks": "$29 + $6 shipping = $35",
+    "tricks": "$29 + $12 case = $41 (free ship) + $14 = $55 - $10 = $45",
+    "delta": "+$10 paid, plus unneeded items",
+    "caveat": "illustrative; not advice"
+  },
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

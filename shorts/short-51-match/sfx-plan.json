@@ -1,0 +1,176 @@
+{
+ "master": "remotion/out/Short51Match-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Short51Match-voiced.mp4",
+  "out": "shorts/short-51-match/output/short-51-sfx.mp4",
+  "end_s": 64.7,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.3,
+   "sfx_id": "impact-soft",
+   "gain_db": -10,
+   "cue": "hook"
+  },
+  {
+   "at_s": 1.0,
+   "sfx_id": "page-flip",
+   "gain_db": -10,
+   "cue": "form"
+  },
+  {
+   "at_s": 3.6,
+   "sfx_id": "pencil-scribble",
+   "gain_db": -10,
+   "cue": "check 0%"
+  },
+  {
+   "at_s": 7.3,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "-226k"
+  },
+  {
+   "at_s": 9.5,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -8,
+   "cue": "salary"
+  },
+  {
+   "at_s": 12.6,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -8,
+   "cue": "match"
+  },
+  {
+   "at_s": 16.8,
+   "sfx_id": "pop-reveal",
+   "gain_db": -10,
+   "cue": "2400"
+  },
+  {
+   "at_s": 19.6,
+   "sfx_id": "knock-solid",
+   "gain_db": -10,
+   "cue": "rent due"
+  },
+  {
+   "at_s": 21.35,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 23.3,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "pause tick"
+  },
+  {
+   "at_s": 26.45,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "tax math"
+  },
+  {
+   "at_s": 29.3,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -8,
+   "cue": "bracket"
+  },
+  {
+   "at_s": 32.5,
+   "sfx_id": "pop-reveal",
+   "gain_db": -8,
+   "cue": "156"
+  },
+  {
+   "at_s": 34.9,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -10,
+   "cue": "match"
+  },
+  {
+   "at_s": 36.3,
+   "sfx_id": "launch-thump",
+   "gain_db": -10,
+   "cue": "employer stack"
+  },
+  {
+   "at_s": 37.3,
+   "sfx_id": "stamp-hit",
+   "gain_db": -6,
+   "cue": "free"
+  },
+  {
+   "at_s": 38.5,
+   "sfx_id": "chime-reward",
+   "gain_db": -10,
+   "cue": "+100%"
+  },
+  {
+   "at_s": 41.3,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "growth"
+  },
+  {
+   "at_s": 46.3,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "453k"
+  },
+  {
+   "at_s": 48.35,
+   "sfx_id": "sparkle-soft",
+   "gain_db": -12,
+   "cue": "half from match"
+  },
+  {
+   "at_s": 51.8,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -10,
+   "cue": "fix"
+  },
+  {
+   "at_s": 54.1,
+   "sfx_id": "pop-reveal",
+   "gain_db": -10,
+   "cue": "1%"
+  },
+  {
+   "at_s": 55.8,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -12,
+   "cue": "raise"
+  },
+  {
+   "at_s": 57.3,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -12,
+   "cue": "raise 2"
+  },
+  {
+   "at_s": 58.2,
+   "sfx_id": "chime-reward",
+   "gain_db": -10,
+   "cue": "never leave"
+  },
+  {
+   "at_s": 61.45,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "outro"
+  },
+  {
+   "at_s": 63.5,
+   "sfx_id": "riser-soft",
+   "gain_db": -16,
+   "cue": "loop"
+  }
+ ]
+}

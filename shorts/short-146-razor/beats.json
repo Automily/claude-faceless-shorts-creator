@@ -1,0 +1,879 @@
+{
+  "id": "short-146-razor",
+  "title": "The Fine Print #127: razor cartridges vs safety razor",
+  "composition": "Short146Razor",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 63.1
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "prices": "illustrative: name-brand cartridge refills ~$3-$5 each; double-edge safety razor ~$25-$40; DE blades ~$0.10-$0.30 each (100-packs ~$10-$20)",
+    "math": "$4 x 52 = $208/yr vs $0.25 x 52 = $13 -> ~$195/yr x 10 = $1,950",
+    "print": "learning curve/nicks; sensitive skin; extending cartridge life halves cost"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You swap your razor cartridge every week. Four dollars a pop. A safety razor blade costs about a quarter.",
+      "start": 0.4,
+      "end": 6.71,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.574
+        },
+        {
+          "w": "swap",
+          "start": 0.655,
+          "end": 0.911
+        },
+        {
+          "w": "your",
+          "start": 0.957,
+          "end": 1.05
+        },
+        {
+          "w": "razor",
+          "start": 1.097,
+          "end": 1.352
+        },
+        {
+          "w": "cartridge",
+          "start": 1.41,
+          "end": 1.758
+        },
+        {
+          "w": "every",
+          "start": 1.805,
+          "end": 2.025
+        },
+        {
+          "w": "week.",
+          "start": 2.083,
+          "end": 2.432
+        },
+        {
+          "w": "Four",
+          "start": 2.71,
+          "end": 2.919
+        },
+        {
+          "w": "dollars",
+          "start": 2.966,
+          "end": 3.221
+        },
+        {
+          "w": "a",
+          "start": 3.256,
+          "end": 3.291
+        },
+        {
+          "w": "pop.",
+          "start": 3.326,
+          "end": 3.732
+        },
+        {
+          "w": "A",
+          "start": 4.057,
+          "end": 4.138
+        },
+        {
+          "w": "safety",
+          "start": 4.231,
+          "end": 4.545
+        },
+        {
+          "w": "razor",
+          "start": 4.603,
+          "end": 4.835
+        },
+        {
+          "w": "blade",
+          "start": 4.87,
+          "end": 5.09
+        },
+        {
+          "w": "costs",
+          "start": 5.125,
+          "end": 5.369
+        },
+        {
+          "w": "about",
+          "start": 5.392,
+          "end": 5.555
+        },
+        {
+          "w": "a",
+          "start": 5.578,
+          "end": 5.601
+        },
+        {
+          "w": "quarter.",
+          "start": 5.648,
+          "end": 6.716
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "The cartridges live behind a locked case at the store. You flag someone down. Tap your card. It's just shaving.",
+      "start": 7.3,
+      "end": 13.66,
+      "words": [
+        {
+          "w": "The",
+          "start": 7.3,
+          "end": 7.463
+        },
+        {
+          "w": "cartridges",
+          "start": 7.521,
+          "end": 7.962
+        },
+        {
+          "w": "live",
+          "start": 8.031,
+          "end": 8.194
+        },
+        {
+          "w": "behind",
+          "start": 8.229,
+          "end": 8.473
+        },
+        {
+          "w": "a",
+          "start": 8.519,
+          "end": 8.542
+        },
+        {
+          "w": "locked",
+          "start": 8.6,
+          "end": 8.844
+        },
+        {
+          "w": "case",
+          "start": 8.902,
+          "end": 9.123
+        },
+        {
+          "w": "at",
+          "start": 9.158,
+          "end": 9.216
+        },
+        {
+          "w": "the",
+          "start": 9.25,
+          "end": 9.32
+        },
+        {
+          "w": "store.",
+          "start": 9.343,
+          "end": 9.808
+        },
+        {
+          "w": "You",
+          "start": 10.133,
+          "end": 10.249
+        },
+        {
+          "w": "flag",
+          "start": 10.307,
+          "end": 10.528
+        },
+        {
+          "w": "someone",
+          "start": 10.574,
+          "end": 10.853
+        },
+        {
+          "w": "down.",
+          "start": 10.887,
+          "end": 11.224
+        },
+        {
+          "w": "Tap",
+          "start": 11.282,
+          "end": 11.503
+        },
+        {
+          "w": "your",
+          "start": 11.549,
+          "end": 11.642
+        },
+        {
+          "w": "card.",
+          "start": 11.677,
+          "end": 12.072
+        },
+        {
+          "w": "It's",
+          "start": 12.455,
+          "end": 12.641
+        },
+        {
+          "w": "just",
+          "start": 12.687,
+          "end": 12.826
+        },
+        {
+          "w": "shaving.",
+          "start": 12.85,
+          "end": 13.662
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "A four dollar cartridge every week is about two hundred dollars a year. Safety razor blades, about thirteen.",
+      "start": 14.25,
+      "end": 20.93,
+      "words": [
+        {
+          "w": "A",
+          "start": 14.25,
+          "end": 14.354
+        },
+        {
+          "w": "four",
+          "start": 14.471,
+          "end": 14.668
+        },
+        {
+          "w": "dollar",
+          "start": 14.714,
+          "end": 14.947
+        },
+        {
+          "w": "cartridge",
+          "start": 15.016,
+          "end": 15.423
+        },
+        {
+          "w": "every",
+          "start": 15.469,
+          "end": 15.69
+        },
+        {
+          "w": "week",
+          "start": 15.748,
+          "end": 15.933
+        },
+        {
+          "w": "is",
+          "start": 15.98,
+          "end": 16.05
+        },
+        {
+          "w": "about",
+          "start": 16.096,
+          "end": 16.305
+        },
+        {
+          "w": "two",
+          "start": 16.34,
+          "end": 16.549
+        },
+        {
+          "w": "hundred",
+          "start": 16.63,
+          "end": 16.874
+        },
+        {
+          "w": "dollars",
+          "start": 16.897,
+          "end": 17.187
+        },
+        {
+          "w": "a",
+          "start": 17.234,
+          "end": 17.257
+        },
+        {
+          "w": "year.",
+          "start": 17.315,
+          "end": 17.71
+        },
+        {
+          "w": "Safety",
+          "start": 18.313,
+          "end": 18.673
+        },
+        {
+          "w": "razor",
+          "start": 18.743,
+          "end": 19.022
+        },
+        {
+          "w": "blades,",
+          "start": 19.068,
+          "end": 19.382
+        },
+        {
+          "w": "about",
+          "start": 19.405,
+          "end": 19.614
+        },
+        {
+          "w": "thirteen.",
+          "start": 19.66,
+          "end": 20.937
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Close to two hundred a year, for ten years. What do cartridges really cost you?",
+      "start": 21.51,
+      "end": 26.89,
+      "words": [
+        {
+          "w": "Close",
+          "start": 21.51,
+          "end": 21.835
+        },
+        {
+          "w": "to",
+          "start": 21.858,
+          "end": 21.905
+        },
+        {
+          "w": "two",
+          "start": 21.951,
+          "end": 22.067
+        },
+        {
+          "w": "hundred",
+          "start": 22.137,
+          "end": 22.358
+        },
+        {
+          "w": "a",
+          "start": 22.381,
+          "end": 22.416
+        },
+        {
+          "w": "year,",
+          "start": 22.462,
+          "end": 22.787
+        },
+        {
+          "w": "for",
+          "start": 22.903,
+          "end": 23.043
+        },
+        {
+          "w": "ten",
+          "start": 23.077,
+          "end": 23.228
+        },
+        {
+          "w": "years.",
+          "start": 23.286,
+          "end": 23.762
+        },
+        {
+          "w": "What",
+          "start": 24.459,
+          "end": 24.633
+        },
+        {
+          "w": "do",
+          "start": 24.668,
+          "end": 24.726
+        },
+        {
+          "w": "cartridges",
+          "start": 24.796,
+          "end": 25.295
+        },
+        {
+          "w": "really",
+          "start": 25.365,
+          "end": 25.597
+        },
+        {
+          "w": "cost",
+          "start": 25.643,
+          "end": 25.945
+        },
+        {
+          "w": "you?",
+          "start": 25.991,
+          "end": 26.897
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "About nineteen hundred fifty dollars. On blades.",
+      "start": 27.49,
+      "end": 31.62,
+      "words": [
+        {
+          "w": "About",
+          "start": 27.49,
+          "end": 27.78
+        },
+        {
+          "w": "nineteen",
+          "start": 27.85,
+          "end": 28.268
+        },
+        {
+          "w": "hundred",
+          "start": 28.314,
+          "end": 28.57
+        },
+        {
+          "w": "fifty",
+          "start": 28.628,
+          "end": 28.86
+        },
+        {
+          "w": "dollars.",
+          "start": 28.918,
+          "end": 29.464
+        },
+        {
+          "w": "On",
+          "start": 30.16,
+          "end": 30.323
+        },
+        {
+          "w": "blades.",
+          "start": 30.381,
+          "end": 31.623
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "Buy a safety razor once, for around thirty dollars. Blades come in packs of a hundred for about fifteen.",
+      "start": 32.22,
+      "end": 38.85,
+      "words": [
+        {
+          "w": "Buy",
+          "start": 32.22,
+          "end": 32.441
+        },
+        {
+          "w": "a",
+          "start": 32.499,
+          "end": 32.533
+        },
+        {
+          "w": "safety",
+          "start": 32.592,
+          "end": 32.893
+        },
+        {
+          "w": "razor",
+          "start": 32.963,
+          "end": 33.218
+        },
+        {
+          "w": "once,",
+          "start": 33.3,
+          "end": 33.578
+        },
+        {
+          "w": "for",
+          "start": 33.602,
+          "end": 33.729
+        },
+        {
+          "w": "around",
+          "start": 33.764,
+          "end": 34.008
+        },
+        {
+          "w": "thirty",
+          "start": 34.078,
+          "end": 34.321
+        },
+        {
+          "w": "dollars.",
+          "start": 34.368,
+          "end": 34.948
+        },
+        {
+          "w": "Blades",
+          "start": 35.9,
+          "end": 36.272
+        },
+        {
+          "w": "come",
+          "start": 36.318,
+          "end": 36.458
+        },
+        {
+          "w": "in",
+          "start": 36.492,
+          "end": 36.539
+        },
+        {
+          "w": "packs",
+          "start": 36.597,
+          "end": 36.864
+        },
+        {
+          "w": "of",
+          "start": 36.899,
+          "end": 36.957
+        },
+        {
+          "w": "a",
+          "start": 36.992,
+          "end": 37.015
+        },
+        {
+          "w": "hundred",
+          "start": 37.073,
+          "end": 37.375
+        },
+        {
+          "w": "for",
+          "start": 37.41,
+          "end": 37.514
+        },
+        {
+          "w": "about",
+          "start": 37.549,
+          "end": 37.735
+        },
+        {
+          "w": "fifteen.",
+          "start": 37.781,
+          "end": 38.861
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. There's a learning curve, and the first few shaves can nick. Sensitive skin may disagree. Or just make each cartridge last two weeks, and cut the cost in half.",
+      "start": 39.46,
+      "end": 51.38,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 39.46,
+          "end": 39.762
+        },
+        {
+          "w": "the",
+          "start": 39.785,
+          "end": 39.855
+        },
+        {
+          "w": "fine",
+          "start": 39.89,
+          "end": 40.122
+        },
+        {
+          "w": "print.",
+          "start": 40.157,
+          "end": 40.528
+        },
+        {
+          "w": "There's",
+          "start": 41.225,
+          "end": 41.48
+        },
+        {
+          "w": "a",
+          "start": 41.515,
+          "end": 41.538
+        },
+        {
+          "w": "learning",
+          "start": 41.585,
+          "end": 41.84
+        },
+        {
+          "w": "curve,",
+          "start": 41.898,
+          "end": 42.304
+        },
+        {
+          "w": "and",
+          "start": 42.397,
+          "end": 42.525
+        },
+        {
+          "w": "the",
+          "start": 42.56,
+          "end": 42.63
+        },
+        {
+          "w": "first",
+          "start": 42.676,
+          "end": 42.908
+        },
+        {
+          "w": "few",
+          "start": 42.966,
+          "end": 43.129
+        },
+        {
+          "w": "shaves",
+          "start": 43.187,
+          "end": 43.5
+        },
+        {
+          "w": "can",
+          "start": 43.535,
+          "end": 43.651
+        },
+        {
+          "w": "nick.",
+          "start": 43.709,
+          "end": 44.092
+        },
+        {
+          "w": "Sensitive",
+          "start": 44.789,
+          "end": 45.265
+        },
+        {
+          "w": "skin",
+          "start": 45.3,
+          "end": 45.532
+        },
+        {
+          "w": "may",
+          "start": 45.602,
+          "end": 45.753
+        },
+        {
+          "w": "disagree.",
+          "start": 45.822,
+          "end": 46.519
+        },
+        {
+          "w": "Or",
+          "start": 47.123,
+          "end": 47.285
+        },
+        {
+          "w": "just",
+          "start": 47.343,
+          "end": 47.494
+        },
+        {
+          "w": "make",
+          "start": 47.541,
+          "end": 47.691
+        },
+        {
+          "w": "each",
+          "start": 47.738,
+          "end": 47.912
+        },
+        {
+          "w": "cartridge",
+          "start": 47.97,
+          "end": 48.342
+        },
+        {
+          "w": "last",
+          "start": 48.376,
+          "end": 48.574
+        },
+        {
+          "w": "two",
+          "start": 48.609,
+          "end": 48.748
+        },
+        {
+          "w": "weeks,",
+          "start": 48.806,
+          "end": 49.259
+        },
+        {
+          "w": "and",
+          "start": 49.352,
+          "end": 49.491
+        },
+        {
+          "w": "cut",
+          "start": 49.537,
+          "end": 49.677
+        },
+        {
+          "w": "the",
+          "start": 49.712,
+          "end": 49.781
+        },
+        {
+          "w": "cost",
+          "start": 49.816,
+          "end": 50.072
+        },
+        {
+          "w": "in",
+          "start": 50.106,
+          "end": 50.164
+        },
+        {
+          "w": "half.",
+          "start": 50.246,
+          "end": 51.395
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So tonight, check what your last refill pack really cost. Divide the price by the number of blades.",
+      "start": 51.98,
+      "end": 58.48,
+      "words": [
+        {
+          "w": "So",
+          "start": 51.98,
+          "end": 52.166
+        },
+        {
+          "w": "tonight,",
+          "start": 52.235,
+          "end": 52.723
+        },
+        {
+          "w": "check",
+          "start": 52.932,
+          "end": 53.176
+        },
+        {
+          "w": "what",
+          "start": 53.222,
+          "end": 53.35
+        },
+        {
+          "w": "your",
+          "start": 53.396,
+          "end": 53.536
+        },
+        {
+          "w": "last",
+          "start": 53.605,
+          "end": 53.826
+        },
+        {
+          "w": "refill",
+          "start": 53.896,
+          "end": 54.209
+        },
+        {
+          "w": "pack",
+          "start": 54.267,
+          "end": 54.465
+        },
+        {
+          "w": "really",
+          "start": 54.534,
+          "end": 54.778
+        },
+        {
+          "w": "cost.",
+          "start": 54.836,
+          "end": 55.359
+        },
+        {
+          "w": "Divide",
+          "start": 56.055,
+          "end": 56.415
+        },
+        {
+          "w": "the",
+          "start": 56.438,
+          "end": 56.508
+        },
+        {
+          "w": "price",
+          "start": 56.543,
+          "end": 56.821
+        },
+        {
+          "w": "by",
+          "start": 56.856,
+          "end": 56.961
+        },
+        {
+          "w": "the",
+          "start": 57.019,
+          "end": 57.088
+        },
+        {
+          "w": "number",
+          "start": 57.146,
+          "end": 57.39
+        },
+        {
+          "w": "of",
+          "start": 57.448,
+          "end": 57.506
+        },
+        {
+          "w": "blades.",
+          "start": 57.576,
+          "end": 58.482
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because you swap your razor cartridge every week.",
+      "start": 59.06,
+      "end": 61.66,
+      "words": [
+        {
+          "w": "Because",
+          "start": 59.06,
+          "end": 59.385
+        },
+        {
+          "w": "you",
+          "start": 59.42,
+          "end": 59.501
+        },
+        {
+          "w": "swap",
+          "start": 59.582,
+          "end": 59.849
+        },
+        {
+          "w": "your",
+          "start": 59.908,
+          "end": 60.012
+        },
+        {
+          "w": "razor",
+          "start": 60.058,
+          "end": 60.325
+        },
+        {
+          "w": "cartridge",
+          "start": 60.384,
+          "end": 60.79
+        },
+        {
+          "w": "every",
+          "start": 60.813,
+          "end": 61.01
+        },
+        {
+          "w": "week.",
+          "start": 61.069,
+          "end": 61.661
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

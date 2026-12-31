@@ -1,0 +1,940 @@
+{
+  "id": "tale-13-usher",
+  "title": "The Fall of the House of Usher (told by Roderick)",
+  "composition": "Tale13Usher",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 67.1
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "Edgar Allan Poe, 'The Fall of the House of Usher' (1839) — public domain; retold first-person from Roderick Usher's POV, condensed.",
+  "style": "retention rules v2; the crack in the wall is the signature; no gore beyond 'bloody shroud'",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "I heard her inside the coffin for days. And I said nothing.",
+      "start": 0.4,
+      "end": 4.21,
+      "words": [
+        {
+          "w": "I",
+          "start": 0.4,
+          "end": 0.481
+        },
+        {
+          "w": "heard",
+          "start": 0.597,
+          "end": 0.795
+        },
+        {
+          "w": "her",
+          "start": 0.853,
+          "end": 0.934
+        },
+        {
+          "w": "inside",
+          "start": 0.992,
+          "end": 1.387
+        },
+        {
+          "w": "the",
+          "start": 1.422,
+          "end": 1.491
+        },
+        {
+          "w": "coffin",
+          "start": 1.538,
+          "end": 1.84
+        },
+        {
+          "w": "for",
+          "start": 1.898,
+          "end": 2.002
+        },
+        {
+          "w": "days.",
+          "start": 2.06,
+          "end": 2.513
+        },
+        {
+          "w": "And",
+          "start": 2.722,
+          "end": 2.861
+        },
+        {
+          "w": "I",
+          "start": 2.931,
+          "end": 2.954
+        },
+        {
+          "w": "said",
+          "start": 3.024,
+          "end": 3.21
+        },
+        {
+          "w": "nothing.",
+          "start": 3.256,
+          "end": 4.208
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "My sister Madeline is dying. Our house is ancient. A crack runs down its wall, from the roof to the black lake.",
+      "start": 4.84,
+      "end": 12.36,
+      "words": [
+        {
+          "w": "My",
+          "start": 4.84,
+          "end": 5.003
+        },
+        {
+          "w": "sister",
+          "start": 5.072,
+          "end": 5.374
+        },
+        {
+          "w": "Madeline",
+          "start": 5.444,
+          "end": 5.885
+        },
+        {
+          "w": "is",
+          "start": 5.92,
+          "end": 6.001
+        },
+        {
+          "w": "dying.",
+          "start": 6.059,
+          "end": 6.605
+        },
+        {
+          "w": "Our",
+          "start": 7.046,
+          "end": 7.255
+        },
+        {
+          "w": "house",
+          "start": 7.313,
+          "end": 7.626
+        },
+        {
+          "w": "is",
+          "start": 7.673,
+          "end": 7.766
+        },
+        {
+          "w": "ancient.",
+          "start": 7.847,
+          "end": 8.497
+        },
+        {
+          "w": "A",
+          "start": 8.741,
+          "end": 8.822
+        },
+        {
+          "w": "crack",
+          "start": 8.903,
+          "end": 9.194
+        },
+        {
+          "w": "runs",
+          "start": 9.263,
+          "end": 9.519
+        },
+        {
+          "w": "down",
+          "start": 9.577,
+          "end": 9.763
+        },
+        {
+          "w": "its",
+          "start": 9.809,
+          "end": 9.937
+        },
+        {
+          "w": "wall,",
+          "start": 9.983,
+          "end": 10.401
+        },
+        {
+          "w": "from",
+          "start": 10.494,
+          "end": 10.657
+        },
+        {
+          "w": "the",
+          "start": 10.703,
+          "end": 10.773
+        },
+        {
+          "w": "roof",
+          "start": 10.842,
+          "end": 11.051
+        },
+        {
+          "w": "to",
+          "start": 11.109,
+          "end": 11.179
+        },
+        {
+          "w": "the",
+          "start": 11.237,
+          "end": 11.307
+        },
+        {
+          "w": "black",
+          "start": 11.342,
+          "end": 11.574
+        },
+        {
+          "w": "lake.",
+          "start": 11.643,
+          "end": 12.363
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "When she dies, we lay her in a vault beneath the house. Her cheeks are still pink. A smile is still on her lips.",
+      "start": 12.79,
+      "end": 20.17,
+      "words": [
+        {
+          "w": "When",
+          "start": 12.79,
+          "end": 13.022
+        },
+        {
+          "w": "she",
+          "start": 13.069,
+          "end": 13.162
+        },
+        {
+          "w": "dies,",
+          "start": 13.231,
+          "end": 13.626
+        },
+        {
+          "w": "we",
+          "start": 13.696,
+          "end": 13.823
+        },
+        {
+          "w": "lay",
+          "start": 13.881,
+          "end": 14.044
+        },
+        {
+          "w": "her",
+          "start": 14.102,
+          "end": 14.183
+        },
+        {
+          "w": "in",
+          "start": 14.23,
+          "end": 14.288
+        },
+        {
+          "w": "a",
+          "start": 14.323,
+          "end": 14.346
+        },
+        {
+          "w": "vault",
+          "start": 14.415,
+          "end": 14.682
+        },
+        {
+          "w": "beneath",
+          "start": 14.74,
+          "end": 15.019
+        },
+        {
+          "w": "the",
+          "start": 15.054,
+          "end": 15.124
+        },
+        {
+          "w": "house.",
+          "start": 15.193,
+          "end": 15.716
+        },
+        {
+          "w": "Her",
+          "start": 16.099,
+          "end": 16.25
+        },
+        {
+          "w": "cheeks",
+          "start": 16.296,
+          "end": 16.586
+        },
+        {
+          "w": "are",
+          "start": 16.621,
+          "end": 16.714
+        },
+        {
+          "w": "still",
+          "start": 16.737,
+          "end": 16.97
+        },
+        {
+          "w": "pink.",
+          "start": 17.039,
+          "end": 17.538
+        },
+        {
+          "w": "A",
+          "start": 17.864,
+          "end": 17.945
+        },
+        {
+          "w": "smile",
+          "start": 18.026,
+          "end": 18.409
+        },
+        {
+          "w": "is",
+          "start": 18.444,
+          "end": 18.514
+        },
+        {
+          "w": "still",
+          "start": 18.549,
+          "end": 18.746
+        },
+        {
+          "w": "on",
+          "start": 18.804,
+          "end": 18.862
+        },
+        {
+          "w": "her",
+          "start": 18.92,
+          "end": 18.99
+        },
+        {
+          "w": "lips.",
+          "start": 19.059,
+          "end": 20.174
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. Her cheeks are still pink. Do you close the lid?",
+      "start": 20.81,
+      "end": 24.99,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.81,
+          "end": 21.414
+        },
+        {
+          "w": "Her",
+          "start": 21.472,
+          "end": 21.611
+        },
+        {
+          "w": "cheeks",
+          "start": 21.658,
+          "end": 21.913
+        },
+        {
+          "w": "are",
+          "start": 21.948,
+          "end": 22.029
+        },
+        {
+          "w": "still",
+          "start": 22.052,
+          "end": 22.25
+        },
+        {
+          "w": "pink.",
+          "start": 22.319,
+          "end": 22.76
+        },
+        {
+          "w": "Do",
+          "start": 23.364,
+          "end": 23.469
+        },
+        {
+          "w": "you",
+          "start": 23.538,
+          "end": 23.62
+        },
+        {
+          "w": "close",
+          "start": 23.678,
+          "end": 23.968
+        },
+        {
+          "w": "the",
+          "start": 24.003,
+          "end": 24.072
+        },
+        {
+          "w": "lid?",
+          "start": 24.13,
+          "end": 24.99
+        }
+      ]
+    },
+    {
+      "beat": "turn",
+      "text": "We screw the lid down. We bolt the iron door.",
+      "start": 26.41,
+      "end": 29.38,
+      "words": [
+        {
+          "w": "We",
+          "start": 26.41,
+          "end": 26.573
+        },
+        {
+          "w": "screw",
+          "start": 26.631,
+          "end": 26.874
+        },
+        {
+          "w": "the",
+          "start": 26.932,
+          "end": 27.002
+        },
+        {
+          "w": "lid",
+          "start": 27.037,
+          "end": 27.199
+        },
+        {
+          "w": "down.",
+          "start": 27.258,
+          "end": 27.675
+        },
+        {
+          "w": "We",
+          "start": 27.792,
+          "end": 27.919
+        },
+        {
+          "w": "bolt",
+          "start": 27.977,
+          "end": 28.198
+        },
+        {
+          "w": "the",
+          "start": 28.244,
+          "end": 28.314
+        },
+        {
+          "w": "iron",
+          "start": 28.384,
+          "end": 28.604
+        },
+        {
+          "w": "door.",
+          "start": 28.662,
+          "end": 29.382
+        }
+      ],
+      "pad_before": 0.8
+    },
+    {
+      "beat": "turn",
+      "text": "Days later, a storm. My friend reads to me, to calm me. And from below: cracking wood. Grinding metal.",
+      "start": 29.82,
+      "end": 37.2,
+      "words": [
+        {
+          "w": "Days",
+          "start": 29.82,
+          "end": 30.122
+        },
+        {
+          "w": "later,",
+          "start": 30.18,
+          "end": 30.54
+        },
+        {
+          "w": "a",
+          "start": 30.575,
+          "end": 30.621
+        },
+        {
+          "w": "storm.",
+          "start": 30.702,
+          "end": 31.283
+        },
+        {
+          "w": "My",
+          "start": 31.794,
+          "end": 31.933
+        },
+        {
+          "w": "friend",
+          "start": 32.003,
+          "end": 32.235
+        },
+        {
+          "w": "reads",
+          "start": 32.316,
+          "end": 32.548
+        },
+        {
+          "w": "to",
+          "start": 32.595,
+          "end": 32.641
+        },
+        {
+          "w": "me,",
+          "start": 32.711,
+          "end": 32.931
+        },
+        {
+          "w": "to",
+          "start": 32.99,
+          "end": 33.082
+        },
+        {
+          "w": "calm",
+          "start": 33.164,
+          "end": 33.431
+        },
+        {
+          "w": "me.",
+          "start": 33.477,
+          "end": 33.779
+        },
+        {
+          "w": "And",
+          "start": 33.988,
+          "end": 34.127
+        },
+        {
+          "w": "from",
+          "start": 34.185,
+          "end": 34.336
+        },
+        {
+          "w": "below:",
+          "start": 34.394,
+          "end": 34.882
+        },
+        {
+          "w": "cracking",
+          "start": 34.963,
+          "end": 35.346
+        },
+        {
+          "w": "wood.",
+          "start": 35.416,
+          "end": 35.776
+        },
+        {
+          "w": "Grinding",
+          "start": 35.985,
+          "end": 36.438
+        },
+        {
+          "w": "metal.",
+          "start": 36.496,
+          "end": 37.204
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "I've heard it for days. Her first faint movements in the coffin. I didn't dare to speak.",
+      "start": 37.84,
+      "end": 43.59,
+      "words": [
+        {
+          "w": "I've",
+          "start": 37.84,
+          "end": 38.037
+        },
+        {
+          "w": "heard",
+          "start": 38.061,
+          "end": 38.212
+        },
+        {
+          "w": "it",
+          "start": 38.246,
+          "end": 38.304
+        },
+        {
+          "w": "for",
+          "start": 38.339,
+          "end": 38.444
+        },
+        {
+          "w": "days.",
+          "start": 38.502,
+          "end": 39.024
+        },
+        {
+          "w": "Her",
+          "start": 39.233,
+          "end": 39.384
+        },
+        {
+          "w": "first",
+          "start": 39.465,
+          "end": 39.79
+        },
+        {
+          "w": "faint",
+          "start": 39.872,
+          "end": 40.127
+        },
+        {
+          "w": "movements",
+          "start": 40.208,
+          "end": 40.615
+        },
+        {
+          "w": "in",
+          "start": 40.661,
+          "end": 40.719
+        },
+        {
+          "w": "the",
+          "start": 40.754,
+          "end": 40.824
+        },
+        {
+          "w": "coffin.",
+          "start": 40.87,
+          "end": 41.393
+        },
+        {
+          "w": "I",
+          "start": 41.776,
+          "end": 41.822
+        },
+        {
+          "w": "didn't",
+          "start": 41.903,
+          "end": 42.147
+        },
+        {
+          "w": "dare",
+          "start": 42.182,
+          "end": 42.391
+        },
+        {
+          "w": "to",
+          "start": 42.426,
+          "end": 42.484
+        },
+        {
+          "w": "speak.",
+          "start": 42.542,
+          "end": 43.599
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Footsteps on the stairs.",
+      "start": 44.64,
+      "end": 46.17,
+      "words": [
+        {
+          "w": "Footsteps",
+          "start": 44.64,
+          "end": 45.186
+        },
+        {
+          "w": "on",
+          "start": 45.22,
+          "end": 45.29
+        },
+        {
+          "w": "the",
+          "start": 45.325,
+          "end": 45.395
+        },
+        {
+          "w": "stairs.",
+          "start": 45.429,
+          "end": 46.173
+        }
+      ],
+      "pad_before": 0.6
+    },
+    {
+      "beat": "reveal",
+      "text": "The door swings open. She stands there, in her bloody shroud.",
+      "start": 47.1,
+      "end": 50.72,
+      "words": [
+        {
+          "w": "The",
+          "start": 47.1,
+          "end": 47.251
+        },
+        {
+          "w": "door",
+          "start": 47.297,
+          "end": 47.495
+        },
+        {
+          "w": "swings",
+          "start": 47.553,
+          "end": 47.843
+        },
+        {
+          "w": "open.",
+          "start": 47.901,
+          "end": 48.319
+        },
+        {
+          "w": "She",
+          "start": 48.47,
+          "end": 48.609
+        },
+        {
+          "w": "stands",
+          "start": 48.667,
+          "end": 49.004
+        },
+        {
+          "w": "there,",
+          "start": 49.05,
+          "end": 49.294
+        },
+        {
+          "w": "in",
+          "start": 49.318,
+          "end": 49.399
+        },
+        {
+          "w": "her",
+          "start": 49.457,
+          "end": 49.526
+        },
+        {
+          "w": "bloody",
+          "start": 49.561,
+          "end": 49.828
+        },
+        {
+          "w": "shroud.",
+          "start": 49.875,
+          "end": 50.722
+        }
+      ],
+      "pad_before": 0.5
+    },
+    {
+      "beat": "twist",
+      "text": "She falls on me. We fall together. My friend runs into the storm, and behind him, the crack splits wide. The House of Usher sinks into the lake.",
+      "start": 51.36,
+      "end": 61.05,
+      "words": [
+        {
+          "w": "She",
+          "start": 51.36,
+          "end": 51.534
+        },
+        {
+          "w": "falls",
+          "start": 51.604,
+          "end": 51.894
+        },
+        {
+          "w": "on",
+          "start": 51.94,
+          "end": 52.022
+        },
+        {
+          "w": "me.",
+          "start": 52.08,
+          "end": 52.324
+        },
+        {
+          "w": "We",
+          "start": 52.382,
+          "end": 52.521
+        },
+        {
+          "w": "fall",
+          "start": 52.591,
+          "end": 52.8
+        },
+        {
+          "w": "together.",
+          "start": 52.869,
+          "end": 53.496
+        },
+        {
+          "w": "My",
+          "start": 54.193,
+          "end": 54.332
+        },
+        {
+          "w": "friend",
+          "start": 54.402,
+          "end": 54.646
+        },
+        {
+          "w": "runs",
+          "start": 54.715,
+          "end": 54.982
+        },
+        {
+          "w": "into",
+          "start": 55.029,
+          "end": 55.18
+        },
+        {
+          "w": "the",
+          "start": 55.249,
+          "end": 55.319
+        },
+        {
+          "w": "storm,",
+          "start": 55.365,
+          "end": 55.888
+        },
+        {
+          "w": "and",
+          "start": 55.946,
+          "end": 56.097
+        },
+        {
+          "w": "behind",
+          "start": 56.155,
+          "end": 56.48
+        },
+        {
+          "w": "him,",
+          "start": 56.538,
+          "end": 56.689
+        },
+        {
+          "w": "the",
+          "start": 56.712,
+          "end": 56.782
+        },
+        {
+          "w": "crack",
+          "start": 56.84,
+          "end": 57.153
+        },
+        {
+          "w": "splits",
+          "start": 57.223,
+          "end": 57.571
+        },
+        {
+          "w": "wide.",
+          "start": 57.629,
+          "end": 58.221
+        },
+        {
+          "w": "The",
+          "start": 58.825,
+          "end": 58.941
+        },
+        {
+          "w": "House",
+          "start": 58.999,
+          "end": 59.22
+        },
+        {
+          "w": "of",
+          "start": 59.255,
+          "end": 59.313
+        },
+        {
+          "w": "Usher",
+          "start": 59.382,
+          "end": 59.684
+        },
+        {
+          "w": "sinks",
+          "start": 59.754,
+          "end": 60.044
+        },
+        {
+          "w": "into",
+          "start": 60.079,
+          "end": 60.23
+        },
+        {
+          "w": "the",
+          "start": 60.288,
+          "end": 60.358
+        },
+        {
+          "w": "lake.",
+          "start": 60.416,
+          "end": 61.066
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "I heard her inside the coffin for days.",
+      "start": 62.5,
+      "end": 64.96,
+      "words": [
+        {
+          "w": "I",
+          "start": 62.5,
+          "end": 62.604
+        },
+        {
+          "w": "heard",
+          "start": 62.721,
+          "end": 62.918
+        },
+        {
+          "w": "her",
+          "start": 62.953,
+          "end": 63.034
+        },
+        {
+          "w": "inside",
+          "start": 63.092,
+          "end": 63.498
+        },
+        {
+          "w": "the",
+          "start": 63.533,
+          "end": 63.603
+        },
+        {
+          "w": "coffin",
+          "start": 63.661,
+          "end": 63.974
+        },
+        {
+          "w": "for",
+          "start": 64.033,
+          "end": 64.137
+        },
+        {
+          "w": "days.",
+          "start": 64.195,
+          "end": 64.961
+        }
+      ],
+      "pad_before": 0.8
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

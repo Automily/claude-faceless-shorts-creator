@@ -1,0 +1,916 @@
+{
+  "id": "tale-28-august-heat",
+  "title": "August Heat (Withencroft POV)",
+  "composition": "Tale28AugustHeat",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.2
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "W. F. Harvey, August Heat (1910), public domain; retold first-person.",
+  "style": "sketchbook + stone yard in heat haze; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "This morning I drew a man condemned to hang. This afternoon, I found him carving my gravestone.",
+      "start": 0.4,
+      "end": 6.52,
+      "words": [
+        {
+          "w": "This",
+          "start": 0.4,
+          "end": 0.621
+        },
+        {
+          "w": "morning",
+          "start": 0.69,
+          "end": 0.98
+        },
+        {
+          "w": "I",
+          "start": 1.039,
+          "end": 1.062
+        },
+        {
+          "w": "drew",
+          "start": 1.131,
+          "end": 1.294
+        },
+        {
+          "w": "a",
+          "start": 1.352,
+          "end": 1.375
+        },
+        {
+          "w": "man",
+          "start": 1.433,
+          "end": 1.677
+        },
+        {
+          "w": "condemned",
+          "start": 1.747,
+          "end": 2.153
+        },
+        {
+          "w": "to",
+          "start": 2.176,
+          "end": 2.223
+        },
+        {
+          "w": "hang.",
+          "start": 2.304,
+          "end": 2.792
+        },
+        {
+          "w": "This",
+          "start": 3.233,
+          "end": 3.43
+        },
+        {
+          "w": "afternoon,",
+          "start": 3.488,
+          "end": 4.034
+        },
+        {
+          "w": "I",
+          "start": 4.069,
+          "end": 4.104
+        },
+        {
+          "w": "found",
+          "start": 4.196,
+          "end": 4.405
+        },
+        {
+          "w": "him",
+          "start": 4.452,
+          "end": 4.545
+        },
+        {
+          "w": "carving",
+          "start": 4.626,
+          "end": 4.998
+        },
+        {
+          "w": "my",
+          "start": 5.056,
+          "end": 5.148
+        },
+        {
+          "w": "gravestone.",
+          "start": 5.207,
+          "end": 6.53
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "The heat is unbearable. I'm an artist. The face just came to me: fat, bald, a stranger in the dock.",
+      "start": 7.16,
+      "end": 15.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 7.16,
+          "end": 7.334
+        },
+        {
+          "w": "heat",
+          "start": 7.415,
+          "end": 7.601
+        },
+        {
+          "w": "is",
+          "start": 7.648,
+          "end": 7.717
+        },
+        {
+          "w": "unbearable.",
+          "start": 7.775,
+          "end": 8.507
+        },
+        {
+          "w": "I'm",
+          "start": 8.623,
+          "end": 8.797
+        },
+        {
+          "w": "an",
+          "start": 8.832,
+          "end": 8.89
+        },
+        {
+          "w": "artist.",
+          "start": 8.948,
+          "end": 9.679
+        },
+        {
+          "w": "The",
+          "start": 10.283,
+          "end": 10.411
+        },
+        {
+          "w": "face",
+          "start": 10.48,
+          "end": 10.771
+        },
+        {
+          "w": "just",
+          "start": 10.817,
+          "end": 11.015
+        },
+        {
+          "w": "came",
+          "start": 11.073,
+          "end": 11.293
+        },
+        {
+          "w": "to",
+          "start": 11.328,
+          "end": 11.386
+        },
+        {
+          "w": "me:",
+          "start": 11.456,
+          "end": 11.769
+        },
+        {
+          "w": "fat,",
+          "start": 12.152,
+          "end": 12.547
+        },
+        {
+          "w": "bald,",
+          "start": 12.617,
+          "end": 13.139
+        },
+        {
+          "w": "a",
+          "start": 13.162,
+          "end": 13.22
+        },
+        {
+          "w": "stranger",
+          "start": 13.29,
+          "end": 13.72
+        },
+        {
+          "w": "in",
+          "start": 13.766,
+          "end": 13.836
+        },
+        {
+          "w": "the",
+          "start": 13.871,
+          "end": 13.94
+        },
+        {
+          "w": "dock.",
+          "start": 13.987,
+          "end": 15.008
+        }
+      ]
+    },
+    {
+      "beat": "walk",
+      "text": "Out walking, I passed a stonemason's yard. And there he was.",
+      "start": 15.65,
+      "end": 19.59,
+      "words": [
+        {
+          "w": "Out",
+          "start": 15.65,
+          "end": 15.905
+        },
+        {
+          "w": "walking,",
+          "start": 15.963,
+          "end": 16.416
+        },
+        {
+          "w": "I",
+          "start": 16.439,
+          "end": 16.474
+        },
+        {
+          "w": "passed",
+          "start": 16.59,
+          "end": 16.915
+        },
+        {
+          "w": "a",
+          "start": 16.962,
+          "end": 16.985
+        },
+        {
+          "w": "stonemason's",
+          "start": 17.032,
+          "end": 17.705
+        },
+        {
+          "w": "yard.",
+          "start": 17.74,
+          "end": 18.158
+        },
+        {
+          "w": "And",
+          "start": 18.541,
+          "end": 18.68
+        },
+        {
+          "w": "there",
+          "start": 18.715,
+          "end": 18.878
+        },
+        {
+          "w": "he",
+          "start": 18.912,
+          "end": 18.97
+        },
+        {
+          "w": "was.",
+          "start": 19.029,
+          "end": 19.597
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. The stranger you drew is real. Do you walk into that yard?",
+      "start": 20.25,
+      "end": 25.35,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.25,
+          "end": 20.9
+        },
+        {
+          "w": "The",
+          "start": 21.411,
+          "end": 21.539
+        },
+        {
+          "w": "stranger",
+          "start": 21.585,
+          "end": 21.968
+        },
+        {
+          "w": "you",
+          "start": 22.015,
+          "end": 22.096
+        },
+        {
+          "w": "drew",
+          "start": 22.154,
+          "end": 22.375
+        },
+        {
+          "w": "is",
+          "start": 22.456,
+          "end": 22.572
+        },
+        {
+          "w": "real.",
+          "start": 22.665,
+          "end": 23.199
+        },
+        {
+          "w": "Do",
+          "start": 23.524,
+          "end": 23.629
+        },
+        {
+          "w": "you",
+          "start": 23.687,
+          "end": 23.768
+        },
+        {
+          "w": "walk",
+          "start": 23.814,
+          "end": 24.0
+        },
+        {
+          "w": "into",
+          "start": 24.058,
+          "end": 24.209
+        },
+        {
+          "w": "that",
+          "start": 24.267,
+          "end": 24.395
+        },
+        {
+          "w": "yard?",
+          "start": 24.453,
+          "end": 25.358
+        }
+      ]
+    },
+    {
+      "beat": "stone",
+      "text": "He was finishing a headstone. It had my name on it. My birthday. And today's date.",
+      "start": 26.0,
+      "end": 31.48,
+      "words": [
+        {
+          "w": "He",
+          "start": 26.0,
+          "end": 26.116
+        },
+        {
+          "w": "was",
+          "start": 26.163,
+          "end": 26.267
+        },
+        {
+          "w": "finishing",
+          "start": 26.313,
+          "end": 26.685
+        },
+        {
+          "w": "a",
+          "start": 26.743,
+          "end": 26.766
+        },
+        {
+          "w": "headstone.",
+          "start": 26.824,
+          "end": 27.486
+        },
+        {
+          "w": "It",
+          "start": 27.602,
+          "end": 27.73
+        },
+        {
+          "w": "had",
+          "start": 27.776,
+          "end": 27.881
+        },
+        {
+          "w": "my",
+          "start": 27.939,
+          "end": 28.125
+        },
+        {
+          "w": "name",
+          "start": 28.206,
+          "end": 28.403
+        },
+        {
+          "w": "on",
+          "start": 28.438,
+          "end": 28.519
+        },
+        {
+          "w": "it.",
+          "start": 28.577,
+          "end": 28.879
+        },
+        {
+          "w": "My",
+          "start": 29.158,
+          "end": 29.297
+        },
+        {
+          "w": "birthday.",
+          "start": 29.355,
+          "end": 30.029
+        },
+        {
+          "w": "And",
+          "start": 30.145,
+          "end": 30.307
+        },
+        {
+          "w": "today's",
+          "start": 30.354,
+          "end": 30.702
+        },
+        {
+          "w": "date.",
+          "start": 30.748,
+          "end": 31.48
+        }
+      ]
+    },
+    {
+      "beat": "explain",
+      "text": "He'd never heard of me, he swore. Just a sample for an exhibition. He made the name up.",
+      "start": 32.11,
+      "end": 37.63,
+      "words": [
+        {
+          "w": "He'd",
+          "start": 32.11,
+          "end": 32.342
+        },
+        {
+          "w": "never",
+          "start": 32.389,
+          "end": 32.574
+        },
+        {
+          "w": "heard",
+          "start": 32.632,
+          "end": 32.83
+        },
+        {
+          "w": "of",
+          "start": 32.876,
+          "end": 32.934
+        },
+        {
+          "w": "me,",
+          "start": 32.992,
+          "end": 33.143
+        },
+        {
+          "w": "he",
+          "start": 33.178,
+          "end": 33.259
+        },
+        {
+          "w": "swore.",
+          "start": 33.329,
+          "end": 33.875
+        },
+        {
+          "w": "Just",
+          "start": 34.084,
+          "end": 34.293
+        },
+        {
+          "w": "a",
+          "start": 34.339,
+          "end": 34.362
+        },
+        {
+          "w": "sample",
+          "start": 34.444,
+          "end": 34.827
+        },
+        {
+          "w": "for",
+          "start": 34.862,
+          "end": 34.966
+        },
+        {
+          "w": "an",
+          "start": 35.012,
+          "end": 35.071
+        },
+        {
+          "w": "exhibition.",
+          "start": 35.129,
+          "end": 35.86
+        },
+        {
+          "w": "He",
+          "start": 36.185,
+          "end": 36.301
+        },
+        {
+          "w": "made",
+          "start": 36.359,
+          "end": 36.522
+        },
+        {
+          "w": "the",
+          "start": 36.557,
+          "end": 36.626
+        },
+        {
+          "w": "name",
+          "start": 36.673,
+          "end": 36.882
+        },
+        {
+          "w": "up.",
+          "start": 36.928,
+          "end": 37.636
+        }
+      ]
+    },
+    {
+      "beat": "birthday",
+      "text": "Then we found we were born on the very same day.",
+      "start": 38.27,
+      "end": 41.38,
+      "words": [
+        {
+          "w": "Then",
+          "start": 38.27,
+          "end": 38.479
+        },
+        {
+          "w": "we",
+          "start": 38.525,
+          "end": 38.618
+        },
+        {
+          "w": "found",
+          "start": 38.7,
+          "end": 38.932
+        },
+        {
+          "w": "we",
+          "start": 38.99,
+          "end": 39.071
+        },
+        {
+          "w": "were",
+          "start": 39.118,
+          "end": 39.245
+        },
+        {
+          "w": "born",
+          "start": 39.28,
+          "end": 39.512
+        },
+        {
+          "w": "on",
+          "start": 39.547,
+          "end": 39.605
+        },
+        {
+          "w": "the",
+          "start": 39.64,
+          "end": 39.71
+        },
+        {
+          "w": "very",
+          "start": 39.756,
+          "end": 39.965
+        },
+        {
+          "w": "same",
+          "start": 40.035,
+          "end": 40.279
+        },
+        {
+          "w": "day.",
+          "start": 40.325,
+          "end": 41.381
+        }
+      ]
+    },
+    {
+      "beat": "stay",
+      "text": "He told me to stay inside with him until midnight. Out of harm's way. I agreed.",
+      "start": 42.03,
+      "end": 46.99,
+      "words": [
+        {
+          "w": "He",
+          "start": 42.03,
+          "end": 42.146
+        },
+        {
+          "w": "told",
+          "start": 42.204,
+          "end": 42.378
+        },
+        {
+          "w": "me",
+          "start": 42.413,
+          "end": 42.483
+        },
+        {
+          "w": "to",
+          "start": 42.518,
+          "end": 42.576
+        },
+        {
+          "w": "stay",
+          "start": 42.634,
+          "end": 42.831
+        },
+        {
+          "w": "inside",
+          "start": 42.878,
+          "end": 43.249
+        },
+        {
+          "w": "with",
+          "start": 43.272,
+          "end": 43.388
+        },
+        {
+          "w": "him",
+          "start": 43.423,
+          "end": 43.504
+        },
+        {
+          "w": "until",
+          "start": 43.551,
+          "end": 43.76
+        },
+        {
+          "w": "midnight.",
+          "start": 43.818,
+          "end": 44.398
+        },
+        {
+          "w": "Out",
+          "start": 44.607,
+          "end": 44.782
+        },
+        {
+          "w": "of",
+          "start": 44.816,
+          "end": 44.874
+        },
+        {
+          "w": "harm's",
+          "start": 44.921,
+          "end": 45.176
+        },
+        {
+          "w": "way.",
+          "start": 45.223,
+          "end": 45.652
+        },
+        {
+          "w": "I",
+          "start": 46.256,
+          "end": 46.314
+        },
+        {
+          "w": "agreed.",
+          "start": 46.43,
+          "end": 46.999
+        }
+      ]
+    },
+    {
+      "beat": "now",
+      "text": "It's eleven now. I'm writing this in his workshop. He's sharpening a chisel.",
+      "start": 47.65,
+      "end": 52.57,
+      "words": [
+        {
+          "w": "It's",
+          "start": 47.65,
+          "end": 47.859
+        },
+        {
+          "w": "eleven",
+          "start": 47.905,
+          "end": 48.207
+        },
+        {
+          "w": "now.",
+          "start": 48.277,
+          "end": 48.66
+        },
+        {
+          "w": "I'm",
+          "start": 49.101,
+          "end": 49.275
+        },
+        {
+          "w": "writing",
+          "start": 49.31,
+          "end": 49.589
+        },
+        {
+          "w": "this",
+          "start": 49.624,
+          "end": 49.74
+        },
+        {
+          "w": "in",
+          "start": 49.786,
+          "end": 49.844
+        },
+        {
+          "w": "his",
+          "start": 49.891,
+          "end": 49.984
+        },
+        {
+          "w": "workshop.",
+          "start": 50.03,
+          "end": 50.669
+        },
+        {
+          "w": "He's",
+          "start": 50.912,
+          "end": 51.098
+        },
+        {
+          "w": "sharpening",
+          "start": 51.121,
+          "end": 51.528
+        },
+        {
+          "w": "a",
+          "start": 51.574,
+          "end": 51.609
+        },
+        {
+          "w": "chisel.",
+          "start": 51.655,
+          "end": 52.573
+        }
+      ]
+    },
+    {
+      "beat": "outro",
+      "text": "And the heat is enough to drive a man mad.",
+      "start": 53.21,
+      "end": 55.81,
+      "words": [
+        {
+          "w": "And",
+          "start": 53.21,
+          "end": 53.361
+        },
+        {
+          "w": "the",
+          "start": 53.407,
+          "end": 53.477
+        },
+        {
+          "w": "heat",
+          "start": 53.547,
+          "end": 53.767
+        },
+        {
+          "w": "is",
+          "start": 53.825,
+          "end": 53.907
+        },
+        {
+          "w": "enough",
+          "start": 53.953,
+          "end": 54.185
+        },
+        {
+          "w": "to",
+          "start": 54.22,
+          "end": 54.278
+        },
+        {
+          "w": "drive",
+          "start": 54.336,
+          "end": 54.603
+        },
+        {
+          "w": "a",
+          "start": 54.626,
+          "end": 54.661
+        },
+        {
+          "w": "man",
+          "start": 54.708,
+          "end": 54.928
+        },
+        {
+          "w": "mad.",
+          "start": 55.01,
+          "end": 55.811
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "This morning I drew a man condemned to hang. This afternoon, I found him carving my gravestone.",
+      "start": 56.45,
+      "end": 62.11,
+      "words": [
+        {
+          "w": "This",
+          "start": 56.45,
+          "end": 56.671
+        },
+        {
+          "w": "morning",
+          "start": 56.74,
+          "end": 57.065
+        },
+        {
+          "w": "I",
+          "start": 57.147,
+          "end": 57.205
+        },
+        {
+          "w": "drew",
+          "start": 57.298,
+          "end": 57.483
+        },
+        {
+          "w": "a",
+          "start": 57.53,
+          "end": 57.553
+        },
+        {
+          "w": "man",
+          "start": 57.599,
+          "end": 57.797
+        },
+        {
+          "w": "condemned",
+          "start": 57.866,
+          "end": 58.284
+        },
+        {
+          "w": "to",
+          "start": 58.319,
+          "end": 58.389
+        },
+        {
+          "w": "hang.",
+          "start": 58.47,
+          "end": 58.946
+        },
+        {
+          "w": "This",
+          "start": 59.329,
+          "end": 59.515
+        },
+        {
+          "w": "afternoon,",
+          "start": 59.561,
+          "end": 60.119
+        },
+        {
+          "w": "I",
+          "start": 60.154,
+          "end": 60.2
+        },
+        {
+          "w": "found",
+          "start": 60.316,
+          "end": 60.502
+        },
+        {
+          "w": "him",
+          "start": 60.548,
+          "end": 60.641
+        },
+        {
+          "w": "carving",
+          "start": 60.711,
+          "end": 61.048
+        },
+        {
+          "w": "my",
+          "start": 61.106,
+          "end": 61.198
+        },
+        {
+          "w": "gravestone.",
+          "start": 61.268,
+          "end": 62.116
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

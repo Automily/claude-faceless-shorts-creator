@@ -1,0 +1,982 @@
+{
+  "id": "short-109-annualfee",
+  "title": "The Fine Print #90: credit card annual fee",
+  "composition": "Short109AnnualFee",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.9
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "card": "$95/yr fee, 2% back vs free card 1.5% back",
+    "spend": "$800/mo = $9,600/yr: 2% = $192 - $95 = $97 net; 1.5% = $144; free card wins by $47/yr",
+    "breakeven": "$95 / 0.5% = $19,000/yr spend (~$1,583/mo)"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You pay ninety five dollars a year for a card that gives two percent back. The free one only gives one and a half. Easy choice, right?",
+      "start": 0.4,
+      "end": 8.01,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "pay",
+          "start": 0.644,
+          "end": 0.806
+        },
+        {
+          "w": "ninety",
+          "start": 0.888,
+          "end": 1.166
+        },
+        {
+          "w": "five",
+          "start": 1.224,
+          "end": 1.445
+        },
+        {
+          "w": "dollars",
+          "start": 1.48,
+          "end": 1.782
+        },
+        {
+          "w": "a",
+          "start": 1.828,
+          "end": 1.851
+        },
+        {
+          "w": "year",
+          "start": 1.921,
+          "end": 2.083
+        },
+        {
+          "w": "for",
+          "start": 2.153,
+          "end": 2.281
+        },
+        {
+          "w": "a",
+          "start": 2.327,
+          "end": 2.35
+        },
+        {
+          "w": "card",
+          "start": 2.409,
+          "end": 2.618
+        },
+        {
+          "w": "that",
+          "start": 2.652,
+          "end": 2.757
+        },
+        {
+          "w": "gives",
+          "start": 2.792,
+          "end": 2.989
+        },
+        {
+          "w": "two",
+          "start": 3.035,
+          "end": 3.175
+        },
+        {
+          "w": "percent",
+          "start": 3.233,
+          "end": 3.558
+        },
+        {
+          "w": "back.",
+          "start": 3.616,
+          "end": 4.034
+        },
+        {
+          "w": "The",
+          "start": 4.417,
+          "end": 4.533
+        },
+        {
+          "w": "free",
+          "start": 4.591,
+          "end": 4.777
+        },
+        {
+          "w": "one",
+          "start": 4.835,
+          "end": 4.951
+        },
+        {
+          "w": "only",
+          "start": 4.974,
+          "end": 5.148
+        },
+        {
+          "w": "gives",
+          "start": 5.195,
+          "end": 5.381
+        },
+        {
+          "w": "one",
+          "start": 5.439,
+          "end": 5.566
+        },
+        {
+          "w": "and",
+          "start": 5.59,
+          "end": 5.659
+        },
+        {
+          "w": "a",
+          "start": 5.694,
+          "end": 5.729
+        },
+        {
+          "w": "half.",
+          "start": 5.799,
+          "end": 6.228
+        },
+        {
+          "w": "Easy",
+          "start": 6.507,
+          "end": 6.762
+        },
+        {
+          "w": "choice,",
+          "start": 6.82,
+          "end": 7.157
+        },
+        {
+          "w": "right?",
+          "start": 7.192,
+          "end": 8.016
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "You spend about eight hundred a month. That's ninety six hundred a year.",
+      "start": 8.31,
+      "end": 12.62,
+      "words": [
+        {
+          "w": "You",
+          "start": 8.31,
+          "end": 8.496
+        },
+        {
+          "w": "spend",
+          "start": 8.565,
+          "end": 8.786
+        },
+        {
+          "w": "about",
+          "start": 8.821,
+          "end": 9.007
+        },
+        {
+          "w": "eight",
+          "start": 9.076,
+          "end": 9.262
+        },
+        {
+          "w": "hundred",
+          "start": 9.297,
+          "end": 9.529
+        },
+        {
+          "w": "a",
+          "start": 9.552,
+          "end": 9.575
+        },
+        {
+          "w": "month.",
+          "start": 9.622,
+          "end": 10.005
+        },
+        {
+          "w": "That's",
+          "start": 10.214,
+          "end": 10.481
+        },
+        {
+          "w": "ninety",
+          "start": 10.562,
+          "end": 10.864
+        },
+        {
+          "w": "six",
+          "start": 10.934,
+          "end": 11.131
+        },
+        {
+          "w": "hundred",
+          "start": 11.189,
+          "end": 11.433
+        },
+        {
+          "w": "a",
+          "start": 11.456,
+          "end": 11.491
+        },
+        {
+          "w": "year.",
+          "start": 11.549,
+          "end": 12.629
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "Two percent of that is a hundred ninety two. Minus the fee. You keep ninety seven.",
+      "start": 13.05,
+      "end": 18.71,
+      "words": [
+        {
+          "w": "Two",
+          "start": 13.05,
+          "end": 13.247
+        },
+        {
+          "w": "percent",
+          "start": 13.317,
+          "end": 13.584
+        },
+        {
+          "w": "of",
+          "start": 13.607,
+          "end": 13.665
+        },
+        {
+          "w": "that",
+          "start": 13.7,
+          "end": 13.828
+        },
+        {
+          "w": "is",
+          "start": 13.874,
+          "end": 13.944
+        },
+        {
+          "w": "a",
+          "start": 13.99,
+          "end": 14.014
+        },
+        {
+          "w": "hundred",
+          "start": 14.072,
+          "end": 14.304
+        },
+        {
+          "w": "ninety",
+          "start": 14.374,
+          "end": 14.606
+        },
+        {
+          "w": "two.",
+          "start": 14.652,
+          "end": 15.035
+        },
+        {
+          "w": "Minus",
+          "start": 15.418,
+          "end": 15.767
+        },
+        {
+          "w": "the",
+          "start": 15.813,
+          "end": 15.883
+        },
+        {
+          "w": "fee.",
+          "start": 15.952,
+          "end": 16.336
+        },
+        {
+          "w": "You",
+          "start": 17.148,
+          "end": 17.276
+        },
+        {
+          "w": "keep",
+          "start": 17.334,
+          "end": 17.52
+        },
+        {
+          "w": "ninety",
+          "start": 17.59,
+          "end": 17.845
+        },
+        {
+          "w": "seven.",
+          "start": 17.915,
+          "end": 18.716
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "The free card pays one and a half percent, with no fee. Which card actually pays you more?",
+      "start": 19.08,
+      "end": 25.25,
+      "words": [
+        {
+          "w": "The",
+          "start": 19.08,
+          "end": 19.243
+        },
+        {
+          "w": "free",
+          "start": 19.289,
+          "end": 19.475
+        },
+        {
+          "w": "card",
+          "start": 19.521,
+          "end": 19.73
+        },
+        {
+          "w": "pays",
+          "start": 19.777,
+          "end": 19.986
+        },
+        {
+          "w": "one",
+          "start": 20.067,
+          "end": 20.195
+        },
+        {
+          "w": "and",
+          "start": 20.218,
+          "end": 20.287
+        },
+        {
+          "w": "a",
+          "start": 20.322,
+          "end": 20.345
+        },
+        {
+          "w": "half",
+          "start": 20.392,
+          "end": 20.531
+        },
+        {
+          "w": "percent,",
+          "start": 20.589,
+          "end": 21.089
+        },
+        {
+          "w": "with",
+          "start": 21.216,
+          "end": 21.39
+        },
+        {
+          "w": "no",
+          "start": 21.472,
+          "end": 21.623
+        },
+        {
+          "w": "fee.",
+          "start": 21.704,
+          "end": 22.075
+        },
+        {
+          "w": "Which",
+          "start": 22.888,
+          "end": 23.109
+        },
+        {
+          "w": "card",
+          "start": 23.167,
+          "end": 23.364
+        },
+        {
+          "w": "actually",
+          "start": 23.411,
+          "end": 23.712
+        },
+        {
+          "w": "pays",
+          "start": 23.747,
+          "end": 23.933
+        },
+        {
+          "w": "you",
+          "start": 23.968,
+          "end": 24.049
+        },
+        {
+          "w": "more?",
+          "start": 24.096,
+          "end": 25.257
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "The free one. A hundred forty four dollars. You're losing forty seven a year to the better card.",
+      "start": 25.61,
+      "end": 31.27,
+      "words": [
+        {
+          "w": "The",
+          "start": 25.61,
+          "end": 25.738
+        },
+        {
+          "w": "free",
+          "start": 25.784,
+          "end": 25.958
+        },
+        {
+          "w": "one.",
+          "start": 26.016,
+          "end": 26.272
+        },
+        {
+          "w": "A",
+          "start": 26.655,
+          "end": 26.748
+        },
+        {
+          "w": "hundred",
+          "start": 26.864,
+          "end": 27.154
+        },
+        {
+          "w": "forty",
+          "start": 27.224,
+          "end": 27.444
+        },
+        {
+          "w": "four",
+          "start": 27.502,
+          "end": 27.665
+        },
+        {
+          "w": "dollars.",
+          "start": 27.711,
+          "end": 28.222
+        },
+        {
+          "w": "You're",
+          "start": 28.547,
+          "end": 28.745
+        },
+        {
+          "w": "losing",
+          "start": 28.768,
+          "end": 29.023
+        },
+        {
+          "w": "forty",
+          "start": 29.093,
+          "end": 29.337
+        },
+        {
+          "w": "seven",
+          "start": 29.395,
+          "end": 29.627
+        },
+        {
+          "w": "a",
+          "start": 29.662,
+          "end": 29.685
+        },
+        {
+          "w": "year",
+          "start": 29.743,
+          "end": 29.894
+        },
+        {
+          "w": "to",
+          "start": 29.929,
+          "end": 29.975
+        },
+        {
+          "w": "the",
+          "start": 30.022,
+          "end": 30.091
+        },
+        {
+          "w": "better",
+          "start": 30.126,
+          "end": 30.324
+        },
+        {
+          "w": "card.",
+          "start": 30.382,
+          "end": 31.276
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "To break even, that extra half percent has to cover ninety five dollars. That takes nineteen thousand dollars of spending. Every single year.",
+      "start": 31.63,
+      "end": 41.46,
+      "words": [
+        {
+          "w": "To",
+          "start": 31.63,
+          "end": 31.769
+        },
+        {
+          "w": "break",
+          "start": 31.827,
+          "end": 32.071
+        },
+        {
+          "w": "even,",
+          "start": 32.141,
+          "end": 32.559
+        },
+        {
+          "w": "that",
+          "start": 32.803,
+          "end": 33.035
+        },
+        {
+          "w": "extra",
+          "start": 33.104,
+          "end": 33.406
+        },
+        {
+          "w": "half",
+          "start": 33.488,
+          "end": 33.662
+        },
+        {
+          "w": "percent",
+          "start": 33.72,
+          "end": 34.068
+        },
+        {
+          "w": "has",
+          "start": 34.115,
+          "end": 34.242
+        },
+        {
+          "w": "to",
+          "start": 34.289,
+          "end": 34.335
+        },
+        {
+          "w": "cover",
+          "start": 34.393,
+          "end": 34.614
+        },
+        {
+          "w": "ninety",
+          "start": 34.695,
+          "end": 34.985
+        },
+        {
+          "w": "five",
+          "start": 35.043,
+          "end": 35.264
+        },
+        {
+          "w": "dollars.",
+          "start": 35.299,
+          "end": 35.891
+        },
+        {
+          "w": "That",
+          "start": 36.587,
+          "end": 36.773
+        },
+        {
+          "w": "takes",
+          "start": 36.808,
+          "end": 37.04
+        },
+        {
+          "w": "nineteen",
+          "start": 37.156,
+          "end": 37.574
+        },
+        {
+          "w": "thousand",
+          "start": 37.621,
+          "end": 37.946
+        },
+        {
+          "w": "dollars",
+          "start": 37.992,
+          "end": 38.283
+        },
+        {
+          "w": "of",
+          "start": 38.329,
+          "end": 38.375
+        },
+        {
+          "w": "spending.",
+          "start": 38.433,
+          "end": 39.002
+        },
+        {
+          "w": "Every",
+          "start": 39.699,
+          "end": 39.978
+        },
+        {
+          "w": "single",
+          "start": 40.036,
+          "end": 40.326
+        },
+        {
+          "w": "year.",
+          "start": 40.361,
+          "end": 41.475
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "text": "Same purchases. Same groceries. Less money.",
+      "start": 41.68,
+      "end": 45.44,
+      "words": [
+        {
+          "w": "Same",
+          "start": 41.68,
+          "end": 41.959
+        },
+        {
+          "w": "purchases.",
+          "start": 41.993,
+          "end": 42.748
+        },
+        {
+          "w": "Same",
+          "start": 42.957,
+          "end": 43.224
+        },
+        {
+          "w": "groceries.",
+          "start": 43.259,
+          "end": 43.967
+        },
+        {
+          "w": "Less",
+          "start": 44.35,
+          "end": 44.582
+        },
+        {
+          "w": "money.",
+          "start": 44.641,
+          "end": 45.442
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. Sign up bonuses and travel credits can change the math, but only if you actually use them.",
+      "start": 45.87,
+      "end": 53.2,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 45.87,
+          "end": 46.195
+        },
+        {
+          "w": "the",
+          "start": 46.23,
+          "end": 46.3
+        },
+        {
+          "w": "fine",
+          "start": 46.346,
+          "end": 46.567
+        },
+        {
+          "w": "print.",
+          "start": 46.613,
+          "end": 47.031
+        },
+        {
+          "w": "Sign",
+          "start": 47.728,
+          "end": 47.983
+        },
+        {
+          "w": "up",
+          "start": 48.018,
+          "end": 48.088
+        },
+        {
+          "w": "bonuses",
+          "start": 48.134,
+          "end": 48.61
+        },
+        {
+          "w": "and",
+          "start": 48.668,
+          "end": 48.761
+        },
+        {
+          "w": "travel",
+          "start": 48.819,
+          "end": 49.132
+        },
+        {
+          "w": "credits",
+          "start": 49.179,
+          "end": 49.492
+        },
+        {
+          "w": "can",
+          "start": 49.527,
+          "end": 49.632
+        },
+        {
+          "w": "change",
+          "start": 49.678,
+          "end": 49.945
+        },
+        {
+          "w": "the",
+          "start": 49.98,
+          "end": 50.05
+        },
+        {
+          "w": "math,",
+          "start": 50.096,
+          "end": 50.537
+        },
+        {
+          "w": "but",
+          "start": 50.688,
+          "end": 50.862
+        },
+        {
+          "w": "only",
+          "start": 50.92,
+          "end": 51.164
+        },
+        {
+          "w": "if",
+          "start": 51.222,
+          "end": 51.292
+        },
+        {
+          "w": "you",
+          "start": 51.338,
+          "end": 51.42
+        },
+        {
+          "w": "actually",
+          "start": 51.536,
+          "end": 51.977
+        },
+        {
+          "w": "use",
+          "start": 52.023,
+          "end": 52.186
+        },
+        {
+          "w": "them.",
+          "start": 52.221,
+          "end": 53.208
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So divide the fee by the extra rate. If you don't spend that much, take the free card.",
+      "start": 53.5,
+      "end": 59.25,
+      "words": [
+        {
+          "w": "So",
+          "start": 53.5,
+          "end": 53.802
+        },
+        {
+          "w": "divide",
+          "start": 53.953,
+          "end": 54.289
+        },
+        {
+          "w": "the",
+          "start": 54.324,
+          "end": 54.394
+        },
+        {
+          "w": "fee",
+          "start": 54.44,
+          "end": 54.603
+        },
+        {
+          "w": "by",
+          "start": 54.638,
+          "end": 54.731
+        },
+        {
+          "w": "the",
+          "start": 54.777,
+          "end": 54.847
+        },
+        {
+          "w": "extra",
+          "start": 54.928,
+          "end": 55.23
+        },
+        {
+          "w": "rate.",
+          "start": 55.276,
+          "end": 55.613
+        },
+        {
+          "w": "If",
+          "start": 56.054,
+          "end": 56.182
+        },
+        {
+          "w": "you",
+          "start": 56.228,
+          "end": 56.31
+        },
+        {
+          "w": "don't",
+          "start": 56.356,
+          "end": 56.519
+        },
+        {
+          "w": "spend",
+          "start": 56.553,
+          "end": 56.786
+        },
+        {
+          "w": "that",
+          "start": 56.832,
+          "end": 56.96
+        },
+        {
+          "w": "much,",
+          "start": 57.006,
+          "end": 57.401
+        },
+        {
+          "w": "take",
+          "start": 57.61,
+          "end": 57.819
+        },
+        {
+          "w": "the",
+          "start": 57.842,
+          "end": 57.912
+        },
+        {
+          "w": "free",
+          "start": 57.947,
+          "end": 58.109
+        },
+        {
+          "w": "card.",
+          "start": 58.156,
+          "end": 59.259
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because you pay ninety five dollars a year for a card that gives two percent back.",
+      "start": 59.63,
+      "end": 63.62,
+      "words": [
+        {
+          "w": "Because",
+          "start": 59.63,
+          "end": 59.955
+        },
+        {
+          "w": "you",
+          "start": 59.978,
+          "end": 60.06
+        },
+        {
+          "w": "pay",
+          "start": 60.129,
+          "end": 60.292
+        },
+        {
+          "w": "ninety",
+          "start": 60.373,
+          "end": 60.64
+        },
+        {
+          "w": "five",
+          "start": 60.71,
+          "end": 60.919
+        },
+        {
+          "w": "dollars",
+          "start": 60.954,
+          "end": 61.255
+        },
+        {
+          "w": "a",
+          "start": 61.313,
+          "end": 61.337
+        },
+        {
+          "w": "year",
+          "start": 61.395,
+          "end": 61.534
+        },
+        {
+          "w": "for",
+          "start": 61.604,
+          "end": 61.72
+        },
+        {
+          "w": "a",
+          "start": 61.766,
+          "end": 61.789
+        },
+        {
+          "w": "card",
+          "start": 61.836,
+          "end": 62.022
+        },
+        {
+          "w": "that",
+          "start": 62.056,
+          "end": 62.161
+        },
+        {
+          "w": "gives",
+          "start": 62.196,
+          "end": 62.393
+        },
+        {
+          "w": "two",
+          "start": 62.463,
+          "end": 62.649
+        },
+        {
+          "w": "percent",
+          "start": 62.707,
+          "end": 63.032
+        },
+        {
+          "w": "back.",
+          "start": 63.067,
+          "end": 63.624
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

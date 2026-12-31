@@ -1,0 +1,856 @@
+{
+  "id": "short-70-overdraft",
+  "title": "Overdraft fee math",
+  "composition": "Short70Overdraft",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 61.7
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "fee": "$35 per item at some banks (many have cut or dropped fees; varies)",
+    "apr": "35/4 per 3 days x 365/3 = ~106,000% APR",
+    "stack": "3 items x $35 = $105 on ~$20 of purchases (some banks cap fees per day)",
+    "rule": "Reg E: ATM and one-time debit card overdraft coverage requires opt-in; declines generally carry no fee",
+    "card": "credit card APR ~20%+"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You tap your card for a four-dollar coffee. Your account is three dollars short. The bank approves it anyway. Then charges you thirty-five dollars.",
+      "start": 0.4,
+      "end": 9.17,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "tap",
+          "start": 0.621,
+          "end": 0.806
+        },
+        {
+          "w": "your",
+          "start": 0.864,
+          "end": 0.957
+        },
+        {
+          "w": "card",
+          "start": 0.992,
+          "end": 1.224
+        },
+        {
+          "w": "for",
+          "start": 1.271,
+          "end": 1.375
+        },
+        {
+          "w": "a",
+          "start": 1.422,
+          "end": 1.445
+        },
+        {
+          "w": "four-dollar",
+          "start": 1.526,
+          "end": 2.025
+        },
+        {
+          "w": "coffee.",
+          "start": 2.083,
+          "end": 2.606
+        },
+        {
+          "w": "Your",
+          "start": 3.047,
+          "end": 3.21
+        },
+        {
+          "w": "account",
+          "start": 3.244,
+          "end": 3.546
+        },
+        {
+          "w": "is",
+          "start": 3.593,
+          "end": 3.674
+        },
+        {
+          "w": "three",
+          "start": 3.732,
+          "end": 3.929
+        },
+        {
+          "w": "dollars",
+          "start": 3.964,
+          "end": 4.22
+        },
+        {
+          "w": "short.",
+          "start": 4.255,
+          "end": 4.696
+        },
+        {
+          "w": "The",
+          "start": 5.137,
+          "end": 5.265
+        },
+        {
+          "w": "bank",
+          "start": 5.323,
+          "end": 5.508
+        },
+        {
+          "w": "approves",
+          "start": 5.555,
+          "end": 5.892
+        },
+        {
+          "w": "it",
+          "start": 5.938,
+          "end": 6.008
+        },
+        {
+          "w": "anyway.",
+          "start": 6.042,
+          "end": 6.588
+        },
+        {
+          "w": "Then",
+          "start": 7.029,
+          "end": 7.203
+        },
+        {
+          "w": "charges",
+          "start": 7.261,
+          "end": 7.598
+        },
+        {
+          "w": "you",
+          "start": 7.645,
+          "end": 7.726
+        },
+        {
+          "w": "thirty-five",
+          "start": 7.784,
+          "end": 8.318
+        },
+        {
+          "w": "dollars.",
+          "start": 8.353,
+          "end": 9.177
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Then lunch. Then a parking app. At some banks, that's a fee for each one. A hundred and five dollars, for about twenty dollars of stuff.",
+      "start": 9.75,
+      "end": 17.78,
+      "words": [
+        {
+          "w": "Then",
+          "start": 9.75,
+          "end": 10.005
+        },
+        {
+          "w": "lunch.",
+          "start": 10.075,
+          "end": 10.539
+        },
+        {
+          "w": "Then",
+          "start": 10.783,
+          "end": 10.957
+        },
+        {
+          "w": "a",
+          "start": 10.992,
+          "end": 11.027
+        },
+        {
+          "w": "parking",
+          "start": 11.074,
+          "end": 11.399
+        },
+        {
+          "w": "app.",
+          "start": 11.468,
+          "end": 11.805
+        },
+        {
+          "w": "At",
+          "start": 12.049,
+          "end": 12.188
+        },
+        {
+          "w": "some",
+          "start": 12.246,
+          "end": 12.444
+        },
+        {
+          "w": "banks,",
+          "start": 12.49,
+          "end": 12.827
+        },
+        {
+          "w": "that's",
+          "start": 12.85,
+          "end": 13.047
+        },
+        {
+          "w": "a",
+          "start": 13.082,
+          "end": 13.105
+        },
+        {
+          "w": "fee",
+          "start": 13.163,
+          "end": 13.314
+        },
+        {
+          "w": "for",
+          "start": 13.361,
+          "end": 13.454
+        },
+        {
+          "w": "each",
+          "start": 13.512,
+          "end": 13.674
+        },
+        {
+          "w": "one.",
+          "start": 13.744,
+          "end": 14.081
+        },
+        {
+          "w": "A",
+          "start": 14.359,
+          "end": 14.429
+        },
+        {
+          "w": "hundred",
+          "start": 14.522,
+          "end": 14.731
+        },
+        {
+          "w": "and",
+          "start": 14.754,
+          "end": 14.824
+        },
+        {
+          "w": "five",
+          "start": 14.87,
+          "end": 15.102
+        },
+        {
+          "w": "dollars,",
+          "start": 15.137,
+          "end": 15.497
+        },
+        {
+          "w": "for",
+          "start": 15.532,
+          "end": 15.694
+        },
+        {
+          "w": "about",
+          "start": 15.752,
+          "end": 15.996
+        },
+        {
+          "w": "twenty",
+          "start": 16.019,
+          "end": 16.263
+        },
+        {
+          "w": "dollars",
+          "start": 16.298,
+          "end": 16.565
+        },
+        {
+          "w": "of",
+          "start": 16.6,
+          "end": 16.646
+        },
+        {
+          "w": "stuff.",
+          "start": 16.693,
+          "end": 17.784
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "It felt like the bank was doing you a favor.",
+      "start": 18.33,
+      "end": 21.16,
+      "words": [
+        {
+          "w": "It",
+          "start": 18.33,
+          "end": 18.516
+        },
+        {
+          "w": "felt",
+          "start": 18.574,
+          "end": 18.725
+        },
+        {
+          "w": "like",
+          "start": 18.76,
+          "end": 18.91
+        },
+        {
+          "w": "the",
+          "start": 18.934,
+          "end": 19.003
+        },
+        {
+          "w": "bank",
+          "start": 19.061,
+          "end": 19.259
+        },
+        {
+          "w": "was",
+          "start": 19.305,
+          "end": 19.398
+        },
+        {
+          "w": "doing",
+          "start": 19.445,
+          "end": 19.63
+        },
+        {
+          "w": "you",
+          "start": 19.677,
+          "end": 19.746
+        },
+        {
+          "w": "a",
+          "start": 19.804,
+          "end": 19.828
+        },
+        {
+          "w": "favor.",
+          "start": 19.886,
+          "end": 21.163
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. If you pay that four dollars back in three days, what interest rate is that fee?",
+      "start": 21.75,
+      "end": 26.9,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.75,
+          "end": 22.284
+        },
+        {
+          "w": "If",
+          "start": 22.667,
+          "end": 22.795
+        },
+        {
+          "w": "you",
+          "start": 22.83,
+          "end": 22.899
+        },
+        {
+          "w": "pay",
+          "start": 22.957,
+          "end": 23.074
+        },
+        {
+          "w": "that",
+          "start": 23.12,
+          "end": 23.248
+        },
+        {
+          "w": "four",
+          "start": 23.306,
+          "end": 23.491
+        },
+        {
+          "w": "dollars",
+          "start": 23.538,
+          "end": 23.84
+        },
+        {
+          "w": "back",
+          "start": 23.886,
+          "end": 24.084
+        },
+        {
+          "w": "in",
+          "start": 24.142,
+          "end": 24.2
+        },
+        {
+          "w": "three",
+          "start": 24.269,
+          "end": 24.467
+        },
+        {
+          "w": "days,",
+          "start": 24.502,
+          "end": 24.931
+        },
+        {
+          "w": "what",
+          "start": 25.175,
+          "end": 25.337
+        },
+        {
+          "w": "interest",
+          "start": 25.384,
+          "end": 25.651
+        },
+        {
+          "w": "rate",
+          "start": 25.686,
+          "end": 25.86
+        },
+        {
+          "w": "is",
+          "start": 25.895,
+          "end": 25.964
+        },
+        {
+          "w": "that",
+          "start": 26.011,
+          "end": 26.15
+        },
+        {
+          "w": "fee?",
+          "start": 26.197,
+          "end": 26.905
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Thirty-five dollars to borrow four dollars for three days. As a yearly rate, that's over one hundred thousand percent.",
+      "start": 27.5,
+      "end": 35.11,
+      "words": [
+        {
+          "w": "Thirty-five",
+          "start": 27.5,
+          "end": 28.162
+        },
+        {
+          "w": "dollars",
+          "start": 28.197,
+          "end": 28.522
+        },
+        {
+          "w": "to",
+          "start": 28.557,
+          "end": 28.615
+        },
+        {
+          "w": "borrow",
+          "start": 28.673,
+          "end": 28.928
+        },
+        {
+          "w": "four",
+          "start": 29.044,
+          "end": 29.241
+        },
+        {
+          "w": "dollars",
+          "start": 29.288,
+          "end": 29.59
+        },
+        {
+          "w": "for",
+          "start": 29.648,
+          "end": 29.764
+        },
+        {
+          "w": "three",
+          "start": 29.845,
+          "end": 30.135
+        },
+        {
+          "w": "days.",
+          "start": 30.182,
+          "end": 30.716
+        },
+        {
+          "w": "As",
+          "start": 31.413,
+          "end": 31.587
+        },
+        {
+          "w": "a",
+          "start": 31.633,
+          "end": 31.668
+        },
+        {
+          "w": "yearly",
+          "start": 31.726,
+          "end": 31.993
+        },
+        {
+          "w": "rate,",
+          "start": 32.051,
+          "end": 32.283
+        },
+        {
+          "w": "that's",
+          "start": 32.527,
+          "end": 32.759
+        },
+        {
+          "w": "over",
+          "start": 32.794,
+          "end": 32.992
+        },
+        {
+          "w": "one",
+          "start": 33.073,
+          "end": 33.247
+        },
+        {
+          "w": "hundred",
+          "start": 33.282,
+          "end": 33.537
+        },
+        {
+          "w": "thousand",
+          "start": 33.584,
+          "end": 33.909
+        },
+        {
+          "w": "percent.",
+          "start": 33.955,
+          "end": 35.116
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "A credit card, for comparison, might charge around twenty percent.",
+      "start": 35.65,
+      "end": 39.82,
+      "words": [
+        {
+          "w": "A",
+          "start": 35.65,
+          "end": 35.743
+        },
+        {
+          "w": "credit",
+          "start": 35.824,
+          "end": 36.068
+        },
+        {
+          "w": "card,",
+          "start": 36.103,
+          "end": 36.358
+        },
+        {
+          "w": "for",
+          "start": 36.428,
+          "end": 36.556
+        },
+        {
+          "w": "comparison,",
+          "start": 36.602,
+          "end": 37.345
+        },
+        {
+          "w": "might",
+          "start": 37.519,
+          "end": 37.717
+        },
+        {
+          "w": "charge",
+          "start": 37.763,
+          "end": 38.042
+        },
+        {
+          "w": "around",
+          "start": 38.065,
+          "end": 38.274
+        },
+        {
+          "w": "twenty",
+          "start": 38.32,
+          "end": 38.564
+        },
+        {
+          "w": "percent.",
+          "start": 38.622,
+          "end": 39.83
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Here's the fine print. For everyday debit card purchases, overdraft coverage is opt-in. If you opted in, you can opt out. The card just gets declined, and that's usually free.",
+      "start": 40.41,
+      "end": 52.57,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 40.41,
+          "end": 40.689
+        },
+        {
+          "w": "the",
+          "start": 40.723,
+          "end": 40.793
+        },
+        {
+          "w": "fine",
+          "start": 40.828,
+          "end": 41.049
+        },
+        {
+          "w": "print.",
+          "start": 41.095,
+          "end": 41.49
+        },
+        {
+          "w": "For",
+          "start": 42.186,
+          "end": 42.337
+        },
+        {
+          "w": "everyday",
+          "start": 42.419,
+          "end": 42.755
+        },
+        {
+          "w": "debit",
+          "start": 42.813,
+          "end": 43.057
+        },
+        {
+          "w": "card",
+          "start": 43.092,
+          "end": 43.289
+        },
+        {
+          "w": "purchases,",
+          "start": 43.336,
+          "end": 44.032
+        },
+        {
+          "w": "overdraft",
+          "start": 44.206,
+          "end": 44.752
+        },
+        {
+          "w": "coverage",
+          "start": 44.799,
+          "end": 45.193
+        },
+        {
+          "w": "is",
+          "start": 45.217,
+          "end": 45.286
+        },
+        {
+          "w": "opt-in.",
+          "start": 45.356,
+          "end": 45.96
+        },
+        {
+          "w": "If",
+          "start": 46.238,
+          "end": 46.389
+        },
+        {
+          "w": "you",
+          "start": 46.436,
+          "end": 46.528
+        },
+        {
+          "w": "opted",
+          "start": 46.645,
+          "end": 46.993
+        },
+        {
+          "w": "in,",
+          "start": 47.063,
+          "end": 47.341
+        },
+        {
+          "w": "you",
+          "start": 47.515,
+          "end": 47.62
+        },
+        {
+          "w": "can",
+          "start": 47.678,
+          "end": 47.782
+        },
+        {
+          "w": "opt",
+          "start": 47.829,
+          "end": 48.026
+        },
+        {
+          "w": "out.",
+          "start": 48.073,
+          "end": 48.398
+        },
+        {
+          "w": "The",
+          "start": 48.676,
+          "end": 48.792
+        },
+        {
+          "w": "card",
+          "start": 48.85,
+          "end": 49.083
+        },
+        {
+          "w": "just",
+          "start": 49.141,
+          "end": 49.326
+        },
+        {
+          "w": "gets",
+          "start": 49.361,
+          "end": 49.535
+        },
+        {
+          "w": "declined,",
+          "start": 49.582,
+          "end": 50.186
+        },
+        {
+          "w": "and",
+          "start": 50.209,
+          "end": 50.36
+        },
+        {
+          "w": "that's",
+          "start": 50.406,
+          "end": 50.615
+        },
+        {
+          "w": "usually",
+          "start": 50.696,
+          "end": 51.056
+        },
+        {
+          "w": "free.",
+          "start": 51.126,
+          "end": 52.577
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Add a low-balance alert, or link a savings account.",
+      "start": 53.11,
+      "end": 56.63,
+      "words": [
+        {
+          "w": "Add",
+          "start": 53.11,
+          "end": 53.365
+        },
+        {
+          "w": "a",
+          "start": 53.4,
+          "end": 53.423
+        },
+        {
+          "w": "low-balance",
+          "start": 53.482,
+          "end": 54.062
+        },
+        {
+          "w": "alert,",
+          "start": 54.097,
+          "end": 54.584
+        },
+        {
+          "w": "or",
+          "start": 54.828,
+          "end": 55.072
+        },
+        {
+          "w": "link",
+          "start": 55.165,
+          "end": 55.362
+        },
+        {
+          "w": "a",
+          "start": 55.409,
+          "end": 55.432
+        },
+        {
+          "w": "savings",
+          "start": 55.49,
+          "end": 55.85
+        },
+        {
+          "w": "account.",
+          "start": 55.873,
+          "end": 56.639
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "A four-dollar coffee. A thirty-five dollar fee.",
+      "start": 57.23,
+      "end": 60.19,
+      "words": [
+        {
+          "w": "A",
+          "start": 57.23,
+          "end": 57.323
+        },
+        {
+          "w": "four-dollar",
+          "start": 57.416,
+          "end": 57.892
+        },
+        {
+          "w": "coffee.",
+          "start": 57.95,
+          "end": 58.437
+        },
+        {
+          "w": "A",
+          "start": 58.681,
+          "end": 58.774
+        },
+        {
+          "w": "thirty-five",
+          "start": 58.867,
+          "end": 59.389
+        },
+        {
+          "w": "dollar",
+          "start": 59.424,
+          "end": 59.656
+        },
+        {
+          "w": "fee.",
+          "start": 59.726,
+          "end": 60.202
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

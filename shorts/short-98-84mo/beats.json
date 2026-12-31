@@ -1,0 +1,927 @@
+{
+  "id": "short-98-84mo",
+  "title": "The Fine Print #79: the 84-month car loan",
+  "composition": "Short98Long",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.3
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "84mo": "$35,000 @ 9% x 84 = $563.12/mo, interest $12,302",
+    "60mo": "@ 9% x 60 = $726.54/mo, interest $8,593",
+    "difference": "~$3,709"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "start": 0.4,
+      "end": 8.97,
+      "text": "The dealer asks what monthly payment you want. You say under six hundred. He comes back smiling. Five sixty three. Eighty four months.",
+      "words": [
+        {
+          "w": "The",
+          "start": 0.4,
+          "end": 0.539
+        },
+        {
+          "w": "dealer",
+          "start": 0.597,
+          "end": 0.864
+        },
+        {
+          "w": "asks",
+          "start": 0.934,
+          "end": 1.189
+        },
+        {
+          "w": "what",
+          "start": 1.224,
+          "end": 1.352
+        },
+        {
+          "w": "monthly",
+          "start": 1.422,
+          "end": 1.724
+        },
+        {
+          "w": "payment",
+          "start": 1.782,
+          "end": 2.06
+        },
+        {
+          "w": "you",
+          "start": 2.095,
+          "end": 2.176
+        },
+        {
+          "w": "want.",
+          "start": 2.246,
+          "end": 2.618
+        },
+        {
+          "w": "You",
+          "start": 3.001,
+          "end": 3.117
+        },
+        {
+          "w": "say",
+          "start": 3.175,
+          "end": 3.337
+        },
+        {
+          "w": "under",
+          "start": 3.395,
+          "end": 3.57
+        },
+        {
+          "w": "six",
+          "start": 3.639,
+          "end": 3.837
+        },
+        {
+          "w": "hundred.",
+          "start": 3.895,
+          "end": 4.359
+        },
+        {
+          "w": "He",
+          "start": 4.533,
+          "end": 4.638
+        },
+        {
+          "w": "comes",
+          "start": 4.696,
+          "end": 4.881
+        },
+        {
+          "w": "back",
+          "start": 4.928,
+          "end": 5.09
+        },
+        {
+          "w": "smiling.",
+          "start": 5.148,
+          "end": 5.683
+        },
+        {
+          "w": "Five",
+          "start": 6.379,
+          "end": 6.669
+        },
+        {
+          "w": "sixty",
+          "start": 6.704,
+          "end": 7.006
+        },
+        {
+          "w": "three.",
+          "start": 7.053,
+          "end": 7.47
+        },
+        {
+          "w": "Eighty",
+          "start": 7.796,
+          "end": 8.028
+        },
+        {
+          "w": "four",
+          "start": 8.074,
+          "end": 8.248
+        },
+        {
+          "w": "months.",
+          "start": 8.295,
+          "end": 8.991
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "start": 9.32,
+      "end": 15.49,
+      "text": "Seven years. Same car, same price, just stretched out. That's how the payment got small.",
+      "words": [
+        {
+          "w": "Seven",
+          "start": 9.32,
+          "end": 9.633
+        },
+        {
+          "w": "years.",
+          "start": 9.68,
+          "end": 10.098
+        },
+        {
+          "w": "Same",
+          "start": 10.539,
+          "end": 10.829
+        },
+        {
+          "w": "car,",
+          "start": 10.887,
+          "end": 11.247
+        },
+        {
+          "w": "same",
+          "start": 11.363,
+          "end": 11.607
+        },
+        {
+          "w": "price,",
+          "start": 11.642,
+          "end": 12.014
+        },
+        {
+          "w": "just",
+          "start": 12.095,
+          "end": 12.281
+        },
+        {
+          "w": "stretched",
+          "start": 12.315,
+          "end": 12.652
+        },
+        {
+          "w": "out.",
+          "start": 12.699,
+          "end": 12.977
+        },
+        {
+          "w": "That's",
+          "start": 13.581,
+          "end": 13.825
+        },
+        {
+          "w": "how",
+          "start": 13.848,
+          "end": 13.929
+        },
+        {
+          "w": "the",
+          "start": 13.964,
+          "end": 14.034
+        },
+        {
+          "w": "payment",
+          "start": 14.068,
+          "end": 14.359
+        },
+        {
+          "w": "got",
+          "start": 14.394,
+          "end": 14.533
+        },
+        {
+          "w": "small.",
+          "start": 14.579,
+          "end": 15.497
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "start": 15.91,
+      "end": 21.94,
+      "text": "On thirty five thousand at nine percent, seven years of interest is about twelve thousand three hundred.",
+      "words": [
+        {
+          "w": "On",
+          "start": 15.91,
+          "end": 16.107
+        },
+        {
+          "w": "thirty",
+          "start": 16.177,
+          "end": 16.432
+        },
+        {
+          "w": "five",
+          "start": 16.49,
+          "end": 16.711
+        },
+        {
+          "w": "thousand",
+          "start": 16.746,
+          "end": 17.117
+        },
+        {
+          "w": "at",
+          "start": 17.175,
+          "end": 17.257
+        },
+        {
+          "w": "nine",
+          "start": 17.338,
+          "end": 17.535
+        },
+        {
+          "w": "percent,",
+          "start": 17.582,
+          "end": 18.104
+        },
+        {
+          "w": "seven",
+          "start": 18.348,
+          "end": 18.627
+        },
+        {
+          "w": "years",
+          "start": 18.673,
+          "end": 18.859
+        },
+        {
+          "w": "of",
+          "start": 18.894,
+          "end": 18.963
+        },
+        {
+          "w": "interest",
+          "start": 19.033,
+          "end": 19.335
+        },
+        {
+          "w": "is",
+          "start": 19.381,
+          "end": 19.451
+        },
+        {
+          "w": "about",
+          "start": 19.486,
+          "end": 19.683
+        },
+        {
+          "w": "twelve",
+          "start": 19.718,
+          "end": 20.055
+        },
+        {
+          "w": "thousand",
+          "start": 20.09,
+          "end": 20.438
+        },
+        {
+          "w": "three",
+          "start": 20.508,
+          "end": 20.74
+        },
+        {
+          "w": "hundred.",
+          "start": 20.786,
+          "end": 21.947
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "start": 22.36,
+      "end": 28.77,
+      "text": "The same loan over five years is seven twenty seven a month. Interest, about eighty six hundred.",
+      "words": [
+        {
+          "w": "The",
+          "start": 22.36,
+          "end": 22.534
+        },
+        {
+          "w": "same",
+          "start": 22.592,
+          "end": 22.836
+        },
+        {
+          "w": "loan",
+          "start": 22.882,
+          "end": 23.068
+        },
+        {
+          "w": "over",
+          "start": 23.115,
+          "end": 23.266
+        },
+        {
+          "w": "five",
+          "start": 23.324,
+          "end": 23.579
+        },
+        {
+          "w": "years",
+          "start": 23.614,
+          "end": 23.823
+        },
+        {
+          "w": "is",
+          "start": 23.881,
+          "end": 23.962
+        },
+        {
+          "w": "seven",
+          "start": 24.009,
+          "end": 24.276
+        },
+        {
+          "w": "twenty",
+          "start": 24.31,
+          "end": 24.554
+        },
+        {
+          "w": "seven",
+          "start": 24.612,
+          "end": 24.868
+        },
+        {
+          "w": "a",
+          "start": 24.903,
+          "end": 24.926
+        },
+        {
+          "w": "month.",
+          "start": 24.972,
+          "end": 25.39
+        },
+        {
+          "w": "Interest,",
+          "start": 25.994,
+          "end": 26.586
+        },
+        {
+          "w": "about",
+          "start": 26.679,
+          "end": 26.946
+        },
+        {
+          "w": "eighty",
+          "start": 27.062,
+          "end": 27.317
+        },
+        {
+          "w": "six",
+          "start": 27.376,
+          "end": 27.573
+        },
+        {
+          "w": "hundred.",
+          "start": 27.619,
+          "end": 28.769
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "start": 29.18,
+      "end": 36.7,
+      "text": "Five sixty three for seven years, versus seven twenty seven for five. What does the long loan cost you?",
+      "words": [
+        {
+          "w": "Five",
+          "start": 29.18,
+          "end": 29.528
+        },
+        {
+          "w": "sixty",
+          "start": 29.563,
+          "end": 29.877
+        },
+        {
+          "w": "three",
+          "start": 29.935,
+          "end": 30.329
+        },
+        {
+          "w": "for",
+          "start": 30.399,
+          "end": 30.55
+        },
+        {
+          "w": "seven",
+          "start": 30.608,
+          "end": 30.863
+        },
+        {
+          "w": "years,",
+          "start": 30.91,
+          "end": 31.374
+        },
+        {
+          "w": "versus",
+          "start": 31.653,
+          "end": 31.966
+        },
+        {
+          "w": "seven",
+          "start": 32.001,
+          "end": 32.257
+        },
+        {
+          "w": "twenty",
+          "start": 32.291,
+          "end": 32.5
+        },
+        {
+          "w": "seven",
+          "start": 32.547,
+          "end": 32.779
+        },
+        {
+          "w": "for",
+          "start": 32.826,
+          "end": 32.918
+        },
+        {
+          "w": "five.",
+          "start": 32.976,
+          "end": 33.418
+        },
+        {
+          "w": "What",
+          "start": 34.23,
+          "end": 34.404
+        },
+        {
+          "w": "does",
+          "start": 34.439,
+          "end": 34.579
+        },
+        {
+          "w": "the",
+          "start": 34.613,
+          "end": 34.683
+        },
+        {
+          "w": "long",
+          "start": 34.753,
+          "end": 34.985
+        },
+        {
+          "w": "loan",
+          "start": 35.043,
+          "end": 35.217
+        },
+        {
+          "w": "cost",
+          "start": 35.298,
+          "end": 35.612
+        },
+        {
+          "w": "you?",
+          "start": 35.67,
+          "end": 36.703
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "start": 37.06,
+      "end": 41.18,
+      "text": "About thirty seven hundred dollars more. Plus two extra years of payments.",
+      "words": [
+        {
+          "w": "About",
+          "start": 37.06,
+          "end": 37.327
+        },
+        {
+          "w": "thirty",
+          "start": 37.385,
+          "end": 37.629
+        },
+        {
+          "w": "seven",
+          "start": 37.687,
+          "end": 37.931
+        },
+        {
+          "w": "hundred",
+          "start": 37.977,
+          "end": 38.186
+        },
+        {
+          "w": "dollars",
+          "start": 38.221,
+          "end": 38.511
+        },
+        {
+          "w": "more.",
+          "start": 38.581,
+          "end": 38.941
+        },
+        {
+          "w": "Plus",
+          "start": 39.266,
+          "end": 39.556
+        },
+        {
+          "w": "two",
+          "start": 39.603,
+          "end": 39.754
+        },
+        {
+          "w": "extra",
+          "start": 39.835,
+          "end": 40.09
+        },
+        {
+          "w": "years",
+          "start": 40.137,
+          "end": 40.322
+        },
+        {
+          "w": "of",
+          "start": 40.357,
+          "end": 40.404
+        },
+        {
+          "w": "payments.",
+          "start": 40.473,
+          "end": 41.193
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "start": 41.67,
+      "end": 44.17,
+      "text": "Same car. Same price. Same rate.",
+      "words": [
+        {
+          "w": "Same",
+          "start": 41.67,
+          "end": 41.983
+        },
+        {
+          "w": "car.",
+          "start": 42.03,
+          "end": 42.378
+        },
+        {
+          "w": "Same",
+          "start": 42.448,
+          "end": 42.727
+        },
+        {
+          "w": "price.",
+          "start": 42.761,
+          "end": 43.144
+        },
+        {
+          "w": "Same",
+          "start": 43.214,
+          "end": 43.493
+        },
+        {
+          "w": "rate.",
+          "start": 43.539,
+          "end": 44.178
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "start": 44.68,
+      "end": 54.83,
+      "text": "Here's the fine print. Longer loans often carry higher rates, so the real gap can be bigger. And for years, you can owe more than the car is worth.",
+      "words": [
+        {
+          "w": "Here's",
+          "start": 44.68,
+          "end": 45.005
+        },
+        {
+          "w": "the",
+          "start": 45.04,
+          "end": 45.11
+        },
+        {
+          "w": "fine",
+          "start": 45.168,
+          "end": 45.435
+        },
+        {
+          "w": "print.",
+          "start": 45.469,
+          "end": 45.887
+        },
+        {
+          "w": "Longer",
+          "start": 46.584,
+          "end": 46.874
+        },
+        {
+          "w": "loans",
+          "start": 46.932,
+          "end": 47.188
+        },
+        {
+          "w": "often",
+          "start": 47.269,
+          "end": 47.536
+        },
+        {
+          "w": "carry",
+          "start": 47.594,
+          "end": 47.838
+        },
+        {
+          "w": "higher",
+          "start": 47.919,
+          "end": 48.186
+        },
+        {
+          "w": "rates,",
+          "start": 48.256,
+          "end": 48.709
+        },
+        {
+          "w": "so",
+          "start": 48.86,
+          "end": 48.987
+        },
+        {
+          "w": "the",
+          "start": 49.034,
+          "end": 49.103
+        },
+        {
+          "w": "real",
+          "start": 49.15,
+          "end": 49.312
+        },
+        {
+          "w": "gap",
+          "start": 49.37,
+          "end": 49.614
+        },
+        {
+          "w": "can",
+          "start": 49.672,
+          "end": 49.765
+        },
+        {
+          "w": "be",
+          "start": 49.812,
+          "end": 49.893
+        },
+        {
+          "w": "bigger.",
+          "start": 49.939,
+          "end": 50.404
+        },
+        {
+          "w": "And",
+          "start": 51.1,
+          "end": 51.251
+        },
+        {
+          "w": "for",
+          "start": 51.321,
+          "end": 51.46
+        },
+        {
+          "w": "years,",
+          "start": 51.53,
+          "end": 52.041
+        },
+        {
+          "w": "you",
+          "start": 52.25,
+          "end": 52.354
+        },
+        {
+          "w": "can",
+          "start": 52.412,
+          "end": 52.528
+        },
+        {
+          "w": "owe",
+          "start": 52.598,
+          "end": 52.749
+        },
+        {
+          "w": "more",
+          "start": 52.795,
+          "end": 52.958
+        },
+        {
+          "w": "than",
+          "start": 52.993,
+          "end": 53.109
+        },
+        {
+          "w": "the",
+          "start": 53.132,
+          "end": 53.202
+        },
+        {
+          "w": "car",
+          "start": 53.237,
+          "end": 53.399
+        },
+        {
+          "w": "is",
+          "start": 53.446,
+          "end": 53.515
+        },
+        {
+          "w": "worth.",
+          "start": 53.573,
+          "end": 54.85
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "start": 55.14,
+      "end": 60.52,
+      "text": "So negotiate the price, not the payment. Then pick the shortest term you can actually afford.",
+      "words": [
+        {
+          "w": "So",
+          "start": 55.14,
+          "end": 55.326
+        },
+        {
+          "w": "negotiate",
+          "start": 55.384,
+          "end": 55.918
+        },
+        {
+          "w": "the",
+          "start": 55.941,
+          "end": 56.011
+        },
+        {
+          "w": "price,",
+          "start": 56.046,
+          "end": 56.498
+        },
+        {
+          "w": "not",
+          "start": 56.673,
+          "end": 56.858
+        },
+        {
+          "w": "the",
+          "start": 56.893,
+          "end": 56.963
+        },
+        {
+          "w": "payment.",
+          "start": 56.998,
+          "end": 57.462
+        },
+        {
+          "w": "Then",
+          "start": 57.741,
+          "end": 57.926
+        },
+        {
+          "w": "pick",
+          "start": 57.996,
+          "end": 58.159
+        },
+        {
+          "w": "the",
+          "start": 58.205,
+          "end": 58.275
+        },
+        {
+          "w": "shortest",
+          "start": 58.356,
+          "end": 58.762
+        },
+        {
+          "w": "term",
+          "start": 58.797,
+          "end": 58.983
+        },
+        {
+          "w": "you",
+          "start": 59.018,
+          "end": 59.087
+        },
+        {
+          "w": "can",
+          "start": 59.134,
+          "end": 59.238
+        },
+        {
+          "w": "actually",
+          "start": 59.285,
+          "end": 59.61
+        },
+        {
+          "w": "afford.",
+          "start": 59.656,
+          "end": 60.527
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "start": 60.97,
+      "end": 63.94,
+      "text": "Because the next dealer will ask what monthly payment you want.",
+      "words": [
+        {
+          "w": "Because",
+          "start": 60.97,
+          "end": 61.26
+        },
+        {
+          "w": "the",
+          "start": 61.283,
+          "end": 61.353
+        },
+        {
+          "w": "next",
+          "start": 61.388,
+          "end": 61.562
+        },
+        {
+          "w": "dealer",
+          "start": 61.609,
+          "end": 61.829
+        },
+        {
+          "w": "will",
+          "start": 61.864,
+          "end": 62.003
+        },
+        {
+          "w": "ask",
+          "start": 62.061,
+          "end": 62.259
+        },
+        {
+          "w": "what",
+          "start": 62.317,
+          "end": 62.444
+        },
+        {
+          "w": "monthly",
+          "start": 62.514,
+          "end": 62.804
+        },
+        {
+          "w": "payment",
+          "start": 62.862,
+          "end": 63.153
+        },
+        {
+          "w": "you",
+          "start": 63.188,
+          "end": 63.269
+        },
+        {
+          "w": "want.",
+          "start": 63.338,
+          "end": 63.942
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

@@ -1,0 +1,188 @@
+{
+ "master": "remotion/out/Tale33OwlCreek-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Tale33OwlCreek-voiced.mp4",
+  "out": "tales/tale-33-owl-creek/output/tale-33-sfx.mp4",
+  "end_s": 64.5,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.3,
+   "sfx_id": "wind-soft",
+   "gain_db": -12,
+   "cue": "dawn"
+  },
+  {
+   "at_s": 2.6,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "noose"
+  },
+  {
+   "at_s": 4.4,
+   "sfx_id": "knock-solid",
+   "gain_db": -6,
+   "cue": "plank tips"
+  },
+  {
+   "at_s": 5.6,
+   "sfx_id": "trap-snap",
+   "gain_db": -5,
+   "cue": "rope snaps"
+  },
+  {
+   "at_s": 7.0,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -8,
+   "cue": "scout"
+  },
+  {
+   "at_s": 13.15,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "trap"
+  },
+  {
+   "at_s": 14.7,
+   "sfx_id": "whoosh-wind",
+   "gain_db": -6,
+   "cue": "river"
+  },
+  {
+   "at_s": 15.2,
+   "sfx_id": "stream-soft",
+   "gain_db": -10,
+   "cue": "water"
+  },
+  {
+   "at_s": 17.2,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "bullet"
+  },
+  {
+   "at_s": 17.45,
+   "sfx_id": "glitch-zap",
+   "gain_db": -14,
+   "cue": "bullet"
+  },
+  {
+   "at_s": 17.7,
+   "sfx_id": "glitch-zap",
+   "gain_db": -14,
+   "cue": "bullet"
+  },
+  {
+   "at_s": 18.2,
+   "sfx_id": "glitch-zap",
+   "gain_db": -14,
+   "cue": "bullet"
+  },
+  {
+   "at_s": 20.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -10,
+   "cue": "pause"
+  },
+  {
+   "at_s": 22.5,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 25.85,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -8,
+   "cue": "forest"
+  },
+  {
+   "at_s": 26.5,
+   "sfx_id": "owl-hoot",
+   "gain_db": -12,
+   "cue": "forest"
+  },
+  {
+   "at_s": 28.5,
+   "sfx_id": "wind-soft",
+   "gain_db": -12,
+   "cue": "forest"
+  },
+  {
+   "at_s": 31.1,
+   "sfx_id": "riser-soft",
+   "gain_db": -10,
+   "cue": "wrong stars"
+  },
+  {
+   "at_s": 34.5,
+   "sfx_id": "impact-soft",
+   "gain_db": -8,
+   "cue": "neck"
+  },
+  {
+   "at_s": 35.5,
+   "sfx_id": "wind-soft",
+   "gain_db": -14,
+   "cue": "fill"
+  },
+  {
+   "at_s": 38.7,
+   "sfx_id": "warm-shimmer",
+   "gain_db": -9,
+   "cue": "dawn home"
+  },
+  {
+   "at_s": 41.0,
+   "sfx_id": "chime-magic",
+   "gain_db": -10,
+   "cue": "wife"
+  },
+  {
+   "at_s": 44.1,
+   "sfx_id": "riser-soft",
+   "gain_db": -10,
+   "cue": "reach"
+  },
+  {
+   "at_s": 47.2,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -3,
+   "cue": "blow"
+  },
+  {
+   "at_s": 48.2,
+   "sfx_id": "warm-shimmer",
+   "gain_db": -6,
+   "cue": "white light"
+  },
+  {
+   "at_s": 52.9,
+   "sfx_id": "wind-soft",
+   "gain_db": -10,
+   "cue": "truth"
+  },
+  {
+   "at_s": 54.7,
+   "sfx_id": "stamp-hit",
+   "gain_db": -9,
+   "cue": "rope never snapped"
+  },
+  {
+   "at_s": 58.9,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -8,
+   "cue": "loop"
+  },
+  {
+   "at_s": 61.8,
+   "sfx_id": "wind-soft",
+   "gain_db": -12,
+   "cue": "tail"
+  }
+ ]
+}

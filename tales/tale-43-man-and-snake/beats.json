@@ -1,0 +1,968 @@
+{
+  "id": "tale-43-man-and-snake",
+  "title": "The Man and the Snake (Bierce, 1890)",
+  "composition": "Tale43Snake",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 63.1
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "Ambrose Bierce, The Man and the Snake, 1890 — public domain. Brayton POV (told from beyond); the stuffed snake with shoe-button eyes is Bierce's own twist.",
+  "style": "lamplit guest bedroom, glowing eyes under the bed; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "There is a snake under my bed. Its eyes are fixed on mine. And I cannot look away.",
+      "start": 0.4,
+      "end": 6.34,
+      "words": [
+        {
+          "w": "There",
+          "start": 0.4,
+          "end": 0.644
+        },
+        {
+          "w": "is",
+          "start": 0.679,
+          "end": 0.76
+        },
+        {
+          "w": "a",
+          "start": 0.806,
+          "end": 0.841
+        },
+        {
+          "w": "snake",
+          "start": 0.888,
+          "end": 1.213
+        },
+        {
+          "w": "under",
+          "start": 1.259,
+          "end": 1.433
+        },
+        {
+          "w": "my",
+          "start": 1.48,
+          "end": 1.584
+        },
+        {
+          "w": "bed.",
+          "start": 1.654,
+          "end": 2.083
+        },
+        {
+          "w": "Its",
+          "start": 2.409,
+          "end": 2.594
+        },
+        {
+          "w": "eyes",
+          "start": 2.652,
+          "end": 2.908
+        },
+        {
+          "w": "are",
+          "start": 2.943,
+          "end": 3.035
+        },
+        {
+          "w": "fixed",
+          "start": 3.082,
+          "end": 3.349
+        },
+        {
+          "w": "on",
+          "start": 3.395,
+          "end": 3.477
+        },
+        {
+          "w": "mine.",
+          "start": 3.535,
+          "end": 4.046
+        },
+        {
+          "w": "And",
+          "start": 4.324,
+          "end": 4.463
+        },
+        {
+          "w": "I",
+          "start": 4.545,
+          "end": 4.568
+        },
+        {
+          "w": "cannot",
+          "start": 4.661,
+          "end": 4.928
+        },
+        {
+          "w": "look",
+          "start": 4.963,
+          "end": 5.114
+        },
+        {
+          "w": "away.",
+          "start": 5.16,
+          "end": 6.344
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "I'm a guest in Doctor Druring's house. He collects snakes. I'm told they're all locked in the far wing.",
+      "start": 6.98,
+      "end": 13.57,
+      "words": [
+        {
+          "w": "I'm",
+          "start": 6.98,
+          "end": 7.154
+        },
+        {
+          "w": "a",
+          "start": 7.201,
+          "end": 7.224
+        },
+        {
+          "w": "guest",
+          "start": 7.27,
+          "end": 7.549
+        },
+        {
+          "w": "in",
+          "start": 7.607,
+          "end": 7.677
+        },
+        {
+          "w": "Doctor",
+          "start": 7.746,
+          "end": 8.048
+        },
+        {
+          "w": "Druring's",
+          "start": 8.095,
+          "end": 8.547
+        },
+        {
+          "w": "house.",
+          "start": 8.582,
+          "end": 9.116
+        },
+        {
+          "w": "He",
+          "start": 9.557,
+          "end": 9.674
+        },
+        {
+          "w": "collects",
+          "start": 9.732,
+          "end": 10.08
+        },
+        {
+          "w": "snakes.",
+          "start": 10.115,
+          "end": 10.742
+        },
+        {
+          "w": "I'm",
+          "start": 10.858,
+          "end": 11.009
+        },
+        {
+          "w": "told",
+          "start": 11.055,
+          "end": 11.241
+        },
+        {
+          "w": "they're",
+          "start": 11.264,
+          "end": 11.45
+        },
+        {
+          "w": "all",
+          "start": 11.473,
+          "end": 11.601
+        },
+        {
+          "w": "locked",
+          "start": 11.67,
+          "end": 11.937
+        },
+        {
+          "w": "in",
+          "start": 11.972,
+          "end": 12.042
+        },
+        {
+          "w": "the",
+          "start": 12.077,
+          "end": 12.146
+        },
+        {
+          "w": "far",
+          "start": 12.193,
+          "end": 12.413
+        },
+        {
+          "w": "wing.",
+          "start": 12.483,
+          "end": 13.574
+        }
+      ]
+    },
+    {
+      "beat": "read",
+      "text": "Tonight I read an old book. It claimed a serpent's eyes can hold a man, like a magnet holds iron.",
+      "start": 14.22,
+      "end": 20.34,
+      "words": [
+        {
+          "w": "Tonight",
+          "start": 14.22,
+          "end": 14.626
+        },
+        {
+          "w": "I",
+          "start": 14.673,
+          "end": 14.696
+        },
+        {
+          "w": "read",
+          "start": 14.777,
+          "end": 14.928
+        },
+        {
+          "w": "an",
+          "start": 14.963,
+          "end": 15.021
+        },
+        {
+          "w": "old",
+          "start": 15.068,
+          "end": 15.218
+        },
+        {
+          "w": "book.",
+          "start": 15.277,
+          "end": 15.671
+        },
+        {
+          "w": "It",
+          "start": 15.915,
+          "end": 16.066
+        },
+        {
+          "w": "claimed",
+          "start": 16.112,
+          "end": 16.449
+        },
+        {
+          "w": "a",
+          "start": 16.484,
+          "end": 16.519
+        },
+        {
+          "w": "serpent's",
+          "start": 16.577,
+          "end": 17.006
+        },
+        {
+          "w": "eyes",
+          "start": 17.076,
+          "end": 17.39
+        },
+        {
+          "w": "can",
+          "start": 17.436,
+          "end": 17.564
+        },
+        {
+          "w": "hold",
+          "start": 17.622,
+          "end": 17.807
+        },
+        {
+          "w": "a",
+          "start": 17.854,
+          "end": 17.877
+        },
+        {
+          "w": "man,",
+          "start": 17.935,
+          "end": 18.318
+        },
+        {
+          "w": "like",
+          "start": 18.388,
+          "end": 18.562
+        },
+        {
+          "w": "a",
+          "start": 18.585,
+          "end": 18.62
+        },
+        {
+          "w": "magnet",
+          "start": 18.678,
+          "end": 19.038
+        },
+        {
+          "w": "holds",
+          "start": 19.085,
+          "end": 19.328
+        },
+        {
+          "w": "iron.",
+          "start": 19.398,
+          "end": 20.35
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. Two eyes glow under your bed in the dark. Do you call for help, or stay perfectly still?",
+      "start": 20.98,
+      "end": 27.43,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.98,
+          "end": 21.526
+        },
+        {
+          "w": "Two",
+          "start": 21.584,
+          "end": 21.793
+        },
+        {
+          "w": "eyes",
+          "start": 21.886,
+          "end": 22.187
+        },
+        {
+          "w": "glow",
+          "start": 22.245,
+          "end": 22.501
+        },
+        {
+          "w": "under",
+          "start": 22.571,
+          "end": 22.721
+        },
+        {
+          "w": "your",
+          "start": 22.756,
+          "end": 22.872
+        },
+        {
+          "w": "bed",
+          "start": 22.93,
+          "end": 23.128
+        },
+        {
+          "w": "in",
+          "start": 23.174,
+          "end": 23.244
+        },
+        {
+          "w": "the",
+          "start": 23.279,
+          "end": 23.348
+        },
+        {
+          "w": "dark.",
+          "start": 23.395,
+          "end": 23.929
+        },
+        {
+          "w": "Do",
+          "start": 24.312,
+          "end": 24.428
+        },
+        {
+          "w": "you",
+          "start": 24.498,
+          "end": 24.579
+        },
+        {
+          "w": "call",
+          "start": 24.637,
+          "end": 24.835
+        },
+        {
+          "w": "for",
+          "start": 24.881,
+          "end": 24.985
+        },
+        {
+          "w": "help,",
+          "start": 25.043,
+          "end": 25.403
+        },
+        {
+          "w": "or",
+          "start": 25.485,
+          "end": 25.624
+        },
+        {
+          "w": "stay",
+          "start": 25.682,
+          "end": 25.879
+        },
+        {
+          "w": "perfectly",
+          "start": 25.937,
+          "end": 26.355
+        },
+        {
+          "w": "still?",
+          "start": 26.413,
+          "end": 27.435
+        }
+      ]
+    },
+    {
+      "beat": "stare",
+      "text": "I laughed at the book. Then I saw them. Two points of light under the bed. A coil, thick as my wrist.",
+      "start": 28.09,
+      "end": 34.16,
+      "words": [
+        {
+          "w": "I",
+          "start": 28.09,
+          "end": 28.183
+        },
+        {
+          "w": "laughed",
+          "start": 28.276,
+          "end": 28.554
+        },
+        {
+          "w": "at",
+          "start": 28.578,
+          "end": 28.647
+        },
+        {
+          "w": "the",
+          "start": 28.682,
+          "end": 28.752
+        },
+        {
+          "w": "book.",
+          "start": 28.798,
+          "end": 29.135
+        },
+        {
+          "w": "Then",
+          "start": 29.216,
+          "end": 29.379
+        },
+        {
+          "w": "I",
+          "start": 29.425,
+          "end": 29.448
+        },
+        {
+          "w": "saw",
+          "start": 29.53,
+          "end": 29.715
+        },
+        {
+          "w": "them.",
+          "start": 29.773,
+          "end": 30.052
+        },
+        {
+          "w": "Two",
+          "start": 30.226,
+          "end": 30.412
+        },
+        {
+          "w": "points",
+          "start": 30.482,
+          "end": 30.737
+        },
+        {
+          "w": "of",
+          "start": 30.784,
+          "end": 30.842
+        },
+        {
+          "w": "light",
+          "start": 30.923,
+          "end": 31.132
+        },
+        {
+          "w": "under",
+          "start": 31.19,
+          "end": 31.387
+        },
+        {
+          "w": "the",
+          "start": 31.434,
+          "end": 31.503
+        },
+        {
+          "w": "bed.",
+          "start": 31.55,
+          "end": 31.968
+        },
+        {
+          "w": "A",
+          "start": 32.246,
+          "end": 32.339
+        },
+        {
+          "w": "coil,",
+          "start": 32.432,
+          "end": 32.897
+        },
+        {
+          "w": "thick",
+          "start": 32.966,
+          "end": 33.175
+        },
+        {
+          "w": "as",
+          "start": 33.21,
+          "end": 33.28
+        },
+        {
+          "w": "my",
+          "start": 33.349,
+          "end": 33.454
+        },
+        {
+          "w": "wrist.",
+          "start": 33.512,
+          "end": 34.174
+        }
+      ]
+    },
+    {
+      "beat": "pull",
+      "text": "I told myself to leave. Instead, I took a step toward it. Then another. The eyes grew larger.",
+      "start": 34.8,
+      "end": 41.48,
+      "words": [
+        {
+          "w": "I",
+          "start": 34.8,
+          "end": 34.881
+        },
+        {
+          "w": "told",
+          "start": 34.974,
+          "end": 35.183
+        },
+        {
+          "w": "myself",
+          "start": 35.241,
+          "end": 35.578
+        },
+        {
+          "w": "to",
+          "start": 35.624,
+          "end": 35.694
+        },
+        {
+          "w": "leave.",
+          "start": 35.775,
+          "end": 36.263
+        },
+        {
+          "w": "Instead,",
+          "start": 36.472,
+          "end": 36.959
+        },
+        {
+          "w": "I",
+          "start": 36.983,
+          "end": 37.006
+        },
+        {
+          "w": "took",
+          "start": 37.076,
+          "end": 37.238
+        },
+        {
+          "w": "a",
+          "start": 37.285,
+          "end": 37.308
+        },
+        {
+          "w": "step",
+          "start": 37.366,
+          "end": 37.621
+        },
+        {
+          "w": "toward",
+          "start": 37.679,
+          "end": 38.051
+        },
+        {
+          "w": "it.",
+          "start": 38.109,
+          "end": 38.376
+        },
+        {
+          "w": "Then",
+          "start": 38.62,
+          "end": 38.805
+        },
+        {
+          "w": "another.",
+          "start": 38.852,
+          "end": 39.363
+        },
+        {
+          "w": "The",
+          "start": 39.572,
+          "end": 39.699
+        },
+        {
+          "w": "eyes",
+          "start": 39.781,
+          "end": 40.106
+        },
+        {
+          "w": "grew",
+          "start": 40.152,
+          "end": 40.35
+        },
+        {
+          "w": "larger.",
+          "start": 40.408,
+          "end": 41.487
+        }
+      ]
+    },
+    {
+      "beat": "fall",
+      "text": "My body wasn't mine anymore. I sank to the floor, face to face with it. And I screamed.",
+      "start": 42.11,
+      "end": 47.54,
+      "words": [
+        {
+          "w": "My",
+          "start": 42.11,
+          "end": 42.319
+        },
+        {
+          "w": "body",
+          "start": 42.389,
+          "end": 42.621
+        },
+        {
+          "w": "wasn't",
+          "start": 42.679,
+          "end": 42.946
+        },
+        {
+          "w": "mine",
+          "start": 43.004,
+          "end": 43.259
+        },
+        {
+          "w": "anymore.",
+          "start": 43.294,
+          "end": 43.851
+        },
+        {
+          "w": "I",
+          "start": 44.026,
+          "end": 44.084
+        },
+        {
+          "w": "sank",
+          "start": 44.177,
+          "end": 44.409
+        },
+        {
+          "w": "to",
+          "start": 44.467,
+          "end": 44.525
+        },
+        {
+          "w": "the",
+          "start": 44.595,
+          "end": 44.664
+        },
+        {
+          "w": "floor,",
+          "start": 44.711,
+          "end": 45.036
+        },
+        {
+          "w": "face",
+          "start": 45.082,
+          "end": 45.326
+        },
+        {
+          "w": "to",
+          "start": 45.361,
+          "end": 45.419
+        },
+        {
+          "w": "face",
+          "start": 45.489,
+          "end": 45.721
+        },
+        {
+          "w": "with",
+          "start": 45.744,
+          "end": 45.883
+        },
+        {
+          "w": "it.",
+          "start": 45.93,
+          "end": 46.197
+        },
+        {
+          "w": "And",
+          "start": 46.371,
+          "end": 46.51
+        },
+        {
+          "w": "I",
+          "start": 46.58,
+          "end": 46.603
+        },
+        {
+          "w": "screamed.",
+          "start": 46.696,
+          "end": 47.543
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "They found me there in the morning. Dead of fright. And under the bed, they found the snake.",
+      "start": 48.17,
+      "end": 52.86,
+      "words": [
+        {
+          "w": "They",
+          "start": 48.17,
+          "end": 48.367
+        },
+        {
+          "w": "found",
+          "start": 48.425,
+          "end": 48.623
+        },
+        {
+          "w": "me",
+          "start": 48.681,
+          "end": 48.75
+        },
+        {
+          "w": "there",
+          "start": 48.797,
+          "end": 48.994
+        },
+        {
+          "w": "in",
+          "start": 49.041,
+          "end": 49.099
+        },
+        {
+          "w": "the",
+          "start": 49.134,
+          "end": 49.203
+        },
+        {
+          "w": "morning.",
+          "start": 49.238,
+          "end": 49.703
+        },
+        {
+          "w": "Dead",
+          "start": 49.877,
+          "end": 50.086
+        },
+        {
+          "w": "of",
+          "start": 50.132,
+          "end": 50.19
+        },
+        {
+          "w": "fright.",
+          "start": 50.248,
+          "end": 50.724
+        },
+        {
+          "w": "And",
+          "start": 50.898,
+          "end": 51.049
+        },
+        {
+          "w": "under",
+          "start": 51.107,
+          "end": 51.27
+        },
+        {
+          "w": "the",
+          "start": 51.316,
+          "end": 51.386
+        },
+        {
+          "w": "bed,",
+          "start": 51.432,
+          "end": 51.665
+        },
+        {
+          "w": "they",
+          "start": 51.688,
+          "end": 51.804
+        },
+        {
+          "w": "found",
+          "start": 51.862,
+          "end": 52.048
+        },
+        {
+          "w": "the",
+          "start": 52.094,
+          "end": 52.164
+        },
+        {
+          "w": "snake.",
+          "start": 52.21,
+          "end": 52.86
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "It was stuffed. Its eyes were two shoe buttons.",
+      "start": 53.5,
+      "end": 56.8,
+      "words": [
+        {
+          "w": "It",
+          "start": 53.5,
+          "end": 53.686
+        },
+        {
+          "w": "was",
+          "start": 53.732,
+          "end": 53.837
+        },
+        {
+          "w": "stuffed.",
+          "start": 53.895,
+          "end": 54.394
+        },
+        {
+          "w": "Its",
+          "start": 54.568,
+          "end": 54.765
+        },
+        {
+          "w": "eyes",
+          "start": 54.835,
+          "end": 55.125
+        },
+        {
+          "w": "were",
+          "start": 55.172,
+          "end": 55.288
+        },
+        {
+          "w": "two",
+          "start": 55.323,
+          "end": 55.485
+        },
+        {
+          "w": "shoe",
+          "start": 55.555,
+          "end": 55.776
+        },
+        {
+          "w": "buttons.",
+          "start": 55.799,
+          "end": 56.797
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "There is a snake under my bed. Its eyes are fixed on mine.",
+      "start": 57.44,
+      "end": 61.01,
+      "words": [
+        {
+          "w": "There",
+          "start": 57.44,
+          "end": 57.684
+        },
+        {
+          "w": "is",
+          "start": 57.719,
+          "end": 57.788
+        },
+        {
+          "w": "a",
+          "start": 57.835,
+          "end": 57.858
+        },
+        {
+          "w": "snake",
+          "start": 57.916,
+          "end": 58.229
+        },
+        {
+          "w": "under",
+          "start": 58.264,
+          "end": 58.438
+        },
+        {
+          "w": "my",
+          "start": 58.485,
+          "end": 58.578
+        },
+        {
+          "w": "bed.",
+          "start": 58.659,
+          "end": 59.042
+        },
+        {
+          "w": "Its",
+          "start": 59.158,
+          "end": 59.344
+        },
+        {
+          "w": "eyes",
+          "start": 59.402,
+          "end": 59.658
+        },
+        {
+          "w": "are",
+          "start": 59.692,
+          "end": 59.797
+        },
+        {
+          "w": "fixed",
+          "start": 59.832,
+          "end": 60.099
+        },
+        {
+          "w": "on",
+          "start": 60.145,
+          "end": 60.226
+        },
+        {
+          "w": "mine.",
+          "start": 60.296,
+          "end": 61.016
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

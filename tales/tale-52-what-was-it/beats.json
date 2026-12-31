@@ -1,0 +1,870 @@
+{
+  "id": "tale-52-what-was-it",
+  "title": "What Was It? (Fitz-James O'Brien)",
+  "composition": "Tale52WhatWasIt",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 61.8
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "Fitz-James O'Brien, 'What Was It? A Mystery' (1859), public domain. Narrator (Harry) POV, condensed.",
+  "style": "bright morning bedroom at frame 0 (lamp lit, empty bed dents); invisible creature, ropes, plaster cast; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "start": 0.4,
+      "end": 7.83,
+      "text": "Something dropped onto my chest in the dark. Hands closed around my throat. When I lit the lamp, there was nothing there.",
+      "words": [
+        {
+          "w": "Something",
+          "start": 0.4,
+          "end": 0.795
+        },
+        {
+          "w": "dropped",
+          "start": 0.853,
+          "end": 1.131
+        },
+        {
+          "w": "onto",
+          "start": 1.166,
+          "end": 1.317
+        },
+        {
+          "w": "my",
+          "start": 1.387,
+          "end": 1.468
+        },
+        {
+          "w": "chest",
+          "start": 1.549,
+          "end": 1.84
+        },
+        {
+          "w": "in",
+          "start": 1.898,
+          "end": 1.967
+        },
+        {
+          "w": "the",
+          "start": 2.002,
+          "end": 2.072
+        },
+        {
+          "w": "dark.",
+          "start": 2.107,
+          "end": 2.583
+        },
+        {
+          "w": "Hands",
+          "start": 2.734,
+          "end": 3.07
+        },
+        {
+          "w": "closed",
+          "start": 3.128,
+          "end": 3.5
+        },
+        {
+          "w": "around",
+          "start": 3.535,
+          "end": 3.767
+        },
+        {
+          "w": "my",
+          "start": 3.813,
+          "end": 3.906
+        },
+        {
+          "w": "throat.",
+          "start": 3.976,
+          "end": 4.51
+        },
+        {
+          "w": "When",
+          "start": 5.021,
+          "end": 5.195
+        },
+        {
+          "w": "I",
+          "start": 5.241,
+          "end": 5.265
+        },
+        {
+          "w": "lit",
+          "start": 5.346,
+          "end": 5.497
+        },
+        {
+          "w": "the",
+          "start": 5.543,
+          "end": 5.613
+        },
+        {
+          "w": "lamp,",
+          "start": 5.659,
+          "end": 6.066
+        },
+        {
+          "w": "there",
+          "start": 6.193,
+          "end": 6.333
+        },
+        {
+          "w": "was",
+          "start": 6.356,
+          "end": 6.437
+        },
+        {
+          "w": "nothing",
+          "start": 6.484,
+          "end": 6.727
+        },
+        {
+          "w": "there.",
+          "start": 6.774,
+          "end": 7.83
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "start": 8.47,
+      "end": 13.95,
+      "text": "We'd moved into the haunted house on Twenty Sixth Street. Nobody believed the stories.",
+      "words": [
+        {
+          "w": "We'd",
+          "start": 8.47,
+          "end": 8.749
+        },
+        {
+          "w": "moved",
+          "start": 8.807,
+          "end": 9.109
+        },
+        {
+          "w": "into",
+          "start": 9.143,
+          "end": 9.271
+        },
+        {
+          "w": "the",
+          "start": 9.329,
+          "end": 9.399
+        },
+        {
+          "w": "haunted",
+          "start": 9.468,
+          "end": 9.817
+        },
+        {
+          "w": "house",
+          "start": 9.875,
+          "end": 10.177
+        },
+        {
+          "w": "on",
+          "start": 10.211,
+          "end": 10.304
+        },
+        {
+          "w": "Twenty",
+          "start": 10.362,
+          "end": 10.664
+        },
+        {
+          "w": "Sixth",
+          "start": 10.734,
+          "end": 10.989
+        },
+        {
+          "w": "Street.",
+          "start": 11.036,
+          "end": 11.558
+        },
+        {
+          "w": "Nobody",
+          "start": 12.162,
+          "end": 12.51
+        },
+        {
+          "w": "believed",
+          "start": 12.568,
+          "end": 12.951
+        },
+        {
+          "w": "the",
+          "start": 12.986,
+          "end": 13.056
+        },
+        {
+          "w": "stories.",
+          "start": 13.102,
+          "end": 13.95
+        }
+      ]
+    },
+    {
+      "beat": "fight",
+      "start": 14.58,
+      "end": 20.89,
+      "text": "I fought it. Pinned it. Cold, damp skin. I turned up the gas. My hands held nothing.",
+      "words": [
+        {
+          "w": "I",
+          "start": 14.58,
+          "end": 14.684
+        },
+        {
+          "w": "fought",
+          "start": 14.801,
+          "end": 15.079
+        },
+        {
+          "w": "it.",
+          "start": 15.126,
+          "end": 15.369
+        },
+        {
+          "w": "Pinned",
+          "start": 15.486,
+          "end": 15.799
+        },
+        {
+          "w": "it.",
+          "start": 15.845,
+          "end": 16.066
+        },
+        {
+          "w": "Cold,",
+          "start": 16.194,
+          "end": 16.565
+        },
+        {
+          "w": "damp",
+          "start": 16.6,
+          "end": 16.879
+        },
+        {
+          "w": "skin.",
+          "start": 16.948,
+          "end": 17.436
+        },
+        {
+          "w": "I",
+          "start": 17.61,
+          "end": 17.657
+        },
+        {
+          "w": "turned",
+          "start": 17.75,
+          "end": 17.982
+        },
+        {
+          "w": "up",
+          "start": 18.005,
+          "end": 18.086
+        },
+        {
+          "w": "the",
+          "start": 18.133,
+          "end": 18.202
+        },
+        {
+          "w": "gas.",
+          "start": 18.249,
+          "end": 18.771
+        },
+        {
+          "w": "My",
+          "start": 19.212,
+          "end": 19.34
+        },
+        {
+          "w": "hands",
+          "start": 19.398,
+          "end": 19.642
+        },
+        {
+          "w": "held",
+          "start": 19.677,
+          "end": 19.863
+        },
+        {
+          "w": "nothing.",
+          "start": 19.921,
+          "end": 20.896
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "start": 21.53,
+      "end": 26.91,
+      "text": "Pause. You're holding something you can't see. It's breathing. Do you let go?",
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.53,
+          "end": 22.169
+        },
+        {
+          "w": "You're",
+          "start": 22.494,
+          "end": 22.726
+        },
+        {
+          "w": "holding",
+          "start": 22.761,
+          "end": 23.039
+        },
+        {
+          "w": "something",
+          "start": 23.086,
+          "end": 23.364
+        },
+        {
+          "w": "you",
+          "start": 23.411,
+          "end": 23.48
+        },
+        {
+          "w": "can't",
+          "start": 23.539,
+          "end": 23.771
+        },
+        {
+          "w": "see.",
+          "start": 23.829,
+          "end": 24.247
+        },
+        {
+          "w": "It's",
+          "start": 24.456,
+          "end": 24.653
+        },
+        {
+          "w": "breathing.",
+          "start": 24.7,
+          "end": 25.28
+        },
+        {
+          "w": "Do",
+          "start": 25.559,
+          "end": 25.686
+        },
+        {
+          "w": "you",
+          "start": 25.744,
+          "end": 25.826
+        },
+        {
+          "w": "let",
+          "start": 25.872,
+          "end": 26.0
+        },
+        {
+          "w": "go?",
+          "start": 26.058,
+          "end": 26.917
+        }
+      ]
+    },
+    {
+      "beat": "hammond",
+      "start": 27.56,
+      "end": 33.64,
+      "text": "I screamed for Hammond. He came running, laughing. Until he touched it. Then he went white.",
+      "words": [
+        {
+          "w": "I",
+          "start": 27.56,
+          "end": 27.618
+        },
+        {
+          "w": "screamed",
+          "start": 27.734,
+          "end": 28.129
+        },
+        {
+          "w": "for",
+          "start": 28.175,
+          "end": 28.268
+        },
+        {
+          "w": "Hammond.",
+          "start": 28.326,
+          "end": 28.814
+        },
+        {
+          "w": "He",
+          "start": 29.058,
+          "end": 29.174
+        },
+        {
+          "w": "came",
+          "start": 29.232,
+          "end": 29.418
+        },
+        {
+          "w": "running,",
+          "start": 29.464,
+          "end": 29.859
+        },
+        {
+          "w": "laughing.",
+          "start": 29.952,
+          "end": 30.555
+        },
+        {
+          "w": "Until",
+          "start": 30.73,
+          "end": 30.973
+        },
+        {
+          "w": "he",
+          "start": 31.02,
+          "end": 31.066
+        },
+        {
+          "w": "touched",
+          "start": 31.124,
+          "end": 31.438
+        },
+        {
+          "w": "it.",
+          "start": 31.484,
+          "end": 31.763
+        },
+        {
+          "w": "Then",
+          "start": 32.088,
+          "end": 32.262
+        },
+        {
+          "w": "he",
+          "start": 32.297,
+          "end": 32.343
+        },
+        {
+          "w": "went",
+          "start": 32.39,
+          "end": 32.541
+        },
+        {
+          "w": "white.",
+          "start": 32.599,
+          "end": 33.644
+        }
+      ]
+    },
+    {
+      "beat": "rope",
+      "start": 34.28,
+      "end": 41.2,
+      "text": "We tied it to the bed. The ropes sank into empty air. And all night, we could hear it panting.",
+      "words": [
+        {
+          "w": "We",
+          "start": 34.28,
+          "end": 34.466
+        },
+        {
+          "w": "tied",
+          "start": 34.524,
+          "end": 34.768
+        },
+        {
+          "w": "it",
+          "start": 34.802,
+          "end": 34.872
+        },
+        {
+          "w": "to",
+          "start": 34.907,
+          "end": 34.953
+        },
+        {
+          "w": "the",
+          "start": 35.011,
+          "end": 35.081
+        },
+        {
+          "w": "bed.",
+          "start": 35.128,
+          "end": 35.569
+        },
+        {
+          "w": "The",
+          "start": 35.778,
+          "end": 35.894
+        },
+        {
+          "w": "ropes",
+          "start": 35.963,
+          "end": 36.23
+        },
+        {
+          "w": "sank",
+          "start": 36.277,
+          "end": 36.556
+        },
+        {
+          "w": "into",
+          "start": 36.614,
+          "end": 36.753
+        },
+        {
+          "w": "empty",
+          "start": 36.834,
+          "end": 37.148
+        },
+        {
+          "w": "air.",
+          "start": 37.229,
+          "end": 37.751
+        },
+        {
+          "w": "And",
+          "start": 38.448,
+          "end": 38.622
+        },
+        {
+          "w": "all",
+          "start": 38.692,
+          "end": 38.854
+        },
+        {
+          "w": "night,",
+          "start": 38.924,
+          "end": 39.342
+        },
+        {
+          "w": "we",
+          "start": 39.377,
+          "end": 39.493
+        },
+        {
+          "w": "could",
+          "start": 39.528,
+          "end": 39.667
+        },
+        {
+          "w": "hear",
+          "start": 39.713,
+          "end": 39.853
+        },
+        {
+          "w": "it",
+          "start": 39.911,
+          "end": 39.969
+        },
+        {
+          "w": "panting.",
+          "start": 40.027,
+          "end": 41.2
+        }
+      ]
+    },
+    {
+      "beat": "cast",
+      "start": 41.83,
+      "end": 48.14,
+      "text": "A doctor put it to sleep, and we poured plaster over it. The mold showed a face. A hideous face.",
+      "words": [
+        {
+          "w": "A",
+          "start": 41.83,
+          "end": 41.934
+        },
+        {
+          "w": "doctor",
+          "start": 42.004,
+          "end": 42.329
+        },
+        {
+          "w": "put",
+          "start": 42.376,
+          "end": 42.515
+        },
+        {
+          "w": "it",
+          "start": 42.561,
+          "end": 42.631
+        },
+        {
+          "w": "to",
+          "start": 42.666,
+          "end": 42.724
+        },
+        {
+          "w": "sleep,",
+          "start": 42.782,
+          "end": 43.188
+        },
+        {
+          "w": "and",
+          "start": 43.27,
+          "end": 43.409
+        },
+        {
+          "w": "we",
+          "start": 43.455,
+          "end": 43.537
+        },
+        {
+          "w": "poured",
+          "start": 43.595,
+          "end": 43.862
+        },
+        {
+          "w": "plaster",
+          "start": 43.908,
+          "end": 44.326
+        },
+        {
+          "w": "over",
+          "start": 44.396,
+          "end": 44.628
+        },
+        {
+          "w": "it.",
+          "start": 44.686,
+          "end": 44.976
+        },
+        {
+          "w": "The",
+          "start": 45.359,
+          "end": 45.476
+        },
+        {
+          "w": "mold",
+          "start": 45.534,
+          "end": 45.824
+        },
+        {
+          "w": "showed",
+          "start": 45.882,
+          "end": 46.149
+        },
+        {
+          "w": "a",
+          "start": 46.184,
+          "end": 46.207
+        },
+        {
+          "w": "face.",
+          "start": 46.277,
+          "end": 46.776
+        },
+        {
+          "w": "A",
+          "start": 46.95,
+          "end": 47.031
+        },
+        {
+          "w": "hideous",
+          "start": 47.113,
+          "end": 47.461
+        },
+        {
+          "w": "face.",
+          "start": 47.519,
+          "end": 48.146
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "start": 48.77,
+      "end": 55.36,
+      "text": "It would not eat. After two weeks, it stopped moving. We buried a thing that no one had ever seen.",
+      "words": [
+        {
+          "w": "It",
+          "start": 48.77,
+          "end": 48.933
+        },
+        {
+          "w": "would",
+          "start": 48.956,
+          "end": 49.107
+        },
+        {
+          "w": "not",
+          "start": 49.142,
+          "end": 49.258
+        },
+        {
+          "w": "eat.",
+          "start": 49.316,
+          "end": 49.734
+        },
+        {
+          "w": "After",
+          "start": 50.244,
+          "end": 50.558
+        },
+        {
+          "w": "two",
+          "start": 50.616,
+          "end": 50.779
+        },
+        {
+          "w": "weeks,",
+          "start": 50.848,
+          "end": 51.208
+        },
+        {
+          "w": "it",
+          "start": 51.243,
+          "end": 51.382
+        },
+        {
+          "w": "stopped",
+          "start": 51.429,
+          "end": 51.742
+        },
+        {
+          "w": "moving.",
+          "start": 51.8,
+          "end": 52.311
+        },
+        {
+          "w": "We",
+          "start": 52.555,
+          "end": 52.706
+        },
+        {
+          "w": "buried",
+          "start": 52.764,
+          "end": 53.077
+        },
+        {
+          "w": "a",
+          "start": 53.112,
+          "end": 53.135
+        },
+        {
+          "w": "thing",
+          "start": 53.205,
+          "end": 53.402
+        },
+        {
+          "w": "that",
+          "start": 53.46,
+          "end": 53.588
+        },
+        {
+          "w": "no",
+          "start": 53.658,
+          "end": 53.762
+        },
+        {
+          "w": "one",
+          "start": 53.832,
+          "end": 53.948
+        },
+        {
+          "w": "had",
+          "start": 53.983,
+          "end": 54.064
+        },
+        {
+          "w": "ever",
+          "start": 54.111,
+          "end": 54.262
+        },
+        {
+          "w": "seen.",
+          "start": 54.32,
+          "end": 55.364
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "start": 56.01,
+      "end": 59.72,
+      "text": "But I'll never forget the night something dropped onto my chest in the dark.",
+      "words": [
+        {
+          "w": "But",
+          "start": 56.01,
+          "end": 56.161
+        },
+        {
+          "w": "I'll",
+          "start": 56.196,
+          "end": 56.312
+        },
+        {
+          "w": "never",
+          "start": 56.358,
+          "end": 56.532
+        },
+        {
+          "w": "forget",
+          "start": 56.59,
+          "end": 56.869
+        },
+        {
+          "w": "the",
+          "start": 56.916,
+          "end": 56.985
+        },
+        {
+          "w": "night",
+          "start": 57.055,
+          "end": 57.275
+        },
+        {
+          "w": "something",
+          "start": 57.334,
+          "end": 57.67
+        },
+        {
+          "w": "dropped",
+          "start": 57.728,
+          "end": 58.019
+        },
+        {
+          "w": "onto",
+          "start": 58.053,
+          "end": 58.204
+        },
+        {
+          "w": "my",
+          "start": 58.262,
+          "end": 58.355
+        },
+        {
+          "w": "chest",
+          "start": 58.425,
+          "end": 58.704
+        },
+        {
+          "w": "in",
+          "start": 58.75,
+          "end": 58.82
+        },
+        {
+          "w": "the",
+          "start": 58.854,
+          "end": 58.924
+        },
+        {
+          "w": "dark.",
+          "start": 58.971,
+          "end": 59.725
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

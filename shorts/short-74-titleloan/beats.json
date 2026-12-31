@@ -1,0 +1,871 @@
+{
+  "id": "short-74-titleloan",
+  "title": "Car title loan math",
+  "composition": "Short74TitleLoan",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 63.8
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "fee": "25% per month is typical (FTC consumer guidance) -> ~300% APR",
+    "rollover": "$250 x 12 = $3,000 in fees, principal still $1,000",
+    "repossession": "CFPB 2016: one in five single-payment auto title loan borrowers have their vehicle seized",
+    "PAL": "NCUA payday alternative loans: max 28% APR",
+    "caveat": "state laws vary; many states cap or prohibit"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You need a thousand dollars by Friday. A sign says: Cash for your car title. Thirty days later, you owe twelve hundred fifty.",
+      "start": 0.4,
+      "end": 8.71,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.551
+        },
+        {
+          "w": "need",
+          "start": 0.609,
+          "end": 0.748
+        },
+        {
+          "w": "a",
+          "start": 0.783,
+          "end": 0.806
+        },
+        {
+          "w": "thousand",
+          "start": 0.876,
+          "end": 1.248
+        },
+        {
+          "w": "dollars",
+          "start": 1.294,
+          "end": 1.573
+        },
+        {
+          "w": "by",
+          "start": 1.631,
+          "end": 1.747
+        },
+        {
+          "w": "Friday.",
+          "start": 1.816,
+          "end": 2.304
+        },
+        {
+          "w": "A",
+          "start": 2.583,
+          "end": 2.652
+        },
+        {
+          "w": "sign",
+          "start": 2.768,
+          "end": 3.059
+        },
+        {
+          "w": "says:",
+          "start": 3.128,
+          "end": 3.628
+        },
+        {
+          "w": "Cash",
+          "start": 3.906,
+          "end": 4.255
+        },
+        {
+          "w": "for",
+          "start": 4.301,
+          "end": 4.405
+        },
+        {
+          "w": "your",
+          "start": 4.452,
+          "end": 4.568
+        },
+        {
+          "w": "car",
+          "start": 4.638,
+          "end": 4.87
+        },
+        {
+          "w": "title.",
+          "start": 4.94,
+          "end": 5.369
+        },
+        {
+          "w": "Thirty",
+          "start": 5.752,
+          "end": 6.031
+        },
+        {
+          "w": "days",
+          "start": 6.077,
+          "end": 6.263
+        },
+        {
+          "w": "later,",
+          "start": 6.321,
+          "end": 6.681
+        },
+        {
+          "w": "you",
+          "start": 6.855,
+          "end": 6.96
+        },
+        {
+          "w": "owe",
+          "start": 7.053,
+          "end": 7.169
+        },
+        {
+          "w": "twelve",
+          "start": 7.203,
+          "end": 7.482
+        },
+        {
+          "w": "hundred",
+          "start": 7.517,
+          "end": 7.772
+        },
+        {
+          "w": "fifty.",
+          "start": 7.83,
+          "end": 8.713
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "That's a twenty-five percent fee, for one month. Can't pay it all? Pay the two-fifty, roll it over, and owe twelve-fifty again next month.",
+      "start": 9.31,
+      "end": 17.39,
+      "words": [
+        {
+          "w": "That's",
+          "start": 9.31,
+          "end": 9.554
+        },
+        {
+          "w": "a",
+          "start": 9.577,
+          "end": 9.6
+        },
+        {
+          "w": "twenty-five",
+          "start": 9.647,
+          "end": 10.111
+        },
+        {
+          "w": "percent",
+          "start": 10.146,
+          "end": 10.425
+        },
+        {
+          "w": "fee,",
+          "start": 10.483,
+          "end": 10.715
+        },
+        {
+          "w": "for",
+          "start": 10.75,
+          "end": 10.854
+        },
+        {
+          "w": "one",
+          "start": 10.924,
+          "end": 11.063
+        },
+        {
+          "w": "month.",
+          "start": 11.098,
+          "end": 11.458
+        },
+        {
+          "w": "Can't",
+          "start": 11.783,
+          "end": 12.027
+        },
+        {
+          "w": "pay",
+          "start": 12.073,
+          "end": 12.212
+        },
+        {
+          "w": "it",
+          "start": 12.247,
+          "end": 12.294
+        },
+        {
+          "w": "all?",
+          "start": 12.34,
+          "end": 12.665
+        },
+        {
+          "w": "Pay",
+          "start": 13.048,
+          "end": 13.246
+        },
+        {
+          "w": "the",
+          "start": 13.304,
+          "end": 13.373
+        },
+        {
+          "w": "two-fifty,",
+          "start": 13.408,
+          "end": 14.151
+        },
+        {
+          "w": "roll",
+          "start": 14.395,
+          "end": 14.593
+        },
+        {
+          "w": "it",
+          "start": 14.639,
+          "end": 14.697
+        },
+        {
+          "w": "over,",
+          "start": 14.743,
+          "end": 14.999
+        },
+        {
+          "w": "and",
+          "start": 15.022,
+          "end": 15.103
+        },
+        {
+          "w": "owe",
+          "start": 15.15,
+          "end": 15.301
+        },
+        {
+          "w": "twelve-fifty",
+          "start": 15.336,
+          "end": 15.939
+        },
+        {
+          "w": "again",
+          "start": 15.986,
+          "end": 16.195
+        },
+        {
+          "w": "next",
+          "start": 16.264,
+          "end": 16.462
+        },
+        {
+          "w": "month.",
+          "start": 16.508,
+          "end": 17.391
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "It felt like borrowing against something you already own.",
+      "start": 17.93,
+      "end": 20.76,
+      "words": [
+        {
+          "w": "It",
+          "start": 17.93,
+          "end": 18.093
+        },
+        {
+          "w": "felt",
+          "start": 18.151,
+          "end": 18.29
+        },
+        {
+          "w": "like",
+          "start": 18.325,
+          "end": 18.452
+        },
+        {
+          "w": "borrowing",
+          "start": 18.499,
+          "end": 18.905
+        },
+        {
+          "w": "against",
+          "start": 18.952,
+          "end": 19.184
+        },
+        {
+          "w": "something",
+          "start": 19.219,
+          "end": 19.486
+        },
+        {
+          "w": "you",
+          "start": 19.532,
+          "end": 19.613
+        },
+        {
+          "w": "already",
+          "start": 19.683,
+          "end": 19.939
+        },
+        {
+          "w": "own.",
+          "start": 20.008,
+          "end": 20.763
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. Roll it over for a year. How much have you paid?",
+      "start": 21.36,
+      "end": 27.48,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.36,
+          "end": 21.975
+        },
+        {
+          "w": "Roll",
+          "start": 23.09,
+          "end": 23.287
+        },
+        {
+          "w": "it",
+          "start": 23.334,
+          "end": 23.403
+        },
+        {
+          "w": "over",
+          "start": 23.438,
+          "end": 23.612
+        },
+        {
+          "w": "for",
+          "start": 23.67,
+          "end": 23.798
+        },
+        {
+          "w": "a",
+          "start": 23.856,
+          "end": 23.891
+        },
+        {
+          "w": "year.",
+          "start": 23.949,
+          "end": 24.367
+        },
+        {
+          "w": "How",
+          "start": 25.18,
+          "end": 25.319
+        },
+        {
+          "w": "much",
+          "start": 25.354,
+          "end": 25.505
+        },
+        {
+          "w": "have",
+          "start": 25.528,
+          "end": 25.632
+        },
+        {
+          "w": "you",
+          "start": 25.656,
+          "end": 25.725
+        },
+        {
+          "w": "paid?",
+          "start": 25.783,
+          "end": 27.49
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Three thousand dollars in fees. And you still owe the original thousand.",
+      "start": 28.07,
+      "end": 32.34,
+      "words": [
+        {
+          "w": "Three",
+          "start": 28.07,
+          "end": 28.36
+        },
+        {
+          "w": "thousand",
+          "start": 28.395,
+          "end": 28.709
+        },
+        {
+          "w": "dollars",
+          "start": 28.755,
+          "end": 29.045
+        },
+        {
+          "w": "in",
+          "start": 29.08,
+          "end": 29.138
+        },
+        {
+          "w": "fees.",
+          "start": 29.196,
+          "end": 29.719
+        },
+        {
+          "w": "And",
+          "start": 29.928,
+          "end": 30.079
+        },
+        {
+          "w": "you",
+          "start": 30.137,
+          "end": 30.206
+        },
+        {
+          "w": "still",
+          "start": 30.276,
+          "end": 30.485
+        },
+        {
+          "w": "owe",
+          "start": 30.555,
+          "end": 30.671
+        },
+        {
+          "w": "the",
+          "start": 30.705,
+          "end": 30.775
+        },
+        {
+          "w": "original",
+          "start": 30.822,
+          "end": 31.17
+        },
+        {
+          "w": "thousand.",
+          "start": 31.228,
+          "end": 32.342
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Twenty-five percent a month is about three hundred percent a year. And the CFPB found about one in five of these borrowers had their car taken.",
+      "start": 32.88,
+      "end": 41.37,
+      "words": [
+        {
+          "w": "Twenty-five",
+          "start": 32.88,
+          "end": 33.437
+        },
+        {
+          "w": "percent",
+          "start": 33.472,
+          "end": 33.751
+        },
+        {
+          "w": "a",
+          "start": 33.786,
+          "end": 33.809
+        },
+        {
+          "w": "month",
+          "start": 33.855,
+          "end": 34.053
+        },
+        {
+          "w": "is",
+          "start": 34.099,
+          "end": 34.18
+        },
+        {
+          "w": "about",
+          "start": 34.227,
+          "end": 34.471
+        },
+        {
+          "w": "three",
+          "start": 34.529,
+          "end": 34.784
+        },
+        {
+          "w": "hundred",
+          "start": 34.854,
+          "end": 35.121
+        },
+        {
+          "w": "percent",
+          "start": 35.156,
+          "end": 35.457
+        },
+        {
+          "w": "a",
+          "start": 35.504,
+          "end": 35.539
+        },
+        {
+          "w": "year.",
+          "start": 35.62,
+          "end": 36.026
+        },
+        {
+          "w": "And",
+          "start": 36.409,
+          "end": 36.549
+        },
+        {
+          "w": "the",
+          "start": 36.595,
+          "end": 36.665
+        },
+        {
+          "w": "CFPB",
+          "start": 36.711,
+          "end": 37.269
+        },
+        {
+          "w": "found",
+          "start": 37.42,
+          "end": 37.628
+        },
+        {
+          "w": "about",
+          "start": 37.675,
+          "end": 37.872
+        },
+        {
+          "w": "one",
+          "start": 37.942,
+          "end": 38.104
+        },
+        {
+          "w": "in",
+          "start": 38.139,
+          "end": 38.197
+        },
+        {
+          "w": "five",
+          "start": 38.29,
+          "end": 38.534
+        },
+        {
+          "w": "of",
+          "start": 38.569,
+          "end": 38.615
+        },
+        {
+          "w": "these",
+          "start": 38.662,
+          "end": 38.824
+        },
+        {
+          "w": "borrowers",
+          "start": 38.871,
+          "end": 39.358
+        },
+        {
+          "w": "had",
+          "start": 39.474,
+          "end": 39.649
+        },
+        {
+          "w": "their",
+          "start": 39.683,
+          "end": 39.811
+        },
+        {
+          "w": "car",
+          "start": 39.858,
+          "end": 40.02
+        },
+        {
+          "w": "taken.",
+          "start": 40.09,
+          "end": 41.379
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Here's the fine print. Many states cap or ban these loans. Before you sign, ask a credit union about a payday alternative loan. Federal credit unions cap those at twenty-eight percent a year.",
+      "start": 41.97,
+      "end": 55.34,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 41.97,
+          "end": 42.318
+        },
+        {
+          "w": "the",
+          "start": 42.353,
+          "end": 42.423
+        },
+        {
+          "w": "fine",
+          "start": 42.481,
+          "end": 42.759
+        },
+        {
+          "w": "print.",
+          "start": 42.806,
+          "end": 43.27
+        },
+        {
+          "w": "Many",
+          "start": 43.967,
+          "end": 44.199
+        },
+        {
+          "w": "states",
+          "start": 44.257,
+          "end": 44.571
+        },
+        {
+          "w": "cap",
+          "start": 44.629,
+          "end": 44.907
+        },
+        {
+          "w": "or",
+          "start": 44.977,
+          "end": 45.093
+        },
+        {
+          "w": "ban",
+          "start": 45.163,
+          "end": 45.407
+        },
+        {
+          "w": "these",
+          "start": 45.465,
+          "end": 45.639
+        },
+        {
+          "w": "loans.",
+          "start": 45.697,
+          "end": 46.219
+        },
+        {
+          "w": "Before",
+          "start": 46.66,
+          "end": 46.997
+        },
+        {
+          "w": "you",
+          "start": 47.044,
+          "end": 47.136
+        },
+        {
+          "w": "sign,",
+          "start": 47.253,
+          "end": 47.775
+        },
+        {
+          "w": "ask",
+          "start": 48.054,
+          "end": 48.355
+        },
+        {
+          "w": "a",
+          "start": 48.402,
+          "end": 48.425
+        },
+        {
+          "w": "credit",
+          "start": 48.472,
+          "end": 48.762
+        },
+        {
+          "w": "union",
+          "start": 48.831,
+          "end": 49.075
+        },
+        {
+          "w": "about",
+          "start": 49.11,
+          "end": 49.354
+        },
+        {
+          "w": "a",
+          "start": 49.389,
+          "end": 49.412
+        },
+        {
+          "w": "payday",
+          "start": 49.482,
+          "end": 49.9
+        },
+        {
+          "w": "alternative",
+          "start": 49.958,
+          "end": 50.585
+        },
+        {
+          "w": "loan.",
+          "start": 50.631,
+          "end": 51.061
+        },
+        {
+          "w": "Federal",
+          "start": 51.571,
+          "end": 51.92
+        },
+        {
+          "w": "credit",
+          "start": 51.966,
+          "end": 52.233
+        },
+        {
+          "w": "unions",
+          "start": 52.303,
+          "end": 52.616
+        },
+        {
+          "w": "cap",
+          "start": 52.674,
+          "end": 52.883
+        },
+        {
+          "w": "those",
+          "start": 52.953,
+          "end": 53.208
+        },
+        {
+          "w": "at",
+          "start": 53.255,
+          "end": 53.371
+        },
+        {
+          "w": "twenty-eight",
+          "start": 53.417,
+          "end": 53.859
+        },
+        {
+          "w": "percent",
+          "start": 53.893,
+          "end": 54.184
+        },
+        {
+          "w": "a",
+          "start": 54.219,
+          "end": 54.242
+        },
+        {
+          "w": "year.",
+          "start": 54.3,
+          "end": 55.345
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Or ask whoever you owe for a payment plan.",
+      "start": 55.87,
+      "end": 58.42,
+      "words": [
+        {
+          "w": "Or",
+          "start": 55.87,
+          "end": 56.056
+        },
+        {
+          "w": "ask",
+          "start": 56.125,
+          "end": 56.311
+        },
+        {
+          "w": "whoever",
+          "start": 56.334,
+          "end": 56.601
+        },
+        {
+          "w": "you",
+          "start": 56.648,
+          "end": 56.741
+        },
+        {
+          "w": "owe",
+          "start": 56.834,
+          "end": 56.985
+        },
+        {
+          "w": "for",
+          "start": 57.043,
+          "end": 57.147
+        },
+        {
+          "w": "a",
+          "start": 57.194,
+          "end": 57.228
+        },
+        {
+          "w": "payment",
+          "start": 57.275,
+          "end": 57.588
+        },
+        {
+          "w": "plan.",
+          "start": 57.623,
+          "end": 58.424
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "A thousand dollars. Twelve-fifty in thirty days.",
+      "start": 59.01,
+      "end": 62.35,
+      "words": [
+        {
+          "w": "A",
+          "start": 59.01,
+          "end": 59.126
+        },
+        {
+          "w": "thousand",
+          "start": 59.196,
+          "end": 59.521
+        },
+        {
+          "w": "dollars.",
+          "start": 59.567,
+          "end": 60.02
+        },
+        {
+          "w": "Twelve-fifty",
+          "start": 60.461,
+          "end": 61.216
+        },
+        {
+          "w": "in",
+          "start": 61.262,
+          "end": 61.332
+        },
+        {
+          "w": "thirty",
+          "start": 61.402,
+          "end": 61.657
+        },
+        {
+          "w": "days.",
+          "start": 61.715,
+          "end": 62.354
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

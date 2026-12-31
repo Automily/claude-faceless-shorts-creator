@@ -1,0 +1,906 @@
+{
+  "id": "short-53-minimum",
+  "title": "Minimum payment trap",
+  "composition": "Short53Minimum",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.5
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Your credit card bill says: minimum payment, a hundred and fifty dollars. You pay exactly that, every month. You'll be paying for nineteen and a half years.",
+      "start": 0.4,
+      "end": 9.88,
+      "words": [
+        {
+          "w": "Your",
+          "start": 0.4,
+          "end": 0.604
+        },
+        {
+          "w": "credit",
+          "start": 0.661,
+          "end": 0.909
+        },
+        {
+          "w": "card",
+          "start": 0.944,
+          "end": 1.137
+        },
+        {
+          "w": "bill",
+          "start": 1.182,
+          "end": 1.363
+        },
+        {
+          "w": "says:",
+          "start": 1.432,
+          "end": 1.862
+        },
+        {
+          "w": "minimum",
+          "start": 2.099,
+          "end": 2.451
+        },
+        {
+          "w": "payment,",
+          "start": 2.496,
+          "end": 3.006
+        },
+        {
+          "w": "a",
+          "start": 3.176,
+          "end": 3.244
+        },
+        {
+          "w": "hundred",
+          "start": 3.312,
+          "end": 3.551
+        },
+        {
+          "w": "and",
+          "start": 3.573,
+          "end": 3.64
+        },
+        {
+          "w": "fifty",
+          "start": 3.698,
+          "end": 3.935
+        },
+        {
+          "w": "dollars.",
+          "start": 3.981,
+          "end": 4.49
+        },
+        {
+          "w": "You",
+          "start": 4.729,
+          "end": 4.854
+        },
+        {
+          "w": "pay",
+          "start": 4.921,
+          "end": 5.068
+        },
+        {
+          "w": "exactly",
+          "start": 5.125,
+          "end": 5.635
+        },
+        {
+          "w": "that,",
+          "start": 5.68,
+          "end": 5.93
+        },
+        {
+          "w": "every",
+          "start": 5.987,
+          "end": 6.247
+        },
+        {
+          "w": "month.",
+          "start": 6.304,
+          "end": 6.689
+        },
+        {
+          "w": "You'll",
+          "start": 7.063,
+          "end": 7.267
+        },
+        {
+          "w": "be",
+          "start": 7.3,
+          "end": 7.358
+        },
+        {
+          "w": "paying",
+          "start": 7.391,
+          "end": 7.629
+        },
+        {
+          "w": "for",
+          "start": 7.686,
+          "end": 7.902
+        },
+        {
+          "w": "nineteen",
+          "start": 8.219,
+          "end": 8.649
+        },
+        {
+          "w": "and",
+          "start": 8.683,
+          "end": 8.752
+        },
+        {
+          "w": "a",
+          "start": 8.797,
+          "end": 8.819
+        },
+        {
+          "w": "half",
+          "start": 8.876,
+          "end": 9.057
+        },
+        {
+          "w": "years.",
+          "start": 9.126,
+          "end": 9.873
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "You owe five thousand dollars at twenty-four percent. The minimum is one percent of your balance, plus that month's interest.",
+      "start": 9.96,
+      "end": 17.29,
+      "words": [
+        {
+          "w": "You",
+          "start": 9.96,
+          "end": 10.149
+        },
+        {
+          "w": "owe",
+          "start": 10.216,
+          "end": 10.361
+        },
+        {
+          "w": "five",
+          "start": 10.429,
+          "end": 10.729
+        },
+        {
+          "w": "thousand",
+          "start": 10.763,
+          "end": 11.075
+        },
+        {
+          "w": "dollars",
+          "start": 11.119,
+          "end": 11.432
+        },
+        {
+          "w": "at",
+          "start": 11.476,
+          "end": 11.554
+        },
+        {
+          "w": "twenty-four",
+          "start": 11.588,
+          "end": 11.989
+        },
+        {
+          "w": "percent.",
+          "start": 12.033,
+          "end": 12.558
+        },
+        {
+          "w": "The",
+          "start": 13.138,
+          "end": 13.261
+        },
+        {
+          "w": "minimum",
+          "start": 13.327,
+          "end": 13.684
+        },
+        {
+          "w": "is",
+          "start": 13.75,
+          "end": 13.873
+        },
+        {
+          "w": "one",
+          "start": 13.963,
+          "end": 14.141
+        },
+        {
+          "w": "percent",
+          "start": 14.185,
+          "end": 14.464
+        },
+        {
+          "w": "of",
+          "start": 14.487,
+          "end": 14.531
+        },
+        {
+          "w": "your",
+          "start": 14.576,
+          "end": 14.676
+        },
+        {
+          "w": "balance,",
+          "start": 14.72,
+          "end": 15.1
+        },
+        {
+          "w": "plus",
+          "start": 15.133,
+          "end": 15.378
+        },
+        {
+          "w": "that",
+          "start": 15.434,
+          "end": 15.579
+        },
+        {
+          "w": "month's",
+          "start": 15.624,
+          "end": 15.835
+        },
+        {
+          "w": "interest.",
+          "start": 15.869,
+          "end": 17.274
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "So as your balance shrinks, the minimum shrinks too. It feels like progress. It's a trap.",
+      "start": 17.36,
+      "end": 24.62,
+      "words": [
+        {
+          "w": "So",
+          "start": 17.36,
+          "end": 17.567
+        },
+        {
+          "w": "as",
+          "start": 17.636,
+          "end": 17.716
+        },
+        {
+          "w": "your",
+          "start": 17.761,
+          "end": 17.865
+        },
+        {
+          "w": "balance",
+          "start": 17.922,
+          "end": 18.232
+        },
+        {
+          "w": "shrinks,",
+          "start": 18.255,
+          "end": 18.794
+        },
+        {
+          "w": "the",
+          "start": 19.001,
+          "end": 19.092
+        },
+        {
+          "w": "minimum",
+          "start": 19.15,
+          "end": 19.471
+        },
+        {
+          "w": "shrinks",
+          "start": 19.528,
+          "end": 19.827
+        },
+        {
+          "w": "too.",
+          "start": 19.873,
+          "end": 20.297
+        },
+        {
+          "w": "It",
+          "start": 20.986,
+          "end": 21.123
+        },
+        {
+          "w": "feels",
+          "start": 21.17,
+          "end": 21.422
+        },
+        {
+          "w": "like",
+          "start": 21.467,
+          "end": 21.606
+        },
+        {
+          "w": "progress.",
+          "start": 21.651,
+          "end": 22.397
+        },
+        {
+          "w": "It's",
+          "start": 23.085,
+          "end": 23.269
+        },
+        {
+          "w": "a",
+          "start": 23.291,
+          "end": 23.315
+        },
+        {
+          "w": "trap.",
+          "start": 23.361,
+          "end": 24.612
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. If you only ever pay the minimum, how much do you pay in total?",
+      "start": 24.69,
+      "end": 29.52,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 24.69,
+          "end": 25.294
+        },
+        {
+          "w": "If",
+          "start": 25.99,
+          "end": 26.13
+        },
+        {
+          "w": "you",
+          "start": 26.176,
+          "end": 26.269
+        },
+        {
+          "w": "only",
+          "start": 26.362,
+          "end": 26.559
+        },
+        {
+          "w": "ever",
+          "start": 26.606,
+          "end": 26.757
+        },
+        {
+          "w": "pay",
+          "start": 26.803,
+          "end": 26.942
+        },
+        {
+          "w": "the",
+          "start": 27.0,
+          "end": 27.07
+        },
+        {
+          "w": "minimum,",
+          "start": 27.105,
+          "end": 27.442
+        },
+        {
+          "w": "how",
+          "start": 27.476,
+          "end": 27.604
+        },
+        {
+          "w": "much",
+          "start": 27.651,
+          "end": 27.813
+        },
+        {
+          "w": "do",
+          "start": 27.848,
+          "end": 27.906
+        },
+        {
+          "w": "you",
+          "start": 27.952,
+          "end": 28.022
+        },
+        {
+          "w": "pay",
+          "start": 28.069,
+          "end": 28.208
+        },
+        {
+          "w": "in",
+          "start": 28.254,
+          "end": 28.301
+        },
+        {
+          "w": "total?",
+          "start": 28.359,
+          "end": 29.52
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Thirteen thousand, eight hundred eighty-seven dollars.",
+      "start": 30.68,
+      "end": 34.48,
+      "pad_before": 1.0,
+      "words": [
+        {
+          "w": "Thirteen",
+          "start": 30.68,
+          "end": 31.144
+        },
+        {
+          "w": "thousand,",
+          "start": 31.191,
+          "end": 31.76
+        },
+        {
+          "w": "eight",
+          "start": 32.201,
+          "end": 32.398
+        },
+        {
+          "w": "hundred",
+          "start": 32.433,
+          "end": 32.677
+        },
+        {
+          "w": "eighty-seven",
+          "start": 32.77,
+          "end": 33.292
+        },
+        {
+          "w": "dollars.",
+          "start": 33.339,
+          "end": 34.488
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "That's almost nine thousand in interest, on a five thousand dollar balance.",
+      "start": 34.92,
+      "end": 39.14,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "That's",
+          "start": 34.92,
+          "end": 35.187
+        },
+        {
+          "w": "almost",
+          "start": 35.222,
+          "end": 35.466
+        },
+        {
+          "w": "nine",
+          "start": 35.535,
+          "end": 35.756
+        },
+        {
+          "w": "thousand",
+          "start": 35.791,
+          "end": 36.151
+        },
+        {
+          "w": "in",
+          "start": 36.197,
+          "end": 36.244
+        },
+        {
+          "w": "interest,",
+          "start": 36.29,
+          "end": 36.743
+        },
+        {
+          "w": "on",
+          "start": 36.894,
+          "end": 37.01
+        },
+        {
+          "w": "a",
+          "start": 37.045,
+          "end": 37.068
+        },
+        {
+          "w": "five",
+          "start": 37.114,
+          "end": 37.335
+        },
+        {
+          "w": "thousand",
+          "start": 37.37,
+          "end": 37.66
+        },
+        {
+          "w": "dollar",
+          "start": 37.706,
+          "end": 37.915
+        },
+        {
+          "w": "balance.",
+          "start": 37.962,
+          "end": 39.146
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Two hundred thirty-four payments. Nineteen and a half years.",
+      "start": 39.55,
+      "end": 43.03,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "Two",
+          "start": 39.55,
+          "end": 39.759
+        },
+        {
+          "w": "hundred",
+          "start": 39.829,
+          "end": 40.049
+        },
+        {
+          "w": "thirty-four",
+          "start": 40.096,
+          "end": 40.49
+        },
+        {
+          "w": "payments.",
+          "start": 40.537,
+          "end": 41.071
+        },
+        {
+          "w": "Nineteen",
+          "start": 41.199,
+          "end": 41.593
+        },
+        {
+          "w": "and",
+          "start": 41.628,
+          "end": 41.698
+        },
+        {
+          "w": "a",
+          "start": 41.733,
+          "end": 41.756
+        },
+        {
+          "w": "half",
+          "start": 41.814,
+          "end": 41.965
+        },
+        {
+          "w": "years.",
+          "start": 42.023,
+          "end": 43.033
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Now, keep paying that first hundred and fifty every month, even when the minimum drops.",
+      "start": 44.0,
+      "end": 48.97,
+      "pad_before": 0.7,
+      "words": [
+        {
+          "w": "Now,",
+          "start": 44.0,
+          "end": 44.418
+        },
+        {
+          "w": "keep",
+          "start": 44.592,
+          "end": 44.801
+        },
+        {
+          "w": "paying",
+          "start": 44.859,
+          "end": 45.08
+        },
+        {
+          "w": "that",
+          "start": 45.115,
+          "end": 45.231
+        },
+        {
+          "w": "first",
+          "start": 45.3,
+          "end": 45.556
+        },
+        {
+          "w": "hundred",
+          "start": 45.614,
+          "end": 45.858
+        },
+        {
+          "w": "and",
+          "start": 45.881,
+          "end": 45.95
+        },
+        {
+          "w": "fifty",
+          "start": 46.009,
+          "end": 46.299
+        },
+        {
+          "w": "every",
+          "start": 46.357,
+          "end": 46.543
+        },
+        {
+          "w": "month,",
+          "start": 46.589,
+          "end": 46.961
+        },
+        {
+          "w": "even",
+          "start": 47.135,
+          "end": 47.344
+        },
+        {
+          "w": "when",
+          "start": 47.379,
+          "end": 47.483
+        },
+        {
+          "w": "the",
+          "start": 47.518,
+          "end": 47.587
+        },
+        {
+          "w": "minimum",
+          "start": 47.646,
+          "end": 47.982
+        },
+        {
+          "w": "drops.",
+          "start": 48.029,
+          "end": 48.969
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "You're done in under five years. Total interest: about thirty-three hundred. You keep over fifty-five hundred dollars.",
+      "start": 49.24,
+      "end": 56.15,
+      "pad_before": 0.3,
+      "words": [
+        {
+          "w": "You're",
+          "start": 49.24,
+          "end": 49.484
+        },
+        {
+          "w": "done",
+          "start": 49.519,
+          "end": 49.681
+        },
+        {
+          "w": "in",
+          "start": 49.704,
+          "end": 49.751
+        },
+        {
+          "w": "under",
+          "start": 49.797,
+          "end": 49.971
+        },
+        {
+          "w": "five",
+          "start": 50.029,
+          "end": 50.273
+        },
+        {
+          "w": "years.",
+          "start": 50.308,
+          "end": 50.714
+        },
+        {
+          "w": "Total",
+          "start": 51.04,
+          "end": 51.353
+        },
+        {
+          "w": "interest:",
+          "start": 51.411,
+          "end": 51.887
+        },
+        {
+          "w": "about",
+          "start": 52.166,
+          "end": 52.398
+        },
+        {
+          "w": "thirty-three",
+          "start": 52.433,
+          "end": 52.862
+        },
+        {
+          "w": "hundred.",
+          "start": 52.897,
+          "end": 53.315
+        },
+        {
+          "w": "You",
+          "start": 53.756,
+          "end": 53.884
+        },
+        {
+          "w": "keep",
+          "start": 53.942,
+          "end": 54.128
+        },
+        {
+          "w": "over",
+          "start": 54.197,
+          "end": 54.383
+        },
+        {
+          "w": "fifty-five",
+          "start": 54.441,
+          "end": 54.975
+        },
+        {
+          "w": "hundred",
+          "start": 54.999,
+          "end": 55.219
+        },
+        {
+          "w": "dollars.",
+          "start": 55.242,
+          "end": 56.16
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "The minimum isn't your plan. It's the bank's plan.",
+      "start": 56.38,
+      "end": 60.18,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "The",
+          "start": 56.38,
+          "end": 56.543
+        },
+        {
+          "w": "minimum",
+          "start": 56.589,
+          "end": 56.891
+        },
+        {
+          "w": "isn't",
+          "start": 56.96,
+          "end": 57.146
+        },
+        {
+          "w": "your",
+          "start": 57.181,
+          "end": 57.297
+        },
+        {
+          "w": "plan.",
+          "start": 57.355,
+          "end": 57.854
+        },
+        {
+          "w": "It's",
+          "start": 58.365,
+          "end": 58.551
+        },
+        {
+          "w": "the",
+          "start": 58.598,
+          "end": 58.667
+        },
+        {
+          "w": "bank's",
+          "start": 58.714,
+          "end": 58.981
+        },
+        {
+          "w": "plan.",
+          "start": 59.027,
+          "end": 60.188
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "A hundred and fifty a month. Nineteen and a half years.",
+      "start": 61.22,
+      "end": 64.47,
+      "pad_before": 0.8,
+      "words": [
+        {
+          "w": "A",
+          "start": 61.22,
+          "end": 61.301
+        },
+        {
+          "w": "hundred",
+          "start": 61.371,
+          "end": 61.603
+        },
+        {
+          "w": "and",
+          "start": 61.626,
+          "end": 61.696
+        },
+        {
+          "w": "fifty",
+          "start": 61.754,
+          "end": 62.044
+        },
+        {
+          "w": "a",
+          "start": 62.079,
+          "end": 62.102
+        },
+        {
+          "w": "month.",
+          "start": 62.149,
+          "end": 62.555
+        },
+        {
+          "w": "Nineteen",
+          "start": 62.938,
+          "end": 63.333
+        },
+        {
+          "w": "and",
+          "start": 63.368,
+          "end": 63.438
+        },
+        {
+          "w": "a",
+          "start": 63.484,
+          "end": 63.507
+        },
+        {
+          "w": "half",
+          "start": 63.565,
+          "end": 63.728
+        },
+        {
+          "w": "years.",
+          "start": 63.797,
+          "end": 64.471
+        }
+      ]
+    }
+  ],
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "balance": "$5,000 @ 24% APR (2%/mo)",
+    "min_rule": "1% of balance + interest, floor $25 (common; varies by issuer)",
+    "first_min": "$150",
+    "min_only": "234 months (19.5 yr), $13,886.95 paid, $8,886.95 interest",
+    "fixed_150": "56 months (4.7 yr), $8,322.09 paid, $3,322.09 interest",
+    "saved": "$5,564.86",
+    "caveat": "no new charges; illustrative"
+  },
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

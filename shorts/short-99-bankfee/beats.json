@@ -1,0 +1,942 @@
+{
+  "id": "short-99-bankfee",
+  "title": "The Fine Print #80: checking account maintenance fee",
+  "composition": "Short99BankFee",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.8
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "fee": "$12/mo x 12 = $144/yr",
+    "ten_years": "$144 x 10 = $1,440",
+    "note": "common big-bank fee ~$5-15/mo, often waivable"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "start": 0.4,
+      "end": 6.66,
+      "text": "Scroll to the bottom of your bank statement. There's a line you never noticed. Monthly maintenance fee. Twelve dollars.",
+      "words": [
+        {
+          "w": "Scroll",
+          "start": 0.4,
+          "end": 0.713
+        },
+        {
+          "w": "to",
+          "start": 0.76,
+          "end": 0.806
+        },
+        {
+          "w": "the",
+          "start": 0.841,
+          "end": 0.911
+        },
+        {
+          "w": "bottom",
+          "start": 0.946,
+          "end": 1.178
+        },
+        {
+          "w": "of",
+          "start": 1.213,
+          "end": 1.259
+        },
+        {
+          "w": "your",
+          "start": 1.306,
+          "end": 1.398
+        },
+        {
+          "w": "bank",
+          "start": 1.445,
+          "end": 1.619
+        },
+        {
+          "w": "statement.",
+          "start": 1.677,
+          "end": 2.141
+        },
+        {
+          "w": "There's",
+          "start": 2.467,
+          "end": 2.699
+        },
+        {
+          "w": "a",
+          "start": 2.734,
+          "end": 2.757
+        },
+        {
+          "w": "line",
+          "start": 2.803,
+          "end": 3.001
+        },
+        {
+          "w": "you",
+          "start": 3.024,
+          "end": 3.105
+        },
+        {
+          "w": "never",
+          "start": 3.163,
+          "end": 3.326
+        },
+        {
+          "w": "noticed.",
+          "start": 3.384,
+          "end": 3.906
+        },
+        {
+          "w": "Monthly",
+          "start": 4.185,
+          "end": 4.51
+        },
+        {
+          "w": "maintenance",
+          "start": 4.556,
+          "end": 4.94
+        },
+        {
+          "w": "fee.",
+          "start": 4.974,
+          "end": 5.299
+        },
+        {
+          "w": "Twelve",
+          "start": 5.474,
+          "end": 5.799
+        },
+        {
+          "w": "dollars.",
+          "start": 5.833,
+          "end": 6.669
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "start": 7.12,
+      "end": 12.09,
+      "text": "It's your bank charging you to hold your own money. Every month, whether you use the account or not.",
+      "words": [
+        {
+          "w": "It's",
+          "start": 7.12,
+          "end": 7.306
+        },
+        {
+          "w": "your",
+          "start": 7.329,
+          "end": 7.433
+        },
+        {
+          "w": "bank",
+          "start": 7.48,
+          "end": 7.677
+        },
+        {
+          "w": "charging",
+          "start": 7.747,
+          "end": 8.095
+        },
+        {
+          "w": "you",
+          "start": 8.13,
+          "end": 8.2
+        },
+        {
+          "w": "to",
+          "start": 8.258,
+          "end": 8.304
+        },
+        {
+          "w": "hold",
+          "start": 8.362,
+          "end": 8.536
+        },
+        {
+          "w": "your",
+          "start": 8.583,
+          "end": 8.687
+        },
+        {
+          "w": "own",
+          "start": 8.734,
+          "end": 8.838
+        },
+        {
+          "w": "money.",
+          "start": 8.885,
+          "end": 9.245
+        },
+        {
+          "w": "Every",
+          "start": 9.57,
+          "end": 9.79
+        },
+        {
+          "w": "month,",
+          "start": 9.837,
+          "end": 10.104
+        },
+        {
+          "w": "whether",
+          "start": 10.139,
+          "end": 10.371
+        },
+        {
+          "w": "you",
+          "start": 10.406,
+          "end": 10.487
+        },
+        {
+          "w": "use",
+          "start": 10.568,
+          "end": 10.766
+        },
+        {
+          "w": "the",
+          "start": 10.789,
+          "end": 10.858
+        },
+        {
+          "w": "account",
+          "start": 10.893,
+          "end": 11.172
+        },
+        {
+          "w": "or",
+          "start": 11.207,
+          "end": 11.276
+        },
+        {
+          "w": "not.",
+          "start": 11.334,
+          "end": 12.089
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "start": 12.59,
+      "end": 19.87,
+      "text": "Twelve a month is a hundred forty four a year. And it's been there since the day you opened the account.",
+      "words": [
+        {
+          "w": "Twelve",
+          "start": 12.59,
+          "end": 12.973
+        },
+        {
+          "w": "a",
+          "start": 12.996,
+          "end": 13.02
+        },
+        {
+          "w": "month",
+          "start": 13.078,
+          "end": 13.298
+        },
+        {
+          "w": "is",
+          "start": 13.368,
+          "end": 13.484
+        },
+        {
+          "w": "a",
+          "start": 13.542,
+          "end": 13.577
+        },
+        {
+          "w": "hundred",
+          "start": 13.693,
+          "end": 14.018
+        },
+        {
+          "w": "forty",
+          "start": 14.099,
+          "end": 14.401
+        },
+        {
+          "w": "four",
+          "start": 14.482,
+          "end": 14.703
+        },
+        {
+          "w": "a",
+          "start": 14.761,
+          "end": 14.784
+        },
+        {
+          "w": "year.",
+          "start": 14.854,
+          "end": 15.249
+        },
+        {
+          "w": "And",
+          "start": 16.201,
+          "end": 16.34
+        },
+        {
+          "w": "it's",
+          "start": 16.398,
+          "end": 16.526
+        },
+        {
+          "w": "been",
+          "start": 16.561,
+          "end": 16.723
+        },
+        {
+          "w": "there",
+          "start": 16.758,
+          "end": 16.932
+        },
+        {
+          "w": "since",
+          "start": 16.967,
+          "end": 17.188
+        },
+        {
+          "w": "the",
+          "start": 17.222,
+          "end": 17.292
+        },
+        {
+          "w": "day",
+          "start": 17.362,
+          "end": 17.524
+        },
+        {
+          "w": "you",
+          "start": 17.571,
+          "end": 17.675
+        },
+        {
+          "w": "opened",
+          "start": 17.768,
+          "end": 18.047
+        },
+        {
+          "w": "the",
+          "start": 18.07,
+          "end": 18.151
+        },
+        {
+          "w": "account.",
+          "start": 18.198,
+          "end": 19.881
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "start": 20.34,
+      "end": 27.91,
+      "text": "Most of these fees are waived with direct deposit or a minimum balance. And plenty of banks and credit unions charge nothing at all.",
+      "words": [
+        {
+          "w": "Most",
+          "start": 20.34,
+          "end": 20.63
+        },
+        {
+          "w": "of",
+          "start": 20.665,
+          "end": 20.712
+        },
+        {
+          "w": "these",
+          "start": 20.758,
+          "end": 20.92
+        },
+        {
+          "w": "fees",
+          "start": 20.967,
+          "end": 21.188
+        },
+        {
+          "w": "are",
+          "start": 21.222,
+          "end": 21.315
+        },
+        {
+          "w": "waived",
+          "start": 21.35,
+          "end": 21.629
+        },
+        {
+          "w": "with",
+          "start": 21.652,
+          "end": 21.756
+        },
+        {
+          "w": "direct",
+          "start": 21.814,
+          "end": 22.116
+        },
+        {
+          "w": "deposit",
+          "start": 22.151,
+          "end": 22.627
+        },
+        {
+          "w": "or",
+          "start": 22.697,
+          "end": 22.813
+        },
+        {
+          "w": "a",
+          "start": 22.871,
+          "end": 22.894
+        },
+        {
+          "w": "minimum",
+          "start": 22.975,
+          "end": 23.312
+        },
+        {
+          "w": "balance.",
+          "start": 23.382,
+          "end": 23.951
+        },
+        {
+          "w": "And",
+          "start": 24.462,
+          "end": 24.612
+        },
+        {
+          "w": "plenty",
+          "start": 24.694,
+          "end": 24.984
+        },
+        {
+          "w": "of",
+          "start": 25.03,
+          "end": 25.088
+        },
+        {
+          "w": "banks",
+          "start": 25.158,
+          "end": 25.425
+        },
+        {
+          "w": "and",
+          "start": 25.46,
+          "end": 25.53
+        },
+        {
+          "w": "credit",
+          "start": 25.576,
+          "end": 25.82
+        },
+        {
+          "w": "unions",
+          "start": 25.878,
+          "end": 26.145
+        },
+        {
+          "w": "charge",
+          "start": 26.203,
+          "end": 26.482
+        },
+        {
+          "w": "nothing",
+          "start": 26.551,
+          "end": 26.83
+        },
+        {
+          "w": "at",
+          "start": 26.865,
+          "end": 26.923
+        },
+        {
+          "w": "all.",
+          "start": 26.958,
+          "end": 27.91
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "start": 28.34,
+      "end": 33.48,
+      "text": "Twelve dollars a month, for ten years. What is that one line costing you?",
+      "words": [
+        {
+          "w": "Twelve",
+          "start": 28.34,
+          "end": 28.712
+        },
+        {
+          "w": "dollars",
+          "start": 28.746,
+          "end": 29.025
+        },
+        {
+          "w": "a",
+          "start": 29.06,
+          "end": 29.095
+        },
+        {
+          "w": "month,",
+          "start": 29.141,
+          "end": 29.443
+        },
+        {
+          "w": "for",
+          "start": 29.559,
+          "end": 29.698
+        },
+        {
+          "w": "ten",
+          "start": 29.756,
+          "end": 29.931
+        },
+        {
+          "w": "years.",
+          "start": 29.989,
+          "end": 30.395
+        },
+        {
+          "w": "What",
+          "start": 30.999,
+          "end": 31.173
+        },
+        {
+          "w": "is",
+          "start": 31.208,
+          "end": 31.277
+        },
+        {
+          "w": "that",
+          "start": 31.312,
+          "end": 31.44
+        },
+        {
+          "w": "one",
+          "start": 31.521,
+          "end": 31.73
+        },
+        {
+          "w": "line",
+          "start": 31.777,
+          "end": 31.997
+        },
+        {
+          "w": "costing",
+          "start": 32.044,
+          "end": 32.473
+        },
+        {
+          "w": "you?",
+          "start": 32.52,
+          "end": 33.495
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "start": 33.98,
+      "end": 37.82,
+      "text": "One thousand four hundred forty dollars. For a checking account.",
+      "words": [
+        {
+          "w": "One",
+          "start": 33.98,
+          "end": 34.212
+        },
+        {
+          "w": "thousand",
+          "start": 34.247,
+          "end": 34.63
+        },
+        {
+          "w": "four",
+          "start": 34.746,
+          "end": 34.932
+        },
+        {
+          "w": "hundred",
+          "start": 34.967,
+          "end": 35.164
+        },
+        {
+          "w": "forty",
+          "start": 35.211,
+          "end": 35.431
+        },
+        {
+          "w": "dollars.",
+          "start": 35.478,
+          "end": 36.0
+        },
+        {
+          "w": "For",
+          "start": 36.441,
+          "end": 36.592
+        },
+        {
+          "w": "a",
+          "start": 36.639,
+          "end": 36.662
+        },
+        {
+          "w": "checking",
+          "start": 36.697,
+          "end": 36.987
+        },
+        {
+          "w": "account.",
+          "start": 37.033,
+          "end": 37.835
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "start": 38.35,
+      "end": 42.01,
+      "text": "Same debit card. Same app. Same paycheck.",
+      "words": [
+        {
+          "w": "Same",
+          "start": 38.35,
+          "end": 38.698
+        },
+        {
+          "w": "debit",
+          "start": 38.745,
+          "end": 38.989
+        },
+        {
+          "w": "card.",
+          "start": 39.035,
+          "end": 39.43
+        },
+        {
+          "w": "Same",
+          "start": 39.581,
+          "end": 39.883
+        },
+        {
+          "w": "app.",
+          "start": 39.917,
+          "end": 40.242
+        },
+        {
+          "w": "Same",
+          "start": 40.393,
+          "end": 40.66
+        },
+        {
+          "w": "paycheck.",
+          "start": 40.695,
+          "end": 42.019
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "start": 42.54,
+      "end": 53.62,
+      "text": "Here's the fine print. Switching means moving your autopays and direct deposit, so make a list first. Or just call and ask them to waive it. Many will.",
+      "words": [
+        {
+          "w": "Here's",
+          "start": 42.54,
+          "end": 42.853
+        },
+        {
+          "w": "the",
+          "start": 42.888,
+          "end": 42.958
+        },
+        {
+          "w": "fine",
+          "start": 43.016,
+          "end": 43.283
+        },
+        {
+          "w": "print.",
+          "start": 43.329,
+          "end": 43.794
+        },
+        {
+          "w": "Switching",
+          "start": 44.607,
+          "end": 45.036
+        },
+        {
+          "w": "means",
+          "start": 45.106,
+          "end": 45.373
+        },
+        {
+          "w": "moving",
+          "start": 45.489,
+          "end": 45.779
+        },
+        {
+          "w": "your",
+          "start": 45.826,
+          "end": 45.953
+        },
+        {
+          "w": "autopays",
+          "start": 46.011,
+          "end": 46.545
+        },
+        {
+          "w": "and",
+          "start": 46.603,
+          "end": 46.685
+        },
+        {
+          "w": "direct",
+          "start": 46.743,
+          "end": 46.998
+        },
+        {
+          "w": "deposit,",
+          "start": 47.021,
+          "end": 47.521
+        },
+        {
+          "w": "so",
+          "start": 47.544,
+          "end": 47.648
+        },
+        {
+          "w": "make",
+          "start": 47.718,
+          "end": 47.881
+        },
+        {
+          "w": "a",
+          "start": 47.904,
+          "end": 47.927
+        },
+        {
+          "w": "list",
+          "start": 47.997,
+          "end": 48.206
+        },
+        {
+          "w": "first.",
+          "start": 48.264,
+          "end": 48.775
+        },
+        {
+          "w": "Or",
+          "start": 49.378,
+          "end": 49.518
+        },
+        {
+          "w": "just",
+          "start": 49.576,
+          "end": 49.727
+        },
+        {
+          "w": "call",
+          "start": 49.773,
+          "end": 50.005
+        },
+        {
+          "w": "and",
+          "start": 50.063,
+          "end": 50.133
+        },
+        {
+          "w": "ask",
+          "start": 50.203,
+          "end": 50.388
+        },
+        {
+          "w": "them",
+          "start": 50.435,
+          "end": 50.551
+        },
+        {
+          "w": "to",
+          "start": 50.597,
+          "end": 50.644
+        },
+        {
+          "w": "waive",
+          "start": 50.702,
+          "end": 50.922
+        },
+        {
+          "w": "it.",
+          "start": 50.957,
+          "end": 51.236
+        },
+        {
+          "w": "Many",
+          "start": 52.188,
+          "end": 52.432
+        },
+        {
+          "w": "will.",
+          "start": 52.49,
+          "end": 53.639
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "start": 54.0,
+      "end": 58.55,
+      "text": "So find that line on this month's statement. Then make one phone call.",
+      "words": [
+        {
+          "w": "So",
+          "start": 54.0,
+          "end": 54.221
+        },
+        {
+          "w": "find",
+          "start": 54.302,
+          "end": 54.546
+        },
+        {
+          "w": "that",
+          "start": 54.592,
+          "end": 54.72
+        },
+        {
+          "w": "line",
+          "start": 54.789,
+          "end": 55.022
+        },
+        {
+          "w": "on",
+          "start": 55.057,
+          "end": 55.126
+        },
+        {
+          "w": "this",
+          "start": 55.184,
+          "end": 55.347
+        },
+        {
+          "w": "month's",
+          "start": 55.44,
+          "end": 55.718
+        },
+        {
+          "w": "statement.",
+          "start": 55.741,
+          "end": 56.264
+        },
+        {
+          "w": "Then",
+          "start": 56.775,
+          "end": 56.984
+        },
+        {
+          "w": "make",
+          "start": 57.053,
+          "end": 57.239
+        },
+        {
+          "w": "one",
+          "start": 57.297,
+          "end": 57.541
+        },
+        {
+          "w": "phone",
+          "start": 57.587,
+          "end": 57.855
+        },
+        {
+          "w": "call.",
+          "start": 57.889,
+          "end": 58.551
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "start": 59.05,
+      "end": 63.41,
+      "text": "Because next month, the bottom of your statement will say twelve dollars again.",
+      "words": [
+        {
+          "w": "Because",
+          "start": 59.05,
+          "end": 59.398
+        },
+        {
+          "w": "next",
+          "start": 59.456,
+          "end": 59.7
+        },
+        {
+          "w": "month,",
+          "start": 59.758,
+          "end": 60.118
+        },
+        {
+          "w": "the",
+          "start": 60.327,
+          "end": 60.432
+        },
+        {
+          "w": "bottom",
+          "start": 60.501,
+          "end": 60.791
+        },
+        {
+          "w": "of",
+          "start": 60.826,
+          "end": 60.884
+        },
+        {
+          "w": "your",
+          "start": 60.931,
+          "end": 61.047
+        },
+        {
+          "w": "statement",
+          "start": 61.093,
+          "end": 61.476
+        },
+        {
+          "w": "will",
+          "start": 61.511,
+          "end": 61.662
+        },
+        {
+          "w": "say",
+          "start": 61.72,
+          "end": 61.918
+        },
+        {
+          "w": "twelve",
+          "start": 62.011,
+          "end": 62.405
+        },
+        {
+          "w": "dollars",
+          "start": 62.44,
+          "end": 62.765
+        },
+        {
+          "w": "again.",
+          "start": 62.812,
+          "end": 63.415
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

@@ -1,0 +1,967 @@
+{
+  "id": "short-94-gap",
+  "title": "The Fine Print #75: dealer GAP insurance",
+  "composition": "Short94Gap",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.5
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "dealer": "$900 rolled into 72 mo @8% = $15.78/mo x 72 = $1,136",
+    "insurer": "~$40/yr x 3 yrs = $120 (typical add-on $20-60/yr)",
+    "keep": "1136-120 = ~$1,016"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You're signing for a new car. The finance guy slides one more line in. GAP insurance. Nine hundred dollars. Rolled into your loan.",
+      "start": 0.4,
+      "end": 9.45,
+      "words": [
+        {
+          "w": "You're",
+          "start": 0.4,
+          "end": 0.637
+        },
+        {
+          "w": "signing",
+          "start": 0.659,
+          "end": 0.918
+        },
+        {
+          "w": "for",
+          "start": 0.963,
+          "end": 1.065
+        },
+        {
+          "w": "a",
+          "start": 1.121,
+          "end": 1.143
+        },
+        {
+          "w": "new",
+          "start": 1.2,
+          "end": 1.312
+        },
+        {
+          "w": "car.",
+          "start": 1.368,
+          "end": 1.83
+        },
+        {
+          "w": "The",
+          "start": 2.203,
+          "end": 2.315
+        },
+        {
+          "w": "finance",
+          "start": 2.372,
+          "end": 2.766
+        },
+        {
+          "w": "guy",
+          "start": 2.8,
+          "end": 2.957
+        },
+        {
+          "w": "slides",
+          "start": 3.036,
+          "end": 3.352
+        },
+        {
+          "w": "one",
+          "start": 3.442,
+          "end": 3.667
+        },
+        {
+          "w": "more",
+          "start": 3.701,
+          "end": 3.858
+        },
+        {
+          "w": "line",
+          "start": 3.904,
+          "end": 4.117
+        },
+        {
+          "w": "in.",
+          "start": 4.151,
+          "end": 4.444
+        },
+        {
+          "w": "GAP",
+          "start": 5.121,
+          "end": 5.368
+        },
+        {
+          "w": "insurance.",
+          "start": 5.413,
+          "end": 5.988
+        },
+        {
+          "w": "Nine",
+          "start": 6.36,
+          "end": 6.585
+        },
+        {
+          "w": "hundred",
+          "start": 6.607,
+          "end": 6.822
+        },
+        {
+          "w": "dollars.",
+          "start": 6.844,
+          "end": 7.362
+        },
+        {
+          "w": "Rolled",
+          "start": 7.599,
+          "end": 7.892
+        },
+        {
+          "w": "into",
+          "start": 7.925,
+          "end": 8.072
+        },
+        {
+          "w": "your",
+          "start": 8.128,
+          "end": 8.241
+        },
+        {
+          "w": "loan.",
+          "start": 8.308,
+          "end": 9.457
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "GAP covers the difference if the car is totaled and you owe more than it's worth. That part is real.",
+      "start": 9.55,
+      "end": 15.17,
+      "words": [
+        {
+          "w": "GAP",
+          "start": 9.55,
+          "end": 9.887
+        },
+        {
+          "w": "covers",
+          "start": 9.956,
+          "end": 10.223
+        },
+        {
+          "w": "the",
+          "start": 10.27,
+          "end": 10.339
+        },
+        {
+          "w": "difference",
+          "start": 10.398,
+          "end": 10.769
+        },
+        {
+          "w": "if",
+          "start": 10.804,
+          "end": 10.885
+        },
+        {
+          "w": "the",
+          "start": 10.932,
+          "end": 11.001
+        },
+        {
+          "w": "car",
+          "start": 11.048,
+          "end": 11.28
+        },
+        {
+          "w": "is",
+          "start": 11.338,
+          "end": 11.408
+        },
+        {
+          "w": "totaled",
+          "start": 11.477,
+          "end": 11.907
+        },
+        {
+          "w": "and",
+          "start": 12.023,
+          "end": 12.22
+        },
+        {
+          "w": "you",
+          "start": 12.267,
+          "end": 12.348
+        },
+        {
+          "w": "owe",
+          "start": 12.429,
+          "end": 12.569
+        },
+        {
+          "w": "more",
+          "start": 12.615,
+          "end": 12.778
+        },
+        {
+          "w": "than",
+          "start": 12.812,
+          "end": 12.929
+        },
+        {
+          "w": "it's",
+          "start": 12.963,
+          "end": 13.091
+        },
+        {
+          "w": "worth.",
+          "start": 13.137,
+          "end": 13.555
+        },
+        {
+          "w": "That",
+          "start": 13.799,
+          "end": 13.997
+        },
+        {
+          "w": "part",
+          "start": 14.055,
+          "end": 14.229
+        },
+        {
+          "w": "is",
+          "start": 14.275,
+          "end": 14.345
+        },
+        {
+          "w": "real.",
+          "start": 14.426,
+          "end": 15.169
+        }
+      ]
+    },
+    {
+      "beat": "loan",
+      "text": "But rolled into a six-year loan at eight percent, that nine hundred becomes about eleven forty with interest.",
+      "start": 15.3,
+      "end": 21.78,
+      "words": [
+        {
+          "w": "But",
+          "start": 15.3,
+          "end": 15.496
+        },
+        {
+          "w": "rolled",
+          "start": 15.554,
+          "end": 15.786
+        },
+        {
+          "w": "into",
+          "start": 15.809,
+          "end": 15.959
+        },
+        {
+          "w": "a",
+          "start": 16.028,
+          "end": 16.062
+        },
+        {
+          "w": "six-year",
+          "start": 16.132,
+          "end": 16.594
+        },
+        {
+          "w": "loan",
+          "start": 16.652,
+          "end": 16.849
+        },
+        {
+          "w": "at",
+          "start": 16.917,
+          "end": 17.01
+        },
+        {
+          "w": "eight",
+          "start": 17.092,
+          "end": 17.288
+        },
+        {
+          "w": "percent,",
+          "start": 17.322,
+          "end": 17.912
+        },
+        {
+          "w": "that",
+          "start": 18.235,
+          "end": 18.396
+        },
+        {
+          "w": "nine",
+          "start": 18.478,
+          "end": 18.709
+        },
+        {
+          "w": "hundred",
+          "start": 18.744,
+          "end": 18.975
+        },
+        {
+          "w": "becomes",
+          "start": 19.01,
+          "end": 19.298
+        },
+        {
+          "w": "about",
+          "start": 19.333,
+          "end": 19.506
+        },
+        {
+          "w": "eleven",
+          "start": 19.564,
+          "end": 19.887
+        },
+        {
+          "w": "forty",
+          "start": 19.968,
+          "end": 20.223
+        },
+        {
+          "w": "with",
+          "start": 20.269,
+          "end": 20.396
+        },
+        {
+          "w": "interest.",
+          "start": 20.466,
+          "end": 21.772
+        }
+      ]
+    },
+    {
+      "beat": "insurer",
+      "text": "Your own car insurance company sells the same coverage. Often around forty dollars a year. You need it for maybe three years.",
+      "start": 21.85,
+      "end": 29.42,
+      "words": [
+        {
+          "w": "Your",
+          "start": 21.85,
+          "end": 22.067
+        },
+        {
+          "w": "own",
+          "start": 22.124,
+          "end": 22.248
+        },
+        {
+          "w": "car",
+          "start": 22.317,
+          "end": 22.499
+        },
+        {
+          "w": "insurance",
+          "start": 22.544,
+          "end": 22.932
+        },
+        {
+          "w": "company",
+          "start": 22.966,
+          "end": 23.273
+        },
+        {
+          "w": "sells",
+          "start": 23.342,
+          "end": 23.604
+        },
+        {
+          "w": "the",
+          "start": 23.649,
+          "end": 23.718
+        },
+        {
+          "w": "same",
+          "start": 23.763,
+          "end": 23.979
+        },
+        {
+          "w": "coverage.",
+          "start": 24.036,
+          "end": 24.572
+        },
+        {
+          "w": "Often",
+          "start": 24.948,
+          "end": 25.255
+        },
+        {
+          "w": "around",
+          "start": 25.278,
+          "end": 25.528
+        },
+        {
+          "w": "forty",
+          "start": 25.597,
+          "end": 25.835
+        },
+        {
+          "w": "dollars",
+          "start": 25.881,
+          "end": 26.178
+        },
+        {
+          "w": "a",
+          "start": 26.212,
+          "end": 26.245
+        },
+        {
+          "w": "year.",
+          "start": 26.303,
+          "end": 26.69
+        },
+        {
+          "w": "You",
+          "start": 27.122,
+          "end": 27.26
+        },
+        {
+          "w": "need",
+          "start": 27.305,
+          "end": 27.441
+        },
+        {
+          "w": "it",
+          "start": 27.475,
+          "end": 27.532
+        },
+        {
+          "w": "for",
+          "start": 27.578,
+          "end": 27.68
+        },
+        {
+          "w": "maybe",
+          "start": 27.737,
+          "end": 27.954
+        },
+        {
+          "w": "three",
+          "start": 27.999,
+          "end": 28.228
+        },
+        {
+          "w": "years.",
+          "start": 28.261,
+          "end": 29.412
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. Eleven forty at the dealer, versus forty a year for three years. How much do you keep?",
+      "start": 29.51,
+      "end": 37.17,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 29.51,
+          "end": 30.068
+        },
+        {
+          "w": "Eleven",
+          "start": 30.661,
+          "end": 31.003
+        },
+        {
+          "w": "forty",
+          "start": 31.071,
+          "end": 31.333
+        },
+        {
+          "w": "at",
+          "start": 31.367,
+          "end": 31.423
+        },
+        {
+          "w": "the",
+          "start": 31.458,
+          "end": 31.527
+        },
+        {
+          "w": "dealer,",
+          "start": 31.583,
+          "end": 32.142
+        },
+        {
+          "w": "versus",
+          "start": 32.643,
+          "end": 32.962
+        },
+        {
+          "w": "forty",
+          "start": 33.03,
+          "end": 33.326
+        },
+        {
+          "w": "a",
+          "start": 33.383,
+          "end": 33.407
+        },
+        {
+          "w": "year",
+          "start": 33.464,
+          "end": 33.679
+        },
+        {
+          "w": "for",
+          "start": 33.828,
+          "end": 33.976
+        },
+        {
+          "w": "three",
+          "start": 34.022,
+          "end": 34.238
+        },
+        {
+          "w": "years.",
+          "start": 34.272,
+          "end": 34.727
+        },
+        {
+          "w": "How",
+          "start": 35.525,
+          "end": 35.651
+        },
+        {
+          "w": "much",
+          "start": 35.685,
+          "end": 35.833
+        },
+        {
+          "w": "do",
+          "start": 35.867,
+          "end": 35.924
+        },
+        {
+          "w": "you",
+          "start": 35.958,
+          "end": 36.027
+        },
+        {
+          "w": "keep?",
+          "start": 36.061,
+          "end": 37.166
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "About a thousand dollars. For one phone call to your insurer.",
+      "start": 37.25,
+      "end": 41.43,
+      "words": [
+        {
+          "w": "About",
+          "start": 37.25,
+          "end": 37.494
+        },
+        {
+          "w": "a",
+          "start": 37.517,
+          "end": 37.552
+        },
+        {
+          "w": "thousand",
+          "start": 37.598,
+          "end": 37.935
+        },
+        {
+          "w": "dollars.",
+          "start": 37.97,
+          "end": 38.481
+        },
+        {
+          "w": "For",
+          "start": 39.293,
+          "end": 39.444
+        },
+        {
+          "w": "one",
+          "start": 39.514,
+          "end": 39.7
+        },
+        {
+          "w": "phone",
+          "start": 39.746,
+          "end": 39.99
+        },
+        {
+          "w": "call",
+          "start": 40.025,
+          "end": 40.199
+        },
+        {
+          "w": "to",
+          "start": 40.257,
+          "end": 40.315
+        },
+        {
+          "w": "your",
+          "start": 40.361,
+          "end": 40.466
+        },
+        {
+          "w": "insurer.",
+          "start": 40.501,
+          "end": 41.43
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "text": "Same coverage. Same car. One less line on the contract.",
+      "start": 41.66,
+      "end": 46.67,
+      "words": [
+        {
+          "w": "Same",
+          "start": 41.66,
+          "end": 41.962
+        },
+        {
+          "w": "coverage.",
+          "start": 42.008,
+          "end": 42.508
+        },
+        {
+          "w": "Same",
+          "start": 42.682,
+          "end": 42.984
+        },
+        {
+          "w": "car.",
+          "start": 43.03,
+          "end": 43.436
+        },
+        {
+          "w": "One",
+          "start": 44.04,
+          "end": 44.261
+        },
+        {
+          "w": "less",
+          "start": 44.307,
+          "end": 44.493
+        },
+        {
+          "w": "line",
+          "start": 44.539,
+          "end": 44.713
+        },
+        {
+          "w": "on",
+          "start": 44.737,
+          "end": 44.783
+        },
+        {
+          "w": "the",
+          "start": 44.818,
+          "end": 44.888
+        },
+        {
+          "w": "contract.",
+          "start": 44.911,
+          "end": 46.676
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. If you put little or nothing down, you probably do want GAP. Just not from the finance office.",
+      "start": 46.84,
+      "end": 53.91,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 46.84,
+          "end": 47.126
+        },
+        {
+          "w": "the",
+          "start": 47.161,
+          "end": 47.23
+        },
+        {
+          "w": "fine",
+          "start": 47.264,
+          "end": 47.493
+        },
+        {
+          "w": "print.",
+          "start": 47.528,
+          "end": 47.917
+        },
+        {
+          "w": "If",
+          "start": 48.238,
+          "end": 48.364
+        },
+        {
+          "w": "you",
+          "start": 48.398,
+          "end": 48.478
+        },
+        {
+          "w": "put",
+          "start": 48.536,
+          "end": 48.685
+        },
+        {
+          "w": "little",
+          "start": 48.754,
+          "end": 48.983
+        },
+        {
+          "w": "or",
+          "start": 49.005,
+          "end": 49.074
+        },
+        {
+          "w": "nothing",
+          "start": 49.144,
+          "end": 49.395
+        },
+        {
+          "w": "down,",
+          "start": 49.464,
+          "end": 49.853
+        },
+        {
+          "w": "you",
+          "start": 49.934,
+          "end": 50.026
+        },
+        {
+          "w": "probably",
+          "start": 50.106,
+          "end": 50.449
+        },
+        {
+          "w": "do",
+          "start": 50.507,
+          "end": 50.598
+        },
+        {
+          "w": "want",
+          "start": 50.667,
+          "end": 50.839
+        },
+        {
+          "w": "GAP.",
+          "start": 50.885,
+          "end": 51.321
+        },
+        {
+          "w": "Just",
+          "start": 51.642,
+          "end": 51.836
+        },
+        {
+          "w": "not",
+          "start": 51.893,
+          "end": 52.042
+        },
+        {
+          "w": "from",
+          "start": 52.077,
+          "end": 52.191
+        },
+        {
+          "w": "the",
+          "start": 52.226,
+          "end": 52.294
+        },
+        {
+          "w": "finance",
+          "start": 52.328,
+          "end": 52.706
+        },
+        {
+          "w": "office.",
+          "start": 52.741,
+          "end": 53.899
+        }
+      ]
+    },
+    {
+      "beat": "cancel",
+      "text": "Already bought it? You can usually cancel the dealer's policy for a partial refund. Ask.",
+      "start": 53.98,
+      "end": 59.64,
+      "words": [
+        {
+          "w": "Already",
+          "start": 53.98,
+          "end": 54.305
+        },
+        {
+          "w": "bought",
+          "start": 54.352,
+          "end": 54.572
+        },
+        {
+          "w": "it?",
+          "start": 54.607,
+          "end": 54.839
+        },
+        {
+          "w": "You",
+          "start": 55.35,
+          "end": 55.466
+        },
+        {
+          "w": "can",
+          "start": 55.513,
+          "end": 55.605
+        },
+        {
+          "w": "usually",
+          "start": 55.675,
+          "end": 55.942
+        },
+        {
+          "w": "cancel",
+          "start": 56.0,
+          "end": 56.29
+        },
+        {
+          "w": "the",
+          "start": 56.348,
+          "end": 56.418
+        },
+        {
+          "w": "dealer's",
+          "start": 56.465,
+          "end": 56.778
+        },
+        {
+          "w": "policy",
+          "start": 56.824,
+          "end": 57.231
+        },
+        {
+          "w": "for",
+          "start": 57.289,
+          "end": 57.393
+        },
+        {
+          "w": "a",
+          "start": 57.428,
+          "end": 57.463
+        },
+        {
+          "w": "partial",
+          "start": 57.533,
+          "end": 57.869
+        },
+        {
+          "w": "refund.",
+          "start": 57.939,
+          "end": 58.403
+        },
+        {
+          "w": "Ask.",
+          "start": 58.728,
+          "end": 59.646
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "You're signing for a new car. The finance guy slides one more line in.",
+      "start": 59.75,
+      "end": 64.39,
+      "words": [
+        {
+          "w": "You're",
+          "start": 59.75,
+          "end": 59.959
+        },
+        {
+          "w": "signing",
+          "start": 59.982,
+          "end": 60.249
+        },
+        {
+          "w": "for",
+          "start": 60.284,
+          "end": 60.389
+        },
+        {
+          "w": "a",
+          "start": 60.435,
+          "end": 60.458
+        },
+        {
+          "w": "new",
+          "start": 60.505,
+          "end": 60.609
+        },
+        {
+          "w": "car.",
+          "start": 60.656,
+          "end": 61.097
+        },
+        {
+          "w": "The",
+          "start": 61.793,
+          "end": 61.909
+        },
+        {
+          "w": "finance",
+          "start": 61.968,
+          "end": 62.362
+        },
+        {
+          "w": "guy",
+          "start": 62.397,
+          "end": 62.56
+        },
+        {
+          "w": "slides",
+          "start": 62.629,
+          "end": 63.001
+        },
+        {
+          "w": "one",
+          "start": 63.117,
+          "end": 63.361
+        },
+        {
+          "w": "more",
+          "start": 63.396,
+          "end": 63.57
+        },
+        {
+          "w": "line",
+          "start": 63.616,
+          "end": 63.883
+        },
+        {
+          "w": "in.",
+          "start": 63.918,
+          "end": 64.394
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

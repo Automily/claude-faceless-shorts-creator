@@ -1,0 +1,923 @@
+{
+  "id": "tale-44-steps",
+  "title": "1,400 Steps (ORIGINAL)",
+  "composition": "Tale44Steps",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.2
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "ORIGINAL story (Candlelit Tales device-horror series). No source text.",
+  "style": "smartwatch glow, sleep graph, step map; retention rules v2",
+  "vo": [
+    {
+      "start": 0.4,
+      "end": 6.76,
+      "text": "My watch says I walked fourteen hundred steps last night. I never got out of bed. And I sleep alone.",
+      "beat": "hook",
+      "words": [
+        {
+          "w": "My",
+          "start": 0.4,
+          "end": 0.586
+        },
+        {
+          "w": "watch",
+          "start": 0.655,
+          "end": 0.899
+        },
+        {
+          "w": "says",
+          "start": 0.934,
+          "end": 1.155
+        },
+        {
+          "w": "I",
+          "start": 1.213,
+          "end": 1.236
+        },
+        {
+          "w": "walked",
+          "start": 1.317,
+          "end": 1.561
+        },
+        {
+          "w": "fourteen",
+          "start": 1.607,
+          "end": 1.956
+        },
+        {
+          "w": "hundred",
+          "start": 2.014,
+          "end": 2.258
+        },
+        {
+          "w": "steps",
+          "start": 2.304,
+          "end": 2.606
+        },
+        {
+          "w": "last",
+          "start": 2.652,
+          "end": 2.861
+        },
+        {
+          "w": "night.",
+          "start": 2.919,
+          "end": 3.302
+        },
+        {
+          "w": "I",
+          "start": 3.744,
+          "end": 3.79
+        },
+        {
+          "w": "never",
+          "start": 3.883,
+          "end": 4.069
+        },
+        {
+          "w": "got",
+          "start": 4.115,
+          "end": 4.255
+        },
+        {
+          "w": "out",
+          "start": 4.301,
+          "end": 4.429
+        },
+        {
+          "w": "of",
+          "start": 4.475,
+          "end": 4.522
+        },
+        {
+          "w": "bed.",
+          "start": 4.591,
+          "end": 5.009
+        },
+        {
+          "w": "And",
+          "start": 5.16,
+          "end": 5.299
+        },
+        {
+          "w": "I",
+          "start": 5.369,
+          "end": 5.392
+        },
+        {
+          "w": "sleep",
+          "start": 5.474,
+          "end": 5.717
+        },
+        {
+          "w": "alone.",
+          "start": 5.775,
+          "end": 6.762
+        }
+      ]
+    },
+    {
+      "start": 7.04,
+      "end": 15.07,
+      "text": "It's a new smartwatch. The first morning, it showed a gap in my sleep. Awake. Three twelve to three forty.",
+      "beat": "setup",
+      "words": [
+        {
+          "w": "It's",
+          "start": 7.04,
+          "end": 7.249
+        },
+        {
+          "w": "a",
+          "start": 7.272,
+          "end": 7.295
+        },
+        {
+          "w": "new",
+          "start": 7.365,
+          "end": 7.516
+        },
+        {
+          "w": "smartwatch.",
+          "start": 7.586,
+          "end": 8.422
+        },
+        {
+          "w": "The",
+          "start": 8.932,
+          "end": 9.049
+        },
+        {
+          "w": "first",
+          "start": 9.107,
+          "end": 9.374
+        },
+        {
+          "w": "morning,",
+          "start": 9.443,
+          "end": 9.838
+        },
+        {
+          "w": "it",
+          "start": 9.873,
+          "end": 9.989
+        },
+        {
+          "w": "showed",
+          "start": 10.035,
+          "end": 10.256
+        },
+        {
+          "w": "a",
+          "start": 10.279,
+          "end": 10.314
+        },
+        {
+          "w": "gap",
+          "start": 10.372,
+          "end": 10.604
+        },
+        {
+          "w": "in",
+          "start": 10.662,
+          "end": 10.72
+        },
+        {
+          "w": "my",
+          "start": 10.79,
+          "end": 10.883
+        },
+        {
+          "w": "sleep.",
+          "start": 10.953,
+          "end": 11.463
+        },
+        {
+          "w": "Awake.",
+          "start": 12.16,
+          "end": 12.729
+        },
+        {
+          "w": "Three",
+          "start": 12.938,
+          "end": 13.228
+        },
+        {
+          "w": "twelve",
+          "start": 13.263,
+          "end": 13.646
+        },
+        {
+          "w": "to",
+          "start": 13.693,
+          "end": 13.762
+        },
+        {
+          "w": "three",
+          "start": 13.832,
+          "end": 14.041
+        },
+        {
+          "w": "forty.",
+          "start": 14.099,
+          "end": 15.074
+        }
+      ]
+    },
+    {
+      "start": 15.25,
+      "end": 20.5,
+      "text": "Fourteen hundred steps. Through my kitchen. My hallway. My bedroom door.",
+      "beat": "map",
+      "words": [
+        {
+          "w": "Fourteen",
+          "start": 15.25,
+          "end": 15.726
+        },
+        {
+          "w": "hundred",
+          "start": 15.784,
+          "end": 16.063
+        },
+        {
+          "w": "steps.",
+          "start": 16.109,
+          "end": 16.666
+        },
+        {
+          "w": "Through",
+          "start": 16.841,
+          "end": 17.119
+        },
+        {
+          "w": "my",
+          "start": 17.154,
+          "end": 17.235
+        },
+        {
+          "w": "kitchen.",
+          "start": 17.293,
+          "end": 17.827
+        },
+        {
+          "w": "My",
+          "start": 18.002,
+          "end": 18.129
+        },
+        {
+          "w": "hallway.",
+          "start": 18.199,
+          "end": 18.803
+        },
+        {
+          "w": "My",
+          "start": 18.919,
+          "end": 19.035
+        },
+        {
+          "w": "bedroom",
+          "start": 19.093,
+          "end": 19.43
+        },
+        {
+          "w": "door.",
+          "start": 19.488,
+          "end": 20.498
+        }
+      ]
+    },
+    {
+      "start": 20.83,
+      "end": 26.58,
+      "text": "Pause. Your watch logged a walk you never took. You were asleep. Do you keep wearing it?",
+      "beat": "pause",
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.83,
+          "end": 21.434
+        },
+        {
+          "w": "Your",
+          "start": 21.678,
+          "end": 21.863
+        },
+        {
+          "w": "watch",
+          "start": 21.921,
+          "end": 22.154
+        },
+        {
+          "w": "logged",
+          "start": 22.212,
+          "end": 22.432
+        },
+        {
+          "w": "a",
+          "start": 22.467,
+          "end": 22.49
+        },
+        {
+          "w": "walk",
+          "start": 22.548,
+          "end": 22.769
+        },
+        {
+          "w": "you",
+          "start": 22.839,
+          "end": 22.92
+        },
+        {
+          "w": "never",
+          "start": 22.978,
+          "end": 23.152
+        },
+        {
+          "w": "took.",
+          "start": 23.21,
+          "end": 23.616
+        },
+        {
+          "w": "You",
+          "start": 23.791,
+          "end": 23.907
+        },
+        {
+          "w": "were",
+          "start": 23.941,
+          "end": 24.069
+        },
+        {
+          "w": "asleep.",
+          "start": 24.104,
+          "end": 24.615
+        },
+        {
+          "w": "Do",
+          "start": 25.126,
+          "end": 25.23
+        },
+        {
+          "w": "you",
+          "start": 25.265,
+          "end": 25.335
+        },
+        {
+          "w": "keep",
+          "start": 25.381,
+          "end": 25.532
+        },
+        {
+          "w": "wearing",
+          "start": 25.578,
+          "end": 25.869
+        },
+        {
+          "w": "it?",
+          "start": 25.915,
+          "end": 26.589
+        }
+      ]
+    },
+    {
+      "start": 26.9,
+      "end": 31.54,
+      "text": "I took it off that night. I left it charging on the dresser. Across the room.",
+      "beat": "dresser",
+      "words": [
+        {
+          "w": "I",
+          "start": 26.9,
+          "end": 26.958
+        },
+        {
+          "w": "took",
+          "start": 27.039,
+          "end": 27.19
+        },
+        {
+          "w": "it",
+          "start": 27.237,
+          "end": 27.306
+        },
+        {
+          "w": "off",
+          "start": 27.341,
+          "end": 27.48
+        },
+        {
+          "w": "that",
+          "start": 27.527,
+          "end": 27.666
+        },
+        {
+          "w": "night.",
+          "start": 27.724,
+          "end": 28.061
+        },
+        {
+          "w": "I",
+          "start": 28.212,
+          "end": 28.27
+        },
+        {
+          "w": "left",
+          "start": 28.351,
+          "end": 28.549
+        },
+        {
+          "w": "it",
+          "start": 28.595,
+          "end": 28.665
+        },
+        {
+          "w": "charging",
+          "start": 28.711,
+          "end": 29.118
+        },
+        {
+          "w": "on",
+          "start": 29.164,
+          "end": 29.234
+        },
+        {
+          "w": "the",
+          "start": 29.268,
+          "end": 29.338
+        },
+        {
+          "w": "dresser.",
+          "start": 29.373,
+          "end": 29.884
+        },
+        {
+          "w": "Across",
+          "start": 30.035,
+          "end": 30.395
+        },
+        {
+          "w": "the",
+          "start": 30.429,
+          "end": 30.499
+        },
+        {
+          "w": "room.",
+          "start": 30.557,
+          "end": 31.544
+        }
+      ]
+    },
+    {
+      "start": 31.91,
+      "end": 39.75,
+      "text": "In the morning it showed a heart rate. All night. Fifty two beats a minute. Slow. Calm. Asleep.",
+      "beat": "heart",
+      "words": [
+        {
+          "w": "In",
+          "start": 31.91,
+          "end": 32.049
+        },
+        {
+          "w": "the",
+          "start": 32.084,
+          "end": 32.154
+        },
+        {
+          "w": "morning",
+          "start": 32.2,
+          "end": 32.467
+        },
+        {
+          "w": "it",
+          "start": 32.525,
+          "end": 32.595
+        },
+        {
+          "w": "showed",
+          "start": 32.641,
+          "end": 32.885
+        },
+        {
+          "w": "a",
+          "start": 32.92,
+          "end": 32.943
+        },
+        {
+          "w": "heart",
+          "start": 33.025,
+          "end": 33.234
+        },
+        {
+          "w": "rate.",
+          "start": 33.292,
+          "end": 33.686
+        },
+        {
+          "w": "All",
+          "start": 33.93,
+          "end": 34.174
+        },
+        {
+          "w": "night.",
+          "start": 34.244,
+          "end": 34.766
+        },
+        {
+          "w": "Fifty",
+          "start": 35.207,
+          "end": 35.521
+        },
+        {
+          "w": "two",
+          "start": 35.567,
+          "end": 35.718
+        },
+        {
+          "w": "beats",
+          "start": 35.788,
+          "end": 36.055
+        },
+        {
+          "w": "a",
+          "start": 36.101,
+          "end": 36.124
+        },
+        {
+          "w": "minute.",
+          "start": 36.182,
+          "end": 36.647
+        },
+        {
+          "w": "Slow.",
+          "start": 37.158,
+          "end": 37.761
+        },
+        {
+          "w": "Calm.",
+          "start": 37.936,
+          "end": 38.528
+        },
+        {
+          "w": "Asleep.",
+          "start": 38.597,
+          "end": 39.758
+        }
+      ]
+    },
+    {
+      "start": 39.96,
+      "end": 45.15,
+      "text": "Something had worn it. Something had lain down with it. The strap was still warm.",
+      "beat": "warm",
+      "words": [
+        {
+          "w": "Something",
+          "start": 39.96,
+          "end": 40.332
+        },
+        {
+          "w": "had",
+          "start": 40.378,
+          "end": 40.459
+        },
+        {
+          "w": "worn",
+          "start": 40.506,
+          "end": 40.726
+        },
+        {
+          "w": "it.",
+          "start": 40.784,
+          "end": 41.086
+        },
+        {
+          "w": "Something",
+          "start": 41.469,
+          "end": 41.794
+        },
+        {
+          "w": "had",
+          "start": 41.841,
+          "end": 41.934
+        },
+        {
+          "w": "lain",
+          "start": 41.992,
+          "end": 42.201
+        },
+        {
+          "w": "down",
+          "start": 42.259,
+          "end": 42.468
+        },
+        {
+          "w": "with",
+          "start": 42.503,
+          "end": 42.63
+        },
+        {
+          "w": "it.",
+          "start": 42.677,
+          "end": 42.944
+        },
+        {
+          "w": "The",
+          "start": 43.222,
+          "end": 43.35
+        },
+        {
+          "w": "strap",
+          "start": 43.397,
+          "end": 43.71
+        },
+        {
+          "w": "was",
+          "start": 43.768,
+          "end": 43.861
+        },
+        {
+          "w": "still",
+          "start": 43.896,
+          "end": 44.116
+        },
+        {
+          "w": "warm.",
+          "start": 44.186,
+          "end": 45.161
+        }
+      ]
+    },
+    {
+      "start": 45.51,
+      "end": 53.03,
+      "text": "Last night I locked it in the car. At three twelve, my phone lit up. Watch reconnected. Nearby.",
+      "beat": "car",
+      "words": [
+        {
+          "w": "Last",
+          "start": 45.51,
+          "end": 45.812
+        },
+        {
+          "w": "night",
+          "start": 45.87,
+          "end": 46.044
+        },
+        {
+          "w": "I",
+          "start": 46.09,
+          "end": 46.114
+        },
+        {
+          "w": "locked",
+          "start": 46.195,
+          "end": 46.416
+        },
+        {
+          "w": "it",
+          "start": 46.439,
+          "end": 46.508
+        },
+        {
+          "w": "in",
+          "start": 46.543,
+          "end": 46.601
+        },
+        {
+          "w": "the",
+          "start": 46.636,
+          "end": 46.706
+        },
+        {
+          "w": "car.",
+          "start": 46.752,
+          "end": 47.275
+        },
+        {
+          "w": "At",
+          "start": 47.716,
+          "end": 47.878
+        },
+        {
+          "w": "three",
+          "start": 47.925,
+          "end": 48.169
+        },
+        {
+          "w": "twelve,",
+          "start": 48.204,
+          "end": 48.656
+        },
+        {
+          "w": "my",
+          "start": 48.772,
+          "end": 48.889
+        },
+        {
+          "w": "phone",
+          "start": 48.947,
+          "end": 49.19
+        },
+        {
+          "w": "lit",
+          "start": 49.225,
+          "end": 49.365
+        },
+        {
+          "w": "up.",
+          "start": 49.423,
+          "end": 49.794
+        },
+        {
+          "w": "Watch",
+          "start": 50.235,
+          "end": 50.514
+        },
+        {
+          "w": "reconnected.",
+          "start": 50.584,
+          "end": 51.373
+        },
+        {
+          "w": "Nearby.",
+          "start": 51.977,
+          "end": 53.033
+        }
+      ]
+    },
+    {
+      "start": 53.23,
+      "end": 58.52,
+      "text": "The app says it's on my nightstand now. Right beside me. I haven't turned on the light.",
+      "beat": "end",
+      "words": [
+        {
+          "w": "The",
+          "start": 53.23,
+          "end": 53.404
+        },
+        {
+          "w": "app",
+          "start": 53.474,
+          "end": 53.636
+        },
+        {
+          "w": "says",
+          "start": 53.694,
+          "end": 53.869
+        },
+        {
+          "w": "it's",
+          "start": 53.915,
+          "end": 54.043
+        },
+        {
+          "w": "on",
+          "start": 54.078,
+          "end": 54.147
+        },
+        {
+          "w": "my",
+          "start": 54.205,
+          "end": 54.287
+        },
+        {
+          "w": "nightstand",
+          "start": 54.368,
+          "end": 54.832
+        },
+        {
+          "w": "now.",
+          "start": 54.89,
+          "end": 55.25
+        },
+        {
+          "w": "Right",
+          "start": 55.424,
+          "end": 55.633
+        },
+        {
+          "w": "beside",
+          "start": 55.68,
+          "end": 56.063
+        },
+        {
+          "w": "me.",
+          "start": 56.109,
+          "end": 56.434
+        },
+        {
+          "w": "I",
+          "start": 56.945,
+          "end": 56.992
+        },
+        {
+          "w": "haven't",
+          "start": 57.085,
+          "end": 57.328
+        },
+        {
+          "w": "turned",
+          "start": 57.363,
+          "end": 57.607
+        },
+        {
+          "w": "on",
+          "start": 57.642,
+          "end": 57.711
+        },
+        {
+          "w": "the",
+          "start": 57.746,
+          "end": 57.816
+        },
+        {
+          "w": "light.",
+          "start": 57.874,
+          "end": 58.524
+        }
+      ]
+    },
+    {
+      "start": 58.86,
+      "end": 63.36,
+      "text": "My watch says I walked fourteen hundred steps last night. I sleep alone.",
+      "beat": "loop",
+      "words": [
+        {
+          "w": "My",
+          "start": 58.86,
+          "end": 59.046
+        },
+        {
+          "w": "watch",
+          "start": 59.115,
+          "end": 59.371
+        },
+        {
+          "w": "says",
+          "start": 59.417,
+          "end": 59.649
+        },
+        {
+          "w": "I",
+          "start": 59.708,
+          "end": 59.731
+        },
+        {
+          "w": "walked",
+          "start": 59.824,
+          "end": 60.079
+        },
+        {
+          "w": "fourteen",
+          "start": 60.137,
+          "end": 60.543
+        },
+        {
+          "w": "hundred",
+          "start": 60.59,
+          "end": 60.857
+        },
+        {
+          "w": "steps",
+          "start": 60.903,
+          "end": 61.194
+        },
+        {
+          "w": "last",
+          "start": 61.252,
+          "end": 61.461
+        },
+        {
+          "w": "night.",
+          "start": 61.519,
+          "end": 61.855
+        },
+        {
+          "w": "I",
+          "start": 62.18,
+          "end": 62.227
+        },
+        {
+          "w": "sleep",
+          "start": 62.32,
+          "end": 62.564
+        },
+        {
+          "w": "alone.",
+          "start": 62.622,
+          "end": 63.365
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

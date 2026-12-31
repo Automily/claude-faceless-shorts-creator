@@ -1,0 +1,951 @@
+{
+  "id": "tale-33-owl-creek",
+  "title": "An Occurrence at Owl Creek Bridge",
+  "composition": "Tale33OwlCreek",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.5
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "Ambrose Bierce, An Occurrence at Owl Creek Bridge (1890), public domain; Farquhar first-person retelling.",
+  "style": "silhouette bridge at dawn, river, endless night forest, gate, white flash; violence off-screen",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "They are hanging me from a railroad bridge. The noose is on my neck. The plank tips. And the rope snaps.",
+      "start": 0.4,
+      "end": 6.61,
+      "words": [
+        {
+          "w": "They",
+          "start": 0.4,
+          "end": 0.586
+        },
+        {
+          "w": "are",
+          "start": 0.621,
+          "end": 0.748
+        },
+        {
+          "w": "hanging",
+          "start": 0.783,
+          "end": 1.062
+        },
+        {
+          "w": "me",
+          "start": 1.108,
+          "end": 1.189
+        },
+        {
+          "w": "from",
+          "start": 1.236,
+          "end": 1.375
+        },
+        {
+          "w": "a",
+          "start": 1.422,
+          "end": 1.445
+        },
+        {
+          "w": "railroad",
+          "start": 1.503,
+          "end": 1.921
+        },
+        {
+          "w": "bridge.",
+          "start": 1.956,
+          "end": 2.385
+        },
+        {
+          "w": "The",
+          "start": 2.455,
+          "end": 2.571
+        },
+        {
+          "w": "noose",
+          "start": 2.652,
+          "end": 2.931
+        },
+        {
+          "w": "is",
+          "start": 2.966,
+          "end": 3.035
+        },
+        {
+          "w": "on",
+          "start": 3.082,
+          "end": 3.163
+        },
+        {
+          "w": "my",
+          "start": 3.21,
+          "end": 3.291
+        },
+        {
+          "w": "neck.",
+          "start": 3.384,
+          "end": 3.744
+        },
+        {
+          "w": "The",
+          "start": 3.86,
+          "end": 3.987
+        },
+        {
+          "w": "plank",
+          "start": 4.034,
+          "end": 4.313
+        },
+        {
+          "w": "tips.",
+          "start": 4.382,
+          "end": 4.858
+        },
+        {
+          "w": "And",
+          "start": 4.974,
+          "end": 5.125
+        },
+        {
+          "w": "the",
+          "start": 5.172,
+          "end": 5.241
+        },
+        {
+          "w": "rope",
+          "start": 5.299,
+          "end": 5.555
+        },
+        {
+          "w": "snaps.",
+          "start": 5.59,
+          "end": 6.623
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "My name is Peyton Farquhar. A soldier told me this bridge was unguarded. He was a Union scout. It was a trap.",
+      "start": 7.03,
+      "end": 14.36,
+      "words": [
+        {
+          "w": "My",
+          "start": 7.03,
+          "end": 7.193
+        },
+        {
+          "w": "name",
+          "start": 7.274,
+          "end": 7.436
+        },
+        {
+          "w": "is",
+          "start": 7.471,
+          "end": 7.541
+        },
+        {
+          "w": "Peyton",
+          "start": 7.599,
+          "end": 7.889
+        },
+        {
+          "w": "Farquhar.",
+          "start": 7.947,
+          "end": 8.597
+        },
+        {
+          "w": "A",
+          "start": 8.922,
+          "end": 9.004
+        },
+        {
+          "w": "soldier",
+          "start": 9.097,
+          "end": 9.456
+        },
+        {
+          "w": "told",
+          "start": 9.503,
+          "end": 9.689
+        },
+        {
+          "w": "me",
+          "start": 9.724,
+          "end": 9.805
+        },
+        {
+          "w": "this",
+          "start": 9.851,
+          "end": 9.979
+        },
+        {
+          "w": "bridge",
+          "start": 10.049,
+          "end": 10.304
+        },
+        {
+          "w": "was",
+          "start": 10.339,
+          "end": 10.455
+        },
+        {
+          "w": "unguarded.",
+          "start": 10.536,
+          "end": 11.198
+        },
+        {
+          "w": "He",
+          "start": 11.407,
+          "end": 11.511
+        },
+        {
+          "w": "was",
+          "start": 11.546,
+          "end": 11.651
+        },
+        {
+          "w": "a",
+          "start": 11.697,
+          "end": 11.732
+        },
+        {
+          "w": "Union",
+          "start": 11.825,
+          "end": 12.104
+        },
+        {
+          "w": "scout.",
+          "start": 12.173,
+          "end": 12.672
+        },
+        {
+          "w": "It",
+          "start": 12.789,
+          "end": 12.905
+        },
+        {
+          "w": "was",
+          "start": 12.939,
+          "end": 13.032
+        },
+        {
+          "w": "a",
+          "start": 13.079,
+          "end": 13.114
+        },
+        {
+          "w": "trap.",
+          "start": 13.172,
+          "end": 14.368
+        }
+      ]
+    },
+    {
+      "beat": "river",
+      "text": "I hit the river. I tear the noose off. Bullets slap the water all around me.",
+      "start": 14.71,
+      "end": 19.58,
+      "words": [
+        {
+          "w": "I",
+          "start": 14.71,
+          "end": 14.814
+        },
+        {
+          "w": "hit",
+          "start": 14.907,
+          "end": 15.035
+        },
+        {
+          "w": "the",
+          "start": 15.082,
+          "end": 15.151
+        },
+        {
+          "w": "river.",
+          "start": 15.198,
+          "end": 15.604
+        },
+        {
+          "w": "I",
+          "start": 15.755,
+          "end": 15.813
+        },
+        {
+          "w": "tear",
+          "start": 15.929,
+          "end": 16.15
+        },
+        {
+          "w": "the",
+          "start": 16.196,
+          "end": 16.266
+        },
+        {
+          "w": "noose",
+          "start": 16.324,
+          "end": 16.568
+        },
+        {
+          "w": "off.",
+          "start": 16.614,
+          "end": 16.997
+        },
+        {
+          "w": "Bullets",
+          "start": 17.206,
+          "end": 17.566
+        },
+        {
+          "w": "slap",
+          "start": 17.589,
+          "end": 17.821
+        },
+        {
+          "w": "the",
+          "start": 17.88,
+          "end": 17.949
+        },
+        {
+          "w": "water",
+          "start": 17.996,
+          "end": 18.321
+        },
+        {
+          "w": "all",
+          "start": 18.379,
+          "end": 18.541
+        },
+        {
+          "w": "around",
+          "start": 18.588,
+          "end": 18.878
+        },
+        {
+          "w": "me.",
+          "start": 18.948,
+          "end": 19.586
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. You've just escaped your own hanging. Do you run home, or hide?",
+      "start": 20.03,
+      "end": 25.41,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.03,
+          "end": 20.727
+        },
+        {
+          "w": "You've",
+          "start": 21.052,
+          "end": 21.261
+        },
+        {
+          "w": "just",
+          "start": 21.295,
+          "end": 21.493
+        },
+        {
+          "w": "escaped",
+          "start": 21.563,
+          "end": 21.969
+        },
+        {
+          "w": "your",
+          "start": 22.004,
+          "end": 22.12
+        },
+        {
+          "w": "own",
+          "start": 22.178,
+          "end": 22.352
+        },
+        {
+          "w": "hanging.",
+          "start": 22.422,
+          "end": 22.886
+        },
+        {
+          "w": "Do",
+          "start": 23.49,
+          "end": 23.606
+        },
+        {
+          "w": "you",
+          "start": 23.652,
+          "end": 23.734
+        },
+        {
+          "w": "run",
+          "start": 23.792,
+          "end": 23.943
+        },
+        {
+          "w": "home,",
+          "start": 24.012,
+          "end": 24.407
+        },
+        {
+          "w": "or",
+          "start": 24.453,
+          "end": 24.558
+        },
+        {
+          "w": "hide?",
+          "start": 24.628,
+          "end": 25.417
+        }
+      ]
+    },
+    {
+      "beat": "forest",
+      "text": "I swim, and then I run. All night, through a forest that never ends. The stars look wrong. The road is too straight.",
+      "start": 25.86,
+      "end": 34.17,
+      "words": [
+        {
+          "w": "I",
+          "start": 25.86,
+          "end": 25.941
+        },
+        {
+          "w": "swim,",
+          "start": 26.057,
+          "end": 26.51
+        },
+        {
+          "w": "and",
+          "start": 26.719,
+          "end": 26.87
+        },
+        {
+          "w": "then",
+          "start": 26.917,
+          "end": 27.044
+        },
+        {
+          "w": "I",
+          "start": 27.102,
+          "end": 27.125
+        },
+        {
+          "w": "run.",
+          "start": 27.242,
+          "end": 27.66
+        },
+        {
+          "w": "All",
+          "start": 28.101,
+          "end": 28.333
+        },
+        {
+          "w": "night,",
+          "start": 28.403,
+          "end": 28.728
+        },
+        {
+          "w": "through",
+          "start": 28.774,
+          "end": 29.03
+        },
+        {
+          "w": "a",
+          "start": 29.053,
+          "end": 29.076
+        },
+        {
+          "w": "forest",
+          "start": 29.134,
+          "end": 29.506
+        },
+        {
+          "w": "that",
+          "start": 29.552,
+          "end": 29.68
+        },
+        {
+          "w": "never",
+          "start": 29.738,
+          "end": 29.935
+        },
+        {
+          "w": "ends.",
+          "start": 30.005,
+          "end": 30.55
+        },
+        {
+          "w": "The",
+          "start": 30.934,
+          "end": 31.061
+        },
+        {
+          "w": "stars",
+          "start": 31.108,
+          "end": 31.514
+        },
+        {
+          "w": "look",
+          "start": 31.572,
+          "end": 31.735
+        },
+        {
+          "w": "wrong.",
+          "start": 31.781,
+          "end": 32.199
+        },
+        {
+          "w": "The",
+          "start": 32.408,
+          "end": 32.524
+        },
+        {
+          "w": "road",
+          "start": 32.605,
+          "end": 32.838
+        },
+        {
+          "w": "is",
+          "start": 32.884,
+          "end": 32.965
+        },
+        {
+          "w": "too",
+          "start": 33.012,
+          "end": 33.174
+        },
+        {
+          "w": "straight.",
+          "start": 33.232,
+          "end": 34.173
+        }
+      ]
+    },
+    {
+      "beat": "neck",
+      "text": "My neck aches. My tongue is swollen. I don't stop.",
+      "start": 34.5,
+      "end": 38.25,
+      "words": [
+        {
+          "w": "My",
+          "start": 34.5,
+          "end": 34.628
+        },
+        {
+          "w": "neck",
+          "start": 34.709,
+          "end": 34.895
+        },
+        {
+          "w": "aches.",
+          "start": 34.976,
+          "end": 35.475
+        },
+        {
+          "w": "My",
+          "start": 35.626,
+          "end": 35.754
+        },
+        {
+          "w": "tongue",
+          "start": 35.824,
+          "end": 36.067
+        },
+        {
+          "w": "is",
+          "start": 36.102,
+          "end": 36.172
+        },
+        {
+          "w": "swollen.",
+          "start": 36.207,
+          "end": 36.752
+        },
+        {
+          "w": "I",
+          "start": 37.077,
+          "end": 37.135
+        },
+        {
+          "w": "don't",
+          "start": 37.217,
+          "end": 37.402
+        },
+        {
+          "w": "stop.",
+          "start": 37.449,
+          "end": 38.262
+        }
+      ]
+    },
+    {
+      "beat": "gate",
+      "text": "At dawn, I reach my own gate. My wife comes down the steps, arms open.",
+      "start": 38.74,
+      "end": 43.66,
+      "words": [
+        {
+          "w": "At",
+          "start": 38.74,
+          "end": 38.949
+        },
+        {
+          "w": "dawn,",
+          "start": 39.007,
+          "end": 39.471
+        },
+        {
+          "w": "I",
+          "start": 39.518,
+          "end": 39.564
+        },
+        {
+          "w": "reach",
+          "start": 39.68,
+          "end": 39.878
+        },
+        {
+          "w": "my",
+          "start": 39.947,
+          "end": 40.029
+        },
+        {
+          "w": "own",
+          "start": 40.098,
+          "end": 40.238
+        },
+        {
+          "w": "gate.",
+          "start": 40.284,
+          "end": 40.679
+        },
+        {
+          "w": "My",
+          "start": 40.853,
+          "end": 40.969
+        },
+        {
+          "w": "wife",
+          "start": 41.039,
+          "end": 41.283
+        },
+        {
+          "w": "comes",
+          "start": 41.317,
+          "end": 41.526
+        },
+        {
+          "w": "down",
+          "start": 41.561,
+          "end": 41.724
+        },
+        {
+          "w": "the",
+          "start": 41.759,
+          "end": 41.828
+        },
+        {
+          "w": "steps,",
+          "start": 41.875,
+          "end": 42.281
+        },
+        {
+          "w": "arms",
+          "start": 42.327,
+          "end": 42.641
+        },
+        {
+          "w": "open.",
+          "start": 42.699,
+          "end": 43.663
+        }
+      ]
+    },
+    {
+      "beat": "reach",
+      "text": "I reach for her.",
+      "start": 44.11,
+      "end": 45.36,
+      "words": [
+        {
+          "w": "I",
+          "start": 44.11,
+          "end": 44.18
+        },
+        {
+          "w": "reach",
+          "start": 44.296,
+          "end": 44.493
+        },
+        {
+          "w": "for",
+          "start": 44.54,
+          "end": 44.644
+        },
+        {
+          "w": "her.",
+          "start": 44.69,
+          "end": 45.364
+        }
+      ]
+    },
+    {
+      "beat": "blow",
+      "text": "Then a blow on the back of my neck. A blinding white light. Then darkness. Then silence.",
+      "start": 45.94,
+      "end": 52.57,
+      "words": [
+        {
+          "w": "Then",
+          "start": 45.94,
+          "end": 46.126
+        },
+        {
+          "w": "a",
+          "start": 46.172,
+          "end": 46.195
+        },
+        {
+          "w": "blow",
+          "start": 46.253,
+          "end": 46.555
+        },
+        {
+          "w": "on",
+          "start": 46.613,
+          "end": 46.683
+        },
+        {
+          "w": "the",
+          "start": 46.718,
+          "end": 46.788
+        },
+        {
+          "w": "back",
+          "start": 46.822,
+          "end": 46.985
+        },
+        {
+          "w": "of",
+          "start": 47.02,
+          "end": 47.066
+        },
+        {
+          "w": "my",
+          "start": 47.136,
+          "end": 47.217
+        },
+        {
+          "w": "neck.",
+          "start": 47.298,
+          "end": 47.67
+        },
+        {
+          "w": "A",
+          "start": 48.053,
+          "end": 48.134
+        },
+        {
+          "w": "blinding",
+          "start": 48.216,
+          "end": 48.68
+        },
+        {
+          "w": "white",
+          "start": 48.75,
+          "end": 49.005
+        },
+        {
+          "w": "light.",
+          "start": 49.063,
+          "end": 49.504
+        },
+        {
+          "w": "Then",
+          "start": 49.713,
+          "end": 49.922
+        },
+        {
+          "w": "darkness.",
+          "start": 49.98,
+          "end": 50.654
+        },
+        {
+          "w": "Then",
+          "start": 50.863,
+          "end": 51.083
+        },
+        {
+          "w": "silence.",
+          "start": 51.164,
+          "end": 52.581
+        }
+      ]
+    },
+    {
+      "beat": "truth",
+      "text": "I never left the bridge. The rope never snapped. All of it happened while I fell.",
+      "start": 52.97,
+      "end": 58.49,
+      "words": [
+        {
+          "w": "I",
+          "start": 52.97,
+          "end": 53.074
+        },
+        {
+          "w": "never",
+          "start": 53.167,
+          "end": 53.342
+        },
+        {
+          "w": "left",
+          "start": 53.388,
+          "end": 53.574
+        },
+        {
+          "w": "the",
+          "start": 53.609,
+          "end": 53.678
+        },
+        {
+          "w": "bridge.",
+          "start": 53.725,
+          "end": 54.235
+        },
+        {
+          "w": "The",
+          "start": 54.561,
+          "end": 54.688
+        },
+        {
+          "w": "rope",
+          "start": 54.746,
+          "end": 54.955
+        },
+        {
+          "w": "never",
+          "start": 55.002,
+          "end": 55.176
+        },
+        {
+          "w": "snapped.",
+          "start": 55.234,
+          "end": 55.814
+        },
+        {
+          "w": "All",
+          "start": 56.256,
+          "end": 56.476
+        },
+        {
+          "w": "of",
+          "start": 56.523,
+          "end": 56.581
+        },
+        {
+          "w": "it",
+          "start": 56.639,
+          "end": 56.708
+        },
+        {
+          "w": "happened",
+          "start": 56.755,
+          "end": 57.092
+        },
+        {
+          "w": "while",
+          "start": 57.138,
+          "end": 57.347
+        },
+        {
+          "w": "I",
+          "start": 57.382,
+          "end": 57.405
+        },
+        {
+          "w": "fell.",
+          "start": 57.521,
+          "end": 58.496
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "They are hanging me from a railroad bridge. And the rope snaps.",
+      "start": 58.92,
+      "end": 62.54,
+      "words": [
+        {
+          "w": "They",
+          "start": 58.92,
+          "end": 59.129
+        },
+        {
+          "w": "are",
+          "start": 59.164,
+          "end": 59.268
+        },
+        {
+          "w": "hanging",
+          "start": 59.303,
+          "end": 59.559
+        },
+        {
+          "w": "me",
+          "start": 59.605,
+          "end": 59.686
+        },
+        {
+          "w": "from",
+          "start": 59.733,
+          "end": 59.86
+        },
+        {
+          "w": "a",
+          "start": 59.907,
+          "end": 59.93
+        },
+        {
+          "w": "railroad",
+          "start": 60.0,
+          "end": 60.418
+        },
+        {
+          "w": "bridge.",
+          "start": 60.453,
+          "end": 60.882
+        },
+        {
+          "w": "And",
+          "start": 61.207,
+          "end": 61.358
+        },
+        {
+          "w": "the",
+          "start": 61.405,
+          "end": 61.474
+        },
+        {
+          "w": "rope",
+          "start": 61.544,
+          "end": 61.764
+        },
+        {
+          "w": "snaps.",
+          "start": 61.799,
+          "end": 62.542
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

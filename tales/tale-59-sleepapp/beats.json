@@ -1,0 +1,868 @@
+{
+  "id": "tale-59-sleepapp",
+  "title": "Two People Breathing (ORIGINAL sleep-app horror)",
+  "composition": "Tale59SleepApp",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 61.6
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (George, storyteller)",
+  "source": "ORIGINAL Candlelit story (no brands, no copied creepypasta): a generic sleep-tracking app's sound clips catch a second breather, a whisper, and finally a clip dated tonight at 3:07 a.m.",
+  "style": "bright morning bedroom + phone showing two waveforms at frame 0; clip list, waveform, whisper, locked doors, couch, empty-room flatline, future timestamp; retention rules v2",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "My sleep app records every sound in my bedroom. Last night, it recorded two people breathing.",
+      "start": 0.4,
+      "end": 6.48,
+      "words": [
+        {
+          "w": "My",
+          "start": 0.4,
+          "end": 0.574
+        },
+        {
+          "w": "sleep",
+          "start": 0.644,
+          "end": 0.911
+        },
+        {
+          "w": "app",
+          "start": 0.98,
+          "end": 1.131
+        },
+        {
+          "w": "records",
+          "start": 1.201,
+          "end": 1.549
+        },
+        {
+          "w": "every",
+          "start": 1.607,
+          "end": 1.851
+        },
+        {
+          "w": "sound",
+          "start": 1.909,
+          "end": 2.153
+        },
+        {
+          "w": "in",
+          "start": 2.211,
+          "end": 2.269
+        },
+        {
+          "w": "my",
+          "start": 2.327,
+          "end": 2.42
+        },
+        {
+          "w": "bedroom.",
+          "start": 2.49,
+          "end": 3.07
+        },
+        {
+          "w": "Last",
+          "start": 3.581,
+          "end": 3.848
+        },
+        {
+          "w": "night,",
+          "start": 3.918,
+          "end": 4.208
+        },
+        {
+          "w": "it",
+          "start": 4.255,
+          "end": 4.382
+        },
+        {
+          "w": "recorded",
+          "start": 4.429,
+          "end": 4.812
+        },
+        {
+          "w": "two",
+          "start": 4.858,
+          "end": 4.998
+        },
+        {
+          "w": "people",
+          "start": 5.067,
+          "end": 5.346
+        },
+        {
+          "w": "breathing.",
+          "start": 5.392,
+          "end": 6.484
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "I live alone. I got the app for my snoring. Every morning, I check the clips.",
+      "start": 7.11,
+      "end": 12.12,
+      "words": [
+        {
+          "w": "I",
+          "start": 7.11,
+          "end": 7.203
+        },
+        {
+          "w": "live",
+          "start": 7.296,
+          "end": 7.447
+        },
+        {
+          "w": "alone.",
+          "start": 7.47,
+          "end": 7.981
+        },
+        {
+          "w": "I",
+          "start": 8.306,
+          "end": 8.364
+        },
+        {
+          "w": "got",
+          "start": 8.457,
+          "end": 8.584
+        },
+        {
+          "w": "the",
+          "start": 8.619,
+          "end": 8.689
+        },
+        {
+          "w": "app",
+          "start": 8.759,
+          "end": 8.944
+        },
+        {
+          "w": "for",
+          "start": 9.002,
+          "end": 9.095
+        },
+        {
+          "w": "my",
+          "start": 9.142,
+          "end": 9.223
+        },
+        {
+          "w": "snoring.",
+          "start": 9.293,
+          "end": 9.862
+        },
+        {
+          "w": "Every",
+          "start": 10.036,
+          "end": 10.268
+        },
+        {
+          "w": "morning,",
+          "start": 10.326,
+          "end": 10.639
+        },
+        {
+          "w": "I",
+          "start": 10.663,
+          "end": 10.697
+        },
+        {
+          "w": "check",
+          "start": 10.779,
+          "end": 10.988
+        },
+        {
+          "w": "the",
+          "start": 11.046,
+          "end": 11.115
+        },
+        {
+          "w": "clips.",
+          "start": 11.15,
+          "end": 12.126
+        }
+      ]
+    },
+    {
+      "beat": "clip",
+      "text": "At 3:07 a.m., there's my breathing. Then a second breath, slower, right beside the microphone.",
+      "start": 12.75,
+      "end": 19.43,
+      "words": [
+        {
+          "w": "At",
+          "start": 12.75,
+          "end": 12.924
+        },
+        {
+          "w": "3:07",
+          "start": 12.982,
+          "end": 13.644
+        },
+        {
+          "w": "a.m.,",
+          "start": 13.714,
+          "end": 14.155
+        },
+        {
+          "w": "there's",
+          "start": 14.224,
+          "end": 14.491
+        },
+        {
+          "w": "my",
+          "start": 14.538,
+          "end": 14.642
+        },
+        {
+          "w": "breathing.",
+          "start": 14.7,
+          "end": 15.258
+        },
+        {
+          "w": "Then",
+          "start": 15.641,
+          "end": 15.827
+        },
+        {
+          "w": "a",
+          "start": 15.873,
+          "end": 15.896
+        },
+        {
+          "w": "second",
+          "start": 15.966,
+          "end": 16.256
+        },
+        {
+          "w": "breath,",
+          "start": 16.314,
+          "end": 16.697
+        },
+        {
+          "w": "slower,",
+          "start": 16.813,
+          "end": 17.313
+        },
+        {
+          "w": "right",
+          "start": 17.429,
+          "end": 17.626
+        },
+        {
+          "w": "beside",
+          "start": 17.673,
+          "end": 18.033
+        },
+        {
+          "w": "the",
+          "start": 18.056,
+          "end": 18.125
+        },
+        {
+          "w": "microphone.",
+          "start": 18.16,
+          "end": 19.437
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. Your phone heard someone in your room while you slept. Do you play the next clip?",
+      "start": 20.07,
+      "end": 25.36,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.07,
+          "end": 20.639
+        },
+        {
+          "w": "Your",
+          "start": 20.848,
+          "end": 21.034
+        },
+        {
+          "w": "phone",
+          "start": 21.08,
+          "end": 21.359
+        },
+        {
+          "w": "heard",
+          "start": 21.405,
+          "end": 21.591
+        },
+        {
+          "w": "someone",
+          "start": 21.637,
+          "end": 21.904
+        },
+        {
+          "w": "in",
+          "start": 21.939,
+          "end": 21.997
+        },
+        {
+          "w": "your",
+          "start": 22.044,
+          "end": 22.16
+        },
+        {
+          "w": "room",
+          "start": 22.218,
+          "end": 22.415
+        },
+        {
+          "w": "while",
+          "start": 22.45,
+          "end": 22.613
+        },
+        {
+          "w": "you",
+          "start": 22.647,
+          "end": 22.729
+        },
+        {
+          "w": "slept.",
+          "start": 22.787,
+          "end": 23.298
+        },
+        {
+          "w": "Do",
+          "start": 23.808,
+          "end": 23.925
+        },
+        {
+          "w": "you",
+          "start": 23.983,
+          "end": 24.052
+        },
+        {
+          "w": "play",
+          "start": 24.099,
+          "end": 24.261
+        },
+        {
+          "w": "the",
+          "start": 24.319,
+          "end": 24.389
+        },
+        {
+          "w": "next",
+          "start": 24.424,
+          "end": 24.633
+        },
+        {
+          "w": "clip?",
+          "start": 24.679,
+          "end": 25.364
+        }
+      ]
+    },
+    {
+      "beat": "whisper",
+      "text": "The next clip is a whisper. It says my name. Then it says, don't wake up.",
+      "start": 26.0,
+      "end": 30.73,
+      "words": [
+        {
+          "w": "The",
+          "start": 26.0,
+          "end": 26.163
+        },
+        {
+          "w": "next",
+          "start": 26.209,
+          "end": 26.418
+        },
+        {
+          "w": "clip",
+          "start": 26.464,
+          "end": 26.673
+        },
+        {
+          "w": "is",
+          "start": 26.731,
+          "end": 26.801
+        },
+        {
+          "w": "a",
+          "start": 26.848,
+          "end": 26.871
+        },
+        {
+          "w": "whisper.",
+          "start": 26.917,
+          "end": 27.463
+        },
+        {
+          "w": "It",
+          "start": 27.591,
+          "end": 27.718
+        },
+        {
+          "w": "says",
+          "start": 27.753,
+          "end": 27.927
+        },
+        {
+          "w": "my",
+          "start": 27.985,
+          "end": 28.078
+        },
+        {
+          "w": "name.",
+          "start": 28.159,
+          "end": 28.554
+        },
+        {
+          "w": "Then",
+          "start": 28.879,
+          "end": 29.053
+        },
+        {
+          "w": "it",
+          "start": 29.1,
+          "end": 29.17
+        },
+        {
+          "w": "says,",
+          "start": 29.228,
+          "end": 29.576
+        },
+        {
+          "w": "don't",
+          "start": 29.75,
+          "end": 29.971
+        },
+        {
+          "w": "wake",
+          "start": 30.029,
+          "end": 30.261
+        },
+        {
+          "w": "up.",
+          "start": 30.307,
+          "end": 30.737
+        }
+      ]
+    },
+    {
+      "beat": "search",
+      "text": "I searched the whole house. The closets. Under the bed. Every door was still locked and bolted.",
+      "start": 31.38,
+      "end": 37.04,
+      "words": [
+        {
+          "w": "I",
+          "start": 31.38,
+          "end": 31.45
+        },
+        {
+          "w": "searched",
+          "start": 31.543,
+          "end": 31.856
+        },
+        {
+          "w": "the",
+          "start": 31.879,
+          "end": 31.949
+        },
+        {
+          "w": "whole",
+          "start": 31.984,
+          "end": 32.193
+        },
+        {
+          "w": "house.",
+          "start": 32.239,
+          "end": 32.715
+        },
+        {
+          "w": "The",
+          "start": 32.831,
+          "end": 32.936
+        },
+        {
+          "w": "closets.",
+          "start": 32.982,
+          "end": 33.609
+        },
+        {
+          "w": "Under",
+          "start": 33.888,
+          "end": 34.12
+        },
+        {
+          "w": "the",
+          "start": 34.166,
+          "end": 34.236
+        },
+        {
+          "w": "bed.",
+          "start": 34.282,
+          "end": 34.619
+        },
+        {
+          "w": "Every",
+          "start": 34.77,
+          "end": 35.049
+        },
+        {
+          "w": "door",
+          "start": 35.084,
+          "end": 35.269
+        },
+        {
+          "w": "was",
+          "start": 35.316,
+          "end": 35.409
+        },
+        {
+          "w": "still",
+          "start": 35.443,
+          "end": 35.641
+        },
+        {
+          "w": "locked",
+          "start": 35.722,
+          "end": 35.989
+        },
+        {
+          "w": "and",
+          "start": 36.024,
+          "end": 36.094
+        },
+        {
+          "w": "bolted.",
+          "start": 36.152,
+          "end": 37.046
+        }
+      ]
+    },
+    {
+      "beat": "move",
+      "text": "So last night, I slept on the couch, and left my phone recording all alone in the bedroom.",
+      "start": 37.67,
+      "end": 43.05,
+      "words": [
+        {
+          "w": "So",
+          "start": 37.67,
+          "end": 37.844
+        },
+        {
+          "w": "last",
+          "start": 37.914,
+          "end": 38.158
+        },
+        {
+          "w": "night,",
+          "start": 38.227,
+          "end": 38.494
+        },
+        {
+          "w": "I",
+          "start": 38.529,
+          "end": 38.576
+        },
+        {
+          "w": "slept",
+          "start": 38.668,
+          "end": 38.947
+        },
+        {
+          "w": "on",
+          "start": 38.982,
+          "end": 39.052
+        },
+        {
+          "w": "the",
+          "start": 39.086,
+          "end": 39.156
+        },
+        {
+          "w": "couch,",
+          "start": 39.203,
+          "end": 39.69
+        },
+        {
+          "w": "and",
+          "start": 39.934,
+          "end": 40.073
+        },
+        {
+          "w": "left",
+          "start": 40.131,
+          "end": 40.317
+        },
+        {
+          "w": "my",
+          "start": 40.387,
+          "end": 40.48
+        },
+        {
+          "w": "phone",
+          "start": 40.538,
+          "end": 40.805
+        },
+        {
+          "w": "recording",
+          "start": 40.84,
+          "end": 41.223
+        },
+        {
+          "w": "all",
+          "start": 41.281,
+          "end": 41.455
+        },
+        {
+          "w": "alone",
+          "start": 41.501,
+          "end": 41.745
+        },
+        {
+          "w": "in",
+          "start": 41.78,
+          "end": 41.838
+        },
+        {
+          "w": "the",
+          "start": 41.873,
+          "end": 41.942
+        },
+        {
+          "w": "bedroom.",
+          "start": 41.977,
+          "end": 43.057
+        }
+      ]
+    },
+    {
+      "beat": "empty",
+      "text": "This morning, the bedroom clips were silent. Just an empty room, all night long.",
+      "start": 43.71,
+      "end": 48.72,
+      "words": [
+        {
+          "w": "This",
+          "start": 43.71,
+          "end": 43.954
+        },
+        {
+          "w": "morning,",
+          "start": 44.023,
+          "end": 44.407
+        },
+        {
+          "w": "the",
+          "start": 44.43,
+          "end": 44.534
+        },
+        {
+          "w": "bedroom",
+          "start": 44.592,
+          "end": 44.894
+        },
+        {
+          "w": "clips",
+          "start": 44.952,
+          "end": 45.208
+        },
+        {
+          "w": "were",
+          "start": 45.243,
+          "end": 45.359
+        },
+        {
+          "w": "silent.",
+          "start": 45.382,
+          "end": 45.974
+        },
+        {
+          "w": "Just",
+          "start": 46.299,
+          "end": 46.543
+        },
+        {
+          "w": "an",
+          "start": 46.589,
+          "end": 46.647
+        },
+        {
+          "w": "empty",
+          "start": 46.694,
+          "end": 46.938
+        },
+        {
+          "w": "room,",
+          "start": 47.007,
+          "end": 47.344
+        },
+        {
+          "w": "all",
+          "start": 47.367,
+          "end": 47.553
+        },
+        {
+          "w": "night",
+          "start": 47.611,
+          "end": 47.797
+        },
+        {
+          "w": "long.",
+          "start": 47.843,
+          "end": 48.726
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "Except one new clip, from 3:07 a.m. It hasn't happened yet. It's dated tonight.",
+      "start": 49.35,
+      "end": 54.78,
+      "words": [
+        {
+          "w": "Except",
+          "start": 49.35,
+          "end": 49.756
+        },
+        {
+          "w": "one",
+          "start": 49.826,
+          "end": 49.977
+        },
+        {
+          "w": "new",
+          "start": 50.023,
+          "end": 50.139
+        },
+        {
+          "w": "clip,",
+          "start": 50.186,
+          "end": 50.523
+        },
+        {
+          "w": "from",
+          "start": 50.557,
+          "end": 50.72
+        },
+        {
+          "w": "3:07",
+          "start": 50.801,
+          "end": 51.475
+        },
+        {
+          "w": "a.m.",
+          "start": 51.544,
+          "end": 52.044
+        },
+        {
+          "w": "It",
+          "start": 52.287,
+          "end": 52.415
+        },
+        {
+          "w": "hasn't",
+          "start": 52.438,
+          "end": 52.682
+        },
+        {
+          "w": "happened",
+          "start": 52.717,
+          "end": 53.019
+        },
+        {
+          "w": "yet.",
+          "start": 53.065,
+          "end": 53.379
+        },
+        {
+          "w": "It's",
+          "start": 53.553,
+          "end": 53.739
+        },
+        {
+          "w": "dated",
+          "start": 53.785,
+          "end": 54.075
+        },
+        {
+          "w": "tonight.",
+          "start": 54.122,
+          "end": 54.783
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "And it's almost 3:07 now. My sleep app is still recording.",
+      "start": 55.41,
+      "end": 59.54,
+      "words": [
+        {
+          "w": "And",
+          "start": 55.41,
+          "end": 55.584
+        },
+        {
+          "w": "it's",
+          "start": 55.642,
+          "end": 55.77
+        },
+        {
+          "w": "almost",
+          "start": 55.805,
+          "end": 56.107
+        },
+        {
+          "w": "3:07",
+          "start": 56.165,
+          "end": 56.78
+        },
+        {
+          "w": "now.",
+          "start": 56.873,
+          "end": 57.302
+        },
+        {
+          "w": "My",
+          "start": 57.686,
+          "end": 57.813
+        },
+        {
+          "w": "sleep",
+          "start": 57.871,
+          "end": 58.127
+        },
+        {
+          "w": "app",
+          "start": 58.185,
+          "end": 58.301
+        },
+        {
+          "w": "is",
+          "start": 58.359,
+          "end": 58.429
+        },
+        {
+          "w": "still",
+          "start": 58.463,
+          "end": 58.661
+        },
+        {
+          "w": "recording.",
+          "start": 58.719,
+          "end": 59.543
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

@@ -1,0 +1,898 @@
+{
+  "id": "short-115-atm",
+  "title": "The Fine Print #96: out-of-network ATM fees",
+  "composition": "Short115Atm",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 62.4
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "fees": "illustrative: $3 ATM operator surcharge + $2.50 own-bank out-of-network fee = $5.50 (Bankrate-style surveys put the combined average near $5)",
+    "pct": "$5.50 / $40 = 13.75%",
+    "year": "2x/week x 52 = 104 x $5.50 = $572",
+    "alt": "in-network ATMs free; store cash back often free (some stores charge)"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You pulled out forty dollars, and paid five fifty to get it. That's almost fourteen percent.",
+      "start": 0.4,
+      "end": 5.46,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "pulled",
+          "start": 0.621,
+          "end": 0.806
+        },
+        {
+          "w": "out",
+          "start": 0.83,
+          "end": 0.934
+        },
+        {
+          "w": "forty",
+          "start": 0.992,
+          "end": 1.236
+        },
+        {
+          "w": "dollars,",
+          "start": 1.294,
+          "end": 1.642
+        },
+        {
+          "w": "and",
+          "start": 1.665,
+          "end": 1.735
+        },
+        {
+          "w": "paid",
+          "start": 1.793,
+          "end": 1.991
+        },
+        {
+          "w": "five",
+          "start": 2.06,
+          "end": 2.362
+        },
+        {
+          "w": "fifty",
+          "start": 2.409,
+          "end": 2.687
+        },
+        {
+          "w": "to",
+          "start": 2.722,
+          "end": 2.768
+        },
+        {
+          "w": "get",
+          "start": 2.826,
+          "end": 2.966
+        },
+        {
+          "w": "it.",
+          "start": 3.012,
+          "end": 3.221
+        },
+        {
+          "w": "That's",
+          "start": 3.546,
+          "end": 3.779
+        },
+        {
+          "w": "almost",
+          "start": 3.813,
+          "end": 4.08
+        },
+        {
+          "w": "fourteen",
+          "start": 4.127,
+          "end": 4.475
+        },
+        {
+          "w": "percent.",
+          "start": 4.522,
+          "end": 5.462
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "The ATM's owner charged three dollars. Then your own bank charged two fifty, for using someone else's machine.",
+      "start": 6.04,
+      "end": 12.16,
+      "words": [
+        {
+          "w": "The",
+          "start": 6.04,
+          "end": 6.191
+        },
+        {
+          "w": "ATM's",
+          "start": 6.249,
+          "end": 6.737
+        },
+        {
+          "w": "owner",
+          "start": 6.806,
+          "end": 7.038
+        },
+        {
+          "w": "charged",
+          "start": 7.097,
+          "end": 7.398
+        },
+        {
+          "w": "three",
+          "start": 7.456,
+          "end": 7.677
+        },
+        {
+          "w": "dollars.",
+          "start": 7.712,
+          "end": 8.223
+        },
+        {
+          "w": "Then",
+          "start": 8.548,
+          "end": 8.71
+        },
+        {
+          "w": "your",
+          "start": 8.757,
+          "end": 8.873
+        },
+        {
+          "w": "own",
+          "start": 8.931,
+          "end": 9.07
+        },
+        {
+          "w": "bank",
+          "start": 9.128,
+          "end": 9.314
+        },
+        {
+          "w": "charged",
+          "start": 9.36,
+          "end": 9.651
+        },
+        {
+          "w": "two",
+          "start": 9.674,
+          "end": 9.836
+        },
+        {
+          "w": "fifty,",
+          "start": 9.906,
+          "end": 10.347
+        },
+        {
+          "w": "for",
+          "start": 10.417,
+          "end": 10.545
+        },
+        {
+          "w": "using",
+          "start": 10.603,
+          "end": 10.835
+        },
+        {
+          "w": "someone",
+          "start": 10.905,
+          "end": 11.16
+        },
+        {
+          "w": "else's",
+          "start": 11.195,
+          "end": 11.45
+        },
+        {
+          "w": "machine.",
+          "start": 11.497,
+          "end": 12.17
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "Five fifty, on forty dollars. And you do it twice a week, because that machine is on the way.",
+      "start": 12.76,
+      "end": 18.56,
+      "words": [
+        {
+          "w": "Five",
+          "start": 12.76,
+          "end": 13.085
+        },
+        {
+          "w": "fifty,",
+          "start": 13.12,
+          "end": 13.596
+        },
+        {
+          "w": "on",
+          "start": 13.77,
+          "end": 13.909
+        },
+        {
+          "w": "forty",
+          "start": 13.979,
+          "end": 14.223
+        },
+        {
+          "w": "dollars.",
+          "start": 14.269,
+          "end": 14.792
+        },
+        {
+          "w": "And",
+          "start": 15.395,
+          "end": 15.535
+        },
+        {
+          "w": "you",
+          "start": 15.57,
+          "end": 15.651
+        },
+        {
+          "w": "do",
+          "start": 15.721,
+          "end": 15.79
+        },
+        {
+          "w": "it",
+          "start": 15.848,
+          "end": 15.918
+        },
+        {
+          "w": "twice",
+          "start": 15.941,
+          "end": 16.22
+        },
+        {
+          "w": "a",
+          "start": 16.255,
+          "end": 16.289
+        },
+        {
+          "w": "week,",
+          "start": 16.336,
+          "end": 16.545
+        },
+        {
+          "w": "because",
+          "start": 16.568,
+          "end": 16.835
+        },
+        {
+          "w": "that",
+          "start": 16.87,
+          "end": 17.021
+        },
+        {
+          "w": "machine",
+          "start": 17.056,
+          "end": 17.323
+        },
+        {
+          "w": "is",
+          "start": 17.358,
+          "end": 17.427
+        },
+        {
+          "w": "on",
+          "start": 17.474,
+          "end": 17.543
+        },
+        {
+          "w": "the",
+          "start": 17.578,
+          "end": 17.648
+        },
+        {
+          "w": "way.",
+          "start": 17.694,
+          "end": 18.565
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Twice a week, for a whole year. How much did you pay just to touch your own money?",
+      "start": 19.16,
+      "end": 25.1,
+      "words": [
+        {
+          "w": "Twice",
+          "start": 19.16,
+          "end": 19.508
+        },
+        {
+          "w": "a",
+          "start": 19.543,
+          "end": 19.566
+        },
+        {
+          "w": "week,",
+          "start": 19.624,
+          "end": 20.008
+        },
+        {
+          "w": "for",
+          "start": 20.286,
+          "end": 20.425
+        },
+        {
+          "w": "a",
+          "start": 20.484,
+          "end": 20.518
+        },
+        {
+          "w": "whole",
+          "start": 20.576,
+          "end": 20.785
+        },
+        {
+          "w": "year.",
+          "start": 20.832,
+          "end": 21.227
+        },
+        {
+          "w": "How",
+          "start": 22.039,
+          "end": 22.19
+        },
+        {
+          "w": "much",
+          "start": 22.237,
+          "end": 22.399
+        },
+        {
+          "w": "did",
+          "start": 22.446,
+          "end": 22.55
+        },
+        {
+          "w": "you",
+          "start": 22.585,
+          "end": 22.666
+        },
+        {
+          "w": "pay",
+          "start": 22.724,
+          "end": 22.91
+        },
+        {
+          "w": "just",
+          "start": 22.968,
+          "end": 23.119
+        },
+        {
+          "w": "to",
+          "start": 23.142,
+          "end": 23.189
+        },
+        {
+          "w": "touch",
+          "start": 23.247,
+          "end": 23.456
+        },
+        {
+          "w": "your",
+          "start": 23.491,
+          "end": 23.618
+        },
+        {
+          "w": "own",
+          "start": 23.688,
+          "end": 23.897
+        },
+        {
+          "w": "money?",
+          "start": 23.955,
+          "end": 25.104
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Five hundred seventy two dollars. To get your own cash. That's a whole car payment, gone.",
+      "start": 25.69,
+      "end": 31.49,
+      "words": [
+        {
+          "w": "Five",
+          "start": 25.69,
+          "end": 26.015
+        },
+        {
+          "w": "hundred",
+          "start": 26.05,
+          "end": 26.27
+        },
+        {
+          "w": "seventy",
+          "start": 26.329,
+          "end": 26.63
+        },
+        {
+          "w": "two",
+          "start": 26.665,
+          "end": 26.781
+        },
+        {
+          "w": "dollars.",
+          "start": 26.839,
+          "end": 27.397
+        },
+        {
+          "w": "To",
+          "start": 27.722,
+          "end": 27.815
+        },
+        {
+          "w": "get",
+          "start": 27.861,
+          "end": 27.977
+        },
+        {
+          "w": "your",
+          "start": 28.012,
+          "end": 28.128
+        },
+        {
+          "w": "own",
+          "start": 28.175,
+          "end": 28.291
+        },
+        {
+          "w": "cash.",
+          "start": 28.349,
+          "end": 28.964
+        },
+        {
+          "w": "That's",
+          "start": 29.568,
+          "end": 29.788
+        },
+        {
+          "w": "a",
+          "start": 29.812,
+          "end": 29.835
+        },
+        {
+          "w": "whole",
+          "start": 29.87,
+          "end": 30.032
+        },
+        {
+          "w": "car",
+          "start": 30.067,
+          "end": 30.241
+        },
+        {
+          "w": "payment,",
+          "start": 30.299,
+          "end": 30.613
+        },
+        {
+          "w": "gone.",
+          "start": 30.647,
+          "end": 31.495
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "Your bank's app shows free ATMs near you. And at a lot of stores, cash back at the register costs nothing.",
+      "start": 32.09,
+      "end": 39.19,
+      "words": [
+        {
+          "w": "Your",
+          "start": 32.09,
+          "end": 32.287
+        },
+        {
+          "w": "bank's",
+          "start": 32.334,
+          "end": 32.589
+        },
+        {
+          "w": "app",
+          "start": 32.636,
+          "end": 32.787
+        },
+        {
+          "w": "shows",
+          "start": 32.833,
+          "end": 33.065
+        },
+        {
+          "w": "free",
+          "start": 33.147,
+          "end": 33.39
+        },
+        {
+          "w": "ATMs",
+          "start": 33.448,
+          "end": 33.948
+        },
+        {
+          "w": "near",
+          "start": 34.006,
+          "end": 34.157
+        },
+        {
+          "w": "you.",
+          "start": 34.226,
+          "end": 34.516
+        },
+        {
+          "w": "And",
+          "start": 35.12,
+          "end": 35.271
+        },
+        {
+          "w": "at",
+          "start": 35.329,
+          "end": 35.399
+        },
+        {
+          "w": "a",
+          "start": 35.445,
+          "end": 35.469
+        },
+        {
+          "w": "lot",
+          "start": 35.527,
+          "end": 35.701
+        },
+        {
+          "w": "of",
+          "start": 35.736,
+          "end": 35.794
+        },
+        {
+          "w": "stores,",
+          "start": 35.852,
+          "end": 36.386
+        },
+        {
+          "w": "cash",
+          "start": 36.537,
+          "end": 36.827
+        },
+        {
+          "w": "back",
+          "start": 36.873,
+          "end": 37.059
+        },
+        {
+          "w": "at",
+          "start": 37.106,
+          "end": 37.152
+        },
+        {
+          "w": "the",
+          "start": 37.187,
+          "end": 37.256
+        },
+        {
+          "w": "register",
+          "start": 37.303,
+          "end": 37.698
+        },
+        {
+          "w": "costs",
+          "start": 37.767,
+          "end": 38.058
+        },
+        {
+          "w": "nothing.",
+          "start": 38.116,
+          "end": 39.195
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "text": "Same forty bucks. Zero fees.",
+      "start": 39.78,
+      "end": 42.14,
+      "words": [
+        {
+          "w": "Same",
+          "start": 39.78,
+          "end": 40.082
+        },
+        {
+          "w": "forty",
+          "start": 40.128,
+          "end": 40.36
+        },
+        {
+          "w": "bucks.",
+          "start": 40.419,
+          "end": 40.848
+        },
+        {
+          "w": "Zero",
+          "start": 41.173,
+          "end": 41.44
+        },
+        {
+          "w": "fees.",
+          "start": 41.498,
+          "end": 42.148
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. Some accounts refund ATM fees, and some stores do charge for cash back. Check yours.",
+      "start": 42.73,
+      "end": 51.02,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 42.73,
+          "end": 43.032
+        },
+        {
+          "w": "the",
+          "start": 43.067,
+          "end": 43.136
+        },
+        {
+          "w": "fine",
+          "start": 43.183,
+          "end": 43.45
+        },
+        {
+          "w": "print.",
+          "start": 43.496,
+          "end": 43.926
+        },
+        {
+          "w": "Some",
+          "start": 44.739,
+          "end": 44.959
+        },
+        {
+          "w": "accounts",
+          "start": 44.982,
+          "end": 45.319
+        },
+        {
+          "w": "refund",
+          "start": 45.389,
+          "end": 45.772
+        },
+        {
+          "w": "ATM",
+          "start": 45.853,
+          "end": 46.271
+        },
+        {
+          "w": "fees,",
+          "start": 46.352,
+          "end": 46.77
+        },
+        {
+          "w": "and",
+          "start": 46.979,
+          "end": 47.13
+        },
+        {
+          "w": "some",
+          "start": 47.2,
+          "end": 47.432
+        },
+        {
+          "w": "stores",
+          "start": 47.467,
+          "end": 47.804
+        },
+        {
+          "w": "do",
+          "start": 47.885,
+          "end": 48.059
+        },
+        {
+          "w": "charge",
+          "start": 48.129,
+          "end": 48.419
+        },
+        {
+          "w": "for",
+          "start": 48.454,
+          "end": 48.547
+        },
+        {
+          "w": "cash",
+          "start": 48.593,
+          "end": 48.86
+        },
+        {
+          "w": "back.",
+          "start": 48.895,
+          "end": 49.255
+        },
+        {
+          "w": "Check",
+          "start": 49.58,
+          "end": 49.835
+        },
+        {
+          "w": "yours.",
+          "start": 49.893,
+          "end": 51.043
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So open your bank's free ATM map. Or take out more cash, less often.",
+      "start": 51.64,
+      "end": 57.07,
+      "words": [
+        {
+          "w": "So",
+          "start": 51.64,
+          "end": 51.907
+        },
+        {
+          "w": "open",
+          "start": 52.081,
+          "end": 52.337
+        },
+        {
+          "w": "your",
+          "start": 52.383,
+          "end": 52.488
+        },
+        {
+          "w": "bank's",
+          "start": 52.534,
+          "end": 52.778
+        },
+        {
+          "w": "free",
+          "start": 52.847,
+          "end": 53.091
+        },
+        {
+          "w": "ATM",
+          "start": 53.149,
+          "end": 53.509
+        },
+        {
+          "w": "map.",
+          "start": 53.556,
+          "end": 53.892
+        },
+        {
+          "w": "Or",
+          "start": 54.275,
+          "end": 54.496
+        },
+        {
+          "w": "take",
+          "start": 54.554,
+          "end": 54.728
+        },
+        {
+          "w": "out",
+          "start": 54.763,
+          "end": 54.868
+        },
+        {
+          "w": "more",
+          "start": 54.902,
+          "end": 55.053
+        },
+        {
+          "w": "cash,",
+          "start": 55.088,
+          "end": 55.553
+        },
+        {
+          "w": "less",
+          "start": 55.645,
+          "end": 55.854
+        },
+        {
+          "w": "often.",
+          "start": 55.912,
+          "end": 57.073
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because you pulled out forty dollars, and paid five fifty to get it.",
+      "start": 57.65,
+      "end": 60.94,
+      "words": [
+        {
+          "w": "Because",
+          "start": 57.65,
+          "end": 57.94
+        },
+        {
+          "w": "you",
+          "start": 57.987,
+          "end": 58.068
+        },
+        {
+          "w": "pulled",
+          "start": 58.138,
+          "end": 58.335
+        },
+        {
+          "w": "out",
+          "start": 58.358,
+          "end": 58.463
+        },
+        {
+          "w": "forty",
+          "start": 58.521,
+          "end": 58.788
+        },
+        {
+          "w": "dollars,",
+          "start": 58.846,
+          "end": 59.194
+        },
+        {
+          "w": "and",
+          "start": 59.217,
+          "end": 59.299
+        },
+        {
+          "w": "paid",
+          "start": 59.345,
+          "end": 59.519
+        },
+        {
+          "w": "five",
+          "start": 59.589,
+          "end": 59.844
+        },
+        {
+          "w": "fifty",
+          "start": 59.891,
+          "end": 60.158
+        },
+        {
+          "w": "to",
+          "start": 60.204,
+          "end": 60.251
+        },
+        {
+          "w": "get",
+          "start": 60.297,
+          "end": 60.436
+        },
+        {
+          "w": "it.",
+          "start": 60.483,
+          "end": 60.947
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

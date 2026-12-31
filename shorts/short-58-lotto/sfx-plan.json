@@ -1,0 +1,164 @@
+{
+ "master": "remotion/out/Short58Lotto-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Short58Lotto-voiced.mp4",
+  "out": "shorts/short-58-lotto/output/short-58-sfx.mp4",
+  "end_s": 61.6,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.3,
+   "sfx_id": "impact-soft",
+   "gain_db": -10,
+   "cue": "hook"
+  },
+  {
+   "at_s": 1.0,
+   "sfx_id": "page-flip",
+   "gain_db": -10,
+   "cue": "ticket"
+  },
+  {
+   "at_s": 3.6,
+   "sfx_id": "sparkle-soft",
+   "gain_db": -12,
+   "cue": "better life"
+  },
+  {
+   "at_s": 6.9,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "100k"
+  },
+  {
+   "at_s": 9.4,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "odds"
+  },
+  {
+   "at_s": 10.9,
+   "sfx_id": "stamp-hit",
+   "gain_db": -8,
+   "cue": "1 in 290M"
+  },
+  {
+   "at_s": 15.5,
+   "sfx_id": "chime-reward",
+   "gain_db": -16,
+   "cue": "nothing"
+  },
+  {
+   "at_s": 16.9,
+   "sfx_id": "keys-typing-soft",
+   "gain_db": -16,
+   "cue": "weeks fill"
+  },
+  {
+   "at_s": 18.8,
+   "sfx_id": "chime-magic",
+   "gain_db": -16,
+   "cue": "lucky"
+  },
+  {
+   "at_s": 21.55,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 23.6,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 25.6,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 28.9,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "30 years"
+  },
+  {
+   "at_s": 30.45,
+   "sfx_id": "impact-soft",
+   "gain_db": -8,
+   "cue": "31200"
+  },
+  {
+   "at_s": 34.0,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "invest"
+  },
+  {
+   "at_s": 37.85,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "106k"
+  },
+  {
+   "at_s": 40.5,
+   "sfx_id": "glitch-zap",
+   "gain_db": -16,
+   "cue": "not jackpot"
+  },
+  {
+   "at_s": 42.4,
+   "sfx_id": "chime-reward",
+   "gain_db": -10,
+   "cue": "keep"
+  },
+  {
+   "at_s": 46.7,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -10,
+   "cue": "twist"
+  },
+  {
+   "at_s": 48.8,
+   "sfx_id": "pop-reveal",
+   "gain_db": -10,
+   "cue": "$1"
+  },
+  {
+   "at_s": 50.5,
+   "sfx_id": "pop-reveal",
+   "gain_db": -10,
+   "cue": "$19"
+  },
+  {
+   "at_s": 51.3,
+   "sfx_id": "ui-click-soft",
+   "gain_db": -10,
+   "cue": "101k"
+  },
+  {
+   "at_s": 52.7,
+   "sfx_id": "chime-reward",
+   "gain_db": -10,
+   "cue": "odds up"
+  },
+  {
+   "at_s": 57.1,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "outro"
+  },
+  {
+   "at_s": 60.2,
+   "sfx_id": "riser-soft",
+   "gain_db": -16,
+   "cue": "loop"
+  }
+ ]
+}

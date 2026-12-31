@@ -1,0 +1,942 @@
+{
+  "id": "short-75-creep",
+  "title": "Lifestyle creep",
+  "composition": "Short75Creep",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 63.5
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "raise": "$10,000 gross",
+    "net": "~30% to federal tax + FICA in a 22% bracket -> ~$7,000/yr = ~$583/mo (illustrative; state tax varies)",
+    "half": "$292/mo saved",
+    "fv": "292/mo at 7%/yr (monthly) for 30 yrs = $356,231",
+    "caveat": "401k contributions are pre-tax, so half the gross raise into a 401k reduces take-home by less than half; returns not guaranteed"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You get a ten-thousand-dollar raise. You lease a nicer car, upgrade your phone, eat out more. Six months later, you're just as broke as before.",
+      "start": 0.4,
+      "end": 9.64,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "get",
+          "start": 0.621,
+          "end": 0.748
+        },
+        {
+          "w": "a",
+          "start": 0.783,
+          "end": 0.806
+        },
+        {
+          "w": "ten-thousand-dollar",
+          "start": 0.864,
+          "end": 1.7
+        },
+        {
+          "w": "raise.",
+          "start": 1.77,
+          "end": 2.246
+        },
+        {
+          "w": "You",
+          "start": 2.571,
+          "end": 2.687
+        },
+        {
+          "w": "lease",
+          "start": 2.757,
+          "end": 2.954
+        },
+        {
+          "w": "a",
+          "start": 2.989,
+          "end": 3.012
+        },
+        {
+          "w": "nicer",
+          "start": 3.082,
+          "end": 3.395
+        },
+        {
+          "w": "car,",
+          "start": 3.465,
+          "end": 3.837
+        },
+        {
+          "w": "upgrade",
+          "start": 3.953,
+          "end": 4.347
+        },
+        {
+          "w": "your",
+          "start": 4.371,
+          "end": 4.487
+        },
+        {
+          "w": "phone,",
+          "start": 4.533,
+          "end": 5.009
+        },
+        {
+          "w": "eat",
+          "start": 5.183,
+          "end": 5.334
+        },
+        {
+          "w": "out",
+          "start": 5.381,
+          "end": 5.508
+        },
+        {
+          "w": "more.",
+          "start": 5.566,
+          "end": 5.926
+        },
+        {
+          "w": "Six",
+          "start": 6.437,
+          "end": 6.681
+        },
+        {
+          "w": "months",
+          "start": 6.762,
+          "end": 6.971
+        },
+        {
+          "w": "later,",
+          "start": 7.029,
+          "end": 7.343
+        },
+        {
+          "w": "you're",
+          "start": 7.389,
+          "end": 7.575
+        },
+        {
+          "w": "just",
+          "start": 7.621,
+          "end": 7.842
+        },
+        {
+          "w": "as",
+          "start": 7.888,
+          "end": 7.97
+        },
+        {
+          "w": "broke",
+          "start": 8.051,
+          "end": 8.318
+        },
+        {
+          "w": "as",
+          "start": 8.341,
+          "end": 8.411
+        },
+        {
+          "w": "before.",
+          "start": 8.469,
+          "end": 9.642
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "After taxes, that raise is about seven thousand a year. Around five hundred eighty a month.",
+      "start": 9.78,
+      "end": 15.3,
+      "words": [
+        {
+          "w": "After",
+          "start": 9.78,
+          "end": 10.128
+        },
+        {
+          "w": "taxes,",
+          "start": 10.186,
+          "end": 10.697
+        },
+        {
+          "w": "that",
+          "start": 10.72,
+          "end": 10.883
+        },
+        {
+          "w": "raise",
+          "start": 10.953,
+          "end": 11.185
+        },
+        {
+          "w": "is",
+          "start": 11.22,
+          "end": 11.289
+        },
+        {
+          "w": "about",
+          "start": 11.324,
+          "end": 11.533
+        },
+        {
+          "w": "seven",
+          "start": 11.614,
+          "end": 11.881
+        },
+        {
+          "w": "thousand",
+          "start": 11.928,
+          "end": 12.276
+        },
+        {
+          "w": "a",
+          "start": 12.323,
+          "end": 12.346
+        },
+        {
+          "w": "year.",
+          "start": 12.404,
+          "end": 12.775
+        },
+        {
+          "w": "Around",
+          "start": 13.1,
+          "end": 13.437
+        },
+        {
+          "w": "five",
+          "start": 13.518,
+          "end": 13.797
+        },
+        {
+          "w": "hundred",
+          "start": 13.82,
+          "end": 14.041
+        },
+        {
+          "w": "eighty",
+          "start": 14.087,
+          "end": 14.285
+        },
+        {
+          "w": "a",
+          "start": 14.331,
+          "end": 14.354
+        },
+        {
+          "w": "month.",
+          "start": 14.412,
+          "end": 15.306
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "The car alone is four hundred. Add the extras, and it's gone. It felt like you'd earned it.",
+      "start": 15.58,
+      "end": 21.75,
+      "words": [
+        {
+          "w": "The",
+          "start": 15.58,
+          "end": 15.743
+        },
+        {
+          "w": "car",
+          "start": 15.801,
+          "end": 15.998
+        },
+        {
+          "w": "alone",
+          "start": 16.044,
+          "end": 16.3
+        },
+        {
+          "w": "is",
+          "start": 16.335,
+          "end": 16.404
+        },
+        {
+          "w": "four",
+          "start": 16.462,
+          "end": 16.637
+        },
+        {
+          "w": "hundred.",
+          "start": 16.683,
+          "end": 17.101
+        },
+        {
+          "w": "Add",
+          "start": 17.612,
+          "end": 17.809
+        },
+        {
+          "w": "the",
+          "start": 17.844,
+          "end": 17.914
+        },
+        {
+          "w": "extras,",
+          "start": 17.983,
+          "end": 18.401
+        },
+        {
+          "w": "and",
+          "start": 18.517,
+          "end": 18.668
+        },
+        {
+          "w": "it's",
+          "start": 18.715,
+          "end": 18.842
+        },
+        {
+          "w": "gone.",
+          "start": 18.889,
+          "end": 19.318
+        },
+        {
+          "w": "It",
+          "start": 19.829,
+          "end": 19.957
+        },
+        {
+          "w": "felt",
+          "start": 20.015,
+          "end": 20.178
+        },
+        {
+          "w": "like",
+          "start": 20.224,
+          "end": 20.352
+        },
+        {
+          "w": "you'd",
+          "start": 20.375,
+          "end": 20.526
+        },
+        {
+          "w": "earned",
+          "start": 20.561,
+          "end": 20.781
+        },
+        {
+          "w": "it.",
+          "start": 20.816,
+          "end": 21.757
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Next year's raise? Same story. Your income climbs. Your savings never move.",
+      "start": 22.0,
+      "end": 27.66,
+      "words": [
+        {
+          "w": "Next",
+          "start": 22.0,
+          "end": 22.267
+        },
+        {
+          "w": "year's",
+          "start": 22.313,
+          "end": 22.511
+        },
+        {
+          "w": "raise?",
+          "start": 22.569,
+          "end": 23.045
+        },
+        {
+          "w": "Same",
+          "start": 23.289,
+          "end": 23.556
+        },
+        {
+          "w": "story.",
+          "start": 23.591,
+          "end": 24.101
+        },
+        {
+          "w": "Your",
+          "start": 24.345,
+          "end": 24.543
+        },
+        {
+          "w": "income",
+          "start": 24.601,
+          "end": 24.914
+        },
+        {
+          "w": "climbs.",
+          "start": 24.949,
+          "end": 25.448
+        },
+        {
+          "w": "Your",
+          "start": 25.692,
+          "end": 25.855
+        },
+        {
+          "w": "savings",
+          "start": 25.913,
+          "end": 26.319
+        },
+        {
+          "w": "never",
+          "start": 26.377,
+          "end": 26.574
+        },
+        {
+          "w": "move.",
+          "start": 26.644,
+          "end": 27.666
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. If you'd saved just half the raise for thirty years at seven percent, how much would you have?",
+      "start": 27.98,
+      "end": 34.24,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 27.98,
+          "end": 28.537
+        },
+        {
+          "w": "If",
+          "start": 29.048,
+          "end": 29.176
+        },
+        {
+          "w": "you'd",
+          "start": 29.211,
+          "end": 29.385
+        },
+        {
+          "w": "saved",
+          "start": 29.431,
+          "end": 29.698
+        },
+        {
+          "w": "just",
+          "start": 29.721,
+          "end": 29.896
+        },
+        {
+          "w": "half",
+          "start": 29.977,
+          "end": 30.232
+        },
+        {
+          "w": "the",
+          "start": 30.279,
+          "end": 30.348
+        },
+        {
+          "w": "raise",
+          "start": 30.406,
+          "end": 30.65
+        },
+        {
+          "w": "for",
+          "start": 30.685,
+          "end": 30.79
+        },
+        {
+          "w": "thirty",
+          "start": 30.859,
+          "end": 31.115
+        },
+        {
+          "w": "years",
+          "start": 31.15,
+          "end": 31.359
+        },
+        {
+          "w": "at",
+          "start": 31.393,
+          "end": 31.451
+        },
+        {
+          "w": "seven",
+          "start": 31.509,
+          "end": 31.73
+        },
+        {
+          "w": "percent,",
+          "start": 31.788,
+          "end": 32.241
+        },
+        {
+          "w": "how",
+          "start": 32.415,
+          "end": 32.543
+        },
+        {
+          "w": "much",
+          "start": 32.578,
+          "end": 32.717
+        },
+        {
+          "w": "would",
+          "start": 32.752,
+          "end": 32.868
+        },
+        {
+          "w": "you",
+          "start": 32.891,
+          "end": 32.961
+        },
+        {
+          "w": "have?",
+          "start": 33.042,
+          "end": 34.249
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "About three hundred fifty-six thousand dollars. From two hundred ninety-two dollars a month.",
+      "start": 34.52,
+      "end": 39.2,
+      "words": [
+        {
+          "w": "About",
+          "start": 34.52,
+          "end": 34.845
+        },
+        {
+          "w": "three",
+          "start": 34.892,
+          "end": 35.1
+        },
+        {
+          "w": "hundred",
+          "start": 35.135,
+          "end": 35.344
+        },
+        {
+          "w": "fifty-six",
+          "start": 35.391,
+          "end": 35.832
+        },
+        {
+          "w": "thousand",
+          "start": 35.878,
+          "end": 36.203
+        },
+        {
+          "w": "dollars.",
+          "start": 36.25,
+          "end": 36.807
+        },
+        {
+          "w": "From",
+          "start": 37.016,
+          "end": 37.179
+        },
+        {
+          "w": "two",
+          "start": 37.237,
+          "end": 37.376
+        },
+        {
+          "w": "hundred",
+          "start": 37.446,
+          "end": 37.678
+        },
+        {
+          "w": "ninety-two",
+          "start": 37.736,
+          "end": 38.119
+        },
+        {
+          "w": "dollars",
+          "start": 38.166,
+          "end": 38.444
+        },
+        {
+          "w": "a",
+          "start": 38.479,
+          "end": 38.502
+        },
+        {
+          "w": "month.",
+          "start": 38.56,
+          "end": 39.21
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Not a typo. That's half a raise you'd already learned to live without.",
+      "start": 39.52,
+      "end": 43.23,
+      "words": [
+        {
+          "w": "Not",
+          "start": 39.52,
+          "end": 39.752
+        },
+        {
+          "w": "a",
+          "start": 39.787,
+          "end": 39.822
+        },
+        {
+          "w": "typo.",
+          "start": 39.868,
+          "end": 40.402
+        },
+        {
+          "w": "That's",
+          "start": 40.727,
+          "end": 40.971
+        },
+        {
+          "w": "half",
+          "start": 41.006,
+          "end": 41.18
+        },
+        {
+          "w": "a",
+          "start": 41.227,
+          "end": 41.25
+        },
+        {
+          "w": "raise",
+          "start": 41.32,
+          "end": 41.505
+        },
+        {
+          "w": "you'd",
+          "start": 41.529,
+          "end": 41.679
+        },
+        {
+          "w": "already",
+          "start": 41.714,
+          "end": 41.946
+        },
+        {
+          "w": "learned",
+          "start": 41.993,
+          "end": 42.19
+        },
+        {
+          "w": "to",
+          "start": 42.214,
+          "end": 42.26
+        },
+        {
+          "w": "live",
+          "start": 42.306,
+          "end": 42.457
+        },
+        {
+          "w": "without.",
+          "start": 42.481,
+          "end": 43.235
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "And you'd still have had the other half to enjoy.",
+      "start": 43.61,
+      "end": 46.34,
+      "words": [
+        {
+          "w": "And",
+          "start": 43.61,
+          "end": 43.807
+        },
+        {
+          "w": "you'd",
+          "start": 43.865,
+          "end": 44.04
+        },
+        {
+          "w": "still",
+          "start": 44.086,
+          "end": 44.283
+        },
+        {
+          "w": "have",
+          "start": 44.33,
+          "end": 44.458
+        },
+        {
+          "w": "had",
+          "start": 44.492,
+          "end": 44.643
+        },
+        {
+          "w": "the",
+          "start": 44.69,
+          "end": 44.759
+        },
+        {
+          "w": "other",
+          "start": 44.817,
+          "end": 45.003
+        },
+        {
+          "w": "half",
+          "start": 45.061,
+          "end": 45.235
+        },
+        {
+          "w": "to",
+          "start": 45.282,
+          "end": 45.34
+        },
+        {
+          "w": "enjoy.",
+          "start": 45.421,
+          "end": 46.35
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Here's the fine print. The day the raise lands, bump your 401k contribution by half of it. You can't spend money you never see.",
+      "start": 46.79,
+      "end": 54.5,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 46.79,
+          "end": 47.127
+        },
+        {
+          "w": "the",
+          "start": 47.162,
+          "end": 47.231
+        },
+        {
+          "w": "fine",
+          "start": 47.278,
+          "end": 47.487
+        },
+        {
+          "w": "print.",
+          "start": 47.521,
+          "end": 47.916
+        },
+        {
+          "w": "The",
+          "start": 48.241,
+          "end": 48.357
+        },
+        {
+          "w": "day",
+          "start": 48.415,
+          "end": 48.555
+        },
+        {
+          "w": "the",
+          "start": 48.601,
+          "end": 48.671
+        },
+        {
+          "w": "raise",
+          "start": 48.729,
+          "end": 48.984
+        },
+        {
+          "w": "lands,",
+          "start": 49.031,
+          "end": 49.472
+        },
+        {
+          "w": "bump",
+          "start": 49.716,
+          "end": 49.971
+        },
+        {
+          "w": "your",
+          "start": 50.018,
+          "end": 50.122
+        },
+        {
+          "w": "401k",
+          "start": 50.192,
+          "end": 50.784
+        },
+        {
+          "w": "contribution",
+          "start": 50.958,
+          "end": 51.562
+        },
+        {
+          "w": "by",
+          "start": 51.608,
+          "end": 51.724
+        },
+        {
+          "w": "half",
+          "start": 51.794,
+          "end": 51.991
+        },
+        {
+          "w": "of",
+          "start": 52.038,
+          "end": 52.096
+        },
+        {
+          "w": "it.",
+          "start": 52.142,
+          "end": 52.328
+        },
+        {
+          "w": "You",
+          "start": 52.653,
+          "end": 52.769
+        },
+        {
+          "w": "can't",
+          "start": 52.827,
+          "end": 53.013
+        },
+        {
+          "w": "spend",
+          "start": 53.059,
+          "end": 53.292
+        },
+        {
+          "w": "money",
+          "start": 53.35,
+          "end": 53.547
+        },
+        {
+          "w": "you",
+          "start": 53.605,
+          "end": 53.686
+        },
+        {
+          "w": "never",
+          "start": 53.768,
+          "end": 53.965
+        },
+        {
+          "w": "see.",
+          "start": 54.023,
+          "end": 54.499
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Then enjoy the other half. Guilt-free.",
+      "start": 54.68,
+      "end": 57.32,
+      "words": [
+        {
+          "w": "Then",
+          "start": 54.68,
+          "end": 54.912
+        },
+        {
+          "w": "enjoy",
+          "start": 54.959,
+          "end": 55.226
+        },
+        {
+          "w": "the",
+          "start": 55.272,
+          "end": 55.342
+        },
+        {
+          "w": "other",
+          "start": 55.388,
+          "end": 55.551
+        },
+        {
+          "w": "half.",
+          "start": 55.62,
+          "end": 56.038
+        },
+        {
+          "w": "Guilt-free.",
+          "start": 56.363,
+          "end": 57.327
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Ten thousand dollar raise. Six months later, just as broke.",
+      "start": 57.8,
+      "end": 62.2,
+      "words": [
+        {
+          "w": "Ten",
+          "start": 57.8,
+          "end": 58.09
+        },
+        {
+          "w": "thousand",
+          "start": 58.148,
+          "end": 58.508
+        },
+        {
+          "w": "dollar",
+          "start": 58.555,
+          "end": 58.787
+        },
+        {
+          "w": "raise.",
+          "start": 58.845,
+          "end": 59.274
+        },
+        {
+          "w": "Six",
+          "start": 59.878,
+          "end": 60.122
+        },
+        {
+          "w": "months",
+          "start": 60.192,
+          "end": 60.401
+        },
+        {
+          "w": "later,",
+          "start": 60.447,
+          "end": 60.853
+        },
+        {
+          "w": "just",
+          "start": 61.179,
+          "end": 61.411
+        },
+        {
+          "w": "as",
+          "start": 61.457,
+          "end": 61.538
+        },
+        {
+          "w": "broke.",
+          "start": 61.608,
+          "end": 62.212
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

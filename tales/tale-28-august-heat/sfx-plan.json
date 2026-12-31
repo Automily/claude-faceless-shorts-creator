@@ -1,0 +1,236 @@
+{
+ "master": "remotion/out/Tale28AugustHeat-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Tale28AugustHeat-voiced.mp4",
+  "out": "tales/tale-28-august-heat/output/tale-28-sfx.mp4",
+  "end_s": 64.2,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.3,
+   "sfx_id": "warm-shimmer",
+   "gain_db": -16,
+   "cue": "heat"
+  },
+  {
+   "at_s": 1.13,
+   "sfx_id": "pencil-scribble",
+   "gain_db": -12,
+   "cue": "drew"
+  },
+  {
+   "at_s": 2.3,
+   "sfx_id": "impact-soft",
+   "gain_db": -10,
+   "cue": "hang"
+  },
+  {
+   "at_s": 4.63,
+   "sfx_id": "stamp-hit",
+   "gain_db": -6,
+   "cue": "gravestone"
+  },
+  {
+   "at_s": 6.9,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -10,
+   "cue": "setup"
+  },
+  {
+   "at_s": 7.8,
+   "sfx_id": "wind-soft",
+   "gain_db": -20,
+   "cue": "heat"
+  },
+  {
+   "at_s": 10.3,
+   "sfx_id": "pencil-scribble",
+   "gain_db": -10,
+   "cue": "drawing"
+  },
+  {
+   "at_s": 12.15,
+   "sfx_id": "impact-soft",
+   "gain_db": -12,
+   "cue": "fat bald"
+  },
+  {
+   "at_s": 15.65,
+   "sfx_id": "whoosh-wind",
+   "gain_db": -12,
+   "cue": "walk"
+  },
+  {
+   "at_s": 17.1,
+   "sfx_id": "page-flip",
+   "gain_db": -14,
+   "cue": "yard"
+  },
+  {
+   "at_s": 18.71,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -5,
+   "cue": "there he was"
+  },
+  {
+   "at_s": 20.25,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 22.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 23.8,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 25.9,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "stone"
+  },
+  {
+   "at_s": 26.8,
+   "sfx_id": "knock-solid",
+   "gain_db": -12,
+   "cue": "chisel"
+  },
+  {
+   "at_s": 28.21,
+   "sfx_id": "stamp-hit",
+   "gain_db": -6,
+   "cue": "name"
+  },
+  {
+   "at_s": 29.36,
+   "sfx_id": "stamp-hit",
+   "gain_db": -8,
+   "cue": "birthday"
+  },
+  {
+   "at_s": 30.35,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -4,
+   "cue": "date"
+  },
+  {
+   "at_s": 32.1,
+   "sfx_id": "knock-solid",
+   "gain_db": -14,
+   "cue": "chisel"
+  },
+  {
+   "at_s": 34.1,
+   "sfx_id": "knock-solid",
+   "gain_db": -16,
+   "cue": "chisel"
+  },
+  {
+   "at_s": 36.2,
+   "sfx_id": "glitch-zap",
+   "gain_db": -16,
+   "cue": "made up"
+  },
+  {
+   "at_s": 38.27,
+   "sfx_id": "page-flip",
+   "gain_db": -12,
+   "cue": "birthday"
+  },
+  {
+   "at_s": 40.03,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "same day"
+  },
+  {
+   "at_s": 42.0,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -12,
+   "cue": "clock"
+  },
+  {
+   "at_s": 43.82,
+   "sfx_id": "chime-magic",
+   "gain_db": -16,
+   "cue": "midnight"
+  },
+  {
+   "at_s": 45.3,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -12,
+   "cue": "clock"
+  },
+  {
+   "at_s": 47.65,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -10,
+   "cue": "eleven"
+  },
+  {
+   "at_s": 49.3,
+   "sfx_id": "pencil-scribble",
+   "gain_db": -14,
+   "cue": "writing"
+  },
+  {
+   "at_s": 51.12,
+   "sfx_id": "keys-typing-soft",
+   "gain_db": -14,
+   "cue": "sharpening"
+  },
+  {
+   "at_s": 52.4,
+   "sfx_id": "glitch-zap",
+   "gain_db": -18,
+   "cue": "blade"
+  },
+  {
+   "at_s": 53.2,
+   "sfx_id": "riser-soft",
+   "gain_db": -14,
+   "cue": "mad"
+  },
+  {
+   "at_s": 55.0,
+   "sfx_id": "impact-soft",
+   "gain_db": -10,
+   "cue": "mad"
+  },
+  {
+   "at_s": 56.45,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -10,
+   "cue": "loop"
+  },
+  {
+   "at_s": 58.5,
+   "sfx_id": "pencil-scribble",
+   "gain_db": -14,
+   "cue": "drew"
+  },
+  {
+   "at_s": 61.27,
+   "sfx_id": "stamp-hit",
+   "gain_db": -8,
+   "cue": "gravestone"
+  },
+  {
+   "at_s": 62.6,
+   "sfx_id": "warm-shimmer",
+   "gain_db": -18,
+   "cue": "heat"
+  }
+ ]
+}

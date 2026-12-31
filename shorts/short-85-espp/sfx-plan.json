@@ -1,0 +1,16 @@
+{"master":"remotion/out/Short85Espp-voiced.mp4","master_fps":30,"catalog":"media/library/sfx/catalog.json",
+"render":{"preview":"remotion/out/Short85Espp-voiced.mp4","out":"shorts/short-85-espp/output/short-85-sfx.mp4","end_s":64.6,"duck":true},
+"note":"100% library.",
+"events":[
+{"at_s":5.54,"sfx_id":"ui-click-soft","gain_db":-12,"cue":"skip"},
+{"at_s":10.6,"sfx_id":"pop-reveal","gain_db":-15,"cue":"paycheck"},
+{"at_s":14.96,"sfx_id":"pop-reveal","gain_db":-14,"cue":"discount"},
+{"at_s":21.19,"sfx_id":"chime-reward","gain_db":-15,"cue":"$7,059"},
+{"at_s":24.43,"sfx_id":"ui-toggle-on","gain_db":-14,"cue":"sell same day"},
+{"at_s":28.55,"sfx_id":"clock-tick-soft","gain_db":-16,"cue":"pause"},
+{"at_s":33.85,"sfx_id":"impact-deep-soft","gain_db":-11,"cue":"17.6%"},
+{"at_s":43.23,"sfx_id":"impact-soft","gain_db":-13,"cue":"turning down a raise"},
+{"at_s":47.65,"sfx_id":"stamp-hit","gain_db":-14,"cue":"taxed"},
+{"at_s":56.83,"sfx_id":"whoosh-soft","gain_db":-15,"cue":"spread out"},
+{"at_s":59.15,"sfx_id":"whoosh-reverse","gain_db":-14,"cue":"loop"}
+]}

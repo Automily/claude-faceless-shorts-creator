@@ -1,0 +1,230 @@
+{
+ "master": "remotion/out/Tale25Boarded-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Tale25Boarded-voiced.mp4",
+  "out": "tales/tale-25-boarded/output/tale-25-sfx.mp4",
+  "end_s": 65.9,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.2,
+   "sfx_id": "wind-soft",
+   "gain_db": -14,
+   "cue": "forest"
+  },
+  {
+   "at_s": 0.5,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -8,
+   "cue": "hook"
+  },
+  {
+   "at_s": 1.5,
+   "sfx_id": "owl-hoot",
+   "gain_db": -16,
+   "cue": "night"
+  },
+  {
+   "at_s": 4.3,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -10,
+   "cue": "body moves"
+  },
+  {
+   "at_s": 5.5,
+   "sfx_id": "page-flip",
+   "gain_db": -14,
+   "cue": "cabin"
+  },
+  {
+   "at_s": 9.2,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "fever"
+  },
+  {
+   "at_s": 11.5,
+   "sfx_id": "warm-shimmer",
+   "gain_db": -14,
+   "cue": "candle"
+  },
+  {
+   "at_s": 13.4,
+   "sfx_id": "wind-soft",
+   "gain_db": -16,
+   "cue": "window"
+  },
+  {
+   "at_s": 15.5,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -16,
+   "cue": "watch"
+  },
+  {
+   "at_s": 17.31,
+   "sfx_id": "riser-soft",
+   "gain_db": -12,
+   "cue": "pause"
+  },
+  {
+   "at_s": 19.4,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 21.2,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 22.9,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "tick"
+  },
+  {
+   "at_s": 24.8,
+   "sfx_id": "wind-soft",
+   "gain_db": -16,
+   "cue": "tired"
+  },
+  {
+   "at_s": 27.0,
+   "sfx_id": "knock-solid",
+   "gain_db": -12,
+   "cue": "head drops"
+  },
+  {
+   "at_s": 28.0,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -12,
+   "cue": "candle out"
+  },
+  {
+   "at_s": 30.0,
+   "sfx_id": "impact-soft",
+   "gain_db": -10,
+   "cue": "wake"
+  },
+  {
+   "at_s": 31.9,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -8,
+   "cue": "dragging"
+  },
+  {
+   "at_s": 33.0,
+   "sfx_id": "knock-solid",
+   "gain_db": -10,
+   "cue": "table"
+  },
+  {
+   "at_s": 33.6,
+   "sfx_id": "knock-solid",
+   "gain_db": -10,
+   "cue": "table"
+  },
+  {
+   "at_s": 35.8,
+   "sfx_id": "whoosh-wind",
+   "gain_db": -6,
+   "cue": "rush"
+  },
+  {
+   "at_s": 38.6,
+   "sfx_id": "trap-snap",
+   "gain_db": -4,
+   "cue": "glass"
+  },
+  {
+   "at_s": 38.7,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -6,
+   "cue": "crash"
+  },
+  {
+   "at_s": 40.3,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -2,
+   "cue": "rifle"
+  },
+  {
+   "at_s": 42.5,
+   "sfx_id": "whoosh-wind",
+   "gain_db": -10,
+   "cue": "panther leaps"
+  },
+  {
+   "at_s": 44.9,
+   "sfx_id": "owl-hoot",
+   "gain_db": -18,
+   "cue": "night"
+  },
+  {
+   "at_s": 46.2,
+   "sfx_id": "warm-shimmer",
+   "gain_db": -10,
+   "cue": "lamp"
+  },
+  {
+   "at_s": 48.4,
+   "sfx_id": "impact-soft",
+   "gain_db": -10,
+   "cue": "floor"
+  },
+  {
+   "at_s": 50.8,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -14,
+   "cue": "clenched"
+  },
+  {
+   "at_s": 52.8,
+   "sfx_id": "glitch-zap",
+   "gain_db": -10,
+   "cue": "panther ear"
+  },
+  {
+   "at_s": 55.9,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -4,
+   "cue": "wasn't dead"
+  },
+  {
+   "at_s": 58.8,
+   "sfx_id": "knock-solid",
+   "gain_db": -8,
+   "cue": "board"
+  },
+  {
+   "at_s": 59.2,
+   "sfx_id": "knock-solid",
+   "gain_db": -8,
+   "cue": "board"
+  },
+  {
+   "at_s": 59.6,
+   "sfx_id": "knock-solid",
+   "gain_db": -8,
+   "cue": "board"
+  },
+  {
+   "at_s": 60.2,
+   "sfx_id": "knock-solid",
+   "gain_db": -8,
+   "cue": "board"
+  },
+  {
+   "at_s": 63.0,
+   "sfx_id": "wind-soft",
+   "gain_db": -16,
+   "cue": "loop forest"
+  }
+ ]
+}

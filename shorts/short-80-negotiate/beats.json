@@ -1,0 +1,986 @@
+{
+  "id": "short-80-negotiate",
+  "title": "Not negotiating your first offer",
+  "composition": "Short80Negotiate",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.2
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "math": "sum_{k=0}^{29} 5000*1.03^k = $237,877 (illustrative 3% annual raises applied to the higher base)",
+    "caveat": "not every offer is negotiable; illustrative; pay transparency laws in several states (CO, CA, WA, NY, IL, etc.) require ranges in postings"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You get the job offer. Sixty thousand. You say yes on the spot, because asking for more feels greedy.",
+      "start": 0.4,
+      "end": 7.93,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.548
+        },
+        {
+          "w": "get",
+          "start": 0.617,
+          "end": 0.731
+        },
+        {
+          "w": "the",
+          "start": 0.765,
+          "end": 0.833
+        },
+        {
+          "w": "job",
+          "start": 0.89,
+          "end": 1.118
+        },
+        {
+          "w": "offer.",
+          "start": 1.187,
+          "end": 1.563
+        },
+        {
+          "w": "Sixty",
+          "start": 2.156,
+          "end": 2.533
+        },
+        {
+          "w": "thousand.",
+          "start": 2.579,
+          "end": 3.114
+        },
+        {
+          "w": "You",
+          "start": 3.913,
+          "end": 4.049
+        },
+        {
+          "w": "say",
+          "start": 4.118,
+          "end": 4.301
+        },
+        {
+          "w": "yes",
+          "start": 4.369,
+          "end": 4.574
+        },
+        {
+          "w": "on",
+          "start": 4.643,
+          "end": 4.711
+        },
+        {
+          "w": "the",
+          "start": 4.757,
+          "end": 4.825
+        },
+        {
+          "w": "spot,",
+          "start": 4.86,
+          "end": 5.236
+        },
+        {
+          "w": "because",
+          "start": 5.259,
+          "end": 5.578
+        },
+        {
+          "w": "asking",
+          "start": 5.749,
+          "end": 6.159
+        },
+        {
+          "w": "for",
+          "start": 6.216,
+          "end": 6.32
+        },
+        {
+          "w": "more",
+          "start": 6.377,
+          "end": 6.627
+        },
+        {
+          "w": "feels",
+          "start": 6.696,
+          "end": 6.992
+        },
+        {
+          "w": "greedy.",
+          "start": 7.049,
+          "end": 7.928
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Say you'd asked, and they came back with sixty-five. Five thousand more. Doesn't sound life-changing.",
+      "start": 8.02,
+      "end": 14.19,
+      "words": [
+        {
+          "w": "Say",
+          "start": 8.02,
+          "end": 8.249
+        },
+        {
+          "w": "you'd",
+          "start": 8.284,
+          "end": 8.445
+        },
+        {
+          "w": "asked,",
+          "start": 8.503,
+          "end": 8.835
+        },
+        {
+          "w": "and",
+          "start": 8.961,
+          "end": 9.099
+        },
+        {
+          "w": "they",
+          "start": 9.145,
+          "end": 9.248
+        },
+        {
+          "w": "came",
+          "start": 9.306,
+          "end": 9.49
+        },
+        {
+          "w": "back",
+          "start": 9.524,
+          "end": 9.684
+        },
+        {
+          "w": "with",
+          "start": 9.719,
+          "end": 9.834
+        },
+        {
+          "w": "sixty-five.",
+          "start": 9.868,
+          "end": 10.684
+        },
+        {
+          "w": "Five",
+          "start": 11.063,
+          "end": 11.327
+        },
+        {
+          "w": "thousand",
+          "start": 11.362,
+          "end": 11.694
+        },
+        {
+          "w": "more.",
+          "start": 11.728,
+          "end": 12.096
+        },
+        {
+          "w": "Doesn't",
+          "start": 12.532,
+          "end": 12.819
+        },
+        {
+          "w": "sound",
+          "start": 12.854,
+          "end": 13.049
+        },
+        {
+          "w": "life-changing.",
+          "start": 13.118,
+          "end": 14.174
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "But every raise you ever get is a percentage of that number. And your next offer is often built on what you make now.",
+      "start": 14.27,
+      "end": 20.69,
+      "words": [
+        {
+          "w": "But",
+          "start": 14.27,
+          "end": 14.476
+        },
+        {
+          "w": "every",
+          "start": 14.545,
+          "end": 14.831
+        },
+        {
+          "w": "raise",
+          "start": 14.9,
+          "end": 15.106
+        },
+        {
+          "w": "you",
+          "start": 15.14,
+          "end": 15.221
+        },
+        {
+          "w": "ever",
+          "start": 15.289,
+          "end": 15.484
+        },
+        {
+          "w": "get",
+          "start": 15.541,
+          "end": 15.713
+        },
+        {
+          "w": "is",
+          "start": 15.77,
+          "end": 15.862
+        },
+        {
+          "w": "a",
+          "start": 15.896,
+          "end": 15.93
+        },
+        {
+          "w": "percentage",
+          "start": 15.987,
+          "end": 16.411
+        },
+        {
+          "w": "of",
+          "start": 16.434,
+          "end": 16.48
+        },
+        {
+          "w": "that",
+          "start": 16.525,
+          "end": 16.662
+        },
+        {
+          "w": "number.",
+          "start": 16.721,
+          "end": 17.121
+        },
+        {
+          "w": "And",
+          "start": 17.441,
+          "end": 17.59
+        },
+        {
+          "w": "your",
+          "start": 17.636,
+          "end": 17.75
+        },
+        {
+          "w": "next",
+          "start": 17.807,
+          "end": 18.037
+        },
+        {
+          "w": "offer",
+          "start": 18.094,
+          "end": 18.346
+        },
+        {
+          "w": "is",
+          "start": 18.426,
+          "end": 18.506
+        },
+        {
+          "w": "often",
+          "start": 18.586,
+          "end": 18.872
+        },
+        {
+          "w": "built",
+          "start": 18.919,
+          "end": 19.136
+        },
+        {
+          "w": "on",
+          "start": 19.193,
+          "end": 19.284
+        },
+        {
+          "w": "what",
+          "start": 19.342,
+          "end": 19.491
+        },
+        {
+          "w": "you",
+          "start": 19.537,
+          "end": 19.617
+        },
+        {
+          "w": "make",
+          "start": 19.674,
+          "end": 19.846
+        },
+        {
+          "w": "now.",
+          "start": 19.903,
+          "end": 20.682
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "So that five thousand doesn't happen once. It rides along, every year, for your whole career.",
+      "start": 20.76,
+      "end": 26.88,
+      "words": [
+        {
+          "w": "So",
+          "start": 20.76,
+          "end": 20.934
+        },
+        {
+          "w": "that",
+          "start": 20.992,
+          "end": 21.132
+        },
+        {
+          "w": "five",
+          "start": 21.201,
+          "end": 21.467
+        },
+        {
+          "w": "thousand",
+          "start": 21.514,
+          "end": 21.839
+        },
+        {
+          "w": "doesn't",
+          "start": 21.885,
+          "end": 22.117
+        },
+        {
+          "w": "happen",
+          "start": 22.164,
+          "end": 22.419
+        },
+        {
+          "w": "once.",
+          "start": 22.489,
+          "end": 22.987
+        },
+        {
+          "w": "It",
+          "start": 23.312,
+          "end": 23.452
+        },
+        {
+          "w": "rides",
+          "start": 23.51,
+          "end": 23.753
+        },
+        {
+          "w": "along,",
+          "start": 23.788,
+          "end": 24.205
+        },
+        {
+          "w": "every",
+          "start": 24.356,
+          "end": 24.623
+        },
+        {
+          "w": "year,",
+          "start": 24.681,
+          "end": 24.937
+        },
+        {
+          "w": "for",
+          "start": 25.053,
+          "end": 25.179
+        },
+        {
+          "w": "your",
+          "start": 25.226,
+          "end": 25.342
+        },
+        {
+          "w": "whole",
+          "start": 25.388,
+          "end": 25.597
+        },
+        {
+          "w": "career.",
+          "start": 25.632,
+          "end": 26.885
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. Five thousand more, growing three percent a year, for thirty years. What's the total?",
+      "start": 26.97,
+      "end": 34.16,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 26.97,
+          "end": 27.53
+        },
+        {
+          "w": "Five",
+          "start": 28.125,
+          "end": 28.456
+        },
+        {
+          "w": "thousand",
+          "start": 28.491,
+          "end": 28.834
+        },
+        {
+          "w": "more,",
+          "start": 28.891,
+          "end": 29.314
+        },
+        {
+          "w": "growing",
+          "start": 29.589,
+          "end": 29.909
+        },
+        {
+          "w": "three",
+          "start": 29.977,
+          "end": 30.195
+        },
+        {
+          "w": "percent",
+          "start": 30.24,
+          "end": 30.549
+        },
+        {
+          "w": "a",
+          "start": 30.584,
+          "end": 30.606
+        },
+        {
+          "w": "year,",
+          "start": 30.664,
+          "end": 31.098
+        },
+        {
+          "w": "for",
+          "start": 31.338,
+          "end": 31.487
+        },
+        {
+          "w": "thirty",
+          "start": 31.556,
+          "end": 31.83
+        },
+        {
+          "w": "years.",
+          "start": 31.887,
+          "end": 32.39
+        },
+        {
+          "w": "What's",
+          "start": 32.894,
+          "end": 33.122
+        },
+        {
+          "w": "the",
+          "start": 33.168,
+          "end": 33.236
+        },
+        {
+          "w": "total?",
+          "start": 33.283,
+          "end": 34.151
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "About two hundred thirty-eight thousand dollars. From one sentence you were too nervous to say.",
+      "start": 34.25,
+      "end": 39.44,
+      "words": [
+        {
+          "w": "About",
+          "start": 34.25,
+          "end": 34.517
+        },
+        {
+          "w": "two",
+          "start": 34.563,
+          "end": 34.726
+        },
+        {
+          "w": "hundred",
+          "start": 34.784,
+          "end": 35.005
+        },
+        {
+          "w": "thirty-eight",
+          "start": 35.039,
+          "end": 35.446
+        },
+        {
+          "w": "thousand",
+          "start": 35.481,
+          "end": 35.794
+        },
+        {
+          "w": "dollars.",
+          "start": 35.841,
+          "end": 36.421
+        },
+        {
+          "w": "From",
+          "start": 36.665,
+          "end": 36.839
+        },
+        {
+          "w": "one",
+          "start": 36.932,
+          "end": 37.129
+        },
+        {
+          "w": "sentence",
+          "start": 37.176,
+          "end": 37.524
+        },
+        {
+          "w": "you",
+          "start": 37.547,
+          "end": 37.617
+        },
+        {
+          "w": "were",
+          "start": 37.652,
+          "end": 37.779
+        },
+        {
+          "w": "too",
+          "start": 37.826,
+          "end": 37.942
+        },
+        {
+          "w": "nervous",
+          "start": 38.0,
+          "end": 38.29
+        },
+        {
+          "w": "to",
+          "start": 38.325,
+          "end": 38.383
+        },
+        {
+          "w": "say.",
+          "start": 38.453,
+          "end": 39.451
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "And that's before you invest a single dollar of it.",
+      "start": 39.57,
+      "end": 42.49,
+      "words": [
+        {
+          "w": "And",
+          "start": 39.57,
+          "end": 39.756
+        },
+        {
+          "w": "that's",
+          "start": 39.802,
+          "end": 39.988
+        },
+        {
+          "w": "before",
+          "start": 40.034,
+          "end": 40.359
+        },
+        {
+          "w": "you",
+          "start": 40.406,
+          "end": 40.499
+        },
+        {
+          "w": "invest",
+          "start": 40.58,
+          "end": 40.905
+        },
+        {
+          "w": "a",
+          "start": 40.952,
+          "end": 40.986
+        },
+        {
+          "w": "single",
+          "start": 41.103,
+          "end": 41.439
+        },
+        {
+          "w": "dollar",
+          "start": 41.486,
+          "end": 41.776
+        },
+        {
+          "w": "of",
+          "start": 41.834,
+          "end": 41.892
+        },
+        {
+          "w": "it.",
+          "start": 41.938,
+          "end": 42.496
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Here's the fine print. Look up the pay range for the role first. A growing number of states require it in the job posting.",
+      "start": 42.83,
+      "end": 50.57,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 42.83,
+          "end": 43.135
+        },
+        {
+          "w": "the",
+          "start": 43.169,
+          "end": 43.237
+        },
+        {
+          "w": "fine",
+          "start": 43.282,
+          "end": 43.497
+        },
+        {
+          "w": "print.",
+          "start": 43.542,
+          "end": 43.995
+        },
+        {
+          "w": "Look",
+          "start": 44.424,
+          "end": 44.594
+        },
+        {
+          "w": "up",
+          "start": 44.628,
+          "end": 44.707
+        },
+        {
+          "w": "the",
+          "start": 44.741,
+          "end": 44.809
+        },
+        {
+          "w": "pay",
+          "start": 44.854,
+          "end": 45.047
+        },
+        {
+          "w": "range",
+          "start": 45.136,
+          "end": 45.386
+        },
+        {
+          "w": "for",
+          "start": 45.42,
+          "end": 45.521
+        },
+        {
+          "w": "the",
+          "start": 45.555,
+          "end": 45.623
+        },
+        {
+          "w": "role",
+          "start": 45.668,
+          "end": 45.883
+        },
+        {
+          "w": "first.",
+          "start": 45.928,
+          "end": 46.426
+        },
+        {
+          "w": "A",
+          "start": 47.014,
+          "end": 47.105
+        },
+        {
+          "w": "growing",
+          "start": 47.184,
+          "end": 47.5
+        },
+        {
+          "w": "number",
+          "start": 47.557,
+          "end": 47.76
+        },
+        {
+          "w": "of",
+          "start": 47.817,
+          "end": 47.862
+        },
+        {
+          "w": "states",
+          "start": 47.918,
+          "end": 48.258
+        },
+        {
+          "w": "require",
+          "start": 48.314,
+          "end": 48.8
+        },
+        {
+          "w": "it",
+          "start": 48.823,
+          "end": 48.879
+        },
+        {
+          "w": "in",
+          "start": 48.913,
+          "end": 48.959
+        },
+        {
+          "w": "the",
+          "start": 49.004,
+          "end": 49.072
+        },
+        {
+          "w": "job",
+          "start": 49.129,
+          "end": 49.377
+        },
+        {
+          "w": "posting.",
+          "start": 49.445,
+          "end": 50.564
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Then answer the offer with: thank you, I'm excited. Is there any flexibility on the base? Most of the time, the worst they say is no.",
+      "start": 50.64,
+      "end": 59.97,
+      "words": [
+        {
+          "w": "Then",
+          "start": 50.64,
+          "end": 51.0
+        },
+        {
+          "w": "answer",
+          "start": 51.09,
+          "end": 51.438
+        },
+        {
+          "w": "the",
+          "start": 51.484,
+          "end": 51.551
+        },
+        {
+          "w": "offer",
+          "start": 51.619,
+          "end": 51.866
+        },
+        {
+          "w": "with:",
+          "start": 51.923,
+          "end": 52.282
+        },
+        {
+          "w": "thank",
+          "start": 52.597,
+          "end": 52.845
+        },
+        {
+          "w": "you,",
+          "start": 52.89,
+          "end": 53.16
+        },
+        {
+          "w": "I'm",
+          "start": 53.363,
+          "end": 53.509
+        },
+        {
+          "w": "excited.",
+          "start": 53.554,
+          "end": 54.15
+        },
+        {
+          "w": "Is",
+          "start": 54.735,
+          "end": 54.893
+        },
+        {
+          "w": "there",
+          "start": 54.915,
+          "end": 55.038
+        },
+        {
+          "w": "any",
+          "start": 55.061,
+          "end": 55.162
+        },
+        {
+          "w": "flexibility",
+          "start": 55.218,
+          "end": 55.848
+        },
+        {
+          "w": "on",
+          "start": 55.904,
+          "end": 55.972
+        },
+        {
+          "w": "the",
+          "start": 56.006,
+          "end": 56.074
+        },
+        {
+          "w": "base?",
+          "start": 56.107,
+          "end": 56.602
+        },
+        {
+          "w": "Most",
+          "start": 57.277,
+          "end": 57.514
+        },
+        {
+          "w": "of",
+          "start": 57.548,
+          "end": 57.592
+        },
+        {
+          "w": "the",
+          "start": 57.626,
+          "end": 57.693
+        },
+        {
+          "w": "time,",
+          "start": 57.727,
+          "end": 57.975
+        },
+        {
+          "w": "the",
+          "start": 57.997,
+          "end": 58.065
+        },
+        {
+          "w": "worst",
+          "start": 58.11,
+          "end": 58.346
+        },
+        {
+          "w": "they",
+          "start": 58.38,
+          "end": 58.503
+        },
+        {
+          "w": "say",
+          "start": 58.571,
+          "end": 58.751
+        },
+        {
+          "w": "is",
+          "start": 58.807,
+          "end": 58.897
+        },
+        {
+          "w": "no.",
+          "start": 58.954,
+          "end": 59.955
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "You get the job offer. Sixty thousand. You say yes on the spot.",
+      "start": 60.03,
+      "end": 64.06,
+      "words": [
+        {
+          "w": "You",
+          "start": 60.03,
+          "end": 60.158
+        },
+        {
+          "w": "get",
+          "start": 60.216,
+          "end": 60.309
+        },
+        {
+          "w": "the",
+          "start": 60.343,
+          "end": 60.413
+        },
+        {
+          "w": "job",
+          "start": 60.46,
+          "end": 60.692
+        },
+        {
+          "w": "offer.",
+          "start": 60.761,
+          "end": 61.145
+        },
+        {
+          "w": "Sixty",
+          "start": 61.423,
+          "end": 61.771
+        },
+        {
+          "w": "thousand.",
+          "start": 61.818,
+          "end": 62.34
+        },
+        {
+          "w": "You",
+          "start": 62.665,
+          "end": 62.793
+        },
+        {
+          "w": "say",
+          "start": 62.863,
+          "end": 63.014
+        },
+        {
+          "w": "yes",
+          "start": 63.06,
+          "end": 63.223
+        },
+        {
+          "w": "on",
+          "start": 63.281,
+          "end": 63.339
+        },
+        {
+          "w": "the",
+          "start": 63.374,
+          "end": 63.443
+        },
+        {
+          "w": "spot.",
+          "start": 63.478,
+          "end": 64.07
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

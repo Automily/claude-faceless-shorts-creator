@@ -1,0 +1,933 @@
+{
+  "id": "short-101-phoneplan",
+  "title": "The Fine Print #82: phone protection plan",
+  "composition": "Short101Phone",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.1
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "plan": "~$17/mo x 24 = $408 (typical carrier premium-phone protection $15-18/mo)",
+    "diy": "case + screen protector ~$40",
+    "keep": "~$368 if nothing breaks",
+    "note": "claims carry deductibles ~$29-$299"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "start": 0.4,
+      "end": 7.45,
+      "text": "At the phone store, they add one more line. Device protection. Seventeen dollars a month. Just in case.",
+      "words": [
+        {
+          "w": "At",
+          "start": 0.4,
+          "end": 0.551
+        },
+        {
+          "w": "the",
+          "start": 0.574,
+          "end": 0.644
+        },
+        {
+          "w": "phone",
+          "start": 0.667,
+          "end": 0.922
+        },
+        {
+          "w": "store,",
+          "start": 0.946,
+          "end": 1.329
+        },
+        {
+          "w": "they",
+          "start": 1.503,
+          "end": 1.665
+        },
+        {
+          "w": "add",
+          "start": 1.724,
+          "end": 1.921
+        },
+        {
+          "w": "one",
+          "start": 2.002,
+          "end": 2.211
+        },
+        {
+          "w": "more",
+          "start": 2.246,
+          "end": 2.42
+        },
+        {
+          "w": "line.",
+          "start": 2.467,
+          "end": 2.85
+        },
+        {
+          "w": "Device",
+          "start": 3.291,
+          "end": 3.651
+        },
+        {
+          "w": "protection.",
+          "start": 3.697,
+          "end": 4.324
+        },
+        {
+          "w": "Seventeen",
+          "start": 4.765,
+          "end": 5.195
+        },
+        {
+          "w": "dollars",
+          "start": 5.241,
+          "end": 5.508
+        },
+        {
+          "w": "a",
+          "start": 5.543,
+          "end": 5.566
+        },
+        {
+          "w": "month.",
+          "start": 5.613,
+          "end": 5.984
+        },
+        {
+          "w": "Just",
+          "start": 6.193,
+          "end": 6.402
+        },
+        {
+          "w": "in",
+          "start": 6.437,
+          "end": 6.495
+        },
+        {
+          "w": "case.",
+          "start": 6.553,
+          "end": 7.459
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "start": 7.78,
+      "end": 15.07,
+      "text": "It covers a cracked screen or a lost phone. But every claim still has a deductible. Often a hundred dollars or more.",
+      "words": [
+        {
+          "w": "It",
+          "start": 7.78,
+          "end": 7.931
+        },
+        {
+          "w": "covers",
+          "start": 7.977,
+          "end": 8.256
+        },
+        {
+          "w": "a",
+          "start": 8.302,
+          "end": 8.337
+        },
+        {
+          "w": "cracked",
+          "start": 8.395,
+          "end": 8.709
+        },
+        {
+          "w": "screen",
+          "start": 8.755,
+          "end": 9.057
+        },
+        {
+          "w": "or",
+          "start": 9.104,
+          "end": 9.173
+        },
+        {
+          "w": "a",
+          "start": 9.22,
+          "end": 9.243
+        },
+        {
+          "w": "lost",
+          "start": 9.289,
+          "end": 9.568
+        },
+        {
+          "w": "phone.",
+          "start": 9.626,
+          "end": 10.102
+        },
+        {
+          "w": "But",
+          "start": 10.427,
+          "end": 10.578
+        },
+        {
+          "w": "every",
+          "start": 10.624,
+          "end": 10.799
+        },
+        {
+          "w": "claim",
+          "start": 10.845,
+          "end": 11.077
+        },
+        {
+          "w": "still",
+          "start": 11.147,
+          "end": 11.367
+        },
+        {
+          "w": "has",
+          "start": 11.414,
+          "end": 11.553
+        },
+        {
+          "w": "a",
+          "start": 11.6,
+          "end": 11.635
+        },
+        {
+          "w": "deductible.",
+          "start": 11.681,
+          "end": 12.32
+        },
+        {
+          "w": "Often",
+          "start": 12.923,
+          "end": 13.318
+        },
+        {
+          "w": "a",
+          "start": 13.364,
+          "end": 13.388
+        },
+        {
+          "w": "hundred",
+          "start": 13.48,
+          "end": 13.782
+        },
+        {
+          "w": "dollars",
+          "start": 13.817,
+          "end": 14.154
+        },
+        {
+          "w": "or",
+          "start": 14.2,
+          "end": 14.27
+        },
+        {
+          "w": "more.",
+          "start": 14.328,
+          "end": 15.071
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "start": 15.39,
+      "end": 21.88,
+      "text": "You keep a phone about two years. Seventeen a month for twenty four months is four hundred eight dollars.",
+      "words": [
+        {
+          "w": "You",
+          "start": 15.39,
+          "end": 15.541
+        },
+        {
+          "w": "keep",
+          "start": 15.587,
+          "end": 15.738
+        },
+        {
+          "w": "a",
+          "start": 15.785,
+          "end": 15.808
+        },
+        {
+          "w": "phone",
+          "start": 15.843,
+          "end": 16.04
+        },
+        {
+          "w": "about",
+          "start": 16.063,
+          "end": 16.249
+        },
+        {
+          "w": "two",
+          "start": 16.284,
+          "end": 16.435
+        },
+        {
+          "w": "years.",
+          "start": 16.505,
+          "end": 16.934
+        },
+        {
+          "w": "Seventeen",
+          "start": 17.747,
+          "end": 18.234
+        },
+        {
+          "w": "a",
+          "start": 18.269,
+          "end": 18.292
+        },
+        {
+          "w": "month",
+          "start": 18.339,
+          "end": 18.548
+        },
+        {
+          "w": "for",
+          "start": 18.583,
+          "end": 18.687
+        },
+        {
+          "w": "twenty",
+          "start": 18.734,
+          "end": 18.954
+        },
+        {
+          "w": "four",
+          "start": 19.012,
+          "end": 19.175
+        },
+        {
+          "w": "months",
+          "start": 19.233,
+          "end": 19.512
+        },
+        {
+          "w": "is",
+          "start": 19.755,
+          "end": 19.918
+        },
+        {
+          "w": "four",
+          "start": 19.988,
+          "end": 20.173
+        },
+        {
+          "w": "hundred",
+          "start": 20.208,
+          "end": 20.429
+        },
+        {
+          "w": "eight",
+          "start": 20.487,
+          "end": 20.649
+        },
+        {
+          "w": "dollars.",
+          "start": 20.684,
+          "end": 21.892
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "start": 22.22,
+      "end": 29.32,
+      "text": "A good case and a screen protector cost about forty. And some credit cards cover your phone if you pay the bill with them.",
+      "words": [
+        {
+          "w": "A",
+          "start": 22.22,
+          "end": 22.348
+        },
+        {
+          "w": "good",
+          "start": 22.417,
+          "end": 22.568
+        },
+        {
+          "w": "case",
+          "start": 22.615,
+          "end": 23.102
+        },
+        {
+          "w": "and",
+          "start": 23.253,
+          "end": 23.451
+        },
+        {
+          "w": "a",
+          "start": 23.509,
+          "end": 23.532
+        },
+        {
+          "w": "screen",
+          "start": 23.567,
+          "end": 23.799
+        },
+        {
+          "w": "protector",
+          "start": 23.834,
+          "end": 24.205
+        },
+        {
+          "w": "cost",
+          "start": 24.263,
+          "end": 24.484
+        },
+        {
+          "w": "about",
+          "start": 24.519,
+          "end": 24.693
+        },
+        {
+          "w": "forty.",
+          "start": 24.751,
+          "end": 25.227
+        },
+        {
+          "w": "And",
+          "start": 25.738,
+          "end": 25.877
+        },
+        {
+          "w": "some",
+          "start": 25.935,
+          "end": 26.121
+        },
+        {
+          "w": "credit",
+          "start": 26.167,
+          "end": 26.423
+        },
+        {
+          "w": "cards",
+          "start": 26.458,
+          "end": 26.713
+        },
+        {
+          "w": "cover",
+          "start": 26.76,
+          "end": 26.968
+        },
+        {
+          "w": "your",
+          "start": 27.038,
+          "end": 27.212
+        },
+        {
+          "w": "phone",
+          "start": 27.282,
+          "end": 27.514
+        },
+        {
+          "w": "if",
+          "start": 27.537,
+          "end": 27.595
+        },
+        {
+          "w": "you",
+          "start": 27.63,
+          "end": 27.7
+        },
+        {
+          "w": "pay",
+          "start": 27.746,
+          "end": 27.874
+        },
+        {
+          "w": "the",
+          "start": 27.92,
+          "end": 27.99
+        },
+        {
+          "w": "bill",
+          "start": 28.025,
+          "end": 28.164
+        },
+        {
+          "w": "with",
+          "start": 28.199,
+          "end": 28.315
+        },
+        {
+          "w": "them.",
+          "start": 28.35,
+          "end": 29.325
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "start": 29.63,
+      "end": 35.48,
+      "text": "Four hundred eight for the plan, versus forty for a case. If nothing breaks, what do you keep?",
+      "words": [
+        {
+          "w": "Four",
+          "start": 29.63,
+          "end": 29.897
+        },
+        {
+          "w": "hundred",
+          "start": 29.943,
+          "end": 30.164
+        },
+        {
+          "w": "eight",
+          "start": 30.21,
+          "end": 30.385
+        },
+        {
+          "w": "for",
+          "start": 30.419,
+          "end": 30.501
+        },
+        {
+          "w": "the",
+          "start": 30.536,
+          "end": 30.605
+        },
+        {
+          "w": "plan,",
+          "start": 30.64,
+          "end": 31.151
+        },
+        {
+          "w": "versus",
+          "start": 31.395,
+          "end": 31.72
+        },
+        {
+          "w": "forty",
+          "start": 31.789,
+          "end": 32.068
+        },
+        {
+          "w": "for",
+          "start": 32.126,
+          "end": 32.242
+        },
+        {
+          "w": "a",
+          "start": 32.289,
+          "end": 32.312
+        },
+        {
+          "w": "case.",
+          "start": 32.358,
+          "end": 32.834
+        },
+        {
+          "w": "If",
+          "start": 33.531,
+          "end": 33.67
+        },
+        {
+          "w": "nothing",
+          "start": 33.728,
+          "end": 33.984
+        },
+        {
+          "w": "breaks,",
+          "start": 34.042,
+          "end": 34.367
+        },
+        {
+          "w": "what",
+          "start": 34.39,
+          "end": 34.506
+        },
+        {
+          "w": "do",
+          "start": 34.529,
+          "end": 34.576
+        },
+        {
+          "w": "you",
+          "start": 34.611,
+          "end": 34.68
+        },
+        {
+          "w": "keep?",
+          "start": 34.727,
+          "end": 35.481
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "start": 35.83,
+      "end": 40.51,
+      "text": "About three hundred seventy dollars. For a phone that never cracked.",
+      "words": [
+        {
+          "w": "About",
+          "start": 35.83,
+          "end": 36.12
+        },
+        {
+          "w": "three",
+          "start": 36.19,
+          "end": 36.457
+        },
+        {
+          "w": "hundred",
+          "start": 36.503,
+          "end": 36.782
+        },
+        {
+          "w": "seventy",
+          "start": 36.898,
+          "end": 37.212
+        },
+        {
+          "w": "dollars.",
+          "start": 37.258,
+          "end": 37.827
+        },
+        {
+          "w": "For",
+          "start": 38.431,
+          "end": 38.605
+        },
+        {
+          "w": "a",
+          "start": 38.651,
+          "end": 38.686
+        },
+        {
+          "w": "phone",
+          "start": 38.721,
+          "end": 38.965
+        },
+        {
+          "w": "that",
+          "start": 39.0,
+          "end": 39.104
+        },
+        {
+          "w": "never",
+          "start": 39.174,
+          "end": 39.371
+        },
+        {
+          "w": "cracked.",
+          "start": 39.429,
+          "end": 40.52
+        }
+      ]
+    },
+    {
+      "beat": "same",
+      "start": 40.92,
+      "end": 44.63,
+      "text": "Same phone. Same two years. Same pocket.",
+      "words": [
+        {
+          "w": "Same",
+          "start": 40.92,
+          "end": 41.257
+        },
+        {
+          "w": "phone.",
+          "start": 41.292,
+          "end": 41.698
+        },
+        {
+          "w": "Same",
+          "start": 42.139,
+          "end": 42.429
+        },
+        {
+          "w": "two",
+          "start": 42.464,
+          "end": 42.627
+        },
+        {
+          "w": "years.",
+          "start": 42.696,
+          "end": 43.126
+        },
+        {
+          "w": "Same",
+          "start": 43.3,
+          "end": 43.567
+        },
+        {
+          "w": "pocket.",
+          "start": 43.602,
+          "end": 44.635
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "start": 45.09,
+      "end": 55.81,
+      "text": "Here's the fine print. If you break phones often, the plan can pay off. And card coverage has its own deductible and limits. Read both.",
+      "words": [
+        {
+          "w": "Here's",
+          "start": 45.09,
+          "end": 45.392
+        },
+        {
+          "w": "the",
+          "start": 45.427,
+          "end": 45.496
+        },
+        {
+          "w": "fine",
+          "start": 45.531,
+          "end": 45.775
+        },
+        {
+          "w": "print.",
+          "start": 45.821,
+          "end": 46.274
+        },
+        {
+          "w": "If",
+          "start": 46.878,
+          "end": 47.006
+        },
+        {
+          "w": "you",
+          "start": 47.04,
+          "end": 47.122
+        },
+        {
+          "w": "break",
+          "start": 47.18,
+          "end": 47.389
+        },
+        {
+          "w": "phones",
+          "start": 47.435,
+          "end": 47.714
+        },
+        {
+          "w": "often,",
+          "start": 47.795,
+          "end": 48.19
+        },
+        {
+          "w": "the",
+          "start": 48.225,
+          "end": 48.294
+        },
+        {
+          "w": "plan",
+          "start": 48.341,
+          "end": 48.585
+        },
+        {
+          "w": "can",
+          "start": 48.643,
+          "end": 48.759
+        },
+        {
+          "w": "pay",
+          "start": 48.817,
+          "end": 48.979
+        },
+        {
+          "w": "off.",
+          "start": 49.049,
+          "end": 49.502
+        },
+        {
+          "w": "And",
+          "start": 50.616,
+          "end": 50.779
+        },
+        {
+          "w": "card",
+          "start": 50.86,
+          "end": 51.081
+        },
+        {
+          "w": "coverage",
+          "start": 51.127,
+          "end": 51.464
+        },
+        {
+          "w": "has",
+          "start": 51.499,
+          "end": 51.638
+        },
+        {
+          "w": "its",
+          "start": 51.684,
+          "end": 51.789
+        },
+        {
+          "w": "own",
+          "start": 51.847,
+          "end": 52.033
+        },
+        {
+          "w": "deductible",
+          "start": 52.091,
+          "end": 52.648
+        },
+        {
+          "w": "and",
+          "start": 52.695,
+          "end": 52.764
+        },
+        {
+          "w": "limits.",
+          "start": 52.845,
+          "end": 53.38
+        },
+        {
+          "w": "Read",
+          "start": 54.332,
+          "end": 54.517
+        },
+        {
+          "w": "both.",
+          "start": 54.564,
+          "end": 55.818
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "start": 55.99,
+      "end": 60.35,
+      "text": "So before you sign, ask one question. What is the deductible?",
+      "words": [
+        {
+          "w": "So",
+          "start": 55.99,
+          "end": 56.153
+        },
+        {
+          "w": "before",
+          "start": 56.222,
+          "end": 56.559
+        },
+        {
+          "w": "you",
+          "start": 56.605,
+          "end": 56.687
+        },
+        {
+          "w": "sign,",
+          "start": 56.768,
+          "end": 57.151
+        },
+        {
+          "w": "ask",
+          "start": 57.186,
+          "end": 57.418
+        },
+        {
+          "w": "one",
+          "start": 57.488,
+          "end": 57.673
+        },
+        {
+          "w": "question.",
+          "start": 57.708,
+          "end": 58.3
+        },
+        {
+          "w": "What",
+          "start": 58.742,
+          "end": 58.927
+        },
+        {
+          "w": "is",
+          "start": 58.974,
+          "end": 59.043
+        },
+        {
+          "w": "the",
+          "start": 59.09,
+          "end": 59.16
+        },
+        {
+          "w": "deductible?",
+          "start": 59.206,
+          "end": 60.355
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "start": 60.78,
+      "end": 63.75,
+      "text": "Because at the phone store, they will add one more line.",
+      "words": [
+        {
+          "w": "Because",
+          "start": 60.78,
+          "end": 61.14
+        },
+        {
+          "w": "at",
+          "start": 61.175,
+          "end": 61.244
+        },
+        {
+          "w": "the",
+          "start": 61.279,
+          "end": 61.349
+        },
+        {
+          "w": "phone",
+          "start": 61.384,
+          "end": 61.616
+        },
+        {
+          "w": "store,",
+          "start": 61.651,
+          "end": 62.011
+        },
+        {
+          "w": "they",
+          "start": 62.138,
+          "end": 62.278
+        },
+        {
+          "w": "will",
+          "start": 62.301,
+          "end": 62.44
+        },
+        {
+          "w": "add",
+          "start": 62.498,
+          "end": 62.672
+        },
+        {
+          "w": "one",
+          "start": 62.73,
+          "end": 62.905
+        },
+        {
+          "w": "more",
+          "start": 62.939,
+          "end": 63.102
+        },
+        {
+          "w": "line.",
+          "start": 63.137,
+          "end": 63.752
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

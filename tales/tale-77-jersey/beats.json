@@ -1,0 +1,845 @@
+{
+  "id": "tale-77-jersey",
+  "title": "Candlelit Tales #77: The Jersey Devil",
+  "composition": "Tale77Jersey",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 62.9
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb",
+  "style": "first person (South Jersey resident, Jan 1909), American legend",
+  "source": "Legend of the 'Leeds Devil': Mother Leeds' 13th child (1735) transformed and flew up the chimney into the Pine Barrens. Week of 16-23 Jan 1909: widespread reported sightings and hoof-like prints in snow (incl. rooftops) across South Jersey/Delaware Valley; some schools and mills closed; posses searched. Descriptions: horse-like head, bat wings, hooves, forked tail, piercing scream.",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "New Jersey, 1909. We woke up to hoofprints in the snow. On our roof.",
+      "start": 0.4,
+      "end": 6.2,
+      "words": [
+        {
+          "w": "New",
+          "start": 0.4,
+          "end": 0.632
+        },
+        {
+          "w": "Jersey,",
+          "start": 0.69,
+          "end": 1.189
+        },
+        {
+          "w": "1909.",
+          "start": 1.236,
+          "end": 2.292
+        },
+        {
+          "w": "We",
+          "start": 2.803,
+          "end": 2.943
+        },
+        {
+          "w": "woke",
+          "start": 2.989,
+          "end": 3.21
+        },
+        {
+          "w": "up",
+          "start": 3.233,
+          "end": 3.326
+        },
+        {
+          "w": "to",
+          "start": 3.372,
+          "end": 3.419
+        },
+        {
+          "w": "hoofprints",
+          "start": 3.477,
+          "end": 3.987
+        },
+        {
+          "w": "in",
+          "start": 4.034,
+          "end": 4.104
+        },
+        {
+          "w": "the",
+          "start": 4.15,
+          "end": 4.22
+        },
+        {
+          "w": "snow.",
+          "start": 4.266,
+          "end": 4.8
+        },
+        {
+          "w": "On",
+          "start": 5.044,
+          "end": 5.183
+        },
+        {
+          "w": "our",
+          "start": 5.241,
+          "end": 5.357
+        },
+        {
+          "w": "roof.",
+          "start": 5.404,
+          "end": 6.205
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "January, near the Pine Barrens. The old folks told of Mother Leeds, whose thirteenth child flew up the chimney.",
+      "start": 6.85,
+      "end": 14.37,
+      "words": [
+        {
+          "w": "January,",
+          "start": 6.85,
+          "end": 7.43
+        },
+        {
+          "w": "near",
+          "start": 7.465,
+          "end": 7.616
+        },
+        {
+          "w": "the",
+          "start": 7.651,
+          "end": 7.721
+        },
+        {
+          "w": "Pine",
+          "start": 7.767,
+          "end": 8.046
+        },
+        {
+          "w": "Barrens.",
+          "start": 8.081,
+          "end": 8.754
+        },
+        {
+          "w": "The",
+          "start": 9.358,
+          "end": 9.485
+        },
+        {
+          "w": "old",
+          "start": 9.555,
+          "end": 9.718
+        },
+        {
+          "w": "folks",
+          "start": 9.787,
+          "end": 10.078
+        },
+        {
+          "w": "told",
+          "start": 10.124,
+          "end": 10.356
+        },
+        {
+          "w": "of",
+          "start": 10.403,
+          "end": 10.449
+        },
+        {
+          "w": "Mother",
+          "start": 10.519,
+          "end": 10.751
+        },
+        {
+          "w": "Leeds,",
+          "start": 10.821,
+          "end": 11.366
+        },
+        {
+          "w": "whose",
+          "start": 11.448,
+          "end": 11.691
+        },
+        {
+          "w": "thirteenth",
+          "start": 11.726,
+          "end": 12.214
+        },
+        {
+          "w": "child",
+          "start": 12.272,
+          "end": 12.655
+        },
+        {
+          "w": "flew",
+          "start": 12.725,
+          "end": 12.934
+        },
+        {
+          "w": "up",
+          "start": 12.98,
+          "end": 13.073
+        },
+        {
+          "w": "the",
+          "start": 13.131,
+          "end": 13.201
+        },
+        {
+          "w": "chimney.",
+          "start": 13.247,
+          "end": 14.373
+        }
+      ]
+    },
+    {
+      "beat": "odd",
+      "text": "The prints crossed fences and rooftops, then just stopped. As if whatever made them had flown away.",
+      "start": 15.0,
+      "end": 21.27,
+      "words": [
+        {
+          "w": "The",
+          "start": 15.0,
+          "end": 15.128
+        },
+        {
+          "w": "prints",
+          "start": 15.186,
+          "end": 15.476
+        },
+        {
+          "w": "crossed",
+          "start": 15.534,
+          "end": 15.836
+        },
+        {
+          "w": "fences",
+          "start": 15.894,
+          "end": 16.3
+        },
+        {
+          "w": "and",
+          "start": 16.347,
+          "end": 16.428
+        },
+        {
+          "w": "rooftops,",
+          "start": 16.486,
+          "end": 17.09
+        },
+        {
+          "w": "then",
+          "start": 17.183,
+          "end": 17.345
+        },
+        {
+          "w": "just",
+          "start": 17.403,
+          "end": 17.566
+        },
+        {
+          "w": "stopped.",
+          "start": 17.601,
+          "end": 18.123
+        },
+        {
+          "w": "As",
+          "start": 18.564,
+          "end": 18.727
+        },
+        {
+          "w": "if",
+          "start": 18.785,
+          "end": 18.855
+        },
+        {
+          "w": "whatever",
+          "start": 18.901,
+          "end": 19.203
+        },
+        {
+          "w": "made",
+          "start": 19.272,
+          "end": 19.481
+        },
+        {
+          "w": "them",
+          "start": 19.505,
+          "end": 19.621
+        },
+        {
+          "w": "had",
+          "start": 19.656,
+          "end": 19.748
+        },
+        {
+          "w": "flown",
+          "start": 19.795,
+          "end": 20.074
+        },
+        {
+          "w": "away.",
+          "start": 20.108,
+          "end": 21.269
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. Hoofprints on your roof, and none leading away. Do you go out tonight, or bar the door?",
+      "start": 21.9,
+      "end": 28.35,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.9,
+          "end": 22.469
+        },
+        {
+          "w": "Hoofprints",
+          "start": 22.62,
+          "end": 23.165
+        },
+        {
+          "w": "on",
+          "start": 23.212,
+          "end": 23.293
+        },
+        {
+          "w": "your",
+          "start": 23.34,
+          "end": 23.456
+        },
+        {
+          "w": "roof,",
+          "start": 23.514,
+          "end": 23.885
+        },
+        {
+          "w": "and",
+          "start": 23.967,
+          "end": 24.118
+        },
+        {
+          "w": "none",
+          "start": 24.21,
+          "end": 24.419
+        },
+        {
+          "w": "leading",
+          "start": 24.477,
+          "end": 24.756
+        },
+        {
+          "w": "away.",
+          "start": 24.802,
+          "end": 25.348
+        },
+        {
+          "w": "Do",
+          "start": 25.673,
+          "end": 25.766
+        },
+        {
+          "w": "you",
+          "start": 25.836,
+          "end": 25.905
+        },
+        {
+          "w": "go",
+          "start": 25.963,
+          "end": 26.045
+        },
+        {
+          "w": "out",
+          "start": 26.114,
+          "end": 26.254
+        },
+        {
+          "w": "tonight,",
+          "start": 26.289,
+          "end": 26.648
+        },
+        {
+          "w": "or",
+          "start": 26.695,
+          "end": 26.811
+        },
+        {
+          "w": "bar",
+          "start": 26.869,
+          "end": 27.055
+        },
+        {
+          "w": "the",
+          "start": 27.113,
+          "end": 27.183
+        },
+        {
+          "w": "door?",
+          "start": 27.229,
+          "end": 28.355
+        }
+      ]
+    },
+    {
+      "beat": "see",
+      "text": "That night, I saw it on the shed. A head like a horse. Wings like a bat. A long, forked tail.",
+      "start": 29.0,
+      "end": 34.71,
+      "words": [
+        {
+          "w": "That",
+          "start": 29.0,
+          "end": 29.255
+        },
+        {
+          "w": "night,",
+          "start": 29.325,
+          "end": 29.569
+        },
+        {
+          "w": "I",
+          "start": 29.604,
+          "end": 29.639
+        },
+        {
+          "w": "saw",
+          "start": 29.731,
+          "end": 29.906
+        },
+        {
+          "w": "it",
+          "start": 29.952,
+          "end": 30.022
+        },
+        {
+          "w": "on",
+          "start": 30.068,
+          "end": 30.138
+        },
+        {
+          "w": "the",
+          "start": 30.173,
+          "end": 30.242
+        },
+        {
+          "w": "shed.",
+          "start": 30.277,
+          "end": 30.73
+        },
+        {
+          "w": "A",
+          "start": 30.939,
+          "end": 31.009
+        },
+        {
+          "w": "head",
+          "start": 31.09,
+          "end": 31.241
+        },
+        {
+          "w": "like",
+          "start": 31.287,
+          "end": 31.438
+        },
+        {
+          "w": "a",
+          "start": 31.473,
+          "end": 31.496
+        },
+        {
+          "w": "horse.",
+          "start": 31.554,
+          "end": 31.995
+        },
+        {
+          "w": "Wings",
+          "start": 32.239,
+          "end": 32.541
+        },
+        {
+          "w": "like",
+          "start": 32.576,
+          "end": 32.738
+        },
+        {
+          "w": "a",
+          "start": 32.762,
+          "end": 32.785
+        },
+        {
+          "w": "bat.",
+          "start": 32.843,
+          "end": 33.249
+        },
+        {
+          "w": "A",
+          "start": 33.365,
+          "end": 33.435
+        },
+        {
+          "w": "long,",
+          "start": 33.528,
+          "end": 33.83
+        },
+        {
+          "w": "forked",
+          "start": 33.876,
+          "end": 34.19
+        },
+        {
+          "w": "tail.",
+          "start": 34.248,
+          "end": 34.712
+        }
+      ]
+    },
+    {
+      "beat": "scream",
+      "text": "It screamed. Not like any animal I know. Then it spread its wings and was gone into the pines.",
+      "start": 35.35,
+      "end": 41.85,
+      "words": [
+        {
+          "w": "It",
+          "start": 35.35,
+          "end": 35.524
+        },
+        {
+          "w": "screamed.",
+          "start": 35.571,
+          "end": 36.279
+        },
+        {
+          "w": "Not",
+          "start": 36.79,
+          "end": 36.952
+        },
+        {
+          "w": "like",
+          "start": 36.999,
+          "end": 37.161
+        },
+        {
+          "w": "any",
+          "start": 37.196,
+          "end": 37.359
+        },
+        {
+          "w": "animal",
+          "start": 37.417,
+          "end": 37.707
+        },
+        {
+          "w": "I",
+          "start": 37.776,
+          "end": 37.8
+        },
+        {
+          "w": "know.",
+          "start": 37.881,
+          "end": 38.299
+        },
+        {
+          "w": "Then",
+          "start": 38.74,
+          "end": 38.926
+        },
+        {
+          "w": "it",
+          "start": 38.972,
+          "end": 39.042
+        },
+        {
+          "w": "spread",
+          "start": 39.088,
+          "end": 39.367
+        },
+        {
+          "w": "its",
+          "start": 39.413,
+          "end": 39.53
+        },
+        {
+          "w": "wings",
+          "start": 39.588,
+          "end": 39.901
+        },
+        {
+          "w": "and",
+          "start": 39.936,
+          "end": 40.006
+        },
+        {
+          "w": "was",
+          "start": 40.052,
+          "end": 40.145
+        },
+        {
+          "w": "gone",
+          "start": 40.203,
+          "end": 40.389
+        },
+        {
+          "w": "into",
+          "start": 40.412,
+          "end": 40.551
+        },
+        {
+          "w": "the",
+          "start": 40.609,
+          "end": 40.679
+        },
+        {
+          "w": "pines.",
+          "start": 40.725,
+          "end": 41.852
+        }
+      ]
+    },
+    {
+      "beat": "week",
+      "text": "All that week, people swore they saw it. Schools closed. Mills shut. Men hunted the woods with shotguns.",
+      "start": 42.48,
+      "end": 49.3,
+      "words": [
+        {
+          "w": "All",
+          "start": 42.48,
+          "end": 42.747
+        },
+        {
+          "w": "that",
+          "start": 42.793,
+          "end": 42.933
+        },
+        {
+          "w": "week,",
+          "start": 42.991,
+          "end": 43.258
+        },
+        {
+          "w": "people",
+          "start": 43.293,
+          "end": 43.595
+        },
+        {
+          "w": "swore",
+          "start": 43.629,
+          "end": 43.92
+        },
+        {
+          "w": "they",
+          "start": 43.954,
+          "end": 44.071
+        },
+        {
+          "w": "saw",
+          "start": 44.117,
+          "end": 44.314
+        },
+        {
+          "w": "it.",
+          "start": 44.384,
+          "end": 44.651
+        },
+        {
+          "w": "Schools",
+          "start": 44.86,
+          "end": 45.278
+        },
+        {
+          "w": "closed.",
+          "start": 45.336,
+          "end": 45.917
+        },
+        {
+          "w": "Mills",
+          "start": 46.033,
+          "end": 46.369
+        },
+        {
+          "w": "shut.",
+          "start": 46.427,
+          "end": 46.892
+        },
+        {
+          "w": "Men",
+          "start": 47.101,
+          "end": 47.31
+        },
+        {
+          "w": "hunted",
+          "start": 47.379,
+          "end": 47.67
+        },
+        {
+          "w": "the",
+          "start": 47.704,
+          "end": 47.774
+        },
+        {
+          "w": "woods",
+          "start": 47.809,
+          "end": 48.041
+        },
+        {
+          "w": "with",
+          "start": 48.076,
+          "end": 48.215
+        },
+        {
+          "w": "shotguns.",
+          "start": 48.25,
+          "end": 49.307
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "They never found it. But some winters, the prints come back, across the Barrens.",
+      "start": 49.95,
+      "end": 55.24,
+      "words": [
+        {
+          "w": "They",
+          "start": 49.95,
+          "end": 50.124
+        },
+        {
+          "w": "never",
+          "start": 50.182,
+          "end": 50.368
+        },
+        {
+          "w": "found",
+          "start": 50.438,
+          "end": 50.693
+        },
+        {
+          "w": "it.",
+          "start": 50.751,
+          "end": 51.065
+        },
+        {
+          "w": "But",
+          "start": 51.575,
+          "end": 51.738
+        },
+        {
+          "w": "some",
+          "start": 51.784,
+          "end": 51.982
+        },
+        {
+          "w": "winters,",
+          "start": 52.017,
+          "end": 52.493
+        },
+        {
+          "w": "the",
+          "start": 52.585,
+          "end": 52.69
+        },
+        {
+          "w": "prints",
+          "start": 52.748,
+          "end": 53.015
+        },
+        {
+          "w": "come",
+          "start": 53.073,
+          "end": 53.247
+        },
+        {
+          "w": "back,",
+          "start": 53.282,
+          "end": 53.63
+        },
+        {
+          "w": "across",
+          "start": 53.677,
+          "end": 54.037
+        },
+        {
+          "w": "the",
+          "start": 54.072,
+          "end": 54.141
+        },
+        {
+          "w": "Barrens.",
+          "start": 54.188,
+          "end": 55.244
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "This morning, fresh snow fell again. Just like New Jersey, 1909.",
+      "start": 55.88,
+      "end": 60.84,
+      "words": [
+        {
+          "w": "This",
+          "start": 55.88,
+          "end": 56.124
+        },
+        {
+          "w": "morning,",
+          "start": 56.193,
+          "end": 56.565
+        },
+        {
+          "w": "fresh",
+          "start": 56.611,
+          "end": 56.89
+        },
+        {
+          "w": "snow",
+          "start": 56.937,
+          "end": 57.192
+        },
+        {
+          "w": "fell",
+          "start": 57.273,
+          "end": 57.447
+        },
+        {
+          "w": "again.",
+          "start": 57.494,
+          "end": 57.923
+        },
+        {
+          "w": "Just",
+          "start": 58.434,
+          "end": 58.632
+        },
+        {
+          "w": "like",
+          "start": 58.69,
+          "end": 58.864
+        },
+        {
+          "w": "New",
+          "start": 58.91,
+          "end": 59.038
+        },
+        {
+          "w": "Jersey,",
+          "start": 59.084,
+          "end": 59.537
+        },
+        {
+          "w": "1909.",
+          "start": 59.572,
+          "end": 60.849
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

@@ -1,0 +1,122 @@
+{
+  "master": "remotion/out/Short126Holiday-voiced.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "remotion/out/Short126Holiday-voiced.mp4",
+    "out": "shorts/short-126-holiday/output/short126holiday-sfx.mp4",
+    "end_s": 62.4,
+    "duck": true
+  },
+  "note": "FP #107 holiday gifts on 24% card: statement, 2%/mo slam, payment split, pause, 26-month counter, bars, fine print, action.",
+  "events": [
+    {
+      "at_s": 0.4,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -19,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 1.7,
+      "sfx_id": "chime-magic",
+      "gain_db": -21,
+      "cue": "chime-magic"
+    },
+    {
+      "at_s": 6.13,
+      "sfx_id": "impact-soft",
+      "gain_db": -16,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 9.1,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -20,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 11.84,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -16,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 18.07,
+      "sfx_id": "pop-reveal",
+      "gain_db": -17,
+      "cue": "pop-reveal"
+    },
+    {
+      "at_s": 20.95,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -20,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 26.3,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -15,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 27.6,
+      "sfx_id": "chime-magic",
+      "gain_db": -21,
+      "cue": "chime-magic"
+    },
+    {
+      "at_s": 29.2,
+      "sfx_id": "glitch-zap",
+      "gain_db": -20,
+      "cue": "glitch-zap"
+    },
+    {
+      "at_s": 32.6,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -20,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 37.5,
+      "sfx_id": "chime-reward",
+      "gain_db": -18,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 40.0,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 41.6,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 45.8,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 51.1,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -20,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 55.45,
+      "sfx_id": "chime-reward",
+      "gain_db": -18,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 57.65,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -20,
+      "cue": "whoosh-reverse"
+    }
+  ]
+}

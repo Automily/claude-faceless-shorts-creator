@@ -1,0 +1,86 @@
+{
+ "master": "remotion/out/Tale36OpenWindow-voiced.mp4",
+ "master_fps": 30,
+ "catalog": "media/library/sfx/catalog.json",
+ "render": {
+  "preview": "remotion/out/Tale36OpenWindow-voiced.mp4",
+  "out": "tales/tale-36-open-window/output/tale-36-sfx.mp4",
+  "end_s": 64.6,
+  "duck": true
+ },
+ "note": "100% library.",
+ "events": [
+  {
+   "at_s": 0.4,
+   "sfx_id": "wind-soft",
+   "gain_db": -16,
+   "cue": "open window air"
+  },
+  {
+   "at_s": 7.14,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -13,
+   "cue": "never came back"
+  },
+  {
+   "at_s": 15.3,
+   "sfx_id": "owl-hoot",
+   "gain_db": -18,
+   "cue": "dusk"
+  },
+  {
+   "at_s": 21.95,
+   "sfx_id": "clock-tick-soft",
+   "gain_db": -16,
+   "cue": "pause"
+  },
+  {
+   "at_s": 29.44,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -16,
+   "cue": "aunt sweeps in"
+  },
+  {
+   "at_s": 38.69,
+   "sfx_id": "riser-soft",
+   "gain_db": -14,
+   "cue": "in horror"
+  },
+  {
+   "at_s": 40.11,
+   "sfx_id": "wind-soft",
+   "gain_db": -13,
+   "cue": "figures on the lawn"
+  },
+  {
+   "at_s": 44.46,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -11,
+   "cue": "spaniel"
+  },
+  {
+   "at_s": 47.33,
+   "sfx_id": "whoosh-wind",
+   "gain_db": -13,
+   "cue": "run"
+  },
+  {
+   "at_s": 55.73,
+   "sfx_id": "chime-magic",
+   "gain_db": -16,
+   "cue": "romance at short notice"
+  },
+  {
+   "at_s": 59.03,
+   "sfx_id": "wind-soft",
+   "gain_db": -14,
+   "cue": "loop"
+  },
+  {
+   "at_s": 62.0,
+   "sfx_id": "wind-soft",
+   "gain_db": -12,
+   "cue": "tail fill"
+  }
+ ]
+}

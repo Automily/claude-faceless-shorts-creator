@@ -1,0 +1,905 @@
+{
+  "id": "tale-79-mary",
+  "title": "Candlelit Tales #79: Resurrection Mary",
+  "composition": "Tale79Mary",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.0
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb",
+  "style": "first person (driver, 1939), Chicago urban legend",
+  "source": "Resurrection Mary: Chicago vanishing-hitchhiker legend (reports from the 1930s on): a young blonde woman in a white dress, often met at a ballroom dance on Archer Avenue, rides south and vanishes near Resurrection Cemetery's gates in Justice, IL. Commonly said to have died in a car accident after a dance. Caretaker line is narrative dramatization.",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Chicago, 1939. I gave a girl a ride home from a dance. She vanished from my front seat.",
+      "start": 0.4,
+      "end": 6.99,
+      "words": [
+        {
+          "w": "Chicago,",
+          "start": 0.4,
+          "end": 1.131
+        },
+        {
+          "w": "1939.",
+          "start": 1.178,
+          "end": 2.397
+        },
+        {
+          "w": "I",
+          "start": 2.606,
+          "end": 2.664
+        },
+        {
+          "w": "gave",
+          "start": 2.745,
+          "end": 2.931
+        },
+        {
+          "w": "a",
+          "start": 2.966,
+          "end": 2.989
+        },
+        {
+          "w": "girl",
+          "start": 3.035,
+          "end": 3.244
+        },
+        {
+          "w": "a",
+          "start": 3.291,
+          "end": 3.314
+        },
+        {
+          "w": "ride",
+          "start": 3.384,
+          "end": 3.616
+        },
+        {
+          "w": "home",
+          "start": 3.651,
+          "end": 3.86
+        },
+        {
+          "w": "from",
+          "start": 3.895,
+          "end": 4.034
+        },
+        {
+          "w": "a",
+          "start": 4.08,
+          "end": 4.104
+        },
+        {
+          "w": "dance.",
+          "start": 4.162,
+          "end": 4.696
+        },
+        {
+          "w": "She",
+          "start": 4.905,
+          "end": 5.032
+        },
+        {
+          "w": "vanished",
+          "start": 5.102,
+          "end": 5.439
+        },
+        {
+          "w": "from",
+          "start": 5.462,
+          "end": 5.578
+        },
+        {
+          "w": "my",
+          "start": 5.624,
+          "end": 5.706
+        },
+        {
+          "w": "front",
+          "start": 5.775,
+          "end": 5.984
+        },
+        {
+          "w": "seat.",
+          "start": 6.042,
+          "end": 6.994
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Blonde, in a white dress and dancing shoes. Her hand was cold as ice. She barely spoke.",
+      "start": 7.64,
+      "end": 13.91,
+      "words": [
+        {
+          "w": "Blonde,",
+          "start": 7.64,
+          "end": 8.162
+        },
+        {
+          "w": "in",
+          "start": 8.186,
+          "end": 8.279
+        },
+        {
+          "w": "a",
+          "start": 8.313,
+          "end": 8.337
+        },
+        {
+          "w": "white",
+          "start": 8.395,
+          "end": 8.627
+        },
+        {
+          "w": "dress",
+          "start": 8.673,
+          "end": 8.987
+        },
+        {
+          "w": "and",
+          "start": 9.022,
+          "end": 9.103
+        },
+        {
+          "w": "dancing",
+          "start": 9.161,
+          "end": 9.544
+        },
+        {
+          "w": "shoes.",
+          "start": 9.602,
+          "end": 10.125
+        },
+        {
+          "w": "Her",
+          "start": 10.635,
+          "end": 10.786
+        },
+        {
+          "w": "hand",
+          "start": 10.844,
+          "end": 11.053
+        },
+        {
+          "w": "was",
+          "start": 11.123,
+          "end": 11.227
+        },
+        {
+          "w": "cold",
+          "start": 11.297,
+          "end": 11.599
+        },
+        {
+          "w": "as",
+          "start": 11.645,
+          "end": 11.738
+        },
+        {
+          "w": "ice.",
+          "start": 11.82,
+          "end": 12.272
+        },
+        {
+          "w": "She",
+          "start": 12.597,
+          "end": 12.737
+        },
+        {
+          "w": "barely",
+          "start": 12.795,
+          "end": 13.085
+        },
+        {
+          "w": "spoke.",
+          "start": 13.132,
+          "end": 13.909
+        }
+      ]
+    },
+    {
+      "beat": "odd",
+      "text": "She asked me to drive down Archer Avenue. As we passed the cemetery, she said, stop here.",
+      "start": 14.53,
+      "end": 20.33,
+      "words": [
+        {
+          "w": "She",
+          "start": 14.53,
+          "end": 14.681
+        },
+        {
+          "w": "asked",
+          "start": 14.751,
+          "end": 14.994
+        },
+        {
+          "w": "me",
+          "start": 15.029,
+          "end": 15.099
+        },
+        {
+          "w": "to",
+          "start": 15.145,
+          "end": 15.203
+        },
+        {
+          "w": "drive",
+          "start": 15.261,
+          "end": 15.528
+        },
+        {
+          "w": "down",
+          "start": 15.563,
+          "end": 15.784
+        },
+        {
+          "w": "Archer",
+          "start": 15.854,
+          "end": 16.144
+        },
+        {
+          "w": "Avenue.",
+          "start": 16.213,
+          "end": 16.817
+        },
+        {
+          "w": "As",
+          "start": 16.991,
+          "end": 17.154
+        },
+        {
+          "w": "we",
+          "start": 17.224,
+          "end": 17.305
+        },
+        {
+          "w": "passed",
+          "start": 17.374,
+          "end": 17.665
+        },
+        {
+          "w": "the",
+          "start": 17.7,
+          "end": 17.769
+        },
+        {
+          "w": "cemetery,",
+          "start": 17.804,
+          "end": 18.245
+        },
+        {
+          "w": "she",
+          "start": 18.268,
+          "end": 18.361
+        },
+        {
+          "w": "said,",
+          "start": 18.419,
+          "end": 18.733
+        },
+        {
+          "w": "stop",
+          "start": 18.907,
+          "end": 19.162
+        },
+        {
+          "w": "here.",
+          "start": 19.232,
+          "end": 20.335
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. A girl in a white dress asks you to stop at a cemetery at midnight. Do you stop, or keep driving?",
+      "start": 20.98,
+      "end": 27.61,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 20.98,
+          "end": 21.549
+        },
+        {
+          "w": "A",
+          "start": 21.723,
+          "end": 21.804
+        },
+        {
+          "w": "girl",
+          "start": 21.886,
+          "end": 22.118
+        },
+        {
+          "w": "in",
+          "start": 22.164,
+          "end": 22.222
+        },
+        {
+          "w": "a",
+          "start": 22.269,
+          "end": 22.292
+        },
+        {
+          "w": "white",
+          "start": 22.338,
+          "end": 22.571
+        },
+        {
+          "w": "dress",
+          "start": 22.605,
+          "end": 22.919
+        },
+        {
+          "w": "asks",
+          "start": 22.977,
+          "end": 23.325
+        },
+        {
+          "w": "you",
+          "start": 23.372,
+          "end": 23.465
+        },
+        {
+          "w": "to",
+          "start": 23.523,
+          "end": 23.569
+        },
+        {
+          "w": "stop",
+          "start": 23.627,
+          "end": 23.848
+        },
+        {
+          "w": "at",
+          "start": 23.894,
+          "end": 23.952
+        },
+        {
+          "w": "a",
+          "start": 23.987,
+          "end": 24.022
+        },
+        {
+          "w": "cemetery",
+          "start": 24.068,
+          "end": 24.486
+        },
+        {
+          "w": "at",
+          "start": 24.521,
+          "end": 24.591
+        },
+        {
+          "w": "midnight.",
+          "start": 24.649,
+          "end": 25.229
+        },
+        {
+          "w": "Do",
+          "start": 25.554,
+          "end": 25.659
+        },
+        {
+          "w": "you",
+          "start": 25.705,
+          "end": 25.775
+        },
+        {
+          "w": "stop,",
+          "start": 25.821,
+          "end": 26.146
+        },
+        {
+          "w": "or",
+          "start": 26.17,
+          "end": 26.263
+        },
+        {
+          "w": "keep",
+          "start": 26.309,
+          "end": 26.472
+        },
+        {
+          "w": "driving?",
+          "start": 26.518,
+          "end": 27.621
+        }
+      ]
+    },
+    {
+      "beat": "stop",
+      "text": "I stopped. She got out, walked to the iron gates, and was gone. Not through them. Just gone.",
+      "start": 28.27,
+      "end": 34.86,
+      "words": [
+        {
+          "w": "I",
+          "start": 28.27,
+          "end": 28.328
+        },
+        {
+          "w": "stopped.",
+          "start": 28.421,
+          "end": 28.967
+        },
+        {
+          "w": "She",
+          "start": 29.35,
+          "end": 29.477
+        },
+        {
+          "w": "got",
+          "start": 29.547,
+          "end": 29.71
+        },
+        {
+          "w": "out,",
+          "start": 29.779,
+          "end": 30.093
+        },
+        {
+          "w": "walked",
+          "start": 30.174,
+          "end": 30.476
+        },
+        {
+          "w": "to",
+          "start": 30.499,
+          "end": 30.546
+        },
+        {
+          "w": "the",
+          "start": 30.604,
+          "end": 30.673
+        },
+        {
+          "w": "iron",
+          "start": 30.755,
+          "end": 31.01
+        },
+        {
+          "w": "gates,",
+          "start": 31.068,
+          "end": 31.37
+        },
+        {
+          "w": "and",
+          "start": 31.393,
+          "end": 31.498
+        },
+        {
+          "w": "was",
+          "start": 31.544,
+          "end": 31.649
+        },
+        {
+          "w": "gone.",
+          "start": 31.707,
+          "end": 32.171
+        },
+        {
+          "w": "Not",
+          "start": 32.496,
+          "end": 32.67
+        },
+        {
+          "w": "through",
+          "start": 32.705,
+          "end": 32.949
+        },
+        {
+          "w": "them.",
+          "start": 32.984,
+          "end": 33.262
+        },
+        {
+          "w": "Just",
+          "start": 33.587,
+          "end": 33.785
+        },
+        {
+          "w": "gone.",
+          "start": 33.854,
+          "end": 34.864
+        }
+      ]
+    },
+    {
+      "beat": "day",
+      "text": "The next day, I went back. The caretaker didn't even look up. You gave Mary a ride, he said.",
+      "start": 35.5,
+      "end": 41.77,
+      "words": [
+        {
+          "w": "The",
+          "start": 35.5,
+          "end": 35.674
+        },
+        {
+          "w": "next",
+          "start": 35.732,
+          "end": 35.941
+        },
+        {
+          "w": "day,",
+          "start": 35.988,
+          "end": 36.266
+        },
+        {
+          "w": "I",
+          "start": 36.301,
+          "end": 36.348
+        },
+        {
+          "w": "went",
+          "start": 36.429,
+          "end": 36.603
+        },
+        {
+          "w": "back.",
+          "start": 36.661,
+          "end": 37.149
+        },
+        {
+          "w": "The",
+          "start": 37.474,
+          "end": 37.59
+        },
+        {
+          "w": "caretaker",
+          "start": 37.636,
+          "end": 38.112
+        },
+        {
+          "w": "didn't",
+          "start": 38.159,
+          "end": 38.379
+        },
+        {
+          "w": "even",
+          "start": 38.437,
+          "end": 38.6
+        },
+        {
+          "w": "look",
+          "start": 38.658,
+          "end": 38.832
+        },
+        {
+          "w": "up.",
+          "start": 38.902,
+          "end": 39.273
+        },
+        {
+          "w": "You",
+          "start": 39.784,
+          "end": 39.912
+        },
+        {
+          "w": "gave",
+          "start": 39.981,
+          "end": 40.179
+        },
+        {
+          "w": "Mary",
+          "start": 40.225,
+          "end": 40.492
+        },
+        {
+          "w": "a",
+          "start": 40.539,
+          "end": 40.562
+        },
+        {
+          "w": "ride,",
+          "start": 40.632,
+          "end": 41.015
+        },
+        {
+          "w": "he",
+          "start": 41.05,
+          "end": 41.108
+        },
+        {
+          "w": "said.",
+          "start": 41.177,
+          "end": 41.769
+        }
+      ]
+    },
+    {
+      "beat": "history",
+      "text": "They say she died years ago, on that road, after a night of dancing. Drivers have picked her up ever since.",
+      "start": 42.4,
+      "end": 49.35,
+      "words": [
+        {
+          "w": "They",
+          "start": 42.4,
+          "end": 42.609
+        },
+        {
+          "w": "say",
+          "start": 42.679,
+          "end": 42.841
+        },
+        {
+          "w": "she",
+          "start": 42.888,
+          "end": 42.992
+        },
+        {
+          "w": "died",
+          "start": 43.062,
+          "end": 43.387
+        },
+        {
+          "w": "years",
+          "start": 43.457,
+          "end": 43.712
+        },
+        {
+          "w": "ago,",
+          "start": 43.747,
+          "end": 44.165
+        },
+        {
+          "w": "on",
+          "start": 44.246,
+          "end": 44.385
+        },
+        {
+          "w": "that",
+          "start": 44.432,
+          "end": 44.571
+        },
+        {
+          "w": "road,",
+          "start": 44.652,
+          "end": 45.117
+        },
+        {
+          "w": "after",
+          "start": 45.268,
+          "end": 45.581
+        },
+        {
+          "w": "a",
+          "start": 45.628,
+          "end": 45.662
+        },
+        {
+          "w": "night",
+          "start": 45.732,
+          "end": 45.929
+        },
+        {
+          "w": "of",
+          "start": 45.976,
+          "end": 46.034
+        },
+        {
+          "w": "dancing.",
+          "start": 46.092,
+          "end": 46.731
+        },
+        {
+          "w": "Drivers",
+          "start": 47.334,
+          "end": 47.752
+        },
+        {
+          "w": "have",
+          "start": 47.787,
+          "end": 47.892
+        },
+        {
+          "w": "picked",
+          "start": 47.915,
+          "end": 48.124
+        },
+        {
+          "w": "her",
+          "start": 48.147,
+          "end": 48.228
+        },
+        {
+          "w": "up",
+          "start": 48.286,
+          "end": 48.402
+        },
+        {
+          "w": "ever",
+          "start": 48.472,
+          "end": 48.669
+        },
+        {
+          "w": "since.",
+          "start": 48.727,
+          "end": 49.366
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "Still in her white dress. Still cold. Still waiting at the side of Archer Avenue for a ride.",
+      "start": 50.0,
+      "end": 55.8,
+      "words": [
+        {
+          "w": "Still",
+          "start": 50.0,
+          "end": 50.302
+        },
+        {
+          "w": "in",
+          "start": 50.36,
+          "end": 50.418
+        },
+        {
+          "w": "her",
+          "start": 50.464,
+          "end": 50.534
+        },
+        {
+          "w": "white",
+          "start": 50.592,
+          "end": 50.801
+        },
+        {
+          "w": "dress.",
+          "start": 50.836,
+          "end": 51.324
+        },
+        {
+          "w": "Still",
+          "start": 51.533,
+          "end": 51.8
+        },
+        {
+          "w": "cold.",
+          "start": 51.881,
+          "end": 52.368
+        },
+        {
+          "w": "Still",
+          "start": 52.694,
+          "end": 52.937
+        },
+        {
+          "w": "waiting",
+          "start": 52.995,
+          "end": 53.297
+        },
+        {
+          "w": "at",
+          "start": 53.332,
+          "end": 53.39
+        },
+        {
+          "w": "the",
+          "start": 53.425,
+          "end": 53.495
+        },
+        {
+          "w": "side",
+          "start": 53.541,
+          "end": 53.785
+        },
+        {
+          "w": "of",
+          "start": 53.82,
+          "end": 53.866
+        },
+        {
+          "w": "Archer",
+          "start": 53.936,
+          "end": 54.203
+        },
+        {
+          "w": "Avenue",
+          "start": 54.261,
+          "end": 54.679
+        },
+        {
+          "w": "for",
+          "start": 54.714,
+          "end": 54.818
+        },
+        {
+          "w": "a",
+          "start": 54.865,
+          "end": 54.888
+        },
+        {
+          "w": "ride.",
+          "start": 54.957,
+          "end": 55.805
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "So I don't stop for girls in white dresses. Not since Chicago, 1939.",
+      "start": 56.45,
+      "end": 61.92,
+      "words": [
+        {
+          "w": "So",
+          "start": 56.45,
+          "end": 56.566
+        },
+        {
+          "w": "I",
+          "start": 56.636,
+          "end": 56.659
+        },
+        {
+          "w": "don't",
+          "start": 56.705,
+          "end": 56.868
+        },
+        {
+          "w": "stop",
+          "start": 56.914,
+          "end": 57.147
+        },
+        {
+          "w": "for",
+          "start": 57.205,
+          "end": 57.298
+        },
+        {
+          "w": "girls",
+          "start": 57.356,
+          "end": 57.681
+        },
+        {
+          "w": "in",
+          "start": 57.715,
+          "end": 57.785
+        },
+        {
+          "w": "white",
+          "start": 57.832,
+          "end": 58.041
+        },
+        {
+          "w": "dresses.",
+          "start": 58.075,
+          "end": 58.691
+        },
+        {
+          "w": "Not",
+          "start": 59.387,
+          "end": 59.573
+        },
+        {
+          "w": "since",
+          "start": 59.62,
+          "end": 59.84
+        },
+        {
+          "w": "Chicago,",
+          "start": 59.863,
+          "end": 60.502
+        },
+        {
+          "w": "1939.",
+          "start": 60.56,
+          "end": 61.93
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}

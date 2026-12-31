@@ -1,0 +1,841 @@
+{
+  "id": "short-54-subs",
+  "title": "Subscription creep",
+  "composition": "Short54Subs",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.5
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You don't remember signing up for half of these. But every month, ninety-six dollars quietly leaves your account.",
+      "start": 0.4,
+      "end": 6.29,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.551
+        },
+        {
+          "w": "don't",
+          "start": 0.597,
+          "end": 0.748
+        },
+        {
+          "w": "remember",
+          "start": 0.783,
+          "end": 1.073
+        },
+        {
+          "w": "signing",
+          "start": 1.143,
+          "end": 1.457
+        },
+        {
+          "w": "up",
+          "start": 1.503,
+          "end": 1.584
+        },
+        {
+          "w": "for",
+          "start": 1.631,
+          "end": 1.735
+        },
+        {
+          "w": "half",
+          "start": 1.793,
+          "end": 1.967
+        },
+        {
+          "w": "of",
+          "start": 2.014,
+          "end": 2.06
+        },
+        {
+          "w": "these.",
+          "start": 2.107,
+          "end": 2.478
+        },
+        {
+          "w": "But",
+          "start": 3.082,
+          "end": 3.233
+        },
+        {
+          "w": "every",
+          "start": 3.279,
+          "end": 3.453
+        },
+        {
+          "w": "month,",
+          "start": 3.511,
+          "end": 3.79
+        },
+        {
+          "w": "ninety-six",
+          "start": 3.848,
+          "end": 4.336
+        },
+        {
+          "w": "dollars",
+          "start": 4.382,
+          "end": 4.661
+        },
+        {
+          "w": "quietly",
+          "start": 4.719,
+          "end": 5.09
+        },
+        {
+          "w": "leaves",
+          "start": 5.148,
+          "end": 5.334
+        },
+        {
+          "w": "your",
+          "start": 5.357,
+          "end": 5.462
+        },
+        {
+          "w": "account.",
+          "start": 5.485,
+          "end": 6.298
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "A streaming service. Then another one. Music. Cloud storage. A fitness app you opened twice. A free trial you forgot to cancel.",
+      "start": 6.5,
+      "end": 14.98,
+      "words": [
+        {
+          "w": "A",
+          "start": 6.5,
+          "end": 6.579
+        },
+        {
+          "w": "streaming",
+          "start": 6.647,
+          "end": 6.987
+        },
+        {
+          "w": "service.",
+          "start": 7.043,
+          "end": 7.531
+        },
+        {
+          "w": "Then",
+          "start": 7.734,
+          "end": 7.905
+        },
+        {
+          "w": "another",
+          "start": 7.949,
+          "end": 8.21
+        },
+        {
+          "w": "one.",
+          "start": 8.278,
+          "end": 8.561
+        },
+        {
+          "w": "Music.",
+          "start": 8.765,
+          "end": 9.32
+        },
+        {
+          "w": "Cloud",
+          "start": 9.592,
+          "end": 9.875
+        },
+        {
+          "w": "storage.",
+          "start": 9.909,
+          "end": 10.384
+        },
+        {
+          "w": "A",
+          "start": 10.757,
+          "end": 10.837
+        },
+        {
+          "w": "fitness",
+          "start": 10.928,
+          "end": 11.268
+        },
+        {
+          "w": "app",
+          "start": 11.312,
+          "end": 11.46
+        },
+        {
+          "w": "you",
+          "start": 11.506,
+          "end": 11.585
+        },
+        {
+          "w": "opened",
+          "start": 11.664,
+          "end": 11.936
+        },
+        {
+          "w": "twice.",
+          "start": 11.992,
+          "end": 12.525
+        },
+        {
+          "w": "A",
+          "start": 12.796,
+          "end": 12.875
+        },
+        {
+          "w": "free",
+          "start": 12.955,
+          "end": 13.159
+        },
+        {
+          "w": "trial",
+          "start": 13.192,
+          "end": 13.476
+        },
+        {
+          "w": "you",
+          "start": 13.521,
+          "end": 13.589
+        },
+        {
+          "w": "forgot",
+          "start": 13.657,
+          "end": 13.894
+        },
+        {
+          "w": "to",
+          "start": 13.928,
+          "end": 13.974
+        },
+        {
+          "w": "cancel.",
+          "start": 14.019,
+          "end": 14.97
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Eight subscriptions, about twelve dollars each. And twelve dollars feels like nothing.",
+      "start": 15.06,
+      "end": 21.27,
+      "words": [
+        {
+          "w": "Eight",
+          "start": 15.06,
+          "end": 15.327
+        },
+        {
+          "w": "subscriptions,",
+          "start": 15.362,
+          "end": 16.198
+        },
+        {
+          "w": "about",
+          "start": 16.442,
+          "end": 16.709
+        },
+        {
+          "w": "twelve",
+          "start": 16.732,
+          "end": 17.034
+        },
+        {
+          "w": "dollars",
+          "start": 17.057,
+          "end": 17.347
+        },
+        {
+          "w": "each.",
+          "start": 17.405,
+          "end": 17.788
+        },
+        {
+          "w": "And",
+          "start": 18.601,
+          "end": 18.752
+        },
+        {
+          "w": "twelve",
+          "start": 18.798,
+          "end": 19.065
+        },
+        {
+          "w": "dollars",
+          "start": 19.089,
+          "end": 19.379
+        },
+        {
+          "w": "feels",
+          "start": 19.437,
+          "end": 19.658
+        },
+        {
+          "w": "like",
+          "start": 19.692,
+          "end": 19.832
+        },
+        {
+          "w": "nothing.",
+          "start": 19.867,
+          "end": 21.283
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Pause. What do eight little subscriptions cost you over ten years?",
+      "start": 21.48,
+      "end": 26.49,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.48,
+          "end": 21.991
+        },
+        {
+          "w": "What",
+          "start": 22.687,
+          "end": 22.885
+        },
+        {
+          "w": "do",
+          "start": 22.931,
+          "end": 23.024
+        },
+        {
+          "w": "eight",
+          "start": 23.117,
+          "end": 23.303
+        },
+        {
+          "w": "little",
+          "start": 23.338,
+          "end": 23.535
+        },
+        {
+          "w": "subscriptions",
+          "start": 23.558,
+          "end": 24.15
+        },
+        {
+          "w": "cost",
+          "start": 24.208,
+          "end": 24.487
+        },
+        {
+          "w": "you",
+          "start": 24.545,
+          "end": 24.626
+        },
+        {
+          "w": "over",
+          "start": 24.696,
+          "end": 24.87
+        },
+        {
+          "w": "ten",
+          "start": 24.928,
+          "end": 25.126
+        },
+        {
+          "w": "years?",
+          "start": 25.184,
+          "end": 26.496
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Ninety-six a month is eleven hundred fifty-two dollars a year.",
+      "start": 27.73,
+      "end": 31.44,
+      "pad_before": 1.0,
+      "words": [
+        {
+          "w": "Ninety-six",
+          "start": 27.73,
+          "end": 28.322
+        },
+        {
+          "w": "a",
+          "start": 28.38,
+          "end": 28.403
+        },
+        {
+          "w": "month",
+          "start": 28.461,
+          "end": 28.67
+        },
+        {
+          "w": "is",
+          "start": 28.717,
+          "end": 28.787
+        },
+        {
+          "w": "eleven",
+          "start": 28.856,
+          "end": 29.146
+        },
+        {
+          "w": "hundred",
+          "start": 29.193,
+          "end": 29.413
+        },
+        {
+          "w": "fifty-two",
+          "start": 29.471,
+          "end": 29.855
+        },
+        {
+          "w": "dollars",
+          "start": 29.924,
+          "end": 30.226
+        },
+        {
+          "w": "a",
+          "start": 30.273,
+          "end": 30.296
+        },
+        {
+          "w": "year.",
+          "start": 30.365,
+          "end": 31.445
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Over ten years, that's eleven thousand, five hundred twenty dollars.",
+      "start": 31.96,
+      "end": 35.94,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "Over",
+          "start": 31.96,
+          "end": 32.227
+        },
+        {
+          "w": "ten",
+          "start": 32.285,
+          "end": 32.482
+        },
+        {
+          "w": "years,",
+          "start": 32.54,
+          "end": 32.773
+        },
+        {
+          "w": "that's",
+          "start": 32.796,
+          "end": 32.97
+        },
+        {
+          "w": "eleven",
+          "start": 33.028,
+          "end": 33.307
+        },
+        {
+          "w": "thousand,",
+          "start": 33.353,
+          "end": 33.934
+        },
+        {
+          "w": "five",
+          "start": 34.259,
+          "end": 34.503
+        },
+        {
+          "w": "hundred",
+          "start": 34.526,
+          "end": 34.746
+        },
+        {
+          "w": "twenty",
+          "start": 34.77,
+          "end": 34.979
+        },
+        {
+          "w": "dollars.",
+          "start": 35.025,
+          "end": 35.954
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "And if you'd invested it instead, at seven percent, it would have grown to about sixteen thousand, six hundred.",
+      "start": 36.54,
+      "end": 42.94,
+      "pad_before": 0.5,
+      "words": [
+        {
+          "w": "And",
+          "start": 36.54,
+          "end": 36.726
+        },
+        {
+          "w": "if",
+          "start": 36.784,
+          "end": 36.842
+        },
+        {
+          "w": "you'd",
+          "start": 36.888,
+          "end": 37.051
+        },
+        {
+          "w": "invested",
+          "start": 37.086,
+          "end": 37.492
+        },
+        {
+          "w": "it",
+          "start": 37.527,
+          "end": 37.597
+        },
+        {
+          "w": "instead,",
+          "start": 37.643,
+          "end": 38.27
+        },
+        {
+          "w": "at",
+          "start": 38.444,
+          "end": 38.583
+        },
+        {
+          "w": "seven",
+          "start": 38.653,
+          "end": 38.897
+        },
+        {
+          "w": "percent,",
+          "start": 38.955,
+          "end": 39.442
+        },
+        {
+          "w": "it",
+          "start": 39.617,
+          "end": 39.721
+        },
+        {
+          "w": "would",
+          "start": 39.744,
+          "end": 39.86
+        },
+        {
+          "w": "have",
+          "start": 39.884,
+          "end": 39.977
+        },
+        {
+          "w": "grown",
+          "start": 40.0,
+          "end": 40.209
+        },
+        {
+          "w": "to",
+          "start": 40.244,
+          "end": 40.302
+        },
+        {
+          "w": "about",
+          "start": 40.36,
+          "end": 40.557
+        },
+        {
+          "w": "sixteen",
+          "start": 40.627,
+          "end": 41.056
+        },
+        {
+          "w": "thousand,",
+          "start": 41.114,
+          "end": 41.614
+        },
+        {
+          "w": "six",
+          "start": 41.764,
+          "end": 41.985
+        },
+        {
+          "w": "hundred.",
+          "start": 42.043,
+          "end": 42.949
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "So tonight, open your bank app. Search every recurring charge. Cancel the ones you didn't use this month.",
+      "start": 43.84,
+      "end": 52.34,
+      "pad_before": 0.7,
+      "words": [
+        {
+          "w": "So",
+          "start": 43.84,
+          "end": 44.037
+        },
+        {
+          "w": "tonight,",
+          "start": 44.107,
+          "end": 44.595
+        },
+        {
+          "w": "open",
+          "start": 44.838,
+          "end": 45.105
+        },
+        {
+          "w": "your",
+          "start": 45.152,
+          "end": 45.268
+        },
+        {
+          "w": "bank",
+          "start": 45.314,
+          "end": 45.523
+        },
+        {
+          "w": "app.",
+          "start": 45.581,
+          "end": 45.883
+        },
+        {
+          "w": "Search",
+          "start": 46.835,
+          "end": 47.172
+        },
+        {
+          "w": "every",
+          "start": 47.288,
+          "end": 47.59
+        },
+        {
+          "w": "recurring",
+          "start": 47.66,
+          "end": 48.054
+        },
+        {
+          "w": "charge.",
+          "start": 48.112,
+          "end": 48.647
+        },
+        {
+          "w": "Cancel",
+          "start": 49.343,
+          "end": 49.703
+        },
+        {
+          "w": "the",
+          "start": 49.761,
+          "end": 49.831
+        },
+        {
+          "w": "ones",
+          "start": 49.889,
+          "end": 50.075
+        },
+        {
+          "w": "you",
+          "start": 50.121,
+          "end": 50.225
+        },
+        {
+          "w": "didn't",
+          "start": 50.318,
+          "end": 50.562
+        },
+        {
+          "w": "use",
+          "start": 50.62,
+          "end": 50.806
+        },
+        {
+          "w": "this",
+          "start": 50.841,
+          "end": 50.969
+        },
+        {
+          "w": "month.",
+          "start": 51.027,
+          "end": 52.339
+        }
+      ]
+    },
+    {
+      "beat": "twist",
+      "text": "Cancel just four, and that's about eight thousand dollars over ten years. For ten minutes of tapping.",
+      "start": 52.62,
+      "end": 59.49,
+      "pad_before": 0.4,
+      "words": [
+        {
+          "w": "Cancel",
+          "start": 52.62,
+          "end": 53.015
+        },
+        {
+          "w": "just",
+          "start": 53.084,
+          "end": 53.282
+        },
+        {
+          "w": "four,",
+          "start": 53.398,
+          "end": 54.025
+        },
+        {
+          "w": "and",
+          "start": 54.408,
+          "end": 54.547
+        },
+        {
+          "w": "that's",
+          "start": 54.594,
+          "end": 54.768
+        },
+        {
+          "w": "about",
+          "start": 54.803,
+          "end": 55.023
+        },
+        {
+          "w": "eight",
+          "start": 55.093,
+          "end": 55.29
+        },
+        {
+          "w": "thousand",
+          "start": 55.325,
+          "end": 55.685
+        },
+        {
+          "w": "dollars",
+          "start": 55.731,
+          "end": 56.068
+        },
+        {
+          "w": "over",
+          "start": 56.115,
+          "end": 56.277
+        },
+        {
+          "w": "ten",
+          "start": 56.335,
+          "end": 56.509
+        },
+        {
+          "w": "years.",
+          "start": 56.567,
+          "end": 57.055
+        },
+        {
+          "w": "For",
+          "start": 57.752,
+          "end": 57.903
+        },
+        {
+          "w": "ten",
+          "start": 57.961,
+          "end": 58.181
+        },
+        {
+          "w": "minutes",
+          "start": 58.239,
+          "end": 58.495
+        },
+        {
+          "w": "of",
+          "start": 58.529,
+          "end": 58.588
+        },
+        {
+          "w": "tapping.",
+          "start": 58.646,
+          "end": 59.493
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Twelve dollars feels like nothing. Until it's sixteen thousand.",
+      "start": 60.47,
+      "end": 64.37,
+      "pad_before": 0.8,
+      "words": [
+        {
+          "w": "Twelve",
+          "start": 60.47,
+          "end": 60.807
+        },
+        {
+          "w": "dollars",
+          "start": 60.842,
+          "end": 61.201
+        },
+        {
+          "w": "feels",
+          "start": 61.259,
+          "end": 61.503
+        },
+        {
+          "w": "like",
+          "start": 61.55,
+          "end": 61.689
+        },
+        {
+          "w": "nothing.",
+          "start": 61.735,
+          "end": 62.211
+        },
+        {
+          "w": "Until",
+          "start": 62.653,
+          "end": 62.931
+        },
+        {
+          "w": "it's",
+          "start": 62.978,
+          "end": 63.105
+        },
+        {
+          "w": "sixteen",
+          "start": 63.129,
+          "end": 63.523
+        },
+        {
+          "w": "thousand.",
+          "start": 63.581,
+          "end": 64.371
+        }
+      ]
+    }
+  ],
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "subs": "8 x $12 = $96/mo",
+    "year": "$1,152",
+    "ten_years_cash": "$11,520",
+    "invested": "$96/mo x 120 @7%/yr monthly = $16,616",
+    "four_cancelled": "$48/mo -> $8,308 invested",
+    "caveat": "7% illustrative, not guaranteed"
+  },
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
