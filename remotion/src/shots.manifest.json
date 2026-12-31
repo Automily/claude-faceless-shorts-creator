@@ -480,6 +480,14 @@
   "transparent": false
  },
  {
+  "id": "Short151Vending",
+  "durationInSeconds": 65.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short16Bday",
   "durationInSeconds": 35,
   "fps": 30,

@@ -1,0 +1,924 @@
+{
+  "id": "short-151-vending",
+  "title": "The Fine Print #132: vending machine vs bulk snacks",
+  "composition": "Short151Vending",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.5
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "prices": "illustrative: $2 vending bag vs ~$0.60/bag in a bulk variety box",
+    "math": "$2 x 250 days = $500; $0.60 x 250 = $150; $350/yr x 10 = $3,500",
+    "print": "only saves if eaten before stale; don't overeat bulk; treats fine"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Three p.m. You feed the vending machine two dollars for a bag of chips. Every single workday.",
+      "start": 0.4,
+      "end": 6.2,
+      "words": [
+        {
+          "w": "Three",
+          "start": 0.4,
+          "end": 0.679
+        },
+        {
+          "w": "p.m.",
+          "start": 0.725,
+          "end": 1.178
+        },
+        {
+          "w": "You",
+          "start": 1.503,
+          "end": 1.642
+        },
+        {
+          "w": "feed",
+          "start": 1.712,
+          "end": 1.886
+        },
+        {
+          "w": "the",
+          "start": 1.909,
+          "end": 1.979
+        },
+        {
+          "w": "vending",
+          "start": 2.025,
+          "end": 2.258
+        },
+        {
+          "w": "machine",
+          "start": 2.292,
+          "end": 2.618
+        },
+        {
+          "w": "two",
+          "start": 2.652,
+          "end": 2.78
+        },
+        {
+          "w": "dollars",
+          "start": 2.838,
+          "end": 3.117
+        },
+        {
+          "w": "for",
+          "start": 3.163,
+          "end": 3.256
+        },
+        {
+          "w": "a",
+          "start": 3.302,
+          "end": 3.326
+        },
+        {
+          "w": "bag",
+          "start": 3.372,
+          "end": 3.523
+        },
+        {
+          "w": "of",
+          "start": 3.57,
+          "end": 3.616
+        },
+        {
+          "w": "chips.",
+          "start": 3.651,
+          "end": 4.138
+        },
+        {
+          "w": "Every",
+          "start": 4.835,
+          "end": 5.079
+        },
+        {
+          "w": "single",
+          "start": 5.114,
+          "end": 5.369
+        },
+        {
+          "w": "workday.",
+          "start": 5.404,
+          "end": 6.205
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "It's not hunger. It's habit. The walk, the button, the thud. Every day.",
+      "start": 6.8,
+      "end": 13.57,
+      "words": [
+        {
+          "w": "It's",
+          "start": 6.8,
+          "end": 7.009
+        },
+        {
+          "w": "not",
+          "start": 7.055,
+          "end": 7.183
+        },
+        {
+          "w": "hunger.",
+          "start": 7.241,
+          "end": 7.694
+        },
+        {
+          "w": "It's",
+          "start": 8.391,
+          "end": 8.576
+        },
+        {
+          "w": "habit.",
+          "start": 8.623,
+          "end": 9.064
+        },
+        {
+          "w": "The",
+          "start": 9.761,
+          "end": 9.888
+        },
+        {
+          "w": "walk,",
+          "start": 9.946,
+          "end": 10.387
+        },
+        {
+          "w": "the",
+          "start": 10.504,
+          "end": 10.608
+        },
+        {
+          "w": "button,",
+          "start": 10.666,
+          "end": 11.119
+        },
+        {
+          "w": "the",
+          "start": 11.2,
+          "end": 11.316
+        },
+        {
+          "w": "thud.",
+          "start": 11.386,
+          "end": 11.827
+        },
+        {
+          "w": "Every",
+          "start": 12.036,
+          "end": 12.315
+        },
+        {
+          "w": "day.",
+          "start": 12.361,
+          "end": 13.58
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "Two dollars every workday is five hundred a year. A bulk box at sixty cents a bag? About one fifty.",
+      "start": 14.17,
+      "end": 21.27,
+      "words": [
+        {
+          "w": "Two",
+          "start": 14.17,
+          "end": 14.402
+        },
+        {
+          "w": "dollars",
+          "start": 14.46,
+          "end": 14.82
+        },
+        {
+          "w": "every",
+          "start": 14.89,
+          "end": 15.087
+        },
+        {
+          "w": "workday",
+          "start": 15.134,
+          "end": 15.494
+        },
+        {
+          "w": "is",
+          "start": 15.54,
+          "end": 15.61
+        },
+        {
+          "w": "five",
+          "start": 15.656,
+          "end": 15.865
+        },
+        {
+          "w": "hundred",
+          "start": 15.888,
+          "end": 16.109
+        },
+        {
+          "w": "a",
+          "start": 16.132,
+          "end": 16.155
+        },
+        {
+          "w": "year.",
+          "start": 16.213,
+          "end": 16.596
+        },
+        {
+          "w": "A",
+          "start": 17.2,
+          "end": 17.281
+        },
+        {
+          "w": "bulk",
+          "start": 17.351,
+          "end": 17.583
+        },
+        {
+          "w": "box",
+          "start": 17.641,
+          "end": 17.897
+        },
+        {
+          "w": "at",
+          "start": 17.955,
+          "end": 18.036
+        },
+        {
+          "w": "sixty",
+          "start": 18.106,
+          "end": 18.419
+        },
+        {
+          "w": "cents",
+          "start": 18.466,
+          "end": 18.686
+        },
+        {
+          "w": "a",
+          "start": 18.721,
+          "end": 18.756
+        },
+        {
+          "w": "bag?",
+          "start": 18.802,
+          "end": 19.209
+        },
+        {
+          "w": "About",
+          "start": 19.418,
+          "end": 19.662
+        },
+        {
+          "w": "one",
+          "start": 19.72,
+          "end": 19.894
+        },
+        {
+          "w": "fifty.",
+          "start": 19.94,
+          "end": 21.275
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "Three fifty a year, for ten years. What is that thud really costing you?",
+      "start": 21.85,
+      "end": 27.14,
+      "words": [
+        {
+          "w": "Three",
+          "start": 21.85,
+          "end": 22.14
+        },
+        {
+          "w": "fifty",
+          "start": 22.198,
+          "end": 22.523
+        },
+        {
+          "w": "a",
+          "start": 22.593,
+          "end": 22.628
+        },
+        {
+          "w": "year,",
+          "start": 22.709,
+          "end": 23.115
+        },
+        {
+          "w": "for",
+          "start": 23.243,
+          "end": 23.394
+        },
+        {
+          "w": "ten",
+          "start": 23.452,
+          "end": 23.626
+        },
+        {
+          "w": "years.",
+          "start": 23.684,
+          "end": 24.126
+        },
+        {
+          "w": "What",
+          "start": 24.822,
+          "end": 24.996
+        },
+        {
+          "w": "is",
+          "start": 25.043,
+          "end": 25.112
+        },
+        {
+          "w": "that",
+          "start": 25.159,
+          "end": 25.298
+        },
+        {
+          "w": "thud",
+          "start": 25.356,
+          "end": 25.588
+        },
+        {
+          "w": "really",
+          "start": 25.658,
+          "end": 25.89
+        },
+        {
+          "w": "costing",
+          "start": 25.948,
+          "end": 26.355
+        },
+        {
+          "w": "you?",
+          "start": 26.413,
+          "end": 27.144
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Thirty-five hundred dollars. For the same chips.",
+      "start": 27.73,
+      "end": 31.11,
+      "words": [
+        {
+          "w": "Thirty-five",
+          "start": 27.73,
+          "end": 28.31
+        },
+        {
+          "w": "hundred",
+          "start": 28.334,
+          "end": 28.554
+        },
+        {
+          "w": "dollars.",
+          "start": 28.578,
+          "end": 29.088
+        },
+        {
+          "w": "For",
+          "start": 29.413,
+          "end": 29.541
+        },
+        {
+          "w": "the",
+          "start": 29.564,
+          "end": 29.634
+        },
+        {
+          "w": "same",
+          "start": 29.669,
+          "end": 29.855
+        },
+        {
+          "w": "chips.",
+          "start": 29.889,
+          "end": 31.12
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "Buy a variety box once a month. Keep a few in your desk drawer. Still take the walk at three. Just make it to the water fountain instead.",
+      "start": 31.7,
+      "end": 40.61,
+      "words": [
+        {
+          "w": "Buy",
+          "start": 31.7,
+          "end": 31.944
+        },
+        {
+          "w": "a",
+          "start": 32.002,
+          "end": 32.025
+        },
+        {
+          "w": "variety",
+          "start": 32.072,
+          "end": 32.455
+        },
+        {
+          "w": "box",
+          "start": 32.524,
+          "end": 32.768
+        },
+        {
+          "w": "once",
+          "start": 32.861,
+          "end": 33.07
+        },
+        {
+          "w": "a",
+          "start": 33.105,
+          "end": 33.128
+        },
+        {
+          "w": "month.",
+          "start": 33.174,
+          "end": 33.569
+        },
+        {
+          "w": "Keep",
+          "start": 33.952,
+          "end": 34.15
+        },
+        {
+          "w": "a",
+          "start": 34.196,
+          "end": 34.219
+        },
+        {
+          "w": "few",
+          "start": 34.277,
+          "end": 34.417
+        },
+        {
+          "w": "in",
+          "start": 34.452,
+          "end": 34.51
+        },
+        {
+          "w": "your",
+          "start": 34.544,
+          "end": 34.637
+        },
+        {
+          "w": "desk",
+          "start": 34.684,
+          "end": 34.893
+        },
+        {
+          "w": "drawer.",
+          "start": 34.939,
+          "end": 35.369
+        },
+        {
+          "w": "Still",
+          "start": 36.065,
+          "end": 36.309
+        },
+        {
+          "w": "take",
+          "start": 36.367,
+          "end": 36.53
+        },
+        {
+          "w": "the",
+          "start": 36.565,
+          "end": 36.634
+        },
+        {
+          "w": "walk",
+          "start": 36.669,
+          "end": 36.855
+        },
+        {
+          "w": "at",
+          "start": 36.913,
+          "end": 36.971
+        },
+        {
+          "w": "three.",
+          "start": 37.017,
+          "end": 37.435
+        },
+        {
+          "w": "Just",
+          "start": 38.039,
+          "end": 38.236
+        },
+        {
+          "w": "make",
+          "start": 38.283,
+          "end": 38.445
+        },
+        {
+          "w": "it",
+          "start": 38.469,
+          "end": 38.527
+        },
+        {
+          "w": "to",
+          "start": 38.55,
+          "end": 38.596
+        },
+        {
+          "w": "the",
+          "start": 38.643,
+          "end": 38.712
+        },
+        {
+          "w": "water",
+          "start": 38.747,
+          "end": 38.968
+        },
+        {
+          "w": "fountain",
+          "start": 39.026,
+          "end": 39.293
+        },
+        {
+          "w": "instead.",
+          "start": 39.339,
+          "end": 40.616
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. Bulk only saves money if you actually eat it before it goes stale. Don't buy the giant box and snack twice as much. And a treat now and then is fine. You've earned it.",
+      "start": 41.21,
+      "end": 53.74,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 41.21,
+          "end": 41.523
+        },
+        {
+          "w": "the",
+          "start": 41.558,
+          "end": 41.628
+        },
+        {
+          "w": "fine",
+          "start": 41.663,
+          "end": 41.895
+        },
+        {
+          "w": "print.",
+          "start": 41.93,
+          "end": 42.336
+        },
+        {
+          "w": "Bulk",
+          "start": 43.149,
+          "end": 43.439
+        },
+        {
+          "w": "only",
+          "start": 43.497,
+          "end": 43.695
+        },
+        {
+          "w": "saves",
+          "start": 43.764,
+          "end": 44.078
+        },
+        {
+          "w": "money",
+          "start": 44.159,
+          "end": 44.356
+        },
+        {
+          "w": "if",
+          "start": 44.403,
+          "end": 44.472
+        },
+        {
+          "w": "you",
+          "start": 44.519,
+          "end": 44.612
+        },
+        {
+          "w": "actually",
+          "start": 44.728,
+          "end": 45.181
+        },
+        {
+          "w": "eat",
+          "start": 45.239,
+          "end": 45.39
+        },
+        {
+          "w": "it",
+          "start": 45.424,
+          "end": 45.482
+        },
+        {
+          "w": "before",
+          "start": 45.517,
+          "end": 45.738
+        },
+        {
+          "w": "it",
+          "start": 45.773,
+          "end": 45.819
+        },
+        {
+          "w": "goes",
+          "start": 45.866,
+          "end": 46.028
+        },
+        {
+          "w": "stale.",
+          "start": 46.075,
+          "end": 46.574
+        },
+        {
+          "w": "Don't",
+          "start": 47.27,
+          "end": 47.503
+        },
+        {
+          "w": "buy",
+          "start": 47.561,
+          "end": 47.712
+        },
+        {
+          "w": "the",
+          "start": 47.77,
+          "end": 47.839
+        },
+        {
+          "w": "giant",
+          "start": 47.897,
+          "end": 48.153
+        },
+        {
+          "w": "box",
+          "start": 48.199,
+          "end": 48.455
+        },
+        {
+          "w": "and",
+          "start": 48.513,
+          "end": 48.594
+        },
+        {
+          "w": "snack",
+          "start": 48.652,
+          "end": 48.931
+        },
+        {
+          "w": "twice",
+          "start": 48.977,
+          "end": 49.244
+        },
+        {
+          "w": "as",
+          "start": 49.279,
+          "end": 49.337
+        },
+        {
+          "w": "much.",
+          "start": 49.383,
+          "end": 49.755
+        },
+        {
+          "w": "And",
+          "start": 50.08,
+          "end": 50.219
+        },
+        {
+          "w": "a",
+          "start": 50.289,
+          "end": 50.312
+        },
+        {
+          "w": "treat",
+          "start": 50.359,
+          "end": 50.568
+        },
+        {
+          "w": "now",
+          "start": 50.626,
+          "end": 50.742
+        },
+        {
+          "w": "and",
+          "start": 50.788,
+          "end": 50.869
+        },
+        {
+          "w": "then",
+          "start": 50.904,
+          "end": 51.125
+        },
+        {
+          "w": "is",
+          "start": 51.276,
+          "end": 51.438
+        },
+        {
+          "w": "fine.",
+          "start": 51.508,
+          "end": 51.938
+        },
+        {
+          "w": "You've",
+          "start": 52.263,
+          "end": 52.46
+        },
+        {
+          "w": "earned",
+          "start": 52.483,
+          "end": 52.669
+        },
+        {
+          "w": "it.",
+          "start": 52.704,
+          "end": 53.749
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So this weekend, grab one box. Put it in your drawer on Monday. Let the machine miss you.",
+      "start": 54.33,
+      "end": 59.85,
+      "words": [
+        {
+          "w": "So",
+          "start": 54.33,
+          "end": 54.539
+        },
+        {
+          "w": "this",
+          "start": 54.609,
+          "end": 54.748
+        },
+        {
+          "w": "weekend,",
+          "start": 54.818,
+          "end": 55.34
+        },
+        {
+          "w": "grab",
+          "start": 55.491,
+          "end": 55.746
+        },
+        {
+          "w": "one",
+          "start": 55.828,
+          "end": 55.99
+        },
+        {
+          "w": "box.",
+          "start": 56.037,
+          "end": 56.536
+        },
+        {
+          "w": "Put",
+          "start": 56.652,
+          "end": 56.826
+        },
+        {
+          "w": "it",
+          "start": 56.873,
+          "end": 56.919
+        },
+        {
+          "w": "in",
+          "start": 56.954,
+          "end": 57.012
+        },
+        {
+          "w": "your",
+          "start": 57.058,
+          "end": 57.163
+        },
+        {
+          "w": "drawer",
+          "start": 57.198,
+          "end": 57.43
+        },
+        {
+          "w": "on",
+          "start": 57.476,
+          "end": 57.534
+        },
+        {
+          "w": "Monday.",
+          "start": 57.592,
+          "end": 58.092
+        },
+        {
+          "w": "Let",
+          "start": 58.335,
+          "end": 58.498
+        },
+        {
+          "w": "the",
+          "start": 58.533,
+          "end": 58.602
+        },
+        {
+          "w": "machine",
+          "start": 58.637,
+          "end": 58.962
+        },
+        {
+          "w": "miss",
+          "start": 58.997,
+          "end": 59.171
+        },
+        {
+          "w": "you.",
+          "start": 59.218,
+          "end": 59.856
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because at three p.m., you feed the vending machine two dollars.",
+      "start": 60.44,
+      "end": 64.01,
+      "words": [
+        {
+          "w": "Because",
+          "start": 60.44,
+          "end": 60.8
+        },
+        {
+          "w": "at",
+          "start": 60.835,
+          "end": 60.904
+        },
+        {
+          "w": "three",
+          "start": 60.951,
+          "end": 61.195
+        },
+        {
+          "w": "p.m.,",
+          "start": 61.241,
+          "end": 61.729
+        },
+        {
+          "w": "you",
+          "start": 61.88,
+          "end": 61.984
+        },
+        {
+          "w": "feed",
+          "start": 62.065,
+          "end": 62.263
+        },
+        {
+          "w": "the",
+          "start": 62.298,
+          "end": 62.367
+        },
+        {
+          "w": "vending",
+          "start": 62.414,
+          "end": 62.681
+        },
+        {
+          "w": "machine",
+          "start": 62.716,
+          "end": 63.029
+        },
+        {
+          "w": "two",
+          "start": 63.064,
+          "end": 63.203
+        },
+        {
+          "w": "dollars.",
+          "start": 63.25,
+          "end": 64.016
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
