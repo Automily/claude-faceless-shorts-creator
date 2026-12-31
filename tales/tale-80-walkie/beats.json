@@ -1,0 +1,875 @@
+{
+  "id": "tale-80-walkie",
+  "title": "Candlelit Tales #80: Channel Nine",
+  "composition": "Tale80Walkie",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 64.7
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb",
+  "style": "first person (father), ORIGINAL device horror (walkie-talkie), no brands",
+  "source": "ORIGINAL story for Candlelit Tales. No brands.",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "At three a.m., my daughter's walkie-talkie crackled. Dad, come get me. I'm in the closet.",
+      "start": 0.4,
+      "end": 6.81,
+      "words": [
+        {
+          "w": "At",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "three",
+          "start": 0.621,
+          "end": 0.864
+        },
+        {
+          "w": "a.m.,",
+          "start": 0.911,
+          "end": 1.41
+        },
+        {
+          "w": "my",
+          "start": 1.491,
+          "end": 1.596
+        },
+        {
+          "w": "daughter's",
+          "start": 1.654,
+          "end": 1.991
+        },
+        {
+          "w": "walkie-talkie",
+          "start": 2.049,
+          "end": 2.71
+        },
+        {
+          "w": "crackled.",
+          "start": 2.757,
+          "end": 3.419
+        },
+        {
+          "w": "Dad,",
+          "start": 4.022,
+          "end": 4.359
+        },
+        {
+          "w": "come",
+          "start": 4.394,
+          "end": 4.568
+        },
+        {
+          "w": "get",
+          "start": 4.614,
+          "end": 4.777
+        },
+        {
+          "w": "me.",
+          "start": 4.835,
+          "end": 5.16
+        },
+        {
+          "w": "I'm",
+          "start": 5.334,
+          "end": 5.474
+        },
+        {
+          "w": "in",
+          "start": 5.52,
+          "end": 5.566
+        },
+        {
+          "w": "the",
+          "start": 5.601,
+          "end": 5.671
+        },
+        {
+          "w": "closet.",
+          "start": 5.717,
+          "end": 6.809
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "We'd bought the pair that weekend, just for fun. Channel nine. Her room and mine. She loved saying over.",
+      "start": 7.45,
+      "end": 14.18,
+      "words": [
+        {
+          "w": "We'd",
+          "start": 7.45,
+          "end": 7.705
+        },
+        {
+          "w": "bought",
+          "start": 7.729,
+          "end": 7.949
+        },
+        {
+          "w": "the",
+          "start": 7.984,
+          "end": 8.054
+        },
+        {
+          "w": "pair",
+          "start": 8.1,
+          "end": 8.298
+        },
+        {
+          "w": "that",
+          "start": 8.344,
+          "end": 8.46
+        },
+        {
+          "w": "weekend,",
+          "start": 8.518,
+          "end": 9.052
+        },
+        {
+          "w": "just",
+          "start": 9.122,
+          "end": 9.319
+        },
+        {
+          "w": "for",
+          "start": 9.354,
+          "end": 9.459
+        },
+        {
+          "w": "fun.",
+          "start": 9.505,
+          "end": 9.946
+        },
+        {
+          "w": "Channel",
+          "start": 10.19,
+          "end": 10.538
+        },
+        {
+          "w": "nine.",
+          "start": 10.608,
+          "end": 11.096
+        },
+        {
+          "w": "Her",
+          "start": 11.246,
+          "end": 11.409
+        },
+        {
+          "w": "room",
+          "start": 11.467,
+          "end": 11.63
+        },
+        {
+          "w": "and",
+          "start": 11.676,
+          "end": 11.746
+        },
+        {
+          "w": "mine.",
+          "start": 11.792,
+          "end": 12.361
+        },
+        {
+          "w": "She",
+          "start": 12.872,
+          "end": 13.0
+        },
+        {
+          "w": "loved",
+          "start": 13.069,
+          "end": 13.278
+        },
+        {
+          "w": "saying",
+          "start": 13.325,
+          "end": 13.592
+        },
+        {
+          "w": "over.",
+          "start": 13.65,
+          "end": 14.184
+        }
+      ]
+    },
+    {
+      "beat": "odd",
+      "text": "I ran to her room. She was fast asleep. Her walkie sat on the dresser, and the batteries were out.",
+      "start": 14.82,
+      "end": 20.9,
+      "words": [
+        {
+          "w": "I",
+          "start": 14.82,
+          "end": 14.913
+        },
+        {
+          "w": "ran",
+          "start": 15.006,
+          "end": 15.168
+        },
+        {
+          "w": "to",
+          "start": 15.226,
+          "end": 15.296
+        },
+        {
+          "w": "her",
+          "start": 15.366,
+          "end": 15.447
+        },
+        {
+          "w": "room.",
+          "start": 15.493,
+          "end": 15.935
+        },
+        {
+          "w": "She",
+          "start": 16.051,
+          "end": 16.167
+        },
+        {
+          "w": "was",
+          "start": 16.213,
+          "end": 16.318
+        },
+        {
+          "w": "fast",
+          "start": 16.364,
+          "end": 16.62
+        },
+        {
+          "w": "asleep.",
+          "start": 16.678,
+          "end": 17.235
+        },
+        {
+          "w": "Her",
+          "start": 17.746,
+          "end": 17.897
+        },
+        {
+          "w": "walkie",
+          "start": 17.955,
+          "end": 18.268
+        },
+        {
+          "w": "sat",
+          "start": 18.315,
+          "end": 18.524
+        },
+        {
+          "w": "on",
+          "start": 18.582,
+          "end": 18.651
+        },
+        {
+          "w": "the",
+          "start": 18.686,
+          "end": 18.756
+        },
+        {
+          "w": "dresser,",
+          "start": 18.791,
+          "end": 19.162
+        },
+        {
+          "w": "and",
+          "start": 19.185,
+          "end": 19.278
+        },
+        {
+          "w": "the",
+          "start": 19.325,
+          "end": 19.394
+        },
+        {
+          "w": "batteries",
+          "start": 19.429,
+          "end": 19.824
+        },
+        {
+          "w": "were",
+          "start": 19.859,
+          "end": 19.998
+        },
+        {
+          "w": "out.",
+          "start": 20.056,
+          "end": 20.904
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. Your child is asleep. Her radio is dead. And a voice just called you Dad. Do you answer it?",
+      "start": 21.53,
+      "end": 28.36,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.53,
+          "end": 22.145
+        },
+        {
+          "w": "Your",
+          "start": 22.261,
+          "end": 22.436
+        },
+        {
+          "w": "child",
+          "start": 22.482,
+          "end": 22.772
+        },
+        {
+          "w": "is",
+          "start": 22.819,
+          "end": 22.9
+        },
+        {
+          "w": "asleep.",
+          "start": 22.946,
+          "end": 23.457
+        },
+        {
+          "w": "Her",
+          "start": 23.573,
+          "end": 23.713
+        },
+        {
+          "w": "radio",
+          "start": 23.771,
+          "end": 24.119
+        },
+        {
+          "w": "is",
+          "start": 24.189,
+          "end": 24.27
+        },
+        {
+          "w": "dead.",
+          "start": 24.328,
+          "end": 24.781
+        },
+        {
+          "w": "And",
+          "start": 24.99,
+          "end": 25.129
+        },
+        {
+          "w": "a",
+          "start": 25.187,
+          "end": 25.21
+        },
+        {
+          "w": "voice",
+          "start": 25.257,
+          "end": 25.489
+        },
+        {
+          "w": "just",
+          "start": 25.524,
+          "end": 25.686
+        },
+        {
+          "w": "called",
+          "start": 25.733,
+          "end": 25.953
+        },
+        {
+          "w": "you",
+          "start": 25.988,
+          "end": 26.07
+        },
+        {
+          "w": "Dad.",
+          "start": 26.128,
+          "end": 26.592
+        },
+        {
+          "w": "Do",
+          "start": 26.975,
+          "end": 27.08
+        },
+        {
+          "w": "you",
+          "start": 27.138,
+          "end": 27.207
+        },
+        {
+          "w": "answer",
+          "start": 27.289,
+          "end": 27.556
+        },
+        {
+          "w": "it?",
+          "start": 27.614,
+          "end": 28.357
+        }
+      ]
+    },
+    {
+      "beat": "answer",
+      "text": "I pressed the button. Which closet, sweetheart? The static went quiet. Then: Not mine, Dad. Yours.",
+      "start": 29.0,
+      "end": 37.49,
+      "words": [
+        {
+          "w": "I",
+          "start": 29.0,
+          "end": 29.093
+        },
+        {
+          "w": "pressed",
+          "start": 29.186,
+          "end": 29.464
+        },
+        {
+          "w": "the",
+          "start": 29.488,
+          "end": 29.557
+        },
+        {
+          "w": "button.",
+          "start": 29.604,
+          "end": 30.057
+        },
+        {
+          "w": "Which",
+          "start": 30.498,
+          "end": 30.741
+        },
+        {
+          "w": "closet,",
+          "start": 30.788,
+          "end": 31.171
+        },
+        {
+          "w": "sweetheart?",
+          "start": 31.194,
+          "end": 31.868
+        },
+        {
+          "w": "The",
+          "start": 32.309,
+          "end": 32.437
+        },
+        {
+          "w": "static",
+          "start": 32.483,
+          "end": 32.878
+        },
+        {
+          "w": "went",
+          "start": 32.936,
+          "end": 33.11
+        },
+        {
+          "w": "quiet.",
+          "start": 33.168,
+          "end": 33.714
+        },
+        {
+          "w": "Then:",
+          "start": 33.992,
+          "end": 34.445
+        },
+        {
+          "w": "Not",
+          "start": 34.77,
+          "end": 34.956
+        },
+        {
+          "w": "mine,",
+          "start": 34.991,
+          "end": 35.258
+        },
+        {
+          "w": "Dad.",
+          "start": 35.281,
+          "end": 35.745
+        },
+        {
+          "w": "Yours.",
+          "start": 36.187,
+          "end": 37.499
+        }
+      ]
+    },
+    {
+      "beat": "closet",
+      "text": "My closet door was open an inch. I never leave it open. Inside, only coats. And the cold.",
+      "start": 38.14,
+      "end": 43.99,
+      "words": [
+        {
+          "w": "My",
+          "start": 38.14,
+          "end": 38.326
+        },
+        {
+          "w": "closet",
+          "start": 38.395,
+          "end": 38.72
+        },
+        {
+          "w": "door",
+          "start": 38.755,
+          "end": 38.953
+        },
+        {
+          "w": "was",
+          "start": 38.999,
+          "end": 39.104
+        },
+        {
+          "w": "open",
+          "start": 39.162,
+          "end": 39.371
+        },
+        {
+          "w": "an",
+          "start": 39.417,
+          "end": 39.487
+        },
+        {
+          "w": "inch.",
+          "start": 39.568,
+          "end": 39.94
+        },
+        {
+          "w": "I",
+          "start": 40.056,
+          "end": 40.102
+        },
+        {
+          "w": "never",
+          "start": 40.183,
+          "end": 40.358
+        },
+        {
+          "w": "leave",
+          "start": 40.416,
+          "end": 40.601
+        },
+        {
+          "w": "it",
+          "start": 40.625,
+          "end": 40.694
+        },
+        {
+          "w": "open.",
+          "start": 40.741,
+          "end": 41.147
+        },
+        {
+          "w": "Inside,",
+          "start": 41.321,
+          "end": 41.878
+        },
+        {
+          "w": "only",
+          "start": 41.913,
+          "end": 42.122
+        },
+        {
+          "w": "coats.",
+          "start": 42.192,
+          "end": 42.703
+        },
+        {
+          "w": "And",
+          "start": 42.738,
+          "end": 42.865
+        },
+        {
+          "w": "the",
+          "start": 42.912,
+          "end": 42.981
+        },
+        {
+          "w": "cold.",
+          "start": 43.028,
+          "end": 43.991
+        }
+      ]
+    },
+    {
+      "beat": "trash",
+      "text": "That night I threw both radios in the trash outside. Batteries out. Lid shut tight. I slept with the light on.",
+      "start": 44.62,
+      "end": 52.23,
+      "words": [
+        {
+          "w": "That",
+          "start": 44.62,
+          "end": 44.899
+        },
+        {
+          "w": "night",
+          "start": 44.968,
+          "end": 45.189
+        },
+        {
+          "w": "I",
+          "start": 45.247,
+          "end": 45.282
+        },
+        {
+          "w": "threw",
+          "start": 45.363,
+          "end": 45.56
+        },
+        {
+          "w": "both",
+          "start": 45.63,
+          "end": 45.839
+        },
+        {
+          "w": "radios",
+          "start": 45.92,
+          "end": 46.315
+        },
+        {
+          "w": "in",
+          "start": 46.361,
+          "end": 46.431
+        },
+        {
+          "w": "the",
+          "start": 46.466,
+          "end": 46.536
+        },
+        {
+          "w": "trash",
+          "start": 46.582,
+          "end": 46.907
+        },
+        {
+          "w": "outside.",
+          "start": 46.954,
+          "end": 47.708
+        },
+        {
+          "w": "Batteries",
+          "start": 48.033,
+          "end": 48.521
+        },
+        {
+          "w": "out.",
+          "start": 48.579,
+          "end": 49.032
+        },
+        {
+          "w": "Lid",
+          "start": 49.357,
+          "end": 49.624
+        },
+        {
+          "w": "shut",
+          "start": 49.682,
+          "end": 49.914
+        },
+        {
+          "w": "tight.",
+          "start": 49.972,
+          "end": 50.46
+        },
+        {
+          "w": "I",
+          "start": 50.634,
+          "end": 50.692
+        },
+        {
+          "w": "slept",
+          "start": 50.808,
+          "end": 51.098
+        },
+        {
+          "w": "with",
+          "start": 51.133,
+          "end": 51.238
+        },
+        {
+          "w": "the",
+          "start": 51.273,
+          "end": 51.342
+        },
+        {
+          "w": "light",
+          "start": 51.389,
+          "end": 51.598
+        },
+        {
+          "w": "on.",
+          "start": 51.656,
+          "end": 52.236
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "In the morning, the can by the curb was hissing static. And a little voice said, over.",
+      "start": 52.87,
+      "end": 57.97,
+      "words": [
+        {
+          "w": "In",
+          "start": 52.87,
+          "end": 53.009
+        },
+        {
+          "w": "the",
+          "start": 53.044,
+          "end": 53.114
+        },
+        {
+          "w": "morning,",
+          "start": 53.16,
+          "end": 53.52
+        },
+        {
+          "w": "the",
+          "start": 53.555,
+          "end": 53.659
+        },
+        {
+          "w": "can",
+          "start": 53.718,
+          "end": 53.938
+        },
+        {
+          "w": "by",
+          "start": 54.008,
+          "end": 54.101
+        },
+        {
+          "w": "the",
+          "start": 54.159,
+          "end": 54.228
+        },
+        {
+          "w": "curb",
+          "start": 54.298,
+          "end": 54.6
+        },
+        {
+          "w": "was",
+          "start": 54.658,
+          "end": 54.762
+        },
+        {
+          "w": "hissing",
+          "start": 54.82,
+          "end": 55.111
+        },
+        {
+          "w": "static.",
+          "start": 55.18,
+          "end": 55.807
+        },
+        {
+          "w": "And",
+          "start": 56.051,
+          "end": 56.19
+        },
+        {
+          "w": "a",
+          "start": 56.249,
+          "end": 56.272
+        },
+        {
+          "w": "little",
+          "start": 56.307,
+          "end": 56.527
+        },
+        {
+          "w": "voice",
+          "start": 56.574,
+          "end": 56.829
+        },
+        {
+          "w": "said,",
+          "start": 56.852,
+          "end": 57.119
+        },
+        {
+          "w": "over.",
+          "start": 57.177,
+          "end": 57.978
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "And last night, at three a.m., something crackled on my nightstand.",
+      "start": 58.62,
+      "end": 62.66,
+      "words": [
+        {
+          "w": "And",
+          "start": 58.62,
+          "end": 58.794
+        },
+        {
+          "w": "last",
+          "start": 58.864,
+          "end": 59.096
+        },
+        {
+          "w": "night,",
+          "start": 59.166,
+          "end": 59.433
+        },
+        {
+          "w": "at",
+          "start": 59.456,
+          "end": 59.549
+        },
+        {
+          "w": "three",
+          "start": 59.595,
+          "end": 59.839
+        },
+        {
+          "w": "a.m.,",
+          "start": 59.885,
+          "end": 60.361
+        },
+        {
+          "w": "something",
+          "start": 60.536,
+          "end": 60.861
+        },
+        {
+          "w": "crackled",
+          "start": 60.93,
+          "end": 61.325
+        },
+        {
+          "w": "on",
+          "start": 61.36,
+          "end": 61.43
+        },
+        {
+          "w": "my",
+          "start": 61.476,
+          "end": 61.569
+        },
+        {
+          "w": "nightstand.",
+          "start": 61.65,
+          "end": 62.66
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}
