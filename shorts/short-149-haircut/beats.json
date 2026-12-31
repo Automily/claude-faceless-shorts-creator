@@ -1,0 +1,889 @@
+{
+  "id": "short-149-haircut",
+  "title": "The Fine Print #130: haircut every 4 vs 6 weeks",
+  "composition": "Short149Haircut",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 61.9
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "prices": "illustrative: $40 cut incl. tip",
+    "math": "52/4 = 13 cuts x $40 = $520; 52/6 = 8.67 x $40 = $347 -> ~$175/yr x 10 = $1,750",
+    "print": "fades/short styles need frequent trims; tip well; ask if style can stretch"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You get a forty dollar haircut every four weeks. Stretch it to six, and nobody will notice. Your wallet will.",
+      "start": 0.4,
+      "end": 7.08,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.574
+        },
+        {
+          "w": "get",
+          "start": 0.644,
+          "end": 0.76
+        },
+        {
+          "w": "a",
+          "start": 0.795,
+          "end": 0.818
+        },
+        {
+          "w": "forty",
+          "start": 0.888,
+          "end": 1.131
+        },
+        {
+          "w": "dollar",
+          "start": 1.178,
+          "end": 1.41
+        },
+        {
+          "w": "haircut",
+          "start": 1.48,
+          "end": 1.84
+        },
+        {
+          "w": "every",
+          "start": 1.921,
+          "end": 2.176
+        },
+        {
+          "w": "four",
+          "start": 2.246,
+          "end": 2.443
+        },
+        {
+          "w": "weeks.",
+          "start": 2.501,
+          "end": 2.908
+        },
+        {
+          "w": "Stretch",
+          "start": 3.186,
+          "end": 3.5
+        },
+        {
+          "w": "it",
+          "start": 3.546,
+          "end": 3.616
+        },
+        {
+          "w": "to",
+          "start": 3.651,
+          "end": 3.72
+        },
+        {
+          "w": "six,",
+          "start": 3.79,
+          "end": 4.115
+        },
+        {
+          "w": "and",
+          "start": 4.138,
+          "end": 4.289
+        },
+        {
+          "w": "nobody",
+          "start": 4.405,
+          "end": 4.719
+        },
+        {
+          "w": "will",
+          "start": 4.754,
+          "end": 4.87
+        },
+        {
+          "w": "notice.",
+          "start": 4.916,
+          "end": 5.334
+        },
+        {
+          "w": "Your",
+          "start": 5.775,
+          "end": 5.984
+        },
+        {
+          "w": "wallet",
+          "start": 6.054,
+          "end": 6.344
+        },
+        {
+          "w": "will.",
+          "start": 6.379,
+          "end": 7.087
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "Your barber books you for four weeks out. You say sure. It looks a little shaggy anyway.",
+      "start": 7.66,
+      "end": 12.95,
+      "words": [
+        {
+          "w": "Your",
+          "start": 7.66,
+          "end": 7.846
+        },
+        {
+          "w": "barber",
+          "start": 7.892,
+          "end": 8.148
+        },
+        {
+          "w": "books",
+          "start": 8.194,
+          "end": 8.391
+        },
+        {
+          "w": "you",
+          "start": 8.426,
+          "end": 8.508
+        },
+        {
+          "w": "for",
+          "start": 8.577,
+          "end": 8.682
+        },
+        {
+          "w": "four",
+          "start": 8.74,
+          "end": 8.914
+        },
+        {
+          "w": "weeks",
+          "start": 8.96,
+          "end": 9.181
+        },
+        {
+          "w": "out.",
+          "start": 9.227,
+          "end": 9.541
+        },
+        {
+          "w": "You",
+          "start": 9.866,
+          "end": 9.994
+        },
+        {
+          "w": "say",
+          "start": 10.063,
+          "end": 10.214
+        },
+        {
+          "w": "sure.",
+          "start": 10.284,
+          "end": 10.69
+        },
+        {
+          "w": "It",
+          "start": 11.073,
+          "end": 11.189
+        },
+        {
+          "w": "looks",
+          "start": 11.224,
+          "end": 11.387
+        },
+        {
+          "w": "a",
+          "start": 11.422,
+          "end": 11.445
+        },
+        {
+          "w": "little",
+          "start": 11.48,
+          "end": 11.665
+        },
+        {
+          "w": "shaggy",
+          "start": 11.689,
+          "end": 12.072
+        },
+        {
+          "w": "anyway.",
+          "start": 12.141,
+          "end": 12.954
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "Every four weeks is thirteen cuts a year. Every six, about nine. That's around one seventy five a year.",
+      "start": 13.54,
+      "end": 19.57,
+      "words": [
+        {
+          "w": "Every",
+          "start": 13.54,
+          "end": 13.842
+        },
+        {
+          "w": "four",
+          "start": 13.912,
+          "end": 14.109
+        },
+        {
+          "w": "weeks",
+          "start": 14.155,
+          "end": 14.376
+        },
+        {
+          "w": "is",
+          "start": 14.422,
+          "end": 14.515
+        },
+        {
+          "w": "thirteen",
+          "start": 14.573,
+          "end": 14.945
+        },
+        {
+          "w": "cuts",
+          "start": 15.003,
+          "end": 15.223
+        },
+        {
+          "w": "a",
+          "start": 15.258,
+          "end": 15.293
+        },
+        {
+          "w": "year.",
+          "start": 15.351,
+          "end": 15.676
+        },
+        {
+          "w": "Every",
+          "start": 15.92,
+          "end": 16.152
+        },
+        {
+          "w": "six,",
+          "start": 16.21,
+          "end": 16.466
+        },
+        {
+          "w": "about",
+          "start": 16.489,
+          "end": 16.686
+        },
+        {
+          "w": "nine.",
+          "start": 16.733,
+          "end": 17.058
+        },
+        {
+          "w": "That's",
+          "start": 17.302,
+          "end": 17.511
+        },
+        {
+          "w": "around",
+          "start": 17.534,
+          "end": 17.708
+        },
+        {
+          "w": "one",
+          "start": 17.778,
+          "end": 17.917
+        },
+        {
+          "w": "seventy",
+          "start": 17.963,
+          "end": 18.23
+        },
+        {
+          "w": "five",
+          "start": 18.277,
+          "end": 18.463
+        },
+        {
+          "w": "a",
+          "start": 18.486,
+          "end": 18.509
+        },
+        {
+          "w": "year.",
+          "start": 18.556,
+          "end": 19.577
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "One seventy five a year, for ten years. What does that extra trim really cost?",
+      "start": 20.18,
+      "end": 25.56,
+      "words": [
+        {
+          "w": "One",
+          "start": 20.18,
+          "end": 20.377
+        },
+        {
+          "w": "seventy",
+          "start": 20.424,
+          "end": 20.691
+        },
+        {
+          "w": "five",
+          "start": 20.737,
+          "end": 20.935
+        },
+        {
+          "w": "a",
+          "start": 20.969,
+          "end": 20.993
+        },
+        {
+          "w": "year,",
+          "start": 21.051,
+          "end": 21.364
+        },
+        {
+          "w": "for",
+          "start": 21.445,
+          "end": 21.573
+        },
+        {
+          "w": "ten",
+          "start": 21.62,
+          "end": 21.771
+        },
+        {
+          "w": "years.",
+          "start": 21.829,
+          "end": 22.293
+        },
+        {
+          "w": "What",
+          "start": 22.897,
+          "end": 23.048
+        },
+        {
+          "w": "does",
+          "start": 23.071,
+          "end": 23.175
+        },
+        {
+          "w": "that",
+          "start": 23.199,
+          "end": 23.303
+        },
+        {
+          "w": "extra",
+          "start": 23.373,
+          "end": 23.64
+        },
+        {
+          "w": "trim",
+          "start": 23.675,
+          "end": 23.884
+        },
+        {
+          "w": "really",
+          "start": 23.965,
+          "end": 24.22
+        },
+        {
+          "w": "cost?",
+          "start": 24.278,
+          "end": 25.567
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Seventeen hundred fifty dollars. On two weeks of hair.",
+      "start": 26.16,
+      "end": 29.95,
+      "words": [
+        {
+          "w": "Seventeen",
+          "start": 26.16,
+          "end": 26.694
+        },
+        {
+          "w": "hundred",
+          "start": 26.74,
+          "end": 26.961
+        },
+        {
+          "w": "fifty",
+          "start": 27.008,
+          "end": 27.251
+        },
+        {
+          "w": "dollars.",
+          "start": 27.298,
+          "end": 27.855
+        },
+        {
+          "w": "On",
+          "start": 28.238,
+          "end": 28.424
+        },
+        {
+          "w": "two",
+          "start": 28.47,
+          "end": 28.621
+        },
+        {
+          "w": "weeks",
+          "start": 28.668,
+          "end": 28.888
+        },
+        {
+          "w": "of",
+          "start": 28.935,
+          "end": 28.993
+        },
+        {
+          "w": "hair.",
+          "start": 29.062,
+          "end": 29.968
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "Book six weeks out instead of four. Ask for a cut that grows out well. Tidy the neckline at home between visits.",
+      "start": 30.55,
+      "end": 38.86,
+      "words": [
+        {
+          "w": "Book",
+          "start": 30.55,
+          "end": 30.782
+        },
+        {
+          "w": "six",
+          "start": 30.852,
+          "end": 31.061
+        },
+        {
+          "w": "weeks",
+          "start": 31.119,
+          "end": 31.339
+        },
+        {
+          "w": "out",
+          "start": 31.374,
+          "end": 31.514
+        },
+        {
+          "w": "instead",
+          "start": 31.548,
+          "end": 31.804
+        },
+        {
+          "w": "of",
+          "start": 31.839,
+          "end": 31.885
+        },
+        {
+          "w": "four.",
+          "start": 31.955,
+          "end": 32.431
+        },
+        {
+          "w": "Ask",
+          "start": 33.127,
+          "end": 33.394
+        },
+        {
+          "w": "for",
+          "start": 33.452,
+          "end": 33.569
+        },
+        {
+          "w": "a",
+          "start": 33.627,
+          "end": 33.661
+        },
+        {
+          "w": "cut",
+          "start": 33.731,
+          "end": 33.929
+        },
+        {
+          "w": "that",
+          "start": 33.963,
+          "end": 34.079
+        },
+        {
+          "w": "grows",
+          "start": 34.137,
+          "end": 34.393
+        },
+        {
+          "w": "out",
+          "start": 34.451,
+          "end": 34.579
+        },
+        {
+          "w": "well.",
+          "start": 34.625,
+          "end": 35.078
+        },
+        {
+          "w": "Tidy",
+          "start": 35.891,
+          "end": 36.192
+        },
+        {
+          "w": "the",
+          "start": 36.239,
+          "end": 36.309
+        },
+        {
+          "w": "neckline",
+          "start": 36.355,
+          "end": 36.773
+        },
+        {
+          "w": "at",
+          "start": 36.808,
+          "end": 36.877
+        },
+        {
+          "w": "home",
+          "start": 36.935,
+          "end": 37.144
+        },
+        {
+          "w": "between",
+          "start": 37.191,
+          "end": 37.516
+        },
+        {
+          "w": "visits.",
+          "start": 37.574,
+          "end": 38.863
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. Short fades and some styles really do need frequent trims. Tip your barber well. They're worth every penny. Just ask if your style can stretch.",
+      "start": 39.46,
+      "end": 51.05,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 39.46,
+          "end": 39.727
+        },
+        {
+          "w": "the",
+          "start": 39.762,
+          "end": 39.832
+        },
+        {
+          "w": "fine",
+          "start": 39.866,
+          "end": 40.087
+        },
+        {
+          "w": "print.",
+          "start": 40.122,
+          "end": 40.505
+        },
+        {
+          "w": "Short",
+          "start": 41.201,
+          "end": 41.469
+        },
+        {
+          "w": "fades",
+          "start": 41.515,
+          "end": 41.886
+        },
+        {
+          "w": "and",
+          "start": 41.945,
+          "end": 42.072
+        },
+        {
+          "w": "some",
+          "start": 42.13,
+          "end": 42.281
+        },
+        {
+          "w": "styles",
+          "start": 42.304,
+          "end": 42.664
+        },
+        {
+          "w": "really",
+          "start": 42.734,
+          "end": 42.955
+        },
+        {
+          "w": "do",
+          "start": 43.036,
+          "end": 43.164
+        },
+        {
+          "w": "need",
+          "start": 43.233,
+          "end": 43.384
+        },
+        {
+          "w": "frequent",
+          "start": 43.431,
+          "end": 43.756
+        },
+        {
+          "w": "trims.",
+          "start": 43.779,
+          "end": 44.267
+        },
+        {
+          "w": "Tip",
+          "start": 45.219,
+          "end": 45.439
+        },
+        {
+          "w": "your",
+          "start": 45.486,
+          "end": 45.578
+        },
+        {
+          "w": "barber",
+          "start": 45.625,
+          "end": 45.88
+        },
+        {
+          "w": "well.",
+          "start": 45.927,
+          "end": 46.368
+        },
+        {
+          "w": "They're",
+          "start": 46.542,
+          "end": 46.763
+        },
+        {
+          "w": "worth",
+          "start": 46.786,
+          "end": 46.937
+        },
+        {
+          "w": "every",
+          "start": 46.995,
+          "end": 47.157
+        },
+        {
+          "w": "penny.",
+          "start": 47.204,
+          "end": 47.622
+        },
+        {
+          "w": "Just",
+          "start": 48.226,
+          "end": 48.423
+        },
+        {
+          "w": "ask",
+          "start": 48.469,
+          "end": 48.655
+        },
+        {
+          "w": "if",
+          "start": 48.702,
+          "end": 48.771
+        },
+        {
+          "w": "your",
+          "start": 48.806,
+          "end": 48.911
+        },
+        {
+          "w": "style",
+          "start": 48.945,
+          "end": 49.212
+        },
+        {
+          "w": "can",
+          "start": 49.247,
+          "end": 49.363
+        },
+        {
+          "w": "stretch.",
+          "start": 49.41,
+          "end": 51.07
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So at your next cut, book the next one for six weeks out. Then see if anyone notices.",
+      "start": 51.66,
+      "end": 57.23,
+      "words": [
+        {
+          "w": "So",
+          "start": 51.66,
+          "end": 51.869
+        },
+        {
+          "w": "at",
+          "start": 51.95,
+          "end": 52.055
+        },
+        {
+          "w": "your",
+          "start": 52.101,
+          "end": 52.206
+        },
+        {
+          "w": "next",
+          "start": 52.264,
+          "end": 52.461
+        },
+        {
+          "w": "cut,",
+          "start": 52.508,
+          "end": 52.879
+        },
+        {
+          "w": "book",
+          "start": 53.03,
+          "end": 53.227
+        },
+        {
+          "w": "the",
+          "start": 53.285,
+          "end": 53.355
+        },
+        {
+          "w": "next",
+          "start": 53.413,
+          "end": 53.61
+        },
+        {
+          "w": "one",
+          "start": 53.68,
+          "end": 53.819
+        },
+        {
+          "w": "for",
+          "start": 53.854,
+          "end": 53.959
+        },
+        {
+          "w": "six",
+          "start": 54.017,
+          "end": 54.203
+        },
+        {
+          "w": "weeks",
+          "start": 54.261,
+          "end": 54.47
+        },
+        {
+          "w": "out.",
+          "start": 54.516,
+          "end": 54.83
+        },
+        {
+          "w": "Then",
+          "start": 55.271,
+          "end": 55.445
+        },
+        {
+          "w": "see",
+          "start": 55.515,
+          "end": 55.665
+        },
+        {
+          "w": "if",
+          "start": 55.7,
+          "end": 55.77
+        },
+        {
+          "w": "anyone",
+          "start": 55.851,
+          "end": 56.234
+        },
+        {
+          "w": "notices.",
+          "start": 56.269,
+          "end": 57.233
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because you get a forty dollar haircut every four weeks.",
+      "start": 57.83,
+      "end": 60.43,
+      "words": [
+        {
+          "w": "Because",
+          "start": 57.83,
+          "end": 58.132
+        },
+        {
+          "w": "you",
+          "start": 58.155,
+          "end": 58.225
+        },
+        {
+          "w": "get",
+          "start": 58.294,
+          "end": 58.376
+        },
+        {
+          "w": "a",
+          "start": 58.41,
+          "end": 58.434
+        },
+        {
+          "w": "forty",
+          "start": 58.48,
+          "end": 58.689
+        },
+        {
+          "w": "dollar",
+          "start": 58.724,
+          "end": 58.921
+        },
+        {
+          "w": "haircut",
+          "start": 58.968,
+          "end": 59.293
+        },
+        {
+          "w": "every",
+          "start": 59.328,
+          "end": 59.479
+        },
+        {
+          "w": "four",
+          "start": 59.537,
+          "end": 59.722
+        },
+        {
+          "w": "weeks.",
+          "start": 59.769,
+          "end": 60.431
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}
