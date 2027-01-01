@@ -1,0 +1,899 @@
+{
+  "id": "short-154-coldwash",
+  "title": "The Fine Print #135: hot vs cold laundry",
+  "composition": "Short154Coldwash",
+  "channel": "The Fine Print",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 65.1
+  },
+  "voicePlan": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ",
+  "style": "immersive second person; 61-67s",
+  "money": {
+    "prices": "illustrative: ~35c extra energy per hot load vs cold (depends on heater/rates); Energy Star/DOE: ~90% of washer energy goes to heating water",
+    "math": "$0.35 x 6 loads x 50 wks = $105/yr ~ $100; x 10 = ~$1,050",
+    "print": "hot for illness, diapers, greasy clothes, care labels; savings vary by heater & rates"
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You turn the washer dial to hot, because hot means clean. You're paying extra for that, every single load.",
+      "start": 0.4,
+      "end": 7.26,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.4,
+          "end": 0.563
+        },
+        {
+          "w": "turn",
+          "start": 0.632,
+          "end": 0.818
+        },
+        {
+          "w": "the",
+          "start": 0.864,
+          "end": 0.934
+        },
+        {
+          "w": "washer",
+          "start": 0.969,
+          "end": 1.271
+        },
+        {
+          "w": "dial",
+          "start": 1.329,
+          "end": 1.549
+        },
+        {
+          "w": "to",
+          "start": 1.607,
+          "end": 1.665
+        },
+        {
+          "w": "hot,",
+          "start": 1.747,
+          "end": 2.037
+        },
+        {
+          "w": "because",
+          "start": 2.072,
+          "end": 2.583
+        },
+        {
+          "w": "hot",
+          "start": 2.664,
+          "end": 2.885
+        },
+        {
+          "w": "means",
+          "start": 2.943,
+          "end": 3.175
+        },
+        {
+          "w": "clean.",
+          "start": 3.244,
+          "end": 3.732
+        },
+        {
+          "w": "You're",
+          "start": 4.173,
+          "end": 4.371
+        },
+        {
+          "w": "paying",
+          "start": 4.394,
+          "end": 4.603
+        },
+        {
+          "w": "extra",
+          "start": 4.672,
+          "end": 4.951
+        },
+        {
+          "w": "for",
+          "start": 4.998,
+          "end": 5.079
+        },
+        {
+          "w": "that,",
+          "start": 5.114,
+          "end": 5.334
+        },
+        {
+          "w": "every",
+          "start": 5.381,
+          "end": 5.671
+        },
+        {
+          "w": "single",
+          "start": 5.729,
+          "end": 6.042
+        },
+        {
+          "w": "load.",
+          "start": 6.077,
+          "end": 7.273
+        }
+      ]
+    },
+    {
+      "beat": "what",
+      "text": "Most of a washer's energy goes into heating the water. The clothes don't care. Today's detergents are made for cold.",
+      "start": 7.87,
+      "end": 14.79,
+      "words": [
+        {
+          "w": "Most",
+          "start": 7.87,
+          "end": 8.16
+        },
+        {
+          "w": "of",
+          "start": 8.195,
+          "end": 8.253
+        },
+        {
+          "w": "a",
+          "start": 8.3,
+          "end": 8.323
+        },
+        {
+          "w": "washer's",
+          "start": 8.392,
+          "end": 8.764
+        },
+        {
+          "w": "energy",
+          "start": 8.822,
+          "end": 9.135
+        },
+        {
+          "w": "goes",
+          "start": 9.194,
+          "end": 9.391
+        },
+        {
+          "w": "into",
+          "start": 9.437,
+          "end": 9.565
+        },
+        {
+          "w": "heating",
+          "start": 9.623,
+          "end": 9.844
+        },
+        {
+          "w": "the",
+          "start": 9.879,
+          "end": 9.948
+        },
+        {
+          "w": "water.",
+          "start": 9.995,
+          "end": 10.413
+        },
+        {
+          "w": "The",
+          "start": 10.738,
+          "end": 10.854
+        },
+        {
+          "w": "clothes",
+          "start": 10.9,
+          "end": 11.19
+        },
+        {
+          "w": "don't",
+          "start": 11.225,
+          "end": 11.411
+        },
+        {
+          "w": "care.",
+          "start": 11.457,
+          "end": 11.852
+        },
+        {
+          "w": "Today's",
+          "start": 12.293,
+          "end": 12.688
+        },
+        {
+          "w": "detergents",
+          "start": 12.746,
+          "end": 13.245
+        },
+        {
+          "w": "are",
+          "start": 13.292,
+          "end": 13.42
+        },
+        {
+          "w": "made",
+          "start": 13.454,
+          "end": 13.617
+        },
+        {
+          "w": "for",
+          "start": 13.652,
+          "end": 13.756
+        },
+        {
+          "w": "cold.",
+          "start": 13.826,
+          "end": 14.79
+        }
+      ]
+    },
+    {
+      "beat": "cost",
+      "text": "A hot load can cost about thirty-five cents more. Six loads a week is around a hundred a year.",
+      "start": 15.37,
+      "end": 21.35,
+      "words": [
+        {
+          "w": "A",
+          "start": 15.37,
+          "end": 15.498
+        },
+        {
+          "w": "hot",
+          "start": 15.579,
+          "end": 15.8
+        },
+        {
+          "w": "load",
+          "start": 15.858,
+          "end": 16.043
+        },
+        {
+          "w": "can",
+          "start": 16.09,
+          "end": 16.183
+        },
+        {
+          "w": "cost",
+          "start": 16.241,
+          "end": 16.496
+        },
+        {
+          "w": "about",
+          "start": 16.531,
+          "end": 16.717
+        },
+        {
+          "w": "thirty-five",
+          "start": 16.763,
+          "end": 17.251
+        },
+        {
+          "w": "cents",
+          "start": 17.286,
+          "end": 17.518
+        },
+        {
+          "w": "more.",
+          "start": 17.564,
+          "end": 17.889
+        },
+        {
+          "w": "Six",
+          "start": 18.586,
+          "end": 18.818
+        },
+        {
+          "w": "loads",
+          "start": 18.888,
+          "end": 19.108
+        },
+        {
+          "w": "a",
+          "start": 19.143,
+          "end": 19.166
+        },
+        {
+          "w": "week",
+          "start": 19.213,
+          "end": 19.433
+        },
+        {
+          "w": "is",
+          "start": 19.503,
+          "end": 19.631
+        },
+        {
+          "w": "around",
+          "start": 19.666,
+          "end": 19.886
+        },
+        {
+          "w": "a",
+          "start": 19.933,
+          "end": 19.956
+        },
+        {
+          "w": "hundred",
+          "start": 20.014,
+          "end": 20.258
+        },
+        {
+          "w": "a",
+          "start": 20.281,
+          "end": 20.316
+        },
+        {
+          "w": "year.",
+          "start": 20.374,
+          "end": 21.361
+        }
+      ]
+    },
+    {
+      "beat": "quiz",
+      "text": "A hundred a year, for ten years. What is that dial really costing you?",
+      "start": 21.96,
+      "end": 27.25,
+      "words": [
+        {
+          "w": "A",
+          "start": 21.96,
+          "end": 22.088
+        },
+        {
+          "w": "hundred",
+          "start": 22.181,
+          "end": 22.471
+        },
+        {
+          "w": "a",
+          "start": 22.506,
+          "end": 22.529
+        },
+        {
+          "w": "year,",
+          "start": 22.587,
+          "end": 22.9
+        },
+        {
+          "w": "for",
+          "start": 22.958,
+          "end": 23.098
+        },
+        {
+          "w": "ten",
+          "start": 23.144,
+          "end": 23.318
+        },
+        {
+          "w": "years.",
+          "start": 23.388,
+          "end": 23.829
+        },
+        {
+          "w": "What",
+          "start": 24.526,
+          "end": 24.723
+        },
+        {
+          "w": "is",
+          "start": 24.77,
+          "end": 24.839
+        },
+        {
+          "w": "that",
+          "start": 24.897,
+          "end": 25.048
+        },
+        {
+          "w": "dial",
+          "start": 25.118,
+          "end": 25.408
+        },
+        {
+          "w": "really",
+          "start": 25.489,
+          "end": 25.745
+        },
+        {
+          "w": "costing",
+          "start": 25.803,
+          "end": 26.209
+        },
+        {
+          "w": "you?",
+          "start": 26.267,
+          "end": 27.254
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "text": "Over a thousand dollars. To heat water you dump down the drain.",
+      "start": 27.83,
+      "end": 32.33,
+      "words": [
+        {
+          "w": "Over",
+          "start": 27.83,
+          "end": 28.074
+        },
+        {
+          "w": "a",
+          "start": 28.132,
+          "end": 28.155
+        },
+        {
+          "w": "thousand",
+          "start": 28.213,
+          "end": 28.55
+        },
+        {
+          "w": "dollars.",
+          "start": 28.608,
+          "end": 29.177
+        },
+        {
+          "w": "To",
+          "start": 29.873,
+          "end": 29.978
+        },
+        {
+          "w": "heat",
+          "start": 30.036,
+          "end": 30.187
+        },
+        {
+          "w": "water",
+          "start": 30.233,
+          "end": 30.442
+        },
+        {
+          "w": "you",
+          "start": 30.489,
+          "end": 30.558
+        },
+        {
+          "w": "dump",
+          "start": 30.64,
+          "end": 30.814
+        },
+        {
+          "w": "down",
+          "start": 30.86,
+          "end": 31.011
+        },
+        {
+          "w": "the",
+          "start": 31.046,
+          "end": 31.116
+        },
+        {
+          "w": "drain.",
+          "start": 31.139,
+          "end": 32.335
+        }
+      ]
+    },
+    {
+      "beat": "alt",
+      "text": "Turn the dial to cold. Use a cold-water detergent. Your colors fade less, and your clothes shrink less too.",
+      "start": 32.93,
+      "end": 39.98,
+      "words": [
+        {
+          "w": "Turn",
+          "start": 32.93,
+          "end": 33.185
+        },
+        {
+          "w": "the",
+          "start": 33.22,
+          "end": 33.29
+        },
+        {
+          "w": "dial",
+          "start": 33.336,
+          "end": 33.534
+        },
+        {
+          "w": "to",
+          "start": 33.592,
+          "end": 33.638
+        },
+        {
+          "w": "cold.",
+          "start": 33.708,
+          "end": 34.161
+        },
+        {
+          "w": "Use",
+          "start": 34.404,
+          "end": 34.613
+        },
+        {
+          "w": "a",
+          "start": 34.637,
+          "end": 34.66
+        },
+        {
+          "w": "cold-water",
+          "start": 34.73,
+          "end": 35.206
+        },
+        {
+          "w": "detergent.",
+          "start": 35.252,
+          "end": 35.832
+        },
+        {
+          "w": "Your",
+          "start": 36.274,
+          "end": 36.425
+        },
+        {
+          "w": "colors",
+          "start": 36.483,
+          "end": 36.808
+        },
+        {
+          "w": "fade",
+          "start": 36.877,
+          "end": 37.121
+        },
+        {
+          "w": "less,",
+          "start": 37.156,
+          "end": 37.574
+        },
+        {
+          "w": "and",
+          "start": 37.667,
+          "end": 37.806
+        },
+        {
+          "w": "your",
+          "start": 37.853,
+          "end": 37.957
+        },
+        {
+          "w": "clothes",
+          "start": 38.004,
+          "end": 38.329
+        },
+        {
+          "w": "shrink",
+          "start": 38.363,
+          "end": 38.596
+        },
+        {
+          "w": "less",
+          "start": 38.654,
+          "end": 38.839
+        },
+        {
+          "w": "too.",
+          "start": 38.874,
+          "end": 39.989
+        }
+      ]
+    },
+    {
+      "beat": "print",
+      "text": "Here's the fine print. Use hot for sick days, diapers, greasy work clothes, and anything the care label says. Your savings depend on your water heater and your rates. But most loads, cold is fine.",
+      "start": 40.58,
+      "end": 55.33,
+      "words": [
+        {
+          "w": "Here's",
+          "start": 40.58,
+          "end": 40.859
+        },
+        {
+          "w": "the",
+          "start": 40.893,
+          "end": 40.963
+        },
+        {
+          "w": "fine",
+          "start": 41.01,
+          "end": 41.253
+        },
+        {
+          "w": "print.",
+          "start": 41.288,
+          "end": 41.683
+        },
+        {
+          "w": "Use",
+          "start": 42.496,
+          "end": 42.763
+        },
+        {
+          "w": "hot",
+          "start": 42.809,
+          "end": 42.995
+        },
+        {
+          "w": "for",
+          "start": 43.053,
+          "end": 43.169
+        },
+        {
+          "w": "sick",
+          "start": 43.25,
+          "end": 43.482
+        },
+        {
+          "w": "days,",
+          "start": 43.552,
+          "end": 44.109
+        },
+        {
+          "w": "diapers,",
+          "start": 44.318,
+          "end": 44.992
+        },
+        {
+          "w": "greasy",
+          "start": 45.166,
+          "end": 45.514
+        },
+        {
+          "w": "work",
+          "start": 45.572,
+          "end": 45.77
+        },
+        {
+          "w": "clothes,",
+          "start": 45.804,
+          "end": 46.269
+        },
+        {
+          "w": "and",
+          "start": 46.385,
+          "end": 46.524
+        },
+        {
+          "w": "anything",
+          "start": 46.571,
+          "end": 46.861
+        },
+        {
+          "w": "the",
+          "start": 46.896,
+          "end": 46.965
+        },
+        {
+          "w": "care",
+          "start": 47.024,
+          "end": 47.267
+        },
+        {
+          "w": "label",
+          "start": 47.302,
+          "end": 47.546
+        },
+        {
+          "w": "says.",
+          "start": 47.616,
+          "end": 48.103
+        },
+        {
+          "w": "Your",
+          "start": 48.8,
+          "end": 48.974
+        },
+        {
+          "w": "savings",
+          "start": 49.02,
+          "end": 49.369
+        },
+        {
+          "w": "depend",
+          "start": 49.404,
+          "end": 49.682
+        },
+        {
+          "w": "on",
+          "start": 49.74,
+          "end": 49.798
+        },
+        {
+          "w": "your",
+          "start": 49.845,
+          "end": 49.961
+        },
+        {
+          "w": "water",
+          "start": 50.031,
+          "end": 50.298
+        },
+        {
+          "w": "heater",
+          "start": 50.356,
+          "end": 50.657
+        },
+        {
+          "w": "and",
+          "start": 50.866,
+          "end": 51.099
+        },
+        {
+          "w": "your",
+          "start": 51.157,
+          "end": 51.284
+        },
+        {
+          "w": "rates.",
+          "start": 51.331,
+          "end": 51.795
+        },
+        {
+          "w": "But",
+          "start": 52.608,
+          "end": 52.782
+        },
+        {
+          "w": "most",
+          "start": 52.84,
+          "end": 53.061
+        },
+        {
+          "w": "loads,",
+          "start": 53.13,
+          "end": 53.618
+        },
+        {
+          "w": "cold",
+          "start": 53.792,
+          "end": 54.036
+        },
+        {
+          "w": "is",
+          "start": 54.082,
+          "end": 54.152
+        },
+        {
+          "w": "fine.",
+          "start": 54.21,
+          "end": 55.348
+        }
+      ]
+    },
+    {
+      "beat": "action",
+      "text": "So on your next load, turn the dial to cold, and see if you notice.",
+      "start": 55.95,
+      "end": 60.73,
+      "words": [
+        {
+          "w": "So",
+          "start": 55.95,
+          "end": 56.298
+        },
+        {
+          "w": "on",
+          "start": 56.38,
+          "end": 56.496
+        },
+        {
+          "w": "your",
+          "start": 56.53,
+          "end": 56.623
+        },
+        {
+          "w": "next",
+          "start": 56.647,
+          "end": 56.821
+        },
+        {
+          "w": "load,",
+          "start": 56.89,
+          "end": 57.25
+        },
+        {
+          "w": "turn",
+          "start": 57.424,
+          "end": 57.645
+        },
+        {
+          "w": "the",
+          "start": 57.691,
+          "end": 57.761
+        },
+        {
+          "w": "dial",
+          "start": 57.808,
+          "end": 58.051
+        },
+        {
+          "w": "to",
+          "start": 58.109,
+          "end": 58.156
+        },
+        {
+          "w": "cold,",
+          "start": 58.237,
+          "end": 58.678
+        },
+        {
+          "w": "and",
+          "start": 58.794,
+          "end": 58.945
+        },
+        {
+          "w": "see",
+          "start": 59.015,
+          "end": 59.178
+        },
+        {
+          "w": "if",
+          "start": 59.212,
+          "end": 59.282
+        },
+        {
+          "w": "you",
+          "start": 59.317,
+          "end": 59.398
+        },
+        {
+          "w": "notice.",
+          "start": 59.479,
+          "end": 60.733
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "Because you turn the washer dial to hot.",
+      "start": 61.33,
+      "end": 63.55,
+      "words": [
+        {
+          "w": "Because",
+          "start": 61.33,
+          "end": 61.667
+        },
+        {
+          "w": "you",
+          "start": 61.702,
+          "end": 61.783
+        },
+        {
+          "w": "turn",
+          "start": 61.852,
+          "end": 62.027
+        },
+        {
+          "w": "the",
+          "start": 62.073,
+          "end": 62.143
+        },
+        {
+          "w": "washer",
+          "start": 62.189,
+          "end": 62.479
+        },
+        {
+          "w": "dial",
+          "start": 62.537,
+          "end": 62.735
+        },
+        {
+          "w": "to",
+          "start": 62.793,
+          "end": 62.863
+        },
+        {
+          "w": "hot.",
+          "start": 62.944,
+          "end": 63.559
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:TX3LPaxmHKxFdv7VOQHJ"
+}

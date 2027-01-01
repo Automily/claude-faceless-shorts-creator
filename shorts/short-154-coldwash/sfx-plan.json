@@ -1,0 +1,170 @@
+{
+  "master": "remotion/out/Short154Coldwash-voiced.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "remotion/out/Short154Coldwash-voiced.mp4",
+    "out": "shorts/short-154-coldwash/output/short154coldwash-sfx.mp4",
+    "end_s": 65.1,
+    "duck": true
+  },
+  "note": "FP #135 cold wash: CSS washer dial on HOT, energy chips, 35c x 6 loads, pause, $1,050+ count-up, alt chips, fine print, dial turns to cold.",
+  "events": [
+    {
+      "at_s": 0.4,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -19,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 1.0,
+      "sfx_id": "impact-soft",
+      "gain_db": -17,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 1.75,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -17,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 4.2,
+      "sfx_id": "pop-reveal",
+      "gain_db": -18,
+      "cue": "pop-reveal"
+    },
+    {
+      "at_s": 7.9,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -20,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 8.85,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 10.75,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 12.3,
+      "sfx_id": "chime-reward",
+      "gain_db": -19,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 15.4,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 16.8,
+      "sfx_id": "impact-soft",
+      "gain_db": -18,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 18.6,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 19.9,
+      "sfx_id": "chime-reward",
+      "gain_db": -19,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 21.95,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -20,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 27.85,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -15,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 32.95,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -20,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 34.45,
+      "sfx_id": "chime-reward",
+      "gain_db": -21,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 36.3,
+      "sfx_id": "chime-reward",
+      "gain_db": -21,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 40.6,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 42.55,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 46.4,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -19,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 48.85,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -20,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 52.65,
+      "sfx_id": "chime-reward",
+      "gain_db": -20,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 55.95,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -20,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 57.45,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -16,
+      "cue": "ui-click-soft"
+    },
+    {
+      "at_s": 58.8,
+      "sfx_id": "chime-reward",
+      "gain_db": -19,
+      "cue": "chime-reward"
+    },
+    {
+      "at_s": 61.35,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -20,
+      "cue": "whoosh-reverse"
+    }
+  ]
+}
