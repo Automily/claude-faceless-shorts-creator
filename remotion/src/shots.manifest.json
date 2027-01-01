@@ -488,6 +488,14 @@
   "transparent": false
  },
  {
+  "id": "Short152Modem",
+  "durationInSeconds": 66.4,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short16Bday",
   "durationInSeconds": 35,
   "fps": 30,
