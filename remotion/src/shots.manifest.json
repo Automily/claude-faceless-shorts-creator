@@ -496,6 +496,14 @@
   "transparent": false
  },
  {
+  "id": "Short153Shipping",
+  "durationInSeconds": 66.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short16Bday",
   "durationInSeconds": 35,
   "fps": 30,
