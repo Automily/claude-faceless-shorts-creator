@@ -1,0 +1,855 @@
+{
+  "id": "tale-81-bloodymary",
+  "title": "Candlelit Tales #81: Bloody Mary",
+  "composition": "Tale81Mirror",
+  "channel": "Candlelit Tales",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 63.0
+  },
+  "voicePlan": "elevenlabs:JBFqnCBsd6RMkjVDRZzb",
+  "style": "first person (girl at a sleepover, 1978), American folklore ritual",
+  "source": "Bloody Mary: American children's mirror-summoning ritual (chant her name, usually three times, into a mirror in a dark room, often with a candle); documented by folklorist Janet Langlois (1978). Story events are a retelling.",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Sleepover, nineteen seventy-eight. We turned off the lights and said her name three times into the mirror.",
+      "start": 0.4,
+      "end": 6.39,
+      "words": [
+        {
+          "w": "Sleepover,",
+          "start": 0.4,
+          "end": 1.085
+        },
+        {
+          "w": "nineteen",
+          "start": 1.178,
+          "end": 1.526
+        },
+        {
+          "w": "seventy-eight.",
+          "start": 1.584,
+          "end": 2.385
+        },
+        {
+          "w": "We",
+          "start": 3.082,
+          "end": 3.221
+        },
+        {
+          "w": "turned",
+          "start": 3.268,
+          "end": 3.511
+        },
+        {
+          "w": "off",
+          "start": 3.546,
+          "end": 3.651
+        },
+        {
+          "w": "the",
+          "start": 3.697,
+          "end": 3.767
+        },
+        {
+          "w": "lights",
+          "start": 3.825,
+          "end": 4.092
+        },
+        {
+          "w": "and",
+          "start": 4.127,
+          "end": 4.208
+        },
+        {
+          "w": "said",
+          "start": 4.255,
+          "end": 4.429
+        },
+        {
+          "w": "her",
+          "start": 4.475,
+          "end": 4.545
+        },
+        {
+          "w": "name",
+          "start": 4.603,
+          "end": 4.789
+        },
+        {
+          "w": "three",
+          "start": 4.835,
+          "end": 5.056
+        },
+        {
+          "w": "times",
+          "start": 5.102,
+          "end": 5.416
+        },
+        {
+          "w": "into",
+          "start": 5.45,
+          "end": 5.601
+        },
+        {
+          "w": "the",
+          "start": 5.659,
+          "end": 5.729
+        },
+        {
+          "w": "mirror.",
+          "start": 5.775,
+          "end": 6.391
+        }
+      ]
+    },
+    {
+      "beat": "setup",
+      "text": "Bloody Mary. Everybody knew the game. A candle, a dark bathroom, and a dare.",
+      "start": 7.03,
+      "end": 12.26,
+      "words": [
+        {
+          "w": "Bloody",
+          "start": 7.03,
+          "end": 7.367
+        },
+        {
+          "w": "Mary.",
+          "start": 7.425,
+          "end": 7.889
+        },
+        {
+          "w": "Everybody",
+          "start": 8.04,
+          "end": 8.493
+        },
+        {
+          "w": "knew",
+          "start": 8.551,
+          "end": 8.725
+        },
+        {
+          "w": "the",
+          "start": 8.771,
+          "end": 8.841
+        },
+        {
+          "w": "game.",
+          "start": 8.888,
+          "end": 9.294
+        },
+        {
+          "w": "A",
+          "start": 9.445,
+          "end": 9.526
+        },
+        {
+          "w": "candle,",
+          "start": 9.596,
+          "end": 10.06
+        },
+        {
+          "w": "a",
+          "start": 10.107,
+          "end": 10.165
+        },
+        {
+          "w": "dark",
+          "start": 10.234,
+          "end": 10.478
+        },
+        {
+          "w": "bathroom,",
+          "start": 10.536,
+          "end": 11.012
+        },
+        {
+          "w": "and",
+          "start": 11.035,
+          "end": 11.152
+        },
+        {
+          "w": "a",
+          "start": 11.21,
+          "end": 11.233
+        },
+        {
+          "w": "dare.",
+          "start": 11.279,
+          "end": 12.278
+        }
+      ]
+    },
+    {
+      "beat": "odd",
+      "text": "I went last. One, Bloody Mary. Two, Bloody Mary. Before three, the candle flame leaned toward the glass.",
+      "start": 12.91,
+      "end": 20.8,
+      "words": [
+        {
+          "w": "I",
+          "start": 12.91,
+          "end": 13.014
+        },
+        {
+          "w": "went",
+          "start": 13.096,
+          "end": 13.258
+        },
+        {
+          "w": "last.",
+          "start": 13.316,
+          "end": 13.85
+        },
+        {
+          "w": "One,",
+          "start": 14.059,
+          "end": 14.454
+        },
+        {
+          "w": "Bloody",
+          "start": 14.512,
+          "end": 14.814
+        },
+        {
+          "w": "Mary.",
+          "start": 14.872,
+          "end": 15.395
+        },
+        {
+          "w": "Two,",
+          "start": 15.905,
+          "end": 16.347
+        },
+        {
+          "w": "Bloody",
+          "start": 16.416,
+          "end": 16.73
+        },
+        {
+          "w": "Mary.",
+          "start": 16.776,
+          "end": 17.322
+        },
+        {
+          "w": "Before",
+          "start": 17.6,
+          "end": 17.914
+        },
+        {
+          "w": "three,",
+          "start": 17.96,
+          "end": 18.239
+        },
+        {
+          "w": "the",
+          "start": 18.262,
+          "end": 18.332
+        },
+        {
+          "w": "candle",
+          "start": 18.367,
+          "end": 18.703
+        },
+        {
+          "w": "flame",
+          "start": 18.738,
+          "end": 19.017
+        },
+        {
+          "w": "leaned",
+          "start": 19.075,
+          "end": 19.33
+        },
+        {
+          "w": "toward",
+          "start": 19.354,
+          "end": 19.632
+        },
+        {
+          "w": "the",
+          "start": 19.667,
+          "end": 19.737
+        },
+        {
+          "w": "glass.",
+          "start": 19.771,
+          "end": 20.805
+        }
+      ]
+    },
+    {
+      "beat": "pause",
+      "text": "Pause. You're alone in the dark, one word left, and the flame is bending toward the mirror. Do you say it?",
+      "start": 21.45,
+      "end": 28.78,
+      "words": [
+        {
+          "w": "Pause.",
+          "start": 21.45,
+          "end": 22.054
+        },
+        {
+          "w": "You're",
+          "start": 22.228,
+          "end": 22.448
+        },
+        {
+          "w": "alone",
+          "start": 22.472,
+          "end": 22.704
+        },
+        {
+          "w": "in",
+          "start": 22.739,
+          "end": 22.797
+        },
+        {
+          "w": "the",
+          "start": 22.832,
+          "end": 22.901
+        },
+        {
+          "w": "dark,",
+          "start": 22.936,
+          "end": 23.377
+        },
+        {
+          "w": "one",
+          "start": 23.493,
+          "end": 23.668
+        },
+        {
+          "w": "word",
+          "start": 23.702,
+          "end": 23.935
+        },
+        {
+          "w": "left,",
+          "start": 24.004,
+          "end": 24.469
+        },
+        {
+          "w": "and",
+          "start": 24.62,
+          "end": 24.759
+        },
+        {
+          "w": "the",
+          "start": 24.805,
+          "end": 24.875
+        },
+        {
+          "w": "flame",
+          "start": 24.921,
+          "end": 25.223
+        },
+        {
+          "w": "is",
+          "start": 25.258,
+          "end": 25.328
+        },
+        {
+          "w": "bending",
+          "start": 25.386,
+          "end": 25.699
+        },
+        {
+          "w": "toward",
+          "start": 25.746,
+          "end": 25.99
+        },
+        {
+          "w": "the",
+          "start": 26.024,
+          "end": 26.094
+        },
+        {
+          "w": "mirror.",
+          "start": 26.129,
+          "end": 26.628
+        },
+        {
+          "w": "Do",
+          "start": 27.325,
+          "end": 27.441
+        },
+        {
+          "w": "you",
+          "start": 27.51,
+          "end": 27.592
+        },
+        {
+          "w": "say",
+          "start": 27.65,
+          "end": 27.824
+        },
+        {
+          "w": "it?",
+          "start": 27.882,
+          "end": 28.788
+        }
+      ]
+    },
+    {
+      "beat": "say",
+      "text": "I said it. Nothing. Just my own face in the candlelight. I laughed, and blew the candle out.",
+      "start": 29.42,
+      "end": 35.69,
+      "words": [
+        {
+          "w": "I",
+          "start": 29.42,
+          "end": 29.49
+        },
+        {
+          "w": "said",
+          "start": 29.606,
+          "end": 29.803
+        },
+        {
+          "w": "it.",
+          "start": 29.85,
+          "end": 30.163
+        },
+        {
+          "w": "Nothing.",
+          "start": 30.546,
+          "end": 31.045
+        },
+        {
+          "w": "Just",
+          "start": 31.196,
+          "end": 31.405
+        },
+        {
+          "w": "my",
+          "start": 31.452,
+          "end": 31.556
+        },
+        {
+          "w": "own",
+          "start": 31.614,
+          "end": 31.73
+        },
+        {
+          "w": "face",
+          "start": 31.8,
+          "end": 32.044
+        },
+        {
+          "w": "in",
+          "start": 32.079,
+          "end": 32.137
+        },
+        {
+          "w": "the",
+          "start": 32.172,
+          "end": 32.241
+        },
+        {
+          "w": "candlelight.",
+          "start": 32.276,
+          "end": 33.031
+        },
+        {
+          "w": "I",
+          "start": 33.472,
+          "end": 33.53
+        },
+        {
+          "w": "laughed,",
+          "start": 33.623,
+          "end": 33.983
+        },
+        {
+          "w": "and",
+          "start": 34.006,
+          "end": 34.099
+        },
+        {
+          "w": "blew",
+          "start": 34.145,
+          "end": 34.331
+        },
+        {
+          "w": "the",
+          "start": 34.377,
+          "end": 34.447
+        },
+        {
+          "w": "candle",
+          "start": 34.494,
+          "end": 34.819
+        },
+        {
+          "w": "out.",
+          "start": 34.865,
+          "end": 35.689
+        }
+      ]
+    },
+    {
+      "beat": "dark",
+      "text": "In the dark, I heard breathing. Not mine. It came from the other side of the glass.",
+      "start": 36.31,
+      "end": 42.11,
+      "words": [
+        {
+          "w": "In",
+          "start": 36.31,
+          "end": 36.449
+        },
+        {
+          "w": "the",
+          "start": 36.496,
+          "end": 36.565
+        },
+        {
+          "w": "dark,",
+          "start": 36.612,
+          "end": 37.111
+        },
+        {
+          "w": "I",
+          "start": 37.181,
+          "end": 37.239
+        },
+        {
+          "w": "heard",
+          "start": 37.332,
+          "end": 37.494
+        },
+        {
+          "w": "breathing.",
+          "start": 37.541,
+          "end": 38.179
+        },
+        {
+          "w": "Not",
+          "start": 38.62,
+          "end": 38.818
+        },
+        {
+          "w": "mine.",
+          "start": 38.876,
+          "end": 39.398
+        },
+        {
+          "w": "It",
+          "start": 39.723,
+          "end": 39.874
+        },
+        {
+          "w": "came",
+          "start": 39.921,
+          "end": 40.141
+        },
+        {
+          "w": "from",
+          "start": 40.176,
+          "end": 40.292
+        },
+        {
+          "w": "the",
+          "start": 40.327,
+          "end": 40.397
+        },
+        {
+          "w": "other",
+          "start": 40.443,
+          "end": 40.606
+        },
+        {
+          "w": "side",
+          "start": 40.641,
+          "end": 40.826
+        },
+        {
+          "w": "of",
+          "start": 40.85,
+          "end": 40.896
+        },
+        {
+          "w": "the",
+          "start": 40.942,
+          "end": 41.012
+        },
+        {
+          "w": "glass.",
+          "start": 41.058,
+          "end": 42.115
+        }
+      ]
+    },
+    {
+      "beat": "lights",
+      "text": "The girls flipped on the lights. I was fine. But the mirror was fogged over. From the inside.",
+      "start": 42.77,
+      "end": 49.68,
+      "words": [
+        {
+          "w": "The",
+          "start": 42.77,
+          "end": 42.921
+        },
+        {
+          "w": "girls",
+          "start": 42.979,
+          "end": 43.269
+        },
+        {
+          "w": "flipped",
+          "start": 43.316,
+          "end": 43.606
+        },
+        {
+          "w": "on",
+          "start": 43.641,
+          "end": 43.71
+        },
+        {
+          "w": "the",
+          "start": 43.757,
+          "end": 43.827
+        },
+        {
+          "w": "lights.",
+          "start": 43.873,
+          "end": 44.43
+        },
+        {
+          "w": "I",
+          "start": 44.941,
+          "end": 44.999
+        },
+        {
+          "w": "was",
+          "start": 45.08,
+          "end": 45.196
+        },
+        {
+          "w": "fine.",
+          "start": 45.266,
+          "end": 45.765
+        },
+        {
+          "w": "But",
+          "start": 46.149,
+          "end": 46.299
+        },
+        {
+          "w": "the",
+          "start": 46.334,
+          "end": 46.404
+        },
+        {
+          "w": "mirror",
+          "start": 46.45,
+          "end": 46.694
+        },
+        {
+          "w": "was",
+          "start": 46.741,
+          "end": 46.845
+        },
+        {
+          "w": "fogged",
+          "start": 46.915,
+          "end": 47.205
+        },
+        {
+          "w": "over.",
+          "start": 47.263,
+          "end": 47.762
+        },
+        {
+          "w": "From",
+          "start": 48.366,
+          "end": 48.54
+        },
+        {
+          "w": "the",
+          "start": 48.587,
+          "end": 48.668
+        },
+        {
+          "w": "inside.",
+          "start": 48.738,
+          "end": 49.69
+        }
+      ]
+    },
+    {
+      "beat": "end",
+      "text": "And written in the fog, one fingertip at a time, was my name. Three times.",
+      "start": 50.31,
+      "end": 55.23,
+      "words": [
+        {
+          "w": "And",
+          "start": 50.31,
+          "end": 50.484
+        },
+        {
+          "w": "written",
+          "start": 50.531,
+          "end": 50.786
+        },
+        {
+          "w": "in",
+          "start": 50.821,
+          "end": 50.89
+        },
+        {
+          "w": "the",
+          "start": 50.937,
+          "end": 51.007
+        },
+        {
+          "w": "fog,",
+          "start": 51.065,
+          "end": 51.39
+        },
+        {
+          "w": "one",
+          "start": 51.448,
+          "end": 51.668
+        },
+        {
+          "w": "fingertip",
+          "start": 51.715,
+          "end": 52.168
+        },
+        {
+          "w": "at",
+          "start": 52.202,
+          "end": 52.272
+        },
+        {
+          "w": "a",
+          "start": 52.307,
+          "end": 52.342
+        },
+        {
+          "w": "time,",
+          "start": 52.388,
+          "end": 52.841
+        },
+        {
+          "w": "was",
+          "start": 53.05,
+          "end": 53.201
+        },
+        {
+          "w": "my",
+          "start": 53.271,
+          "end": 53.375
+        },
+        {
+          "w": "name.",
+          "start": 53.456,
+          "end": 53.874
+        },
+        {
+          "w": "Three",
+          "start": 54.153,
+          "end": 54.42
+        },
+        {
+          "w": "times.",
+          "start": 54.466,
+          "end": 55.233
+        }
+      ]
+    },
+    {
+      "beat": "loop",
+      "text": "I still can't look into a dark mirror. Not since that sleepover in nineteen seventy-eight.",
+      "start": 55.88,
+      "end": 60.94,
+      "words": [
+        {
+          "w": "I",
+          "start": 55.88,
+          "end": 55.95
+        },
+        {
+          "w": "still",
+          "start": 56.043,
+          "end": 56.275
+        },
+        {
+          "w": "can't",
+          "start": 56.333,
+          "end": 56.553
+        },
+        {
+          "w": "look",
+          "start": 56.6,
+          "end": 56.751
+        },
+        {
+          "w": "into",
+          "start": 56.797,
+          "end": 56.937
+        },
+        {
+          "w": "a",
+          "start": 57.006,
+          "end": 57.029
+        },
+        {
+          "w": "dark",
+          "start": 57.087,
+          "end": 57.343
+        },
+        {
+          "w": "mirror.",
+          "start": 57.413,
+          "end": 57.854
+        },
+        {
+          "w": "Not",
+          "start": 58.098,
+          "end": 58.283
+        },
+        {
+          "w": "since",
+          "start": 58.318,
+          "end": 58.55
+        },
+        {
+          "w": "that",
+          "start": 58.585,
+          "end": 58.736
+        },
+        {
+          "w": "sleepover",
+          "start": 58.806,
+          "end": 59.34
+        },
+        {
+          "w": "in",
+          "start": 59.398,
+          "end": 59.456
+        },
+        {
+          "w": "nineteen",
+          "start": 59.514,
+          "end": 59.862
+        },
+        {
+          "w": "seventy-eight.",
+          "start": 59.92,
+          "end": 60.942
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "elevenlabs:JBFqnCBsd6RMkjVDRZzb"
+}
