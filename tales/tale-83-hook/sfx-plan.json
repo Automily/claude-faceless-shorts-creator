@@ -1,0 +1,182 @@
+{
+  "master": "remotion/out/Tale83Hook-voiced.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "remotion/out/Tale83Hook-voiced.mp4",
+    "out": "tales/tale-83-hook/output/tale83hook-sfx.mp4",
+    "end_s": 62.4,
+    "duck": true
+  },
+  "note": "Tale 83 The Hook: overlook + hooked silhouette, fogged car + radio, scraping on the door, pause, floored it, porch + scream, hook swinging on handle, scratches, overlook loop.",
+  "events": [
+    {
+      "at_s": 0.4,
+      "sfx_id": "wind-soft",
+      "gain_db": -21,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 2.94,
+      "sfx_id": "glitch-zap",
+      "gain_db": -18,
+      "cue": "glitch-zap"
+    },
+    {
+      "at_s": 5.8,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -15,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 8.3,
+      "sfx_id": "warm-shimmer",
+      "gain_db": -21,
+      "cue": "warm-shimmer"
+    },
+    {
+      "at_s": 9.71,
+      "sfx_id": "chime-magic",
+      "gain_db": -21,
+      "cue": "chime-magic"
+    },
+    {
+      "at_s": 10.8,
+      "sfx_id": "wind-soft",
+      "gain_db": -21,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 14.4,
+      "sfx_id": "wind-soft",
+      "gain_db": -20,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 15.63,
+      "sfx_id": "pencil-scribble",
+      "gain_db": -15,
+      "cue": "pencil-scribble"
+    },
+    {
+      "at_s": 17.3,
+      "sfx_id": "pencil-scribble",
+      "gain_db": -15,
+      "cue": "pencil-scribble"
+    },
+    {
+      "at_s": 18.41,
+      "sfx_id": "trap-snap",
+      "gain_db": -16,
+      "cue": "trap-snap"
+    },
+    {
+      "at_s": 19.2,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -15,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 20.77,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -20,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 30.29,
+      "sfx_id": "impact-soft",
+      "gain_db": -17,
+      "cue": "impact-soft"
+    },
+    {
+      "at_s": 32.13,
+      "sfx_id": "whoosh-wind",
+      "gain_db": -15,
+      "cue": "whoosh-wind"
+    },
+    {
+      "at_s": 33.3,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -18,
+      "cue": "whoosh-soft"
+    },
+    {
+      "at_s": 36.6,
+      "sfx_id": "knock-solid",
+      "gain_db": -19,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 40.11,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -17,
+      "cue": "whoosh-reverse"
+    },
+    {
+      "at_s": 41.23,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -13,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 43.0,
+      "sfx_id": "wind-soft",
+      "gain_db": -20,
+      "cue": "wind-soft"
+    },
+    {
+      "at_s": 44.48,
+      "sfx_id": "trap-snap",
+      "gain_db": -15,
+      "cue": "trap-snap"
+    },
+    {
+      "at_s": 45.22,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -20,
+      "cue": "clock-tick-soft"
+    },
+    {
+      "at_s": 48.8,
+      "sfx_id": "pencil-scribble",
+      "gain_db": -16,
+      "cue": "pencil-scribble"
+    },
+    {
+      "at_s": 51.39,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -15,
+      "cue": "impact-deep-soft"
+    },
+    {
+      "at_s": 52.74,
+      "sfx_id": "glitch-zap",
+      "gain_db": -19,
+      "cue": "glitch-zap"
+    },
+    {
+      "at_s": 55.5,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -19,
+      "cue": "whoosh-reverse"
+    },
+    {
+      "at_s": 58.45,
+      "sfx_id": "knock-solid",
+      "gain_db": -18,
+      "cue": "knock-solid"
+    },
+    {
+      "at_s": 60.3,
+      "sfx_id": "warm-shimmer",
+      "gain_db": -19,
+      "cue": "warm-shimmer"
+    },
+    {
+      "at_s": 61.1,
+      "sfx_id": "wind-soft",
+      "gain_db": -19,
+      "cue": "wind-soft"
+    }
+  ]
+}

@@ -1904,6 +1904,14 @@
   "transparent": false
  },
  {
+  "id": "Tale83Hook",
+  "durationInSeconds": 62.4,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Tale9RedDeath",
   "durationInSeconds": 82.4,
   "fps": 30,
