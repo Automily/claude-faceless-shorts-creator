@@ -90,7 +90,7 @@ Make it immersive: put the viewer INSIDE the scenario. More exciting, more creat
 ## Context hygiene
 - Owner wants the conversation compacted every other day or so. Only the owner can type `/compact`
   (it also auto-compacts when long). The 20:45 slot reminds them every 2 days.
-- Last compact reminder: 2026-12-30 ET (sent with the 20:45 tale)
+- Last compact reminder: 2027-01-01 ET (sent with the 20:45 tale)
 - Voice-cache gotcha (fixed 2026-12-30): retime_vo.py picks the NEWEST line-NN-*.mp3, so reverting a line to earlier text used a stale take. gen_voice.py now touches the take it uses; re-run gen_voice before retime after any text change (the normal flow).
 - Keep THIS file current before ending any turn — it is what survives compaction.
 
